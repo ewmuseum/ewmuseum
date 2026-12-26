@@ -1,0 +1,42 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+.DS_Store
+.claude/
+bot/threads.json
+bot/node_modules/
+scratch-icwc/__pycache__/
+scratch-wcd/__pycache__/
+
+# lane scratch never belongs in the museum tree (2026-09-03: 62 scratch-* dirs had been committed and uploaded)
+
+scratch-*/
+
+collect-never-serve/
+__pycache__/
+*.pyc
+# editor/patch leftovers never belong in the tree (hook c121; c118 removed the two tracked ones)
+*.orig
+# hook c648 (desk card D931, 2026-11-15; the wide form of the Janitor's D930 (a)): THE GENERATED DATA
+# FILES OVER 50 MB ARE NOT TRACKED. Every one of them is rebuilt from tracked sources by the gate's
+# own regen pipeline (scripts/gate.sh line 42: build:data -> refresh:links -> chrome -> stats ->
+# find-record:index), and `npm run build:data` alone rebuilds the two shard monoliths at every
+# preflight. They were costing this repository a fresh ~60-370 MB of blobs per commit, and
+# data/characters.json (110 MB) and then data/appearances-index.json (96 MB and growing with every
+# accession) pass GitHub's 100 MB hard file limit, which refused every push from chain 860
+# (2026-11-14 03:09 PST). What builds each one:
+#   data/characters.json        scripts/build-data.mjs from data/shards/<wing>/characters.json
+#   data/shows.json             scripts/build-data.mjs from data/shards/<wing>/shows.json
+#   data/appearances-index.json scripts/cross-reference.mjs (npm run refresh:links)
+#   data/matches-index.json     scripts/cross-reference.mjs (npm run refresh:links)
+#   data/wanted.json            scripts/cross-reference.mjs (npm run refresh:links)
+# The shards and the pages they are built from stay tracked and keep the record. The live site still
+# gets the four served ones (r2-sync names them in DEPLOY_REQUIRED and refuses to publish without
+# them) and the public export still carries all five (publish-public.sh copies them in, where c642
+# compresses anything over 100 MB).
+data/characters.json
+data/shows.json
+data/appearances-index.json
+data/matches-index.json
+data/wanted.json

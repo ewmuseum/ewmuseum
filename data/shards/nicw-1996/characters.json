@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "falcon-nicw",
+  "type": "character",
+  "name": "Falcon",
+  "caption": "A three-time NICW World Champion, \"The Bird of Prey\" lost the title to challenger Mike D'Angelo in a thirty-minute Ironman main event, two falls to one.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-05",
+    "last_seen": "1996-05",
+    "source": "The fed's own 'NICW Wrestlefest - RSP-WF Edition' main event (23 May 1996) and its own news bulletin (18 May 1996), which bills Falcon as a possible NICW departure after the show."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Name collision only: a same-named character in another wing (falcon-mckenzie); no shared operator, chronology or storyline evidence in this wing's documents.",
+    "with": [
+     "falcon-mckenzie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mike-dangelo-nicw",
+  "type": "character",
+  "name": "\"Masta Ace\" Mike D'Angelo",
+  "caption": "Won his first title, the NICW World Heavyweight Championship, upsetting three-time champion Falcon two falls to one in a thirty-minute Ironman match.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "role": "wrestler -- NICW World Heavyweight Champion (1 reign)",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-05",
+    "last_seen": "1996-06",
+    "source": "The fed's own 'NICW Wrestlefest - RSP-WF Edition' main event (23 May 1996); subject of a separate four-part in-fiction career-tribute thread the same week (not served)."
+   }
+  ]
+ },
+ {
+  "id": "david-pietka-nicw-1996",
+  "type": "character",
+  "name": "\"The Unforgiven\" David Pietka",
+  "caption": "The NICW World Heavyweight Champion of the fed's own 1999 revival, undefeated at 6-0-0 by the promotion's own April rankings.",
+  "caption_asof": {
+   "written": "2026-09-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler — NICW World Heavyweight Champion",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "Billed the NICW World Heavyweight Champion (6-0-0) in the promotion's own \"NICW Official Rankings\" (21 April 1999).; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "entrance_music": {
+     "verbatim": "\"Unforgiven II\" by Metallica",
+     "title": "Unforgiven II",
+     "artist": "Metallica"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"The Unforgiven\" by Metallica",
+      "title": "The Unforgiven",
+      "artist": "Metallica",
+      "first_page": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dr-hate-nicw-1996",
+  "type": "character",
+  "name": "Dr. Hate",
+  "caption": "The NICW Transcontinental Champion of the fed's own 1999 revival, ranked 6-1-0 by the promotion's own April rankings.",
+  "caption_asof": {
+   "written": "2026-09-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler — NICW Transcontinental Champion",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "source": "Billed the NICW Transcontinental Champion (6-1-0) in the promotion's own \"NICW Official Rankings\" (21 April 1999).; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-1.html",
+    "entrance_music": {
+     "verbatim": "\"Sudorific\" by In Strict Confidence",
+     "title": "Sudorific",
+     "artist": "In Strict Confidence"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Strange Ways\" by Kiss",
+      "first_page": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-1.html",
+      "title": "Strange Ways",
+      "artist": "Kiss"
+     }
+    ]
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Shares the bare ring name \"Dr. Hate\" with an unrelated character in another held promotion (awmc, first attested August 1999) and an unrelated RSPWF Top 200 stub (tagged only to GEWA/CWLA/UCW, none of them this wing); no shared operator, roster or continuity evidence connects any of the three.",
+    "with": [
+     "dr-hate-awmc",
+     "dr-hate-rspwf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "big-stupid-tobias-rodland-rspwf",
+  "type": "character",
+  "name": "\"Big Stupid\" Tobias Rodland",
+  "aka": [
+   "Tobias Rodland",
+   "Toby"
+  ],
+  "notes": "Known from 2 posts to rec.sport.pro-wrestling.fantasy (12 May 1999 and 12 May 1999), served at /promotions/rspwf/archive/rp-please-critique-1999-05-12.html and /promotions/rspwf/archive/rp-please-critique-1999-05-12-2.html: a massive slow-witted man prodded to train by his cane-wielding father",
+  "caption": "A huge, simple-minded NICW wrestler who fights a muzzled bear and mourns his pet, May 1999.",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-05-12",
+    "last_seen": "1999-07-06",
+    "source": "/promotions/rspwf/archive/rp-please-critique-1999-05-12.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-06-part-2.html",
+    "entrance_music": {
+     "verbatim": "\"Dueling Banjos\"",
+     "title": "Dueling Banjos"
+    }
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-10-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "toby-uwa"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on (read whole) gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "mason-becker-nicw-1996",
+  "type": "character",
+  "name": "Mason Becker",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "roles": [
+     "authority-figure"
+    ],
+    "role": "NICW President",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-23-part-1.html",
+    "note": "President of the NICW on the 1999 Tuesday Night Clash broadcasts: he overrules the bye David Pietka earned in the World Heavyweight Title Tournament and draws Eddie Chavez as the mystery man of the endurance match.",
+    "entrance_music": {
+     "verbatim": "The theme from \"Happy Days\""
+    }
+   }
+  ],
+  "caption": "The NICW's President, who tells Tuesday Night Clash that David Pietka will not get a free ride into the finals, and who splashes hot coffee on Eddie Chavez to force him into the number one contender endurance match.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "arnold-fenton-nicw-1996",
+  "type": "character",
+  "name": "Arnold Fenton",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1996-05-19",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "commentator"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt1-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt2-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt3-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt4-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-free-for-all-pt1-1996-05-20.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-free-for-all-pt2-1996-05-20.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-title-match-1996-05-23.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html",
+    "note": "Calls the 1996 Wrestlefest main event with George Anderson and fronts the 1999 Tuesday Night Clash desk, where he also interviews Mike Joseph in his hospital bed."
+   }
+  ],
+  "caption": "Play-by-play voice of the NICW's broadcasts, beside George Anderson at the table in the 1996 Wrestlefest main event and again on the 1999 Tuesday Night Clash.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [],
+    "note": "A character of this wing: another wing's character of the same name is its own record; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: arnold-fenton-atlantic-pacific-wrestling-association-1998."
+   }
+  ]
+ },
+ {
+  "id": "george-anderson-nicw-1996",
+  "type": "character",
+  "name": "George Anderson",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1996-05-19",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "commentator"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt1-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt2-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt3-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt4-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-free-for-all-pt1-1996-05-20.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-free-for-all-pt2-1996-05-20.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-title-match-1996-05-23.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html",
+    "note": "Colour commentator beside Arnold Fenton, with John Parker, in 1996 and again on the 1999 Tuesday Night Clash; sneers at the tournament's lesser men and backs whoever is nastiest."
+   }
+  ],
+  "caption": "The NICW's cynical colour commentator, who sides with the heels at the Tuesday Night Clash desk, kisses up to David Pietka at ringside and bets ten dollars on Moo Kame's man in the endurance match.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "john-parker-nicw-1996",
+  "type": "character",
+  "name": "John Parker",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1996-05-19",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "commentator"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt1-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt2-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt3-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt4-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-free-for-all-pt1-1996-05-20.html; /promotions/nicw-1996/archive/nicw-1996-wrestlefest-free-for-all-pt2-1996-05-20.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html",
+    "note": "Third voice of the 1999 Tuesday Night Clash commentary desk; interviews Matt Warren and Matt Stephens in the ring before their Transcontinental Title final."
+   }
+  ],
+  "caption": "Play-by-play man at the NICW's Tuesday Night Clash desk with Arnold Fenton and George Anderson, who also steps into the ring to interview the two Transcontinental Title finalists.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "bill-don-nicw-1996",
+  "type": "character",
+  "name": "Bill Don",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "other"
+    ],
+    "role": "ring announcer",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html",
+    "note": "Ring announcer of the 1999 Tuesday Night Clash; introduces the World Heavyweight Title Tournament second round match and the vacant title match."
+   }
+  ],
+  "caption": "The NICW's ring announcer, who handles the Tuesday Night Clash introductions and announces David Pietka as the first ever NICW World Heavyweight Champion.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "matt-warren-nicw-1996",
+  "type": "character",
+  "name": "\"Nuke\" Matt Warren",
+  "aka": [
+   "Matt Warren"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-05-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-30-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-05-18-part-1.html",
+    "note": "Billed \"Nuke\" Matt Warren, a heavyweight in Mason Becker's doghouse after controversial interviews; beats Christian Vallejo with the Te Uranagi (Te Dead End) and heckles Matt Stephens ahead of the Transcontinental Title final.",
+    "entrance_music": {
+     "verbatim": "\"As Heaven is Wide\" by Garbage",
+     "title": "As Heaven is Wide",
+     "artist": "Garbage"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Anthem For The Year 2000\" by Silverchair",
+      "first_page": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-30-part-1.html",
+      "title": "Anthem For The Year 2000",
+      "artist": "Silverchair"
+     }
+    ]
+   }
+  ],
+  "caption": "A 275-pound heavyweight in the NICW Doghouse for his interviews, who beat Christian Vallejo with the Te Uranagi in the first round of the Transcontinental Title Tournament and reached the final against Matt Stephens.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [],
+    "note": "A character of this wing: another wing's character of the same name is its own record; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: matt-warren-atlantic-pacific-wrestling-association-1998."
+   }
+  ]
+ },
+ {
+  "id": "scott-harrison-nicw-1996",
+  "type": "character",
+  "name": "\"Showtime\" Scott Harrison",
+  "aka": [
+   "Scott Harrison"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html",
+    "note": "Wrestles in the NICW World Heavyweight Title Tournament with Shawn Riser at his side: beats Zac Schneider, then Dr. Hate, and loses the final to David Pietka.",
+    "entrance_music": {
+     "verbatim": "\"Psycho Man\" by Black Sabbath",
+     "title": "Psycho Man",
+     "artist": "Black Sabbath"
+    }
+   }
+  ],
+  "caption": "\"Showtime\" Scott Harrison, 6 foot 3 and 250 pounds from Harrison, New Jersey, managed by Shawn Riser, who beat Dr. Hate with the Showtime DDT to reach the finals and met David Pietka for the vacant World Heavyweight Title.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "shawn-riser-nicw-1996",
+  "type": "character",
+  "name": "Shawn Riser",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1996-05-18",
+    "last_seen": "1999-04-06",
+    "grade": "primary-source",
+    "roles": [
+     "manager",
+     "wrestler"
+    ],
+    "role": "retired wrestler and manager of Scott Harrison",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-news-1996-05-18.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-2.html",
+    "note": "Manages Scott Harrison through the 1999 tournament; his younger brother Frank Riser unveils a family secret on the broadcast and attacks him at ringside.",
+    "entrance_music": {
+     "verbatim": "\"Welcome to the Jungle\" by Guns N' Roses",
+     "title": "Welcome to the Jungle",
+     "artist": "Guns N' Roses"
+    }
+   }
+  ],
+  "caption": "A retired former champion who manages Scott Harrison and is the target of David Pietka's taunts; his brother Frank Riser turns up to humiliate him and leaves him bleeding on the guardrail.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dwo-1996-shawn-riser",
+     "shawn-riser-icw-tacoma-1995"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "frank-riser-nicw-1996",
+  "type": "character",
+  "name": "\"Flyin'\" Frank Riser",
+  "aka": [
+   "Frank Riser"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-21",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html",
+    "note": "A week after attacking Shawn Riser as an unknown assailant, reveals himself as Shawn's brother in an in-ring promo, takes a seat at the announcers' table during the World Heavyweight Title match, and flattens Shawn with his cross body block.",
+    "entrance_music": {
+     "verbatim": "\"I'm a Real American\"",
+     "title": "I'm a Real American"
+    }
+   }
+  ],
+  "caption": "Shawn Riser's brother, who reveals the Riser family secret in the ring, wants a match with Scott Harrison and then attacks Shawn at ringside with a cross body block.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "kevin-hall-nicw-1996",
+  "type": "character",
+  "name": "Kevin Hall",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-02-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html",
+    "note": "Billed from Vancouver, British Columbia at 241 pounds in a silver and black lightning-bolt singlet; beats Night with a Tombstone after reversing Night's own attempt.",
+    "entrance_music": {
+     "verbatim": "\"Save Tonight\" by Eagle Eye Cherry",
+     "title": "Save Tonight",
+     "artist": "Eagle Eye Cherry"
+    }
+   }
+  ],
+  "caption": "A 6-foot-2 babyface from Vancouver who upset the 6-foot-10 Night in the first round of the Transcontinental Title Tournament with a reversed Tombstone Piledriver; his brother Jason Hall accompanies him.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "kevin-hall-nacw-1999"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "jason-hall-nicw-1996",
+  "type": "character",
+  "name": "Jason Hall",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-02-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html",
+    "note": "Shamrock green singlet, short blonde hair and a trimmed goatee; works over Matt Stephens' injured knee before Stephens' counter of his power bomb ends the match.",
+    "entrance_music": {
+     "verbatim": "\"Dragula\" by Rob Zombie",
+     "title": "Dragula",
+     "artist": "Rob Zombie"
+    }
+   }
+  ],
+  "caption": "A 6-foot-9, 320-pound power wrestler from Vancouver and Kevin Hall's brother, who went out of the Transcontinental Title Tournament when Matt Stephens turned a power bomb into a face first pin.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "mike-joseph-nicw-1996",
+  "type": "character",
+  "name": "\"The Silent Assassin\" Mike Joseph",
+  "aka": [
+   "Mike Joseph"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-2.html",
+    "note": "Hooded sweatshirt entrance; beats Violent Storm with a Boston crab, is then hurt in a car crash and speaks from his hospital bed about a weekly interview spot.",
+    "entrance_music": {
+     "verbatim": "\"Welcome To The Jungle\" by Guns-N-Roses",
+     "title": "Welcome To The Jungle",
+     "artist": "Guns-N-Roses"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Ice Ice Baby/Ninja Turtles remix\" by Vanilla Ice",
+      "first_page": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-2.html",
+      "title": "Ice Ice Baby/Ninja Turtles remix",
+      "artist": "Vanilla Ice"
+     }
+    ]
+   }
+  ],
+  "caption": "A 230-pound technical submission fighter from Maryville, Missouri, who won by Boston crab in the first round of the Transcontinental Title Tournament before a car accident put him out of the ring for two or three months.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "violent-storm-nicw-1996",
+  "type": "character",
+  "name": "Violent Storm",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html",
+    "note": "Loses a first round match to Mike Joseph by submission, then lasts as the fourth man in the number one contender endurance match before Dancing Lion II pins him.",
+    "entrance_music": {
+     "verbatim": "\"Dye Dye Darling\" by Metallica",
+     "title": "Dye Dye Darling",
+     "artist": "Metallica"
+    }
+   }
+  ],
+  "caption": "A long-haired brawler in sunglasses billed from parts unknown, who tapped to Mike Joseph's Boston crab in the Transcontinental Title Tournament and fell to Dancing Lion II's senton bomb in the endurance match.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "matt-stephens-nicw-1996",
+  "type": "character",
+  "name": "\"Hurricane\" Matt Stephens",
+  "aka": [
+   "Matt Stephens"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-3.html",
+    "note": "Beats Jason Hall in the first round after Hall attacks his knee, appears on crutches in the final interview and promises to dedicate the belt to the injured Mike Joseph.",
+    "entrance_music": {
+     "verbatim": "\"Shimmer\" by Fuel",
+     "title": "Shimmer",
+     "artist": "Fuel"
+    }
+   }
+  ],
+  "caption": "The \"Hurricane\" from Albuquerque, a 230-pound high flyer who beat Jason Hall on an injured knee to reach the Transcontinental Title final against Nuke Matt Warren.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "eddie-chavez-nicw-1996",
+  "type": "character",
+  "name": "\"The Original\" Eddie Chavez",
+  "aka": [
+   "Eddie Chavez"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-21",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-23-part-1.html",
+    "note": "Falls to Ikve's Final Countdown, then is forced by Mason Becker into the endurance match as its mystery entrant and is beaten by Dancing Lion II's praying powerbomb.",
+    "entrance_music": {
+     "verbatim": "\"No More Mr Nice Guy\" by Megadeth",
+     "title": "No More Mr Nice Guy",
+     "artist": "Megadeth"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Loser\" by Beck",
+      "first_page": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-02-part-3.html",
+      "title": "Loser",
+      "artist": "Beck"
+     },
+     {
+      "verbatim": "\"No Chance in Hell\"",
+      "first_page": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-23-part-1.html",
+      "title": "No Chance in Hell"
+     }
+    ]
+   }
+  ],
+  "caption": "A 6-foot-7 underdog who wanted Super Destroyer and got the debuting Ikve, then was dragged into the number one contender endurance match with a splash of hot coffee and pinned by Dancing Lion II.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "eddie-chavez-awmc"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "ikve-nicw-1996",
+  "type": "character",
+  "name": "Ikve",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-21",
+    "last_seen": "1999-06-01",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-06-01-part-1.html",
+    "note": "Debuts to Busta Rhymes carrying a sign reading The World is Coming; kicks, dropkicks and suplexes Eddie Chavez before finishing him with the Final Countdown.",
+    "entrance_music": {
+     "verbatim": "\"Extiction Level Event\" by Busta Rhymes",
+     "title": "Extiction Level Event",
+     "artist": "Busta Rhymes"
+    }
+   }
+  ],
+  "caption": "A 5-foot-10, 198-pound newcomer from Vancouver in a brown cloak, who made his NICW debut by beating Eddie Chavez with the Final Countdown, a springboard rocker dropper from the top turnbuckle.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dancing-lion-ii-nicw-1996",
+  "type": "character",
+  "name": "Dancing Lion II",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-07-06",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-06-01-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-06-part-2.html",
+    "note": "Wears a lion mask with II on the forehead and a dark blue cape; drew a double countout with Scotty Phillips before the endurance match, where Moo Kame's cane saves him against Gideon.",
+    "entrance_music": {
+     "verbatim": "\"Psycho Circle\" by KISS",
+     "title": "Psycho Circle",
+     "artist": "KISS"
+    }
+   }
+  ],
+  "caption": "A lion-masked high flyer managed by Moo Kame and his cane \"My Arm\", who beat Eddie Chavez, Gideon and Violent Storm in the endurance match, timed out against Chris Carter and then helped Kame cane him.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "gideon-nicw-1996",
+  "type": "character",
+  "name": "Gideon",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-03-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-02-part-2.html",
+    "note": "Newcomer billed as the coal miner from Kiev; beaten by Red Hot in the match that fed the semi-final and by Dancing Lion II's rocker dropper in the endurance match.",
+    "entrance_music": {
+     "verbatim": "\"Vampire Hunters\" by Wojciech Kilar",
+     "title": "Vampire Hunters",
+     "artist": "Wojciech Kilar"
+    }
+   }
+  ],
+  "caption": "A seven-foot \"Terror from Kiev\", a coal miner in a black robe-like shirt crusted with red religious sequins, who lost to Red Hot and then to Dancing Lion II when Moo Kame's cane found his groin in the endurance match.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "gideon-tpg"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "robert-dartois-nicw-1996",
+  "type": "character",
+  "name": "Sir Robert D'Artois",
+  "aka": [
+   "Robert D'Artois"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html",
+    "note": "Walks to the ring to Bach; pulls Shawn Riser and David Pietka off the apron and brawls with Pietka at ringside, then is declared number one contender when the endurance match eliminates both men left in it.",
+    "entrance_music": {
+     "verbatim": "\"Air on the G String\" from JS Bach",
+     "title": "Air on the G String"
+    }
+   },
+   {
+    "promotion": "awmc",
+    "first_seen": "1999-09-12",
+    "last_seen": "1999-10-15",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/awmc/archive/explosion-1999-09-12-part-1.html; /promotions/awmc/archive/revenge-redemption-resurrection-1999-09-19-part-1.html; /promotions/awmc/archive/revenge-redemption-resurrection-1999-09-19-part-2.html; /promotions/awmc/archive/revenge-redemption-resurrection-1999-09-19-part-3.html; /promotions/awmc/archive/motor-city-madness-1999-10-07.html; /promotions/awmc/archive/motor-city-madness-1999-10-15.html",
+    "note": "Introduced from Orleans, France, as a multiple-time World Champion, he arrives on the Explosion of 12 September 1999 at Henry Paxson's call with bodyguards Lugen Karnovasch and Reiner Ver Magnusson, to Air on the G String; says he beat Dr. Hate for the GEWA World Title and will cure the AWMC's veterans and newcomers of their egos.",
+    "entrance_music": {
+     "verbatim": "\"Air on the G String\" from DW Bach",
+     "title": "Air on the G String",
+     "artist": "Johann Sebastian Bach"
+    }
+   },
+   {
+    "promotion": "uew-1996",
+    "first_seen": "1998-07-26",
+    "last_seen": "1998-08-23",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-1.html; /promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-3.html; /promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-4.html; /promotions/uew-1996/archive/saturday-night-special-1998-08-01-part-11.html; /promotions/uew-1996/archive/sunday-night-heat-1998-08-23-part-2.html; /promotions/uew-1996/archive/sunday-night-heat-1998-08-23-part-1.html; /promotions/uew-1996/archive/sunday-night-heat-1998-08-23-part-3.html",
+    "note": "Billed \"Le Seigneur\" Robert d'Artois against Dark Vanity with his career on the line on 23 August 1998; after chairing Vanity from the crowd he loses by disqualification and must leave UEW.",
+    "entrance_music": {
+     "verbatim": "Bach's \"Jesu-Joy of Man's Desiring\""
+    }
+   }
+  ],
+  "caption": "Sir Robert D'Artois, who lost to Dr. Hate, interfered in Hate's match with Scott Harrison and won the number one contender endurance match for the Transcontinental Title without wrestling a fall.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "robert-d-artois-rspwf"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: robert-d-artois-awmc."
+   }
+  ]
+ },
+ {
+  "id": "red-hot-nicw-1996",
+  "type": "character",
+  "name": "Red Hot",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-3.html",
+    "note": "Named with Gideon by Mason Becker as the two men who would wrestle for a place against Pietka; beats Gideon, loses to Pietka the same night."
+   }
+  ],
+  "caption": "A newcomer booked against Gideon for the right to face David Pietka in a semi-final; he beat Gideon and then lost to Pietka the same night.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "red-hot-kris-red-dw",
+     "red-hot-neo-alberta-2000"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "scotty-phillips-nicw-1996",
+  "type": "character",
+  "name": "\"Black Feather\" Scotty Phillips",
+  "aka": [
+   "Scotty Phillips"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-02",
+    "last_seen": "1999-02-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-02-part-3.html",
+    "note": "A double countout with Dancing Lion II the week before the card of 2 February left David Pietka with a bye; Mason Becker cancels the bye on the card of 2 February."
+   }
+  ],
+  "caption": "\"Black Feather\" Scotty Phillips, whose World Heavyweight Title Tournament match with Dancing Lion II ended in a double countout that handed David Pietka a bye into the final until Mason Becker cancelled it.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "black-feather-scotty-phillips-usx-rspwf",
+     "scotty-phillips-iwf-wow-1997"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "moo-kame-nicw-1996",
+  "type": "character",
+  "name": "Moo Kame",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1996-05-19",
+    "last_seen": "1999-02-21",
+    "grade": "primary-source",
+    "roles": [
+     "manager"
+    ],
+    "role": "manager of Dancing Lion II",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt1-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt2-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tribute-mike-dangelo-pt4-1996-05-19.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html",
+    "note": "Named in the fed's 1996 broadcasts; on the 1999 Tuesday Night Clash he manages Dancing Lion II, whose reverse enzuigiri George Anderson credits to Moo Kame's own Head Tear Kick, and chases Mrs. Chavez away from ringside."
+   }
+  ],
+  "caption": "Dancing Lion II's manager, trained in the martial arts, whose cane \"My Arm\" finds Gideon's groin in the 1999 number one contender endurance match; afterwards he and Dancing Lion II cane Chris Carter.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "moo-kame-aewf"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "chris-carter-nicw-1996",
+  "type": "character",
+  "name": "\"Countdown\" Chris Carter",
+  "aka": [
+   "Chris Carter"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-21",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-2.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html",
+    "note": "The fifth man of the endurance match, in a feud with Dancing Lion II and Moo Kame; both men are eliminated on the time limit. Fourth in the fed's 21 April 1999 rankings at 2-3-0.",
+    "entrance_music": {
+     "verbatim": "\"Pretty Fly(For A White Guy)\" by Offspring",
+     "title": "Pretty Fly(For A White Guy)",
+     "artist": "Offspring"
+    }
+   }
+  ],
+  "caption": "\"Countdown\" Chris Carter, a 6-foot-5 rookie and former pupil of Hightower, who was two counts into pinning Dancing Lion II in the number one contender endurance match when their time limit ran out, and was caned by Moo Kame and Dancing Lion II afterwards.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chris-carter-pwe-2008",
+     "chris-carter-rspwf",
+     "chris-kick-ass-carter-rspwf",
+     "da-thug-bmw"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "super-destroyer-nicw-1996",
+  "type": "character",
+  "name": "Super Destroyer",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "first_seen": "1999-02-21",
+    "last_seen": "1999-04-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-02-21-part-1.html; /promotions/nicw-1996/archive/nicw-1996-official-rankings-1999-04-21.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-03-02-part-1.html",
+    "note": "Named by Eddie Chavez at the card's press conference and in his backstage tantrum; Chavez's agent says the Ikve match was always a debut. Ranked 1-1-0 in the fed's rankings of 21 April 1999.",
+    "entrance_music": {
+     "verbatim": "\"Thunderkiss '65\" by White Zombie",
+     "title": "Thunderkiss '65",
+     "artist": "White Zombie"
+    }
+   }
+  ],
+  "caption": "The opponent Eddie Chavez says he was promised, and trained for, on the Tuesday Night Clash posted 21 February 1999, before Mason Becker gave him the debuting Ikve; twelfth in the fed's April 1999 rankings at 1-1-0.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dwo-1996-super-destroyer"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "steve-dumars-nicw-1996",
+  "type": "character",
+  "name": "Steve Dumars",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-05-18",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-05-18-part-3.html",
+    "note": "Champion in the main event: teams with Fisher to eliminate Stephens, agrees to a finishers-only stipulation and makes Winters leave ringside, then wins the title match with a roll-up.",
+    "entrance_music": {
+     "verbatim": "\"Thunder Kiss '65\" by White Zombie",
+     "title": "Thunder Kiss '65",
+     "artist": "White Zombie"
+    }
+   }
+  ],
+  "caption": "The NICW Transcontinental Champion in July 1999, who enters to White Zombie, defends the belt in a double elimination three-way against Matt Stephens and Chris Fisher and keeps it with a reversing roll-up on Fisher.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "steve-dumars-cwc-championship-1998",
+     "steve-dumars-rspwf",
+     "steve-dumars",
+     "steve-dumars-wwo"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "chris-fisher-nicw-1996",
+  "type": "character",
+  "name": "Chris Fisher",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-04-06",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-1.html",
+    "note": "Interrupts the title shot Mason Becker grants Stephens, gets the title match made a triple threat, then breaks his own finishers-only stipulation with a roll-up and is pinned.",
+    "entrance_music": {
+     "verbatim": "\"Real Solution #9\" by White Zombie",
+     "title": "Real Solution #9",
+     "artist": "White Zombie"
+    }
+   }
+  ],
+  "caption": "A Syndicate heel who enters to White Zombie, slaps Matt Stephens to open the Transcontinental Title three-way, joins Steve Dumars to eliminate him and then loses the title match when Dumars reverses his roll-up.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chris-fisher-atlantic-pacific-wrestling-association-1998"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "daemon-winters-nicw-1996",
+  "type": "character",
+  "name": "Daemon Winters",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-05-18",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-3.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-05-18-part-2.html",
+    "note": "Discovered under the ring by the referee while carrying a baseball bat, and sent to the locker room with Chris Fisher's nod.",
+    "entrance_music": {
+     "verbatim": "\"Wasting My Hate\" by Metallica",
+     "title": "Wasting My Hate",
+     "artist": "Metallica"
+    }
+   }
+  ],
+  "caption": "A Syndicate member found under the ring with a baseball bat during the Transcontinental Title match and sent back to the locker room under Steve Dumars's stipulation.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "daemon-winters-atlantic-pacific-wrestling-association-1998"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "jack-vars-nicw-1996",
+  "type": "character",
+  "name": "Jack Vars",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html",
+    "note": "Goes the ten-minute limit with Caleb Tryst, nearly winning with a roll-up and a pin that Tryst's foot on the rope breaks, and shakes hands after the draw.",
+    "entrance_music": {
+     "verbatim": "\"Give It Away\" by The Red Hot Chili Peppers",
+     "title": "Give It Away",
+     "artist": "The Red Hot Chili Peppers"
+    }
+   }
+  ],
+  "caption": "A 269-pound young wrestler from Truth or Consequences, New Mexico, who comes out with a manager to Red Hot Chili Peppers and goes to a ten-minute time-limit draw with Caleb Tryst.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jack-vars-rspwf2",
+     "jack-vars-bawf-1997b",
+     "jack-vars-bftw-1999",
+     "jack-vars-brutal-wrestling-federation-1998",
+     "jack-vars-cnwl-1998",
+     "jack-vars-crow",
+     "jack-vars-cwc-chicago-1998",
+     "jack-vars-rspwf",
+     "jack-vars-ewc98",
+     "jack-vars-icw-jun1998",
+     "jack-vars-iewa-international-1999",
+     "jack-vars-iewc-1998",
+     "jack-vars-inwi",
+     "jack-vars-naw-1998",
+     "jack-vars-ndw-1999",
+     "jack-vars-rwf-revolutionary-1998",
+     "jack-vars-swl-1997b",
+     "jack-vars-when-we-were-kings-2000",
+     "jack-vars-worlds-greatest-wrestling-federation-1998",
+     "jack-vars-wwo-aol-1998"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: jack-vars-new-extreme-1996."
+   }
+  ]
+ },
+ {
+  "id": "caleb-tryst-nicw-1996",
+  "type": "character",
+  "name": "Caleb Tryst",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html",
+    "note": "Draws with Jack Vars at the ten-minute limit, using kicks, a Russian legsweep and a hurricanrana, and shakes hands afterward.",
+    "entrance_music": {
+     "verbatim": "Metallica's \"Whiskey In A Jar\"",
+     "title": "Whiskey In A Jar",
+     "artist": "Metallica"
+    }
+   }
+  ],
+  "caption": "A 7-foot, 230-pound martial artist who carries a flask to the ring to Metallica and goes to a ten-minute time-limit draw with Jack Vars.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "brother-amour-nicw-1996",
+  "type": "character",
+  "name": "Brother Amour",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "other"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html",
+    "note": "Stars in a mock commercial that fills the break while Matt Stephens waits in the ring."
+   }
+  ],
+  "caption": "A 230-pound, five-foot-five pitchman in a mock commercial during the Matt Stephens stand-off, selling his own brand of condoms.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "brother-amour-swo-1998"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "mr-bernstein-nicw-1996",
+  "type": "character",
+  "name": "Mr. Bernstein",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "other"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-1.html",
+    "note": "Walks to the ring with Matt Stephens and holds up the papers behind his demand for a title match that night."
+   }
+  ],
+  "caption": "Matt Stephens's lawyer, who comes to the ring with papers claiming a Transcontinental Title match for his client.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "chris-cannon-nicw-1996",
+  "type": "character",
+  "name": "Chris Cannon",
+  "aka": [
+   "Christian Cannon"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-05-18",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-05-18-part-2.html",
+    "note": "Gives Arnold Fenton's interview a hostile turn, names Chris Fisher as the man he wants and threatens to beat anyone until he gets the match.",
+    "entrance_music": {
+     "verbatim": "Bulls On Parade"
+    }
+   }
+  ],
+  "caption": "A hard-talking competitor who comes out to Bulls On Parade for an in-ring interview, takes the microphone from Arnold Fenton and demands a match with Chris Fisher.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chris-cannon-awf-american-2008",
+     "christian-cannon-uew-1996"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "mark-bagwell-nicw-1996",
+  "type": "character",
+  "name": "\"Bad Boy\" Mark Bagwell",
+  "aka": [
+   "Mark Bagwell"
+  ],
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-04-06",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html; /promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-04-06-part-2.html",
+    "note": "Loses the handicap match to the Excellence Squad after a sunset flip is reversed.",
+    "entrance_music": {
+     "verbatim": "\"Bad Boys\" by Mark Mancina",
+     "title": "Bad Boys",
+     "artist": "Mark Mancina"
+    }
+   }
+  ],
+  "caption": "A 221-pound heel from Toronto, Ontario, billed as the Bad Boy, who takes a handicap match against both Excellence Squad brothers and loses when Rob Schneider pins him with a double-leg hook.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "bad-boy-mark-bagwell-emwc",
+     "mark-bagwell-icw-tacoma-1995",
+     "bad-boy-mark-bagwell-rspwf",
+     "mark-bagwell-rspwf",
+     "mark-bagwell-owa-online",
+     "marc-bagwell-pwa-pioneer"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this one to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: mark-bagwell-cfwf-1995."
+   }
+  ]
+ },
+ {
+  "id": "rob-schneider-nicw-1996",
+  "type": "character",
+  "name": "Rob Schneider",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Pinned by Tosh Jobs in the Mahmood Cup, then pins Mark Bagwell in the handicap match."
+   }
+  ],
+  "caption": "The smaller of the Excellence Squad brothers, who pins Mark Bagwell in the handicap match but is pinned by Tosh Jobs in the Mahmood Cup.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "scott-schneider-nicw-1996",
+  "type": "character",
+  "name": "Scott Schneider",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Isolated by Mac and Tosh Jobs in the Mahmood Cup, then opens the handicap match with Mark Bagwell."
+   }
+  ],
+  "caption": "The heavier of the Excellence Squad brothers, who is isolated by Mac and Tosh Jobs in the Mahmood Cup and starts the handicap match against Mark Bagwell.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "mac-jobs-nicw-1996",
+  "type": "character",
+  "name": "Mac Jobs",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Controls the Mahmood Cup match against the Excellence Squad and later distracts Darryl Brown from ringside."
+   }
+  ],
+  "caption": "Half of Mac and Tosh Jobs, who dominate the Excellence Squad in the Mahmood Cup and distract Darryl Brown to hand No Mercy an upset.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "tosh-jobs-nicw-1996",
+  "type": "character",
+  "name": "Tosh Jobs",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Pins Rob Schneider with a top rope cross body block after a sneak tag."
+   }
+  ],
+  "caption": "Half of Mac and Tosh Jobs, who pins Rob Schneider with a top rope cross body block to win the Mahmood Cup match.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "darryl-brown-nicw-1996",
+  "type": "character",
+  "name": "Darryl Brown",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Distracted at ringside and pinned by Vincent Caine's crucifix."
+   }
+  ],
+  "caption": "A Harlem Knight who is distracted by Mac and Tosh Jobs and rolled up by Vincent Caine in a Mahmood Cup upset.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "derric-dawkins-nicw-1996",
+  "type": "character",
+  "name": "Derric Dawkins",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Loses to No Mercy in the Mahmood Cup after Mac and Tosh Jobs interfere."
+   }
+  ],
+  "caption": "A Harlem Knight whose team, the tournament favourites, is upset by No Mercy in the Mahmood Cup.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "vincent-caine-nicw-1996",
+  "type": "character",
+  "name": "Vincent Caine",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Pins Darryl Brown with a crucifix to upset the tournament favourites."
+   }
+  ],
+  "caption": "A member of No Mercy who rolls up Darryl Brown with a crucifix for a shock win over the Harlem Knights.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "simon-murdock-nicw-1996",
+  "type": "character",
+  "name": "Simon Murdock",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Takes part in No Mercy's 12:55 Mahmood Cup win over the Harlem Knights."
+   }
+  ],
+  "caption": "A member of No Mercy, who share the Mahmood Cup upset over the Harlem Knights.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "nathan-treath-nicw-1996",
+  "type": "character",
+  "name": "Nathan Treath",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Pins Brock Murdock with a top rope bulldog to end the match."
+   }
+  ],
+  "caption": "A member of No Fate, who beats the Equalizers in the Mahmood Cup with a bulldog from the top rope.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "jay-dawn-nicw-1996",
+  "type": "character",
+  "name": "Jay Dawn",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Holds Brock Murdock on his shoulders for Nathan Treath's bulldog and stops the save with a running forearm."
+   }
+  ],
+  "caption": "A member of No Fate, who carries Brock Murdock on his shoulders for the finish of the Mahmood Cup win over the Equalizers and stops Nathan Dayspring's save.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "brock-murdock-nicw-1996",
+  "type": "character",
+  "name": "Brock Murdock",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Pinned by Nathan Treath after No Fate's shoulder-carry and bulldog finisher."
+   }
+  ],
+  "caption": "An Equalizer who is pinned by No Fate in the Mahmood Cup after the team had celebrated its first NICW win too early.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "nathan-dayspring-nicw-1996",
+  "type": "character",
+  "name": "Nathan Dayspring",
+  "tenures": [
+   {
+    "promotion": "nicw-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-07-13",
+    "last_seen": "1999-07-13",
+    "grade": "primary-source",
+    "source": "/promotions/nicw-1996/archive/nicw-1996-tuesday-night-clash-1999-07-13-part-2.html",
+    "note": "Tries to save Brock Murdock and is stopped by a running forearm."
+   }
+  ],
+  "caption": "An Equalizer whose attempted save is stopped by Jay Dawn's running forearm in the Mahmood Cup.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

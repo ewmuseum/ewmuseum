@@ -1,0 +1,50 @@
+[
+ {
+  "id": "crime-and-punishment-eclw-2004",
+  "type": "unit",
+  "name": "Crime & Punishment",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"The Mercenary\" Adam Dunn",
+    "character_id": "the-mercenary-adam-dunn-rspwf"
+   },
+   {
+    "name": "Syrus \"The Enforcer\" Embers",
+    "character_id": "syrus-the-enforcer-embers-rspwf"
+   }
+  ],
+  "caption": "A two-man alliance of the Mercenary and the Enforcer, carried on the Enforcer's own shirt with a C under one sleeve and a P under the other, whose double-team finish is called Crime Doesn't Pay.",
+  "caption_asof": {
+   "written": "2026-12-14",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "eclw-2004",
+    "first_seen": "2005-01-14",
+    "last_seen": "2005-01-14",
+    "grade": "primary-source",
+    "source": "ECLW Ring Rage page: /promotions/eclw-2004/archive/eclw-2004-ring-rage-2005-01-14.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "crime-and-punishment-pwa-1992"
+    ],
+    "note": "Another promotion bills a team under the same name; nothing in either promotion's own text identifies the two as one."
+   }
+  ]
+ }
+]

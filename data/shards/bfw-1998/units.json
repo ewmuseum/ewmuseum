@@ -1,0 +1,139 @@
+[
+ {
+  "id": "the-enforcers-bfw-1998",
+  "type": "unit",
+  "name": "The Enforcers",
+  "unit_kind": "stable",
+  "caption": "Kid Crock's stable of the BFW civil war: Jack Vars, 'Pitbull' Patrick Bergin and, from June 1998, Madman, whose admission Bergin argues out with Crock in the ring.",
+  "members": [
+   {
+    "character_id": "kid-crock-bfw-1998",
+    "name": "Kid Crock"
+   },
+   {
+    "character_id": "patrick-bergin-bfw-1998",
+    "name": "Patrick Bergin"
+   },
+   {
+    "character_id": "madman-bfw-1998",
+    "name": "Madman"
+   },
+   {
+    "character_id": "jack-vars-ewc98",
+    "name": "Jack Vars"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "bfw-1998",
+    "first_seen": "1998-06-19",
+    "last_seen": "1998-06-20",
+    "grade": "primary-source",
+    "source": "/promotions/bfw-1998/archive/bfw-friday-fright-night-1998-06-19-part-5.html; /promotions/bfw-1998/rp/bfw-interviews-1998-06-20.html",
+    "note": "Named through the ring interview of 19 June 1998, in which Damien Carter brings out 'Pitbull' Patrick Bergin to ask Kid Crock why Madman was let into the Enforcers without Bergin and Jack Vars being asked, and the three agree to let their match of 30 June settle it; Madman's promo of 20 June calls the deal with Kid Crock the same thing."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dpw-2003-the-enforcers",
+     "enforcers-empire-state-1997",
+     "the-enforcers-gw",
+     "the-enforcers-tcw-a-quiet-retirement",
+     "the-enforcers-ufwf-1995",
+     "the-enforcers-vwf-vegas-2003",
+     "the-enforcers-wcf-2000",
+     "the-enforcers-wsw-2004",
+     "the-enforcers-wiw-ng"
+    ],
+    "note": "Name collision only: same-named records in other wings, none tied to this BFW stable by a member, manager, partner or title on the BFW cards of June 1998, so they stay apart."
+   }
+  ]
+ },
+ {
+  "id": "the-fortress-bfw-1998",
+  "type": "unit",
+  "name": "Chris Allen's Fortress",
+  "unit_kind": "stable",
+  "caption": "The stable of the returning half owner Chris Allen, the other side of the BFW civil war against Kid Crock's Enforcers; Ricky Blood reveals himself a member by tearing off a Patrick Bergin shirt to show a Fortress one.",
+  "members": [
+   {
+    "character_id": "chris-allen-bfw-1998",
+    "name": "Chris Allen"
+   },
+   {
+    "character_id": "ricky-blood-bfw-1998",
+    "name": "Ricky Blood"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "bfw-1998",
+    "first_seen": "1998-06-19",
+    "last_seen": "1998-06-19",
+    "grade": "primary-source",
+    "source": "/promotions/bfw-1998/archive/bfw-friday-fright-night-1998-06-19-part-2.html",
+    "note": "Ricky Blood offers 'Pitbull' Patrick Bergin a handshake on 19 June 1998, levels him with a jumping DDT and escapes into the crowd, tearing off his Bergin shirt to show one reading 'PROPERTY OF CHRIS ALLEN'S FORTRESS'."
+   }
+  ]
+ },
+ {
+  "id": "badgirl-dancers-bfw-1998",
+  "type": "unit",
+  "name": "Badgirl Dancers",
+  "unit_kind": "entourage",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "bfw-1998",
+    "roles": [
+     "other"
+    ],
+    "role": "ringside dancers",
+    "first_seen": "1998-08-22",
+    "last_seen": "1998-08-22",
+    "grade": "primary-source",
+    "source": "/promotions/bfw-1998/archive/bfw-civic-title-encounter-1998-08-22-part-2.html"
+   }
+  ],
+  "caption": "Dance the challenger down the aisle on 22 August 1998, which the colour commentator complains about for most of the entrance.",
+  "caption_asof": {
+   "written": "2026-12-19",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "id": "the-clique-eaw",
+  "type": "unit",
+  "name": "The Clique",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Royal Raven\" Nathaniel Blake",
+    "character_id": "royal-raven-nathaniel-blake-eaw"
+   },
+   {
+    "name": "Chris Corona",
+    "character_id": "chris-corona-eaw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "eaw",
+    "first_seen": "1998",
+    "last_seen": "1998",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/eaw/archive/eaw-anniversary-bash-part-1-1998-07-15.html"
+   }
+  ],
+  "caption": "Royal Raven Nathaniel Blake and Chris Corona, who come to the ring as part of the Clique and win the tag team titles from the Wolfs in the opening bout of the Anniversary Bash.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "clique-raw-1996",
+     "euwc-the-clique",
+     "the-clique-agw",
+     "the-clique-triple-a-wrestling-1998"
+    ],
+    "note": "carries the same name in another wing; no site address, operator or page of the posts ties the two, so none is joined"
+   }
+  ]
+ },
+ {
+  "id": "the-wolfs-eaw",
+  "type": "unit",
+  "name": "The Wolfs",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Black Wolf",
+    "character_id": "black-wolf-eaw"
+   },
+   {
+    "name": "Grey Wolf",
+    "character_id": "grey-wolf-eaw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "eaw",
+    "first_seen": "1998",
+    "last_seen": "1998",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/eaw/archive/eaw-anniversary-bash-part-1-1998-07-15.html"
+   }
+  ],
+  "caption": "Black Wolf and Grey Wolf, the tag team champions who run the ring to attack the challengers and lose the titles to the Clique in the opening bout of the Anniversary Bash.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

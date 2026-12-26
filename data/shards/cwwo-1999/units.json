@@ -1,0 +1,46 @@
+[
+ {
+  "id": "the-studds-cwwo-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Studds",
+  "members": [
+   "leary-cwwo-1999",
+   "saxson-cwwo-1999"
+  ],
+  "caption": "A booed heel tag team that mocks the fans, plays a chanting game for the microphone and promises a tag title defence on Monday Madness.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "cwwo-1999",
+    "first_seen": "1999-03-14",
+    "last_seen": "1999-03-25",
+    "grade": "primary-source",
+    "source": "CWWO page: /promotions/cwwo-1999/rp/your-f-n-studds-your-next-f-n-champions-1-1999-03-25.html",
+    "role": "tag team",
+    "alignment": "Heel"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "studds-oww"
+    ],
+    "note": "Shares a label with a tag team of another wing; nothing on this page ties it to that team, so it is filed apart under the collision doctrine (identity links only, never a name join)."
+   }
+  ]
+ }
+]

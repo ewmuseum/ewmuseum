@@ -1,0 +1,4453 @@
+[
+ {
+  "id": "nick-pumpernickle-ewc",
+  "type": "character",
+  "name": "Nick Pumpernickle",
+  "caption": "The EWC's own ring announcer/authority figure, welcoming the crowd back after the federation's late-1995 closure scare.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "authority-figure",
+     "other"
+    ],
+    "first_seen": "1995-06-26",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html",
+    "note": "The stint's start moves back to a television card of 26 June 1995, where this surname is billed as the organisation's commissioner: he disqualifies a tag team, threatens fines twice and takes a wrestler's road sign in the ring. The billing on that card carries the role, not the first name."
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "grim-weibaq-ewc",
+  "type": "character",
+  "name": "Grim Weibaq",
+  "caption": "Glimpsed signing autographs before the show; billed elsewhere as EWC Heavyweight Champion and a headline star across the federation's own run.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1995-05-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html; promotions/ewc/archive/ewc-galaxy-house-show-1995-05-01.html; promotions/ewc/archive/ewc-stargate-philadelphia-part-three-1995-05-15.html",
+    "note": "The stint's start moves back to a tournament card of 3 July 1995, where this billing wrestles the first round of the organisation's own tag tournament and takes the house microphone later in the same tournament.",
+    "entrance_music": {
+     "verbatim": "(Cheers for the no-nonsense ref...and even LOUDER cheers as \"Anvil of Crom\"",
+     "title": "Anvil of Crom"
+    }
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-06",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "The same billing exists in other wings; this entity was minted from its own federation's 1997 documents with no receipt joining it to those — held distinct under the no-auto-merge-and-no-silent-distinctness rule; reopenable on a shared-handler or cross-fed receipt.",
+    "with": [
+     "grim-weibaq-usew"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "corporal-comet-ewc",
+  "type": "character",
+  "name": "Corporal Comet",
+  "caption": "One half of the Cosmic Commandos; won this show's opening tag match over the Gershwin Brothers.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "lieutenant-laser-ewc",
+  "type": "character",
+  "name": "Lieutenant Laser",
+  "caption": "One half of the Cosmic Commandos, tagging with Corporal Comet.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "ivan-gershwin-ewc",
+  "type": "character",
+  "name": "Ivan Gershwin",
+  "caption": "One half of the Gershwin Brothers; lost the show's opening tag match to the Cosmic Commandos.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "greg-gershwin-ewc",
+  "type": "character",
+  "name": "Greg Gershwin",
+  "caption": "One half of the Gershwin Brothers, tagging with Ivan Gershwin.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "scott-wiles-ewc",
+  "type": "character",
+  "name": "Scott Wiles",
+  "caption": "Fought Takao Nogami to a fifteen-minute time-limit draw on his EWC debut.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "takao-nogami-ewc",
+  "type": "character",
+  "name": "Takao Nogami",
+  "caption": "Fought Scott Wiles to a fifteen-minute time-limit draw on his EWC debut, managed by \"The Wrestling Expert\" Ed Carr.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "ed-carr-ewc",
+  "type": "character",
+  "name": "\"The Wrestling Expert\" Ed Carr",
+  "caption": "A self-billed EWF star managing Takao Nogami on a rare EWC appearance, unable to wrestle himself under his EWF contract.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "manager"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "justin-shimodo-ewc",
+  "type": "character",
+  "name": "Justin Shimodo",
+  "caption": "Billed one third of the Triple Threat stable; defeated the Masked Avenger, managed by Tamara.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "masked-avenger-ewc",
+  "type": "character",
+  "name": "The Masked Avenger",
+  "caption": "Lost to Justin Shimodo on his EWC debut.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "The same billing exists in other wings; this entity was minted from its own federation's 1997 documents with no receipt joining it to those — held distinct under the no-auto-merge-and-no-silent-distinctness rule; reopenable on a shared-handler or cross-fed receipt.",
+    "with": [
+     "kyo-kushinaga-4ww"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tamara-ewc",
+  "type": "character",
+  "name": "Tamara",
+  "caption": "Manager of the Triple Threat stable (Justin Shimodo, Prof. Dino Crippler and a third member); dominated the card's early undercard.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "manager"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "joe-ewc",
+  "type": "character",
+  "name": "Joe",
+  "caption": "Billed \"an ordinary Joe\"; lost to Prof. Dino Crippler by referee stoppage and was eliminated from the federation's own tournament.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "prof-dino-crippler-ewc",
+  "type": "character",
+  "name": "Professor Dino Crippler",
+  "caption": "Billed one third of the Triple Threat stable, managed by Tamara; defeated Joe by referee stoppage.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "jack-morandini-ewc",
+  "type": "character",
+  "name": "Jack Morandini",
+  "caption": "Part of the \"Vegas Mob\" with manager Vicki Vegas; won by a screwjob count-out over the Highway Worker.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1995-09-20",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "highway-worker-ewc",
+  "type": "character",
+  "name": "The Highway Worker",
+  "caption": "Lost to Jack Morandini by a screwjob count-out after his manager was chokeslammed at ringside.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1995-06-26",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html",
+    "entrance_music": {
+     "verbatim": "while \"The Highway Song\" blasts over the sound\nsystem",
+     "title": "The Highway Song"
+    },
+    "note": "The stint's start moves back to a television card of 26 June 1995, where this billing is interviewed in the ring, gives up the road sign of his own career to the commissioner and names a partner for a coming tag tournament."
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "vicki-vegas-ewc",
+  "type": "character",
+  "name": "Vicki Vegas",
+  "caption": "Manager of Jack Morandini and the \"Vegas Mob.\"",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "manager"
+    ],
+    "first_seen": "1995-09-20",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "fuego-ewc",
+  "type": "character",
+  "name": "Fuego",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html",
+    "note": "Billed from Mexico City and walked to the ring by the world tag team champions.",
+    "entrance_music": {
+     "verbatim": "the music \"My Friend of Misery\" by Metallica",
+     "title": "My Friend of Misery",
+     "artist": "Metallica"
+    }
+   }
+  ],
+  "caption": "Opened the television card of 15 May 1995 with a dark-match win in two minutes eleven seconds, finishing with a somersault double-knee facedriver he calls The Ritual.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "fuego-inwi"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "tiger-thompson-ewc",
+  "type": "character",
+  "name": "Tiger Thompson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-05-15",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Jumped before the bell in the dark match of 15 May 1995 and pinned in two minutes eleven seconds.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "ali-bengal-ewc",
+  "type": "character",
+  "name": "Ali Bengal",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html",
+    "note": "Billed at 240 pounds and led to the ring by the stable's manager, to the stable's own entrance song.",
+    "entrance_music": {
+     "verbatim": "Brainchild's \"Aggressor\" coming across the P.A.",
+     "title": "Aggressor",
+     "artist": "Brainchild"
+    }
+   }
+  ],
+  "caption": "A television tag team champion whose defence of 15 May 1995 was thrown out as a double disqualification.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "white-panther-ewc",
+  "type": "character",
+  "name": "The White Panther",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "A television tag team champion who kept the belts on 15 May 1995 when the referee threw the match out as a double disqualification.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "max-moose-ewc",
+  "type": "character",
+  "name": "Max Moose",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-05",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html; promotions/ewc/archive/ewc-hot-summer-nights-part-one-1995-09-05.html",
+    "entrance_music": {
+     "verbatim": "(\"Wildside\" by Motley Crue comes on as Max Moose walks out",
+     "title": "Wildside",
+     "artist": "Motley Crue"
+    }
+   }
+  ],
+  "caption": "A champion of the stable, who came to ringside during the tag team title match of 15 May 1995 and threw a challenger into the guard rail.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "kid-kodiak-ewc",
+  "type": "character",
+  "name": "Kid Kodiak",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-04",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html; promotions/ewc/archive/ewc-house-show-madison-square-garden-1995-05-04.html",
+    "entrance_music": {
+     "verbatim": "Kodiak came down to \"Wildside\" and was accompanied by the ever-present",
+     "title": "Wildside"
+    }
+   }
+  ],
+  "caption": "Came to ringside during the tag team title match of 15 May 1995 and joined the brawl the referee threw the match out for.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "jimmy-jackson-ewc",
+  "type": "character",
+  "name": "Jimmy Jackson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html",
+    "note": "Billed from Knoxville, Tennessee, and entering to the team's own song.",
+    "entrance_music": {
+     "verbatim": "\"Rocky Top\", as played by the Nashville Brass",
+     "title": "Rocky Top",
+     "artist": "the Nashville Brass"
+    }
+   }
+  ],
+  "caption": "Half of the tag team that won in six minutes fifty-five seconds on the card of 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jimmy-jackson-fsw-florida-2005",
+     "jimmy-jackson-wdw-2009"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "mike-marsh-ewc",
+  "type": "character",
+  "name": "Mike Marsh",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Half of the tag team that won in six minutes fifty-five seconds on the card of 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "ken-masterson-ewc",
+  "type": "character",
+  "name": "\"The Crippler\" Ken Masterson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Beaten in a tag match of six minutes fifty-five seconds on the card of 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "bret-parker-ewc",
+  "type": "character",
+  "name": "Bret \"The Breaker\" Parker",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Pinned to end the tag match of 15 May 1995 after six minutes fifty-five seconds.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "billy-lee-ewc",
+  "type": "character",
+  "name": "\"Beautiful\" Billy Lee",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-06-26",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The television champion who kept the belt on 15 May 1995 when his defence was thrown out as a double count-out.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-frisco-kid-ewc",
+  "type": "character",
+  "name": "The Frisco Kid",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html",
+    "entrance_music": {
+     "verbatim": "\"Cisco Kid\" by WAR",
+     "title": "Cisco Kid",
+     "artist": "WAR"
+    }
+   },
+   {
+    "promotion": "rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "Inducted into the RSPWF community's own Hall of Fame, 12 February 1997 class (/promotions/rspwf/archive/community-hall-of-fame-results-1997-02-12.html)."
+   }
+  ],
+  "caption": "The challenger whose television title match of 15 May 1995 ended in a double count-out, both men brawling away from the ring.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "aka": [
+   "the Frisco Kid"
+  ]
+ },
+ {
+  "id": "santos-ewc",
+  "type": "character",
+  "name": "Santos",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "manager"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The second in the challenger's corner on 15 May 1995, hit with the ring bell at ringside during the television title match.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "santos-legacy-of-champions-2014"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "wong-lee-ewc",
+  "type": "character",
+  "name": "Wong Lee",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "manager"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-06-26",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The champion's second on 15 May 1995, ordered away from ringside during the television title match.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "gordon-solo-ewc",
+  "type": "character",
+  "name": "Gordon Solo",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "commentator"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Called the television card of 15 May 1995 from the broadcast desk.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dr-anthony-strange-ewc",
+  "type": "character",
+  "name": "Dr. Anthony Strange",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "commentator"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Called the television card of 15 May 1995 from the broadcast desk and conducted the night's split-screen interview.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dr-anthony-strange-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "mach-one-ewc",
+  "type": "character",
+  "name": "Mach One",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "commentator"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "One of the three voices at the card's second broadcast position on 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sprockett-ewc",
+  "type": "character",
+  "name": "Sprockett",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "commentator"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "One of the three voices at the card's second broadcast position on 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 5,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "anchovy-ewc",
+  "type": "character",
+  "name": "Anchovy",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "commentator"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "One of the three voices at the card's second broadcast position on 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 5,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "gary-coppolla-ewc",
+  "type": "character",
+  "name": "Gary Coppolla",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The ring announcer of the television card of 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 5,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "lars-hansen-ewc",
+  "type": "character",
+  "name": "Lars Hansen",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "referee"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The referee who threw the tag team title match of 15 May 1995 out as a double disqualification.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "pammy-flinch-ewc",
+  "type": "character",
+  "name": "Pammy Flinch",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "other",
+     "commentator"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The interviewer who worked the card's backstage segments on 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "rico-rock-ewc",
+  "type": "character",
+  "name": "Rico Rock",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler",
+     "manager"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html",
+    "entrance_music": {
+     "verbatim": "\"Slam\" by Onyx",
+     "title": "Slam",
+     "artist": "Onyx"
+    }
+   }
+  ],
+  "caption": "Interviewed on the card of 15 May 1995, in a segment opened by his duo's own entrance song.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dj-flavor-ewc",
+  "type": "character",
+  "name": "D.J. Flavor",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "Interviewed on the card of 15 May 1995 beside his tag partner.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "inspector-michael-whitebread-ewc",
+  "type": "character",
+  "name": "Inspector Michael Whitebread",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team that opened the Iron Team Tournament with a win and took the final match to the tournament's last fall.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "inspector-reginald-ryebread-ewc",
+  "type": "character",
+  "name": "Inspector Reginald Ryebread",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team that finished the Iron Team Tournament on 40 points, the pinning man in its opening win.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "duncan-osullivan-ewc",
+  "type": "character",
+  "name": "Duncan O'Sullivan",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The manager in the corner of the police-themed tag team, ejected from ringside in the opening round of the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "duncan-osullivan-cdwf",
+     "duncan-osullivan-ncw"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "lord-thomas-imperius-ewc",
+  "type": "character",
+  "name": "Lord Thomas Imperius",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The technician of the tag team that went out under the Yappian anthem and finished the Iron Team Tournament on 20 points.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "lord-thomas-imperius-usew",
+     "lord-thomas-imperius-wcoiw"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "steve-the-insane-ewc",
+  "type": "character",
+  "name": "Steve the Insane",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The brawler of the Yappian tag team, who jumped his opponents before the bell in round after round of the Iron Team Tournament and was fined for it.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "steve-the-insane-awi",
+     "steve-the-insane-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "street-knight-kyle-masters-ewc",
+  "type": "character",
+  "name": "\"Street Knight\" Kyle Masters",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The manager of the three-man Vigilantes, put out of the arena by a chokeslam barrage in round three of the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "brad-the-blade-jacobs-ewc",
+  "type": "character",
+  "name": "Brad \"The Blade\" Jacobs",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A member of the Vigilantes, who won the opening-round match of his team and was busted open by a steel chair in the last round.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "derik-duke-mitcell-ewc",
+  "type": "character",
+  "name": "Derik \"Duke\" Mitcell",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A member of the Vigilantes, who took the three-count in the team's opening-round win.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "t-wolf-ewc",
+  "type": "character",
+  "name": "T. Wolf",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The older brother of the Wolfpack, mobbed by the crowd on his way to the ring and the finisher of the team's round-two win.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "brandon-wolf-ewc",
+  "type": "character",
+  "name": "Brandon Wolf",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The younger brother of the Wolfpack, known as Big Bad Brandon Wolf, who powerslammed his opponent on the floor in round two.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "thomas-dewitt-ewc",
+  "type": "character",
+  "name": "Thomas DeWitt",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the Hillside Stranglers, billed from the San Fernando Valley, whose second-rope chokeslam is half of the team's finisher.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "thomas-dewitt-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "johnathan-moore-ewc",
+  "type": "character",
+  "name": "Johnathan Moore",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the Hillside Stranglers, whose moonsault kneedrop is the other half of the team's finisher.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "187-ewc",
+  "type": "character",
+  "name": "187",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The manager of the Hillside Stranglers, billed as a champion of another federation, banned from ringside and then from the federation after the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "187-glcw",
+     "187-ihwf",
+     "187-imwa-1999",
+     "mew-187-mew-main-event-1999",
+     "187",
+     "the-1-8-7-rawf",
+     "187-rspwf",
+     "one-eight-seven-usew",
+     "187-uwf-arena-1998"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "rich-donaldson-ewc",
+  "type": "character",
+  "name": "Rich Donaldson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official in the ring for the opening matches of the Iron Team Tournament and for the tournament's first final-round match.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "freddie-short-ewc",
+  "type": "character",
+  "name": "Freddie Short",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official of round four of the Iron Team Tournament, whose counts decided one match and left another drawn.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "geordi-laforge-ewc",
+  "type": "character",
+  "name": "Geordi LaForge",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official of the opening match of the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sean-dartagnon-ewc",
+  "type": "character",
+  "name": "\"Superstar\" Sean D'Artagnon",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official billed outside the ring for the first final-round match of the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "wyatt-ewc",
+  "type": "character",
+  "name": "Wyatt",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-06-26",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "One of the two men beaten in the opening tag match of the card of 26 June 1995, pinned after a split-leg moonsault.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "wyatt-wcf-2000",
+     "bray-wyatt-xwf-2014"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "black-cheetah-ewc",
+  "type": "character",
+  "name": "Black Cheetah",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed from Oaxaca, Mexico and returning to the ring on 26 June 1995, who dived over the top rope onto his own manager and his opponent in the same move and won the match on a count-out.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "rick-capone-ewc",
+  "type": "character",
+  "name": "Rick \"The Trashman\" Capone",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team that handed out a trashcan and a broom at ringside on 26 June 1995 and lost the match on a count-out after a trip at the ring apron.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "mike-diraffaelle-ewc",
+  "type": "character",
+  "name": "Mike \"The Janitor\" DiRaffaelle",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team billed from Sicily on 26 June 1995, who hurt an elbow on the ring post and still landed a somersault splash from the top rope.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "geordi-obrien-ewc",
+  "type": "character",
+  "name": "Geordi O'Brien",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official of the tag match of 26 June 1995 who missed a trip at the ropes and whose count-out ended it.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "neil-nerdlinger-ewc",
+  "type": "character",
+  "name": "Neil Nerdlinger",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "\"Why Don't You Get All Over Me\" by Keith Richards",
+     "title": "Why Don't You Get All Over Me",
+     "artist": "Keith Richards"
+    }
+   }
+  ],
+  "caption": "Billed from Massachusetts at 130 pounds, who choked his opponent with his own steel glasses before the bell on 26 June 1995 and was beaten in five minutes four seconds.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sensei-phil-wolf-ewc",
+  "type": "character",
+  "name": "\"Sensei\" Phil Wolf",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed from parts unknown and seconded to the ring on 26 June 1995, who answered a pre-bell assault with a heart punch and a back brain kick for the three-count.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-vision-in-violet-ewc",
+  "type": "character",
+  "name": "The Vision in Violet",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The second who walked one half of the singles match of 26 June 1995 to the ring and struck his opponent with the opponent's own glasses before the finish.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "nancy-james-icwf-1995"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "mongo-christian-ewc",
+  "type": "character",
+  "name": "Mongo Christian",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official of the singles match of 26 June 1995, who ordered both men into the ring after a pre-bell assault.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "behemoth-ewc",
+  "type": "character",
+  "name": "Behemoth",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team that came to the ring on 26 June 1995 in a match staked on its own entrance song, and was attacked on the floor before the bell.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "behemoth-five-boroughs-wrestling-2019",
+     "behemoth-usew",
+     "behemoth-wccw",
+     "behemoth"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "phoenix-ewc",
+  "type": "character",
+  "name": "Phoenix",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team whose entrance song was at stake on 26 June 1995, slammed on the concrete in the attack that ended the match.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "phoenix-3w-2003",
+     "phoenix-armageddon-1999",
+     "phoenix-aw-anarchy-2005",
+     "phoenix-cswa",
+     "phoenix-cwf-classic-1997",
+     "phoenix-cwf-continental",
+     "phoenix-cwo",
+     "phoenix-cwwf-1999",
+     "phoenix-dhw",
+     "the-blue-phoenix-dream-wrestling-federation-1999",
+     "dwo-1996-tiffany",
+     "phoenix-ewa",
+     "phoenix-ewa-extreme",
+     "phoenix-faw-2001",
+     "phoenix-fopew-1996",
+     "phoenix-fwo-1998",
+     "phoenix-gwa-gateway-2004",
+     "michael-mccarey-iga-2003",
+     "the-phoenix-iiwf",
+     "phoenix-iawf-1997",
+     "phoenix-ipw-xfwl",
+     "phoenix-iwa-international-2003",
+     "phoenix-iwf",
+     "phoenix-jolt-2001",
+     "dark-destroyer-mlwo-1998",
+     "phoenix-moa",
+     "phoenix-nwwf-national-1997",
+     "phoenix-toronto-pcw",
+     "president-robinson-pwa-pioneer",
+     "phoenix-pwe-inc",
+     "phoenix-pww-worldwide",
+     "phoenix-mike-mccarey-shootfire-pro-1999",
+     "phoenix-swf-baltimore-1997",
+     "phoenix-sxw-2000",
+     "phoenix-usew",
+     "phoenix-harley-uwc-council-2003",
+     "phoenix-uwc-council-2003",
+     "phoenix-uwl",
+     "phoenix-rockers-wiwf-1995",
+     "phoenix-wna-2006",
+     "phoenix-wwa",
+     "white-phoenix-wxw-1996",
+     "phoenix-xcwf"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "reaper-ewc",
+  "type": "character",
+  "name": "Reaper",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team disqualified on 26 June 1995 for an attack on the floor before the bell, which cost the team the entrance song the match was staked on.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "reaper-ptc",
+     "reaper-bcw-newa",
+     "reaper-bmw",
+     "the-reaper-bscw",
+     "reaper-bswc-1999",
+     "jeff-robbins-cwf-classic-1997",
+     "reaper-eiwz",
+     "reaper-ev-evolution-of-violence-2008",
+     "reaper-gcw-livewire-2000",
+     "the-reaper-ncwa-rspwf",
+     "reaper-nmw",
+     "reaper-nyswf-1999",
+     "reaper-pcw",
+     "the-reaper-shootfire-pro-1999",
+     "reaper-ufw-ultra-2000",
+     "reaper-uspw-65-and-older",
+     "reaper-uxwa-1999"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "grundig-ewc",
+  "type": "character",
+  "name": "Grundig",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "other"
+    ]
+   }
+  ],
+  "caption": "At ringside for the tag match of 26 June 1995 and kicked aside in the attack on the floor that ended it.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "grundig-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "ty-kross-ewc",
+  "type": "character",
+  "name": "Ty Kross",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Came to the ring in a neck brace with a doctor's excuse on 26 June 1995 and brawled to a double disqualification in eight minutes twelve seconds.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "brian-andrews-ewc",
+  "type": "character",
+  "name": "Brian Andrews",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A former champion of the organisation, who went straight into the ring after his opponent on 26 June 1995 and brawled to a double disqualification in eight minutes twelve seconds.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "erik-kelly-ewc",
+  "type": "character",
+  "name": "Erik Kelly",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A former champion of the organisation, wrestling hurt in the summer of 1995, who came to his partner's aid in the brawl of 26 June 1995 and promised to clean house on anyone who tested the injury.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-erik-kelly",
+     "erik-kelly-fwo-1998"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "perfect-pamela-d-ewc",
+  "type": "character",
+  "name": "\"Perfect\" Pamela D.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The third of the stable interviewed in the gym on 26 June 1995, who answered a duo's advertisement for a dancer with an offer of her own.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "slim-ewc",
+  "type": "character",
+  "name": "Slim",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "At ringside for the singles brawl of 26 June 1995, adding leverage to his man's holds and pulling him clear of a finisher on the floor.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dacosta-ewc",
+  "type": "character",
+  "name": "DaCosta",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Came to ringside in the brawl of 26 June 1995 and worked over the winner's side afterwards, shouting that the opposing team would not exist in the coming tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "osiris-ewc",
+  "type": "character",
+  "name": "Osiris",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Walked down the aisle during the television title match of 26 June 1995, threw the champion out of the ring, and said in a promo afterwards that the television title is his next aim.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "osiris-armageddon-1999",
+     "osiris-blpw-2002",
+     "osiris-epw",
+     "osiris-glcw",
+     "osiris-gxw-2001",
+     "osiris-revolt-pro-combat-2017",
+     "osiris-total-wrestling-action-2009"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "calamity-jane-manson-ewc",
+  "type": "character",
+  "name": "Calamity Jane Manson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-06-26",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "One of the two wrestlers in the boot advertisement screened on 26 June 1995, who wrecked a playground basketball court and dunked to finish the game.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "abby-normal-ewc",
+  "type": "character",
+  "name": "Abby Normal",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-06-26",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "One of the two wrestlers in the boot advertisement screened on 26 June 1995, who carried her partner on her shoulders at the end of the game.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "balrog-maguire-ewc",
+  "type": "character",
+  "name": "Benjamin \"Balrog\" Maguire",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The heavier half of a biker tag team entered at short notice for the 1995 tag tournament, who opened its first-round match and was intercepted at the finish.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "hellfire-fenton-ewc",
+  "type": "character",
+  "name": "\"Hellfire\" Hamish Fenton",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The bald half of a biker tag team entered at short notice for the 1995 tag tournament, who answered a slam with a slam of his own and was pinned after a knee off the top rope.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sean-altman-ewc",
+  "type": "character",
+  "name": "\"Suicidal\" Sean Altman",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html; promotions/ewc/archive/ewc-galaxy-house-show-1995-05-01.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "After that, \"Down In It\" by Nine Inch Nails came on and the crowd absolutely",
+     "title": "Down In It",
+     "artist": "Nine Inch Nails"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "They came in to \"Mexican Radio\" by Wall of Voodoo",
+      "first_page": "/promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html"
+     }
+    ]
+   }
+  ],
+  "caption": "The flyer who tried to teach his tournament partner a somersault plancha in a gym before the card of 3 July 1995, and took the whole of their first-round defeat himself.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sean-altman-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "archibald-belmont-ewc",
+  "type": "character",
+  "name": "Archibald Belmont",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The organisation's North American champion, billed from New York at 272 pounds, who kept the title in a solitary pure-science match in three minutes thirty-six seconds on 3 July 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "scott-johnston-ewc",
+  "type": "character",
+  "name": "\"Sniper\" Scott Johnston",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-04",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html; promotions/ewc/archive/ewc-house-show-madison-square-garden-1995-05-04.html; promotions/ewc/archive/ewc-may-hem-night-two-part-four-1995-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(Crowd pops as \"My Country\" by Midnight Oil brings the champ and his",
+     "title": "My Country",
+     "artist": "Midnight Oil"
+    }
+   }
+  ],
+  "caption": "The challenger for the North American title on 3 July 1995, billed from Norfolk, Virginia, beaten by two neck snaps in a match with no manager at ringside.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "al-dasterdly-ewc",
+  "type": "character",
+  "name": "\"Awful\" Al Dasterdly",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The manager who put his masked tag team into the hardest bracket of the 1995 tournament and would not let the masks come off until he was satisfied.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "lepain-ewc",
+  "type": "character",
+  "name": "LePain",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team beaten in the first round of the 1995 tournament, thrown over the top rope into a valet's arms and worked over on one arm.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "cunningham-ewc",
+  "type": "character",
+  "name": "Cunningham",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the tag team beaten in the first round of the 1995 tournament, pinned with a small package after a reversed atomic drop.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "duchess-diana-ewc",
+  "type": "character",
+  "name": "Duchess Diana",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "other"
+    ]
+   }
+  ],
+  "caption": "One of two valets who led a tag team to the ring in the first round of the 1995 tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "lady-marie-dupont-ewc",
+  "type": "character",
+  "name": "Lady Marie DuPont",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "other"
+    ]
+   }
+  ],
+  "caption": "One of two valets of a tag team in the 1995 tournament, who caught a wrestler thrown over the top rope and drew a stolen kiss from the opposing manager.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "matt-panulla-ewc",
+  "type": "character",
+  "name": "Matt Panulla",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "referee"
+    ]
+   }
+  ],
+  "caption": "The official who allowed a masked tag team to wrestle masked in the first round of the 1995 tournament, and refereed the world tag team title match that closed the card.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "generation-x-ewc",
+  "type": "character",
+  "name": "Generation X",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of a punk tag team whose stage dive scored a three-count on 3 July 1995, overturned when a second official ruled he had struck the referee.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-generation-x",
+     "generation-x-ewa-alliance-2003",
+     "generation-x-mcmw-1995"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "fifi-pistol-ewc",
+  "type": "character",
+  "name": "Fifi Pistol",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of a punk tag team on 3 July 1995, who broke up two near-falls and battled outside the ring as the decision was overturned.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "experimental-man-ewc",
+  "type": "character",
+  "name": "The Experimental Man",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The 350-pound half of a monster tag team, awarded a first-round tournament win by forfeit on 3 July 1995 and visibly pleased by the crowd's warmth to his partner.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "red-plague-ewc",
+  "type": "character",
+  "name": "The Red Plague",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The manager whose team never reached the arena for its first-round tournament match on 3 July 1995, held at customs over a taser he would not leave behind.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "silver-spectre-ewc",
+  "type": "character",
+  "name": "The Silver Spectre",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of a young tag team billed from Birmingham, England, who won a first-round tournament match on 3 July 1995 and was warned by the official for a save.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "marc-von-hauser-ewc",
+  "type": "character",
+  "name": "Baron Marc von Hauser",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The home-country half of a young tag team, who pinned his opponent with a handful of tights to reach the final of the preliminary round on 3 July 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "johnny-rancid-ewc",
+  "type": "character",
+  "name": "Johnny Rancid",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the English tag team billed at a combined 513 pounds, who came back from six weeks in hospital on 3 July 1995 and won the world tag team titles that night.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "syd-malicious-ewc",
+  "type": "character",
+  "name": "Syd Malicious",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the English tag team who took the world tag team titles on 3 July 1995 with a reversed powerslam after twenty-three minutes eleven seconds.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sangre-ewc",
+  "type": "character",
+  "name": "Sangre",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the organisation's world tag team champions, billed from the Brazilian rainforest, who lost the titles on 3 July 1995 while brawling outside the ring.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "muerte-ewc",
+  "type": "character",
+  "name": "Muerte",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Half of the organisation's world tag team champions on 3 July 1995, who kicked out of four near-falls before losing the titles to a reversed powerslam.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "muerte-jolt-2001"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "bobby-windsor-ewc",
+  "type": "character",
+  "name": "Bobby \"The Cavalier\" Windsor",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-22",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The organisation's world heavyweight champion, billed from the Heartland of America at 200 pounds and one of the few on the card with no entrance music, who won the first fall of a two-out-of-three-falls defence on 22 July 1995, submitted the second with injured ribs and was counted down unconscious in the third.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "bobby-windsor-ufws"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "jason-myles-ewc",
+  "type": "character",
+  "name": "Jason Myles",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-22",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html",
+    "roles": [
+     "commentator"
+    ]
+   }
+  ],
+  "caption": "The broadcast voice introduced on 22 July 1995 as the replacement for the retiring commentator, in his first words on the organisation's television.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "xavier-cheshire-iii-ewc",
+  "type": "character",
+  "name": "Xavier Cheshire III",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-22",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The manager billed with the English half of a tag team through the 1995 tournament, who tried to get his man back inside the ring before a count-out in the semifinal.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "rictor-ewc",
+  "type": "character",
+  "name": "Rictor",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-22",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The one half of a masked tag team the report of the 1995 tournament names, whose technical counters held off a faster opponent for the first three minutes of their second-round tie.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "rictor-cyberslam",
+     "rictor-rwf-reapers-1997"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "dr-mortis-ewc",
+  "type": "character",
+  "name": "Dr. Mortis",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A first-round entrant in the September 1995 world title tournament, billed at six feet four and 234 pounds in a black leather surgical uniform, who was counted out after missing a cross body block and striking the ringside barrier.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dr-mortis-ncw"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "akira-mishihara-ewc",
+  "type": "character",
+  "name": "Akira Mishihara",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A first-round entrant in the September 1995 world title tournament whose match was ruled a no contest when neither man came to the arena, eliminating both.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "quentin-de-sade-ewc",
+  "type": "character",
+  "name": "Quentin De Sade",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The other man billed for the first-round tournament match of 20 September 1995 that was ruled a no contest when nobody appeared, which eliminated him from the draw.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "tony-pitt-ewc",
+  "type": "character",
+  "name": "\"Chainsaw\" Tony Pitt",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Awarded his first-round tournament match of 20 September 1995 by disqualification twenty-five seconds in, and sent on to the bracket semifinal two weeks later.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "mohawk-mauler-ewc",
+  "type": "character",
+  "name": "Mohawk Mauler",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Disqualified twenty-five seconds into his first-round tournament match of 20 September 1995 for a flurry of punches thrown at the bell.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "king-cobra-ewc",
+  "type": "character",
+  "name": "King Cobra",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Beaten in two minutes thirty-three by a last-second entrant in the first round of the September 1995 world title tournament, the report saying he came unprepared.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "king-cobra-gcw-livewire-2000",
+     "king-cobra-jolt-2001",
+     "king-cobra-swf-baltimore-1997"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "vance-korrigan-ewc",
+  "type": "character",
+  "name": "\"Venomous\" Vance Korrigan",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed as a bounty hunter and a former Marine, led to the ring by a manager and beaten in under six minutes by a leglock in the first round of the September 1995 tournament.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "lyle-morrison-ewc",
+  "type": "character",
+  "name": "Lethal Lyle Morrison",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Won his first-round tournament match of 20 September 1995 in five minutes fifty-six with the Lethal Leglock, and stood at ringside for another wrestler later the same night.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "lyle-morrison-wxw-1996"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "black-magic-ewc",
+  "type": "character",
+  "name": "Black Magic",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed for a first-round match of the September 1995 world title tournament who did not come out, the match going ahead against a replacement.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "black-magic-ewn-1999",
+     "black-magic-universal-wrestling-association-1998",
+     "black-magic-upwa-2004",
+     "black-magic-wiwf-1995"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "cannonball-calhoun-ewc",
+  "type": "character",
+  "name": "Cannonball Calhoun",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Led to the ring by a management group to one of the biggest receptions of 20 September 1995 and won his first-round tournament match with a torture rack called the Cannonball Crunch.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "cannonball-calhoun"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "george-ewc",
+  "type": "character",
+  "name": "George",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed for a first-round match of the September 1995 world title tournament, he could not be found at the arena and the match was awarded to his opponent.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "george-ewf-simplenet-1997",
+     "george-gr8-wwf-2002",
+     "george-pcw",
+     "george-wcf-2000"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "stonewall-stevenson-ewc",
+  "type": "character",
+  "name": "Stonewall Stevenson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Answered in a promo before a first-round tournament match of 20 September 1995 that he never came out for, the win awarded to his opponent.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "tr-parker-ewc",
+  "type": "character",
+  "name": "\"The Strutter\" T.R. Parker",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-08",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html; promotions/ewc/archive/ewc-battle-of-britain-royal-rumble-part-two-1995-08.html; promotions/ewc/archive/ewc-hot-summer-nights-part-two-1995-09-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(\"Emotional Rescue\" by the Stones comes up as T.R. Parker struts to",
+     "title": "Emotional Rescue",
+     "artist": "the Stones"
+    }
+   }
+  ],
+  "caption": "Awarded his first-round tournament match of 20 September 1995 when his opponent never came out, and the author of the note that drew another wrestler out of the ring the same night.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-slayer-ewc",
+  "type": "character",
+  "name": "The Slayer",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html; promotions/ewc/archive/ewc-may-hem-night-two-part-three-1995-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "first (\"Angel of Death\" starts up...) from parts unknown, weighing in at 300",
+     "title": "Angel of Death"
+    }
+   }
+  ],
+  "caption": "Carrying a rib injury, he was awarded his first-round tournament match of 20 September 1995 when his opponent never appeared, and left the ring after the man who had sent him a note about it.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "panther-stevenson-ewc",
+  "type": "character",
+  "name": "Panther Stevenson",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed in the third bracket of the September 1995 world title tournament, he never showed and the match was awarded to his opponent.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "daniel-rosas-ewc",
+  "type": "character",
+  "name": "\"Divine\" Daniel Rosas",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Won his first-round tournament match of 20 September 1995 by count-out after a fisherman's suplex on the floor, having kept a manager away from the ring earlier that night.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "diamond-stone-ewc",
+  "type": "character",
+  "name": "Diamond Stone",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html; promotions/ewc/archive/ewc-bradley-center-house-show-1995-05.html; promotions/ewc/archive/ewc-may-hem-night-two-part-three-1995-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(\"Stone Free\" by Jimi Hendrix comes up on the PA, and Diamond is accompanied",
+     "title": "Stone Free",
+     "artist": "Jimi Hendrix"
+    }
+   }
+  ],
+  "caption": "A former heavyweight champion of the federation who came back with his stable in September 1995 asking for the rematch he says he was promised, and lost his first-round tournament match in ten minutes thirty-three.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "diamond-stone-vcwol95"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "riker-showtime-ewc",
+  "type": "character",
+  "name": "Riker Showtime",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Stood at ringside for the wrestler whose name he shares in a first-round tournament match of 20 September 1995, cancelling out the opposing stable's leader.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "helmut-gunter-ewc",
+  "type": "character",
+  "name": "Helmut Gunter",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A newcomer billed from Germany with national amateur titles who lost his first-round tournament match of 20 September 1995 after missing a Frankensteiner and hitting his own head.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "john-augustyn-ewc",
+  "type": "character",
+  "name": "\"The Mailman\" John Augustyn",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A letter carrier by billing who struck his opponent with a mailbox from under the ring and lost his first-round tournament match of 20 September 1995 to a figure-four leglock.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "powerhouse-pruitt-ewc",
+  "type": "character",
+  "name": "Powerhouse Pruitt",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Awarded his first-round tournament match of 20 September 1995 by default, the report giving no time and no account of the match.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "powerhouse-pruitt-wewf"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "dr-terminal-ewc",
+  "type": "character",
+  "name": "Dr. Terminal",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Billed in the third bracket of the September 1995 world title tournament, he lost the match by default.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "kensuke-shinzaki-ewc",
+  "type": "character",
+  "name": "Kensuke Shinzaki",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A newcomer billed from Japan whose flying submission style carried the last match of 20 September 1995 until he took one move too many, hit the floor and was counted out.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "granite-stone-ewc",
+  "type": "character",
+  "name": "Granite Stone",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html; promotions/ewc/archive/ewc-bradley-center-house-show-1995-05.html; promotions/ewc/archive/ewc-may-hem-night-two-part-two-1995-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "\"And his opponent (\"Smokestack Lightning\" by the Grateful Dead starts up)",
+     "title": "Smokestack Lightning",
+     "artist": "the Grateful Dead"
+    }
+   }
+  ],
+  "caption": "Given a first-round bye by the draw in the September 1995 world title tournament, and a free pass to the bracket semifinal when both men in his bracket's other match were counted out.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "pat-odonovan-ewc",
+  "type": "character",
+  "name": "Pat O'Donovan",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "Given a first-round bye by the draw in the September 1995 world title tournament, and called to ringside the same night to neutralise a rival's seconds.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "stone-man-ewc",
+  "type": "character",
+  "name": "Stone Man",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The leader who brought his stable back to the federation on 20 September 1995 after months away and cancelled out a second at ringside in the first round of the world title tournament.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "stone-man-vcwol95"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "ace-diamond-ewc",
+  "type": "character",
+  "name": "Ace Diamond",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "Brought his management group to the federation on 20 September 1995 and took one of the biggest receptions of the night with the wrestler he led to the ring.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "ace-diamond-gcw-livewire-2000",
+     "ace-diamond-mwwa",
+     "ace-diamond-vwa-1998",
+     "ace-diamond-wewf"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "james-e-corvette-ewc",
+  "type": "character",
+  "name": "\"The Prince of Polyester\" James E. Corvette",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "manager"
+    ]
+   }
+  ],
+  "caption": "A manager in a red suit with a fur-encased tennis racket who talked his man up before the first-round tournament match of 20 September 1995 and was kept away from the ring once the bell rang.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "masahiro-sasaki-ewc",
+  "type": "character",
+  "name": "Masahiro Sasaki",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "other"
+    ]
+   }
+  ],
+  "caption": "Conducted the backstage interview with a wrestler and his new manager before their first-round tournament match of 20 September 1995.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

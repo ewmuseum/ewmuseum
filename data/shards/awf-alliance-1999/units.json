@@ -1,0 +1,167 @@
+[
+ {
+  "id": "the-powers-that-be-awf-alliance-1999",
+  "type": "unit",
+  "name": "The Powers That Be",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Dane Woychuk",
+    "character_id": "dane-woychuk-awf-alliance-1999"
+   },
+   {
+    "name": "Matthew Bullock",
+    "character_id": "matthew-bullock-awf-alliance-1999"
+   },
+   {
+    "name": "Tuxedo Mask",
+    "character_id": "tuxedo-mask-awf-alliance-1999"
+   },
+   {
+    "name": "Karen Woychuk",
+    "character_id": "karen-woychuk-awf-alliance-1999"
+   },
+   {
+    "name": "Diego",
+    "character_id": "diego-awf-alliance-1999"
+   },
+   {
+    "name": "Vanessa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awf-alliance-1999",
+    "first_seen": "1999-01-08",
+    "last_seen": "1999-01-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/awf-alliance-1999/archive/awf-alliance-best-of-trash-talk-1999-01-08.html",
+    "note": "Walks to the ring in the Powers That Be promo of the Best of Trash Talk compilation, with Dr. Woychuk, Matthew Bullock, Tuxedo Mask, Karen Woychuk, Vanessa and Diego."
+   }
+  ],
+  "caption": "A heel stable run by Dr. Dane Woychuk, who calls it the brains and financial muscle behind internet sports entertainment; it walks to the ring to be chanted at and announces its newest recruit.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "up-in-smoke-awf-alliance-1999",
+  "type": "unit",
+  "name": "Up In Smoke",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Ashley Roachclip",
+    "character_id": "ashley-roachclip-awf-alliance-1999"
+   },
+   {
+    "name": "Yesca Malo",
+    "character_id": "yesca-malo-awf-alliance-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awf-alliance-1999",
+    "first_seen": "1999-01-07",
+    "last_seen": "1999-01-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/awf-alliance-1999/archive/awf-alliance-best-of-trash-talk-1999-01-08.html; /promotions/awf-alliance-1999/archive/awf-alliance-saturday-night-special-preview-1999-01-07.html",
+    "note": "Writes and stars in \"An event that actually occurred\" in the Best of Trash Talk compilation; the Saturday Night Special preview bills them."
+   }
+  ],
+  "caption": "A party-loving pair of Ashley Roachclip and Yesca Malo who flee a Sacramento hotel suite when the police arrive and are challenged by Stan Cornelle and a mannequin-toting rival at the next Saturday Night Special.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "gay-awf-alliance-1999",
+  "type": "unit",
+  "name": "G.A.Y.",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "SilverLush",
+    "character_id": "silverlush-awf-alliance-1999"
+   },
+   {
+    "name": "Jack Stranger",
+    "character_id": "jack-stranger-awf-alliance-1999"
+   },
+   {
+    "name": "Candy Ass",
+    "character_id": "candy-ass-awf-alliance-1999"
+   },
+   {
+    "name": "Princess Bob",
+    "character_id": "princess-bob-awf-alliance-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awf-alliance-1999",
+    "first_seen": "1999-01-08",
+    "last_seen": "1999-01-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/awf-alliance-1999/archive/awf-alliance-best-of-trash-talk-1999-01-08.html",
+    "note": "Appears in \"The Crying Game?\" in the Best of Trash Talk compilation and is the stable Marvin Harris threatens in his prison promo.",
+    "entrance_music": {
+     "verbatim": "\"It's Raining Men\" by The Weathergirls",
+     "title": "It's Raining Men",
+     "artist": "The Weathergirls"
+    }
+   }
+  ],
+  "caption": "A four-member stable of SilverLush, Jack Stranger, Candy Ass and Princess Bob that walks down the aisle to It's Raining Men, proposes marriage in the ring and is pelted with garbage on the way out.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "great-american-youths-shootfire-pro-1999",
+     "gay-threat"
+    ],
+    "note": "A same-named character is on record elsewhere; no served document ties this one to it, so the records stay apart."
+   }
+  ]
+ }
+]

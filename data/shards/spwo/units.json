@@ -1,0 +1,85 @@
+[
+ {
+  "id": "the-death-squad-spwo",
+  "type": "unit",
+  "name": "The Death Squad",
+  "members": [
+   "the-mangler-spwo",
+   "ken-davison-spwo",
+   "the-underfaker-spwo"
+  ],
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "spwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-03-05",
+    "last_seen": "1998-03-05",
+    "source": "/promotions/spwo/archive/thunder-1998-03-05-part-2.html; /promotions/spwo/archive/thunder-1998-03-05-part-5.html"
+   }
+  ],
+  "caption": "The stable the desk credited with running the federation in March 1998: its man took the opening contest, a second lost the second match, and it gained Ken Davison from the Psycho Connection a fortnight before Thunder of 5 March 1998.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-death-squad-hiwf",
+     "the-death-squad-iwl-internet-1997",
+     "the-death-squad-wewf"
+    ],
+    "note": "Records of this name stand in other wings; the pages read do not settle whether this is any of them, so the records stay apart. Not settled."
+   }
+  ]
+ },
+ {
+  "id": "the-psycho-connection-spwo",
+  "type": "unit",
+  "name": "The Psycho Connection",
+  "members": [
+   "dan-debacle-avw-2001",
+   "paul-k-spwo"
+  ],
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "spwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-03-05",
+    "last_seen": "1998-03-05",
+    "source": "/promotions/spwo/archive/thunder-1998-03-05-part-2.html; /promotions/spwo/archive/thunder-1998-03-05-part-5.html"
+   }
+  ],
+  "caption": "The stable Ken Davison walked out on at Vile Valentines, leaving Dan Debacle to chase him; two of its men were left lying on Thunder of 5 March 1998.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

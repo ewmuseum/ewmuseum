@@ -1,0 +1,313 @@
+[
+ {
+  "id": "murder-incorporated-ncwf",
+  "type": "unit",
+  "name": "Murder Incorporated",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Dashing\" Derek Lankford",
+    "character_id": "derek-lankford-rspwf-1995"
+   },
+   {
+    "name": "Jason Speece",
+    "character_id": "jason-speece-ncw"
+   },
+   {
+    "name": "B.R. Richard",
+    "character_id": "br-richard-ncw"
+   },
+   {
+    "name": "The Stalker",
+    "character_id": "the-stalker-ncw"
+   },
+   {
+    "name": "The Steamer",
+    "character_id": "the-steamer-ncw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-11",
+    "last_seen": "1995-10-10",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-1-1995-09-22.html; /promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html; /promotions/ncwf/archive/nwf-friday-night-1995-08-11.html; /promotions/ncwf/archive/nwf-friday-night-1995-08-18.html; /promotions/ncwf/archive/ncwf-dog-days-95-part-3-1995-08-30.html; /promotions/ncwf/archive/ncwf-invasion-1995-09-26.html; /promotions/ncwf/archive/ncwf-invasion-1995-10-10.html",
+    "entrance_music": {
+     "verbatim": "Springsteen's Murder Incorporated"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "murder-incorporated-wild-west-wrestling-1997",
+     "murder-incorporated-wiwf-1995"
+    ],
+    "note": "Same-named records are on file elsewhere; not settled: nothing served ties this record to any of them, so the records stay apart."
+   }
+  ],
+  "caption": "Murder Incorporated, the stable of managing general partner B.R. Richard, whose \"Dashing\" Derek Lankford and Jason Speece each win a first-round singles match at Dog Days '95.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-mob-ncwf",
+  "type": "unit",
+  "name": "The Mob",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Godfather\" Alphonse Ciampi",
+    "character_id": "alphonse-ciampi-ncwf"
+   },
+   {
+    "name": "Brian Alou",
+    "character_id": "brian-alou-ncwf"
+   },
+   {
+    "name": "\"Hitman\" Chris Sickle",
+    "character_id": "hitman-chris-sickle-ncwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-09-22",
+    "last_seen": "1995-09-22",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-1-1995-09-22.html"
+   }
+  ],
+  "caption": "The Mob, the stable of \"Godfather\" Alphonse Ciampi with bodyguard Brian Alou and \"Hitman\" Chris Sickle, whose members go out and win at Dog Days '95 in one match and lose in another.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-rhone-twins-ncwf",
+  "type": "unit",
+  "name": "The Rhone Twins",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Dean Rhone",
+    "character_id": "dean-rhone-ncwf"
+   },
+   {
+    "name": "Dale Rhone",
+    "character_id": "dale-rhone-ncwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-09-22",
+    "last_seen": "1995-09-22",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html"
+   }
+  ],
+  "caption": "The Rhone Twins, Dean and Dale, identical twins from Starucca, PA in purple trunks and white boots, who lose their first-round tag tournament match to The Arsenal.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-new-gods-ncwf",
+  "type": "unit",
+  "name": "The New Gods",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Apollo Shores",
+    "character_id": "apollo-shores-ncwf"
+   },
+   {
+    "name": "Zeus Collins",
+    "character_id": "zeus-collins-ncwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-18",
+    "last_seen": "1995-09-22",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html; /promotions/ncwf/archive/nwf-friday-night-1995-08-18.html; /promotions/ncwf/archive/ncwf-friday-night-1995-09-22.html",
+    "entrance_music": {
+     "verbatim": "God of Thunder by Kiss",
+     "title": "God of Thunder",
+     "artist": "Kiss"
+    }
+   }
+  ],
+  "caption": "The New Gods, Apollo Shores and Zeus Collins, from Mt. Olympus, led by The High Priest, who attack the Heartbreakers before the bell and lose their first-round tag tournament match.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-new-gods-wewf"
+    ],
+    "note": "Same-named records are on file elsewhere; not settled: nothing served ties this record to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "the-heartbreakers-ncwf",
+  "type": "unit",
+  "name": "The Heartbreakers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Aaron Lankford",
+    "character_id": "aaron-lankford-nwf-dec-2001"
+   },
+   {
+    "name": "Jake Reed",
+    "character_id": "jake-reed-nwf-dec-2001"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-18",
+    "last_seen": "1995-10-20",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html; /promotions/ncwf/archive/nwf-friday-night-1995-08-18.html; /promotions/ncwf/archive/ncwf-dog-days-95-part-3-1995-08-30.html; /promotions/ncwf/archive/ncwf-friday-night-1995-10-06.html; /promotions/ncwf/archive/ncwf-friday-night-1995-10-20.html",
+    "entrance_music": {
+     "verbatim": "Heartbreaker by Pat Benatar",
+     "title": "Heartbreaker",
+     "artist": "Pat Benatar"
+    }
+   }
+  ],
+  "caption": "The Heartbreakers, Loverboy Aaron Lankford and Gigolo Jake Reed, led by Pamela, who are attacked by The New Gods on the way to the ring and win their first-round tag tournament match.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "cwfpro-the-heartbreakers",
+     "heartbreakers-wiwf-1995",
+     "the-heartbreakers-fwa-pbm-1989",
+     "the-heartbreakers-swf-generation-supreme",
+     "the-heartbreakers-waew",
+     "the-heartbreakers-wwwa-1999"
+    ],
+    "note": "Same-named records are on file elsewhere; not settled: nothing served ties this record to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "the-master-locks-ncwf",
+  "type": "unit",
+  "name": "The Master Locks",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Bobcat\" Gary Annable",
+    "character_id": "bobcat-gary-annable-ncwf"
+   },
+   {
+    "name": "Brian \"Knife\" Kitchenman",
+    "character_id": "brian-knife-kitchenman-ncwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-18",
+    "last_seen": "1995-08-30",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html; /promotions/ncwf/archive/nwf-friday-night-1995-08-18.html",
+    "entrance_music": {
+     "verbatim": "Guns-N-Roses' You Could Be Mine"
+    }
+   }
+  ],
+  "caption": "The Master Locks, \"Bobcat\" Gary Annable and Brian \"Knife\" Kitchenman, in grey trenchcoats with the team name airbrushed on the back, who are introduced by Neil Barnes and lose to Murder Incorporated.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-polish-hammers-ncwf",
+  "type": "unit",
+  "name": "The Polish Hammers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Wilhelm \"Stach\" Wierbowski",
+    "character_id": "wilhelm-stach-wierbowski-ncwf"
+   },
+   {
+    "name": "Patrick Levandoski",
+    "character_id": "patrick-levandoski-ncwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-30",
+    "last_seen": "1995-09-22",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html; /promotions/ncwf/archive/ncwf-friday-night-1995-09-22.html",
+    "entrance_music": {
+     "verbatim": "Rock and Roll Part 2 by Gary Glitter"
+    }
+   }
+  ],
+  "caption": "The Polish Hammers, Wilhelm \"Stach\" Wierbowski and Patrick Levandoski, from Krakow, Poland at a combined 497 pounds, who lose to The Mighty Tengen and Dragon-San.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-mighty-tengen-and-dragon-san-ncwf",
+  "type": "unit",
+  "name": "The Mighty Tengen and Dragon-San",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Hashimoto Tengen",
+    "character_id": "hashimoto-tengen-ncw"
+   },
+   {
+    "name": "Dragon-San",
+    "character_id": "dragon-san-ncw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-09-22",
+    "last_seen": "1995-09-22",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html"
+   }
+  ],
+  "caption": "The Mighty Tengen and Dragon-San, the Japanese duo who come to the ring in white robes and red tights with no entrance music, led by their manager Billy Fan, and beat The Polish Hammers to reach the semifinals.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai"
+  }
+ }
+]

@@ -1,0 +1,125 @@
+[
+ {
+  "id": "delta-destroyers-pwc-caribbean-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Delta Destroyers",
+  "members": [
+   "biloxi-bruiser-wwa",
+   "mississippi-mauler-wwa"
+  ],
+  "tenures": [
+   {
+    "promotion": "pwc-caribbean-1999",
+    "first_seen": "1999-06-23",
+    "last_seen": "1999-06-23",
+    "source": "Defeated the Flying Garzas by pinfall on the promotion's own 23 June 1999 house show."
+   },
+   {
+    "promotion": "accw-jacksonville-1999",
+    "first_seen": "1999-11-03",
+    "last_seen": "2000-01-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/accw-jacksonville-1999/archive/accw-demolition-1999-11-03-part-1.html; /promotions/accw-jacksonville-1999/archive/accw-demolition-1999-11-03-part-3.html; /promotions/accw-jacksonville-1999/archive/accw-demolition-1999-11-03-part-4.html; /promotions/accw-jacksonville-1999/archive/accw-demolition-1999-11-03-part-5.html; /promotions/accw-1999/archive/accw-demolition-part-1-of-6-2000-01-10.html",
+    "note": "The Biloxi Bruiser and the Mississippi Mauler, billed from the Mississippi Delta at a combined 597 pounds and entering to \"Saturday Night Special\". They beat the Highway Patrol on 3 November 1999 in the first tag team match in ACCW history, the Bruiser pinning Officer Willis with the Delta Dump."
+   },
+   {
+    "first_seen": "2001-05-17",
+    "grade": "primary-source",
+    "last_seen": "2001-07-15",
+    "note": "The Biloxi Bruiser and the Mississippi Mauler: announced as newcomers for the 17 May 2001 card, introduced on 11 June, against the Nyte Shyft on 25 June, and in the cage match of 15 July 2001.",
+    "promotion": "wwa",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwa/archive/2001-05-17.html; /promotions/wwa/archive/2001-05-21.html; /promotions/wwa/archive/2001-06-07.html; /promotions/wwa/archive/2001-06-11.html; /promotions/wwa/archive/2001-06-25.html; /promotions/wwa/archive/2001-07-15.html"
+   }
+  ],
+  "caption": "A tag team that opened the promotion's own house show with a pinfall win.",
+  "caption_asof": {
+   "written": "2026-09-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "flying-garzas-pwc-caribbean-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Flying Garzas",
+  "members": [
+   "raphael-pwc-caribbean-1999",
+   "jesus-garza-pwc-caribbean-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "pwc-caribbean-1999",
+    "first_seen": "1999-06-23",
+    "last_seen": "1999-06-23",
+    "source": "Lost to the Delta Destroyers by pinfall on the promotion's own 23 June 1999 house show."
+   }
+  ],
+  "caption": "A tag team beaten in the promotion's own house-show opener.",
+  "caption_asof": {
+   "written": "2026-09-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "youth-gone-wild-pwc-caribbean-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Youth Gone Wild",
+  "members": [
+   "van-palmer-pwc-caribbean-1999",
+   "neil-palmer-pwc-caribbean-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "pwc-caribbean-1999",
+    "first_seen": "1999-06-27",
+    "last_seen": "1999-06-27",
+    "grade": "primary-source",
+    "source": "A tag team of the Palmer brothers, whose promotion debut was ruined by the Delta Destroyers; they answered in a video package on the second Legacy! broadcast, 27 June 1999."
+   }
+  ],
+  "caption": "A veteran tag team whose debut was wrecked by the Delta Destroyers, vowing to be the promotion's cornerstone.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "A team name shared with unrelated teams in other, unconnected promotions; no operator, roster or chronology link ties them. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: youth-gone-wild-rspwf-1996.",
+    "with": [
+     "youth-gone-wild-emwc",
+     "youth-gone-wild-fsw-fivestar-2003",
+     "youth-gone-wild-rspwf",
+     "youth-gone-wild-rspwf2"
+    ]
+   }
+  ]
+ }
+]

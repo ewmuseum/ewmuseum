@@ -1,0 +1,387 @@
+[
+ {
+  "id": "black-flames-wewf-1997",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Black Flames",
+  "caption": "A stable named on both 1997 cards: on 3 February 1997 Kevin Wallace lists it with the LightSide and the Nightmare league among the groups that tried to sign Frenzy, and on 20 March he tells Big Brian Butch there are no Black Flames to back him up now; no member is named.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-02-03",
+    "last_seen": "1997-03-20",
+    "source": "/promotions/wewf-1997/archive/wewf-sunday-night-slam-1997-02-03.html; /promotions/wewf-1997/archive/wewf-sunday-night-superstars-the-rebirth-1997-03-20.html"
+   }
+  ]
+ },
+ {
+  "id": "the-heartbreakers-wewf-1997",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Heartbreakers",
+  "members": [
+   {
+    "name": "Rugged Ron",
+    "character_id": "rugged-ron-wewf-1997"
+   },
+   {
+    "name": "KO Kid Kevin Allan",
+    "character_id": "ko-kid-kevin-allan-wewf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-02-10",
+    "last_seen": "1997-02-10",
+    "source": "/promotions/wewf-1997/archive/wewf-sunday-morning-madness-1997-02-10.html",
+    "note": "Tag team of Rugged Ron and the KO Kid, with Princess Jen at ringside; loses to Armageddon in a Tag-Team Tournament match on 10 February 1997."
+   }
+  ],
+  "caption": "Tag team of Rugged Ron and the KO Kid, with Princess Jen at ringside; loses to Armageddon in a Tag-Team Tournament match on 10 February 1997.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "cwfpro-the-heartbreakers",
+     "heartbreakers-wiwf-1995",
+     "the-heartbreakers-fwa-pbm-1989",
+     "the-heartbreakers-ncwf",
+     "the-heartbreakers-swf-generation-supreme",
+     "the-heartbreakers-waew",
+     "the-heartbreakers-wwwa-1999"
+    ],
+    "note": "Not settled: the records listed here carry the same name in other promotions; nothing on the wing's pages ties this team to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "armageddon-wewf-1997",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Armageddon",
+  "members": [
+   {
+    "name": "Battle Machine",
+    "character_id": "battle-machine-wewf-1997"
+   },
+   {
+    "name": "Dreadnought",
+    "character_id": "dreadnought-wewf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-02-10",
+    "last_seen": "1997-02-10",
+    "source": "/promotions/wewf-1997/archive/wewf-sunday-morning-madness-1997-02-10.html",
+    "note": "Tag team of Battle Machine and Dreadnought; beats the Heartbreakers on 10 February 1997 to reach the Tag-Team Tournament final against the Holy Alliance."
+   }
+  ],
+  "caption": "Tag team of Battle Machine and Dreadnought; beats the Heartbreakers on 10 February 1997 to reach the Tag-Team Tournament final against the Holy Alliance.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "armageddon-aicw",
+     "armageddon-awmc",
+     "armageddon-bscw",
+     "armageddon-bwc",
+     "armageddon-damage-1997",
+     "armageddon-euwc",
+     "armageddon-fsw-thefsw-2000",
+     "armageddon-gcw-gcwonline-2001",
+     "armageddon-grw",
+     "armageddon-mcw-motor-city-1998",
+     "armageddon-mwa-nwc-1998",
+     "armageddon-raw-1996",
+     "armageddon-uwf-arena-1998",
+     "armageddon-uxwa-1999",
+     "georgia-church-mbc-1998"
+    ],
+    "note": "Not settled: the records listed here carry the same name in other promotions; nothing on the wing's pages ties this team to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "the-holy-alliance-wewf-1997",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Holy Alliance",
+  "members": [
+   {
+    "name": "Gabrielle",
+    "character_id": "gabrielle-wewf-1997"
+   },
+   {
+    "name": "Paladin",
+    "character_id": "paladin-wewf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-02-10",
+    "last_seen": "1997-02-10",
+    "source": "/promotions/wewf-1997/archive/wewf-sunday-morning-madness-1997-02-10.html",
+    "note": "Tag team of Gabrielle and Paladin; beats Freedom and Liberty by count-out on 10 February 1997 and is set to meet Armageddon in the Tag-Team Tournament final."
+   }
+  ],
+  "caption": "Tag team of Gabrielle and Paladin; beats Freedom and Liberty by count-out on 10 February 1997 and is set to meet Armageddon in the Tag-Team Tournament final.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "frenzy-wewf-1997",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Frenzy",
+  "caption": "World Tag-Team Champions of the Warband: Rage and Fury keep the belts against the Justice Pack on 29 January 1997.",
+  "members": [
+   {
+    "character_id": "rage-wewf-1997",
+    "name": "Rage"
+   },
+   {
+    "character_id": "fury-wewf-1997",
+    "name": "Fury"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "first_seen": "1997-01-29",
+    "last_seen": "1997-01-29",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wewf-1997/archive/wewf-he-who-dares-wins-1997-01-29.html",
+    "note": "World Tag-Team Champions of the Warband: Rage and Fury keep the belts against the Justice Pack on 29 January 1997."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "frenzy-dream-wrestling-federation-1999",
+     "frenzy-rspwf",
+     "frenzy-ipw-xfwl",
+     "frenzy-uwf-arena-1998"
+    ],
+    "note": "Not settled: the records listed here carry the same name in other promotions; nothing on the wing's pages ties this team to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "the-justice-pack-wewf-1997",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Justice Pack",
+  "caption": "Freedom and Liberty, challengers for the World Tag-Team titles against Frenzy on 29 January 1997.",
+  "members": [
+   {
+    "character_id": "freedom-wewf-1997",
+    "name": "Freedom"
+   },
+   {
+    "character_id": "liberty-wewf-1997",
+    "name": "Liberty"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "first_seen": "1997-01-29",
+    "last_seen": "1997-01-29",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wewf-1997/archive/wewf-he-who-dares-wins-1997-01-29.html",
+    "note": "Freedom and Liberty, challengers for the World Tag-Team titles against Frenzy on 29 January 1997."
+   }
+  ]
+ },
+ {
+  "id": "shake-it-wewf-1997",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Shake It",
+  "caption": "Rattle and Roll, both beaten in the first round of the Cruiserweight Tournament on 30 January 1997.",
+  "members": [
+   {
+    "character_id": "rattle-wewf-1997",
+    "name": "Rattle"
+   },
+   {
+    "character_id": "roll-wewf-1997",
+    "name": "Roll"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "first_seen": "1997-01-30",
+    "last_seen": "1997-01-30",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wewf-1997/archive/wewf-wnw-12-1997-01-30.html",
+    "note": "Rattle and Roll, both beaten in the first round of the Cruiserweight Tournament on 30 January 1997."
+   }
+  ]
+ },
+ {
+  "id": "the-warband-wewf-1997",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "The Warband",
+  "caption": "The stable of Z, Anubis and the tag-team champions Frenzy, which sacks its manager DeathsHead in January 1997 and announces on 30 January that it is taking a new name and Hellfire as its manager.",
+  "members": [
+   {
+    "character_id": "z-wewf-1997",
+    "name": "Z"
+   },
+   {
+    "character_id": "anubis-wewf-1997",
+    "name": "Anubis"
+   },
+   {
+    "character_id": "rage-wewf-1997",
+    "name": "Rage"
+   },
+   {
+    "character_id": "fury-wewf-1997",
+    "name": "Fury"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "first_seen": "1997-01-29",
+    "last_seen": "1997-01-30",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wewf-1997/archive/wewf-he-who-dares-wins-1997-01-29.html; /promotions/wewf-1997/archive/wewf-wnw-12-1997-01-30.html",
+    "note": "The stable of Z, Anubis and the tag-team champions Frenzy, which sacks its manager DeathsHead in January 1997 and announces on 30 January that it is taking a new name and Hellfire as its manager."
+   }
+  ]
+ },
+ {
+  "id": "the-lightside-wewf-1997",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "The LightSide",
+  "caption": "Jasmine's stable, in a long feud with the Warband: its members fill five matches across the two cards of late January 1997, and the hosts question whether the Predator still belongs to it after DeathsHead appears in his corner.",
+  "members": [
+   {
+    "character_id": "jasmine-wewf-1997",
+    "name": "Jasmine"
+   },
+   {
+    "character_id": "the-predator-wewf-1997",
+    "name": "The Predator"
+   },
+   {
+    "character_id": "the-terminator-wewf-1997",
+    "name": "The Terminator"
+   },
+   {
+    "character_id": "the-punisher-wewf-1997",
+    "name": "The Punisher"
+   },
+   {
+    "character_id": "gabrielle-wewf-1997",
+    "name": "Gabrielle"
+   },
+   {
+    "character_id": "paladin-wewf-1997",
+    "name": "Paladin"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wewf-1997",
+    "first_seen": "1997-01-29",
+    "last_seen": "1997-01-30",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wewf-1997/archive/wewf-he-who-dares-wins-1997-01-29.html; /promotions/wewf-1997/archive/wewf-wnw-12-1997-01-30.html",
+    "note": "Jasmine's stable, in a long feud with the Warband: its members fill five matches across the two cards of late January 1997, and the hosts question whether the Predator still belongs to it after DeathsHead appears in his corner."
+   }
+  ]
+ }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "tga-was-fort-worth-wednesday-night-part1-1997-05-03",
+    "type": "show",
+    "name": "Fort Worth Wednesday Night",
+    "promotion": "tga-was",
+    "date": {
+      "date": "1997-05-03",
+      "precision": "exact",
+      "source": "The post's own dateline."
+    },
+    "page": "/promotions/tga-was/archive/tga-was-fort-worth-wednesday-night-part1-1997-05-03.html",
+    "collection": "0148",
+    "city": "Fort Worth, Texas",
+    "no_appearances_reason": "Appearances and matches are entered from parts 2 and 3 of the card, served on their own pages; part 1 is not yet entered.",
+    "notes": "Part 1 of the fed's own three-part weekly show (Part 3 ends with the fade to credits), served on its own page. Part 2 (served on its own page): the Asylum calls the next matches at the desk after the Pyromaniac's loss, the Harlem Knights beat the Royal Family in a tag tournament round, and Anderson beats Ruiz in the heavyweight tournament. Part 3 (served on its own page): ArchDrud beats Mike Manson in a heavyweight tournament match and Big Ern beats Dennis Douglas in the main event; a large bald man in black smoking a cigar arrives at the ring as the show ends.",
+    "evidence": [
+      {
+        "source": "/promotions/tga-was/archive/tga-was-fort-worth-wednesday-night-part2-1997-05-03.html",
+        "note": "Part 2 of 3 of this card, posted to RSPWF as its own article on 3 May 1997; served in full."
+      },
+      {
+        "source": "/promotions/tga-was/archive/tga-was-fort-worth-wednesday-night-part3-1997-05-03.html",
+        "note": "Part 3 of 3 of this card, posted to RSPWF as its own article on 3 May 1997; served in full."
+      }
+    ],
+    "appearances": [
+      {
+        "who": "pyromaniac-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "chris-johnson-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "harlem-knights-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "the-royal-family-awmc",
+        "kind": "match"
+      },
+      {
+        "who": "royal-champion-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "the-royal-king-william-edgerton-awmc",
+        "kind": "match"
+      },
+      {
+        "who": "tony-ruiz-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "craig-anderson-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "mike-manson-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "archdrud-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "big-ern-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "dennis-douglas-tga-was",
+        "kind": "match"
+      },
+      {
+        "who": "fidelito-castro-tga-was",
+        "kind": "angle"
+      },
+      {
+        "who": "connie-piddledonna-tga-was",
+        "kind": "angle"
+      },
+      {
+        "who": "the-royal-ballplayer-steve-steller-awmc",
+        "kind": "angle"
+      },
+      {
+        "who": "the-asylum-tga-was",
+        "kind": "angle"
+      },
+      {
+        "who": "the-bold-bomber-tga-was",
+        "kind": "angle"
+      },
+      {
+        "who": "eden-brothers-tga-was",
+        "kind": "angle"
+      }
+    ],
+    "matches": [
+      {
+        "order": 1,
+        "sides": [
+          [
+            "pyromaniac-tga-was"
+          ],
+          [
+            "chris-johnson-tga-was"
+          ]
+        ],
+        "winner_side": 1,
+        "note": "Part 2 of 3: The Pyromaniac (with Mike Manson) against Chris Johnson; Johnson wins by submission with a sleeper hold in 9:15, after which the Asylum chases the announcers from the desk."
+      },
+      {
+        "order": 2,
+        "sides": [
+          [
+            "harlem-knights-tga-was"
+          ],
+          [
+            "the-royal-family-awmc",
+            "royal-champion-tga-was",
+            "the-royal-king-william-edgerton-awmc"
+          ]
+        ],
+        "winner_side": 0,
+        "note": "Part 2 of 3: First round of the TGA-WAS Tag Team Championship Tournament: the Harlem Knights (D-Train Derric Dawkins and Downtown Darryl Brown, with the Gangster) beat the Royal Family (the Royal Champion, replacing the injured Royal Ballplayer, and the Royal King, with the Royal Lawyer and the Royal Advisor), D-Train winning at 12:06 after a legdrop from the top."
+      },
+      {
+        "order": 3,
+        "sides": [
+          [
+            "tony-ruiz-tga-was"
+          ],
+          [
+            "craig-anderson-tga-was"
+          ]
+        ],
+        "winner_side": 1,
+        "note": "Part 2 of 3: First round of the heavyweight tournament; Anderson wins at 13:24 with the Top-Rope Thunderbolt Superplex."
+      },
+      {
+        "order": 4,
+        "sides": [
+          [
+            "mike-manson-tga-was"
+          ],
+          [
+            "archdrud-tga-was"
+          ]
+        ],
+        "winner_side": 1,
+        "note": "Part 3 of 3: Heavyweight Title Tourney match for a shot at the belt on 24 May; ArchDrud (with the Eden Brothers and Sheila K.) wins with the ArchDriver after a long brawl."
+      },
+      {
+        "order": 5,
+        "sides": [
+          [
+            "big-ern-tga-was"
+          ],
+          [
+            "dennis-douglas-tga-was"
+          ]
+        ],
+        "winner_side": 0,
+        "note": "Part 3 of 3: Main event; Big Ern (with Maloog, Hoss and Ellie May) attacks Douglas with a car antenna and the Flatliner DDT and pins him. A large bald man in black then arrives to the ring and Delaney Henderson recognises him before the show fades out."
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "triple-assault-raw2k-2000",
+  "type": "unit",
+  "name": "The Triple Assault",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "raw2k-2000",
+    "first_seen": "1998-04-19",
+    "last_seen": "1998-04-19",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/raw2k-2000/archive/raw2k-weekend-warriors-1998-04-19-part-1.html; /promotions/raw2k-2000/archive/raw2k-weekend-warriors-1998-04-19-part-2.html",
+    "grade": "primary-source",
+    "note": "Comes out holding belts in part 1 of the 19 April 1998 card for a promo by Mr Man; Mr Man and Sean Martini, the R.A.W. Tag Team champions, beat SKA in part 2."
+   }
+  ],
+  "members": [
+   {
+    "character_id": "mr-man-raw2k-2000"
+   },
+   {
+    "character_id": "sean-martini-raw2k-2000"
+   },
+   {
+    "character_id": "steven-seitz-raw2k-2000"
+   }
+  ],
+  "caption": "The champions' stable of Mr Man, Sean Martini and Steven Seitz, which boos its way into Weekend Warriors on 19 April 1998 holding belts and spitting at the fans.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "face-down-raw2k-2000",
+  "type": "unit",
+  "name": "FACE DOWN",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "raw2k-2000",
+    "first_seen": "1998-04-19",
+    "last_seen": "2000-07-24",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/raw2k-2000/archive/raw2k-weekend-warriors-1998-04-19-part-1.html; /promotions/raw2k-2000/archive/raw2k-real-american-wrestling-since-1996-2000-07-07.html; /promotions/raw2k-2000/archive/raw2k-roster-update-2000-07-24.html",
+    "grade": "primary-source",
+    "note": "Billed as the new FACE DOWN combo in the 19 April 1998 card's opening; the 2000 roster calls list it as Booster 'Hotpants' McGee and Bobo Stankle, 23-5-7."
+   }
+  ],
+  "members": [
+   {
+    "character_id": "butterjaw-bobo-stankle-raw2k-2000"
+   }
+  ],
+  "caption": "A tag combo billed on 19 April 1998 as Bobo Stankle and Major Lee Hung against Sex and Love, and listed in 2000 as Bobo Stankle and Booster McGee.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

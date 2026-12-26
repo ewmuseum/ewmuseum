@@ -1,0 +1,87 @@
+[
+ {
+  "id": "dwi-2004-championship-r01",
+  "title": "dwi-2004-championship",
+  "label": "Brian Pillman",
+  "holder": [
+   {
+    "id": "brian-pillman-dead-wrestlers-inc-2004"
+   }
+  ],
+  "won": {
+   "date": "2004-08-14",
+   "precision": "exact",
+   "source": "The first Dead Pool broadcast, /promotions/dead-wrestlers-inc-2004/archive/dead-pool-2004-08-14.html: Pillman pinned Russ Haas to become the first DWI Champion."
+  },
+  "how": "Pinned Russ Haas with a springboard cross body to win the first DWI Championship.",
+  "event": "dwi-2004-dead-pool-2004-08-14",
+  "lost": {
+   "date": "2004-10-03",
+   "precision": "exact",
+   "source": "/promotions/dead-wrestlers-inc-2004/archive/dead-pool-life-after-death-2004-10-03.html"
+  },
+  "end_how": "lost-in-match"
+ },
+ {
+  "id": "dwi-2004-championship-r02",
+  "title": "dwi-2004-championship",
+  "label": "Big John Studd",
+  "holder": [
+   {
+    "id": "big-john-studd-dead-wrestlers-inc-2004"
+   }
+  ],
+  "won": {
+   "date": "2004-10-03",
+   "precision": "exact",
+   "source": "/promotions/dead-wrestlers-inc-2004/archive/dead-pool-life-after-death-2004-10-03.html"
+  },
+  "how": "Won the Drug Dealer Lumberjack Match at Life After Death from Brian Pillman with a bearhug.",
+  "event": "dwi-2004-dead-pool-life-after-death-2004-10-03",
+  "lost": {
+   "date": "2004-11-06",
+   "precision": "exact",
+   "source": "/promotions/dead-wrestlers-inc-2004/archive/dead-pool-2004-11-06.html"
+  },
+  "end_how": "lost-in-match"
+ },
+ {
+  "id": "dwi-2004-championship-r03",
+  "title": "dwi-2004-championship",
+  "label": "Owen Hart",
+  "holder": [
+   {
+    "id": "owen-hart-dead-wrestlers-inc-2004"
+   }
+  ],
+  "won": {
+   "date": "2004-11-06",
+   "precision": "exact",
+   "source": "/promotions/dead-wrestlers-inc-2004/archive/dead-pool-2004-11-06.html"
+  },
+  "how": "Beat Big John Studd after a chair shot and the Sharpshooter, the referee calling for the bell.",
+  "event": "dwi-2004-dead-pool-2004-11-06",
+  "end_how": "still-champion-at-record-end"
+ },
+ {
+  "id": "dwi-2004-tag-team-r01",
+  "title": "dwi-2004-tag-team",
+  "label": "Two Big Dicks (Rick Rude and Big Dick Dudley)",
+  "holder": [
+   {
+    "id": "rick-rude-dead-wrestlers-inc-2004"
+   },
+   {
+    "id": "big-dick-dudley-dead-wrestlers-inc-2004"
+   }
+  ],
+  "won": {
+   "date": "2004-10-23",
+   "precision": "exact",
+   "source": "/promotions/dead-wrestlers-inc-2004/archive/dead-pool-2004-10-23.html"
+  },
+  "how": "Beat the Harts (Stu and Owen Hart) in the inaugural tag title match with the Rude Awakening.",
+  "event": "dwi-2004-dead-pool-2004-10-23",
+  "end_how": "still-champion-at-record-end"
+ }
+]

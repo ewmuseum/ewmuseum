@@ -1,0 +1,672 @@
+[
+ {
+  "id": "death-warrant-icbinr",
+  "type": "unit",
+  "name": "Death Warrant",
+  "unit_kind": "tag-team",
+  "membership_unknown": false,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1999",
+    "last_seen": "1999",
+    "source": "the fed's own served Site Index page (promotions/icbinr/archive/index.html)",
+    "entrance_music": {
+     "verbatim": "\"Mission Accomplished\"",
+     "title": "Mission Accomplished"
+    }
+   }
+  ],
+  "caption": "Ranked #1 in the IOWA's own tag-team rankings by the site index, the held record's only record of the pairing.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "death-warrant-oww",
+     "euwc-death-warrant"
+    ],
+    "note": "An exact-name collision against two other feds' own \"Death Warrant\" tag teams, surfaced by the standing mint guard (the fed's own served site index even auto-links this team's mention to death-warrant-oww by bare name, a pre-mint artifact of there being no ICBINR-scoped row yet — corrected once this mint lands and the links regenerate). No document on either side names another fed or claims a shared performer. Filed distinct pending evidence, per the collision doctrine — when in doubt we do not merge."
+   }
+  ],
+  "members": [
+   {
+    "name": "\"The Sniper\" Jamison Wilks",
+    "character_id": "jamison-wilks-icbinr"
+   },
+   {
+    "name": "\"The Poison Arrow\" Jesse Blanchard",
+    "character_id": "jesse-blanchard-icbinr"
+   }
+  ]
+ },
+ {
+  "id": "fire-and-ice-icbinr",
+  "type": "unit",
+  "name": "Fire & Ice",
+  "unit_kind": "tag-team",
+  "membership_unknown": false,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1999",
+    "last_seen": "1999",
+    "source": "the fed's own served Site Index page (promotions/icbinr/archive/index.html)"
+   }
+  ],
+  "caption": "Named the IOWA's own Tag Team Champions by the site index; no other document in the held record names the pairing or its own roster.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-fire-and-ice"
+    ],
+    "note": "An exact-name collision against another fed's own \"Fire & Ice\" tag team, surfaced by the standing mint guard. No document on either side names another fed or claims a shared performer. Filed distinct pending evidence, per the collision doctrine — when in doubt we do not merge."
+   }
+  ],
+  "members": [
+   {
+    "name": "All$tar",
+    "character_id": "all-star-icbinr"
+   },
+   {
+    "name": "K-Solo",
+    "character_id": "solo-icbinr"
+   }
+  ]
+ },
+ {
+  "id": "man-myth-legend-icbinr",
+  "type": "unit",
+  "name": "Man, Myth & Legend",
+  "unit_kind": "trio",
+  "members": [
+   {
+    "name": "Mr. Black",
+    "character_id": "mr-black-icbinr"
+   },
+   {
+    "name": "Mr. Orange",
+    "character_id": "mr-orange-icbinr"
+   },
+   {
+    "name": "Mr. Brown",
+    "character_id": "mr-brown-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "trio",
+    "grade": "primary-source",
+    "first_seen": "1998-05-24",
+    "last_seen": "1998-05-24",
+    "source": "the fed's own served Card Summaries page (promotions/icbinr/archive/card-summaries.html)",
+    "note": "Membership is the museum's own reading, not the held record's explicit statement: the card names \"Mr. Black & Mr. Orange\" interfering and the trio \"Man, Myth & Legend\" cutting Turkey's dreadlocks in the same sentence, and the Topeka Tabloid separately bills Mr. Brown as \"'The Legend' Mr. Brown\" — two of the trio's three names (\"Man,\" \"Myth\") also correspond exactly to the site index's own GPWA Tag Team Champions, \"The Man & The Myth\" (see the-man-and-the-myth-icbinr's own note), which is filed as a wholly separate, unmerged unit on that presumed-only correspondence."
+   }
+  ],
+  "caption": "Mr. Black, Mr. Orange and \"The Legend\" Mr. Brown — interfered in Jive Turkey's own DQ win over Mr. Brown, cutting Turkey's dreadlocks after the bell.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "pickens-army-icbinr",
+  "type": "unit",
+  "name": "Picken's Army",
+  "unit_kind": "stable",
+  "membership_unknown": false,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "stable",
+    "grade": "primary-source",
+    "first_seen": "1998-05-24",
+    "last_seen": "1998-05-24",
+    "source": "the fed's own served Card Summaries page (promotions/icbinr/archive/card-summaries.html)"
+   }
+  ],
+  "caption": "Attacked Jack Emerald and Violent Librarian after Dane Thompson's own Triple Threat win over them — the held record's only record of the stable, no roster surviving.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Larry Pickens",
+    "character_id": "larry-pickens-icbinr"
+   },
+   {
+    "name": "Violent Librarian",
+    "character_id": "violent-librarian-icbinr"
+   },
+   {
+    "name": "Angry Chef",
+    "character_id": "angry-chef-icbinr"
+   }
+  ]
+ },
+ {
+  "id": "pressure-point-icbinr",
+  "type": "unit",
+  "name": "Pressure Point",
+  "unit_kind": "tag-team",
+  "membership_unknown": false,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1999",
+    "last_seen": "1999",
+    "source": "the fed's own served Site Index page (promotions/icbinr/archive/index.html)"
+   },
+   {
+    "promotion": "gpwa",
+    "first_seen": "1999-04-04",
+    "last_seen": "1999-05-02",
+    "grade": "primary-source",
+    "source": "/promotions/gpwa/archive/gpwa-on-the-road-1999-04-04-1.html; /promotions/icbinr/archive/icbinr-gpwa-house-show-1999-05-02.html",
+    "entrance_music": {
+     "verbatim": "\"Live and Let Die\" by Guns and Roses"
+    }
+   }
+  ],
+  "caption": "Ranked #3 in the GPWA's own tag-team rankings by the site index; no other document in the held record names the pairing or its own roster.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Sal DeFazio",
+    "character_id": "sal-defazio-giwf-weeklywar-1995"
+   },
+   {
+    "name": "Gregg \"The Comet\" Matthews",
+    "character_id": "gregg-matthews-giwf-weeklywar-1995"
+   }
+  ]
+ },
+ {
+  "id": "princes-of-darkness-icbinr",
+  "type": "unit",
+  "name": "The Princes of Darkness",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Belliel",
+    "character_id": "belliel-icbinr"
+   },
+   {
+    "name": "Crowley",
+    "character_id": "crowley-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1998-02-28",
+    "last_seen": "1998-10-05",
+    "source": "the fed's own served Card Summaries page (promotions/icbinr/archive/card-summaries.html); the fed's own served Regional News page, 5/28/1999 (promotions/icbinr/archive/regional-news-1999-05-28.html)"
+   },
+   {
+    "promotion": "gpwa",
+    "first_seen": "1999-04-04",
+    "last_seen": "1999-04-18",
+    "grade": "primary-source",
+    "source": "/promotions/gpwa/archive/gpwa-on-the-road-1999-04-04-1.html; /promotions/gpwa/archive/gpwa-boiling-point-1999-04-18-2.html",
+    "entrance_music": {
+     "verbatim": "Aenima by Tool"
+    }
+   }
+  ],
+  "caption": "Belliel & Crowley — lost the four-way GPWA Tag Team Championship match's own winning fall, lost a title eliminator to Hiroki Date & Ron Baxter, then lost again to Time Stands Still by DQ at Topeka; ranked #3 in the GPWA's own tag-team rankings by the site index's later snapshot.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "southern-flava-icbinr",
+  "type": "unit",
+  "name": "Southern Flava",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1999",
+    "last_seen": "1999",
+    "source": "the fed's own served Site Index page (promotions/icbinr/archive/index.html)"
+   }
+  ],
+  "caption": "Ranked #4 in the GPWA's own tag-team rankings by the site index; no other document in the held record names the pairing or its own roster.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-banditos-icbinr",
+  "type": "unit",
+  "name": "the Banditos",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "El Bandito",
+    "character_id": "el-bandito-icbinr"
+   },
+   {
+    "name": "Bandito II",
+    "character_id": "bandito-ii-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1998-05-17",
+    "last_seen": "1998-05-17",
+    "source": "the fed's own served Card Summaries page (promotions/icbinr/archive/card-summaries.html)",
+    "note": "Membership read from the team's own plural name and this promotion's only two individually-registered Banditos; only Bandito II is individually named acting in the one held match, so only he carries his own kind:\"match\" appearance row for it — the unit id itself carries the show-level appearance instead of asserting El Bandito's own presence beyond the team name."
+   }
+  ],
+  "caption": "Lost by submission to Mr. Black & Mr. Orange at Slamfest, Bandito II individually named submitting to the Blackout.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-cutting-edge-icbinr",
+  "type": "unit",
+  "name": "The Cutting Edge",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Terry Jones",
+    "character_id": "terry-jones-icbinr"
+   },
+   {
+    "name": "Bobby Jones",
+    "character_id": "bobby-jones-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1998-02-28",
+    "last_seen": "1998-02-28",
+    "source": "the fed's own served Card Summaries page (promotions/icbinr/archive/card-summaries.html)"
+   }
+  ],
+  "caption": "Terry & Bobby Jones — eliminated first from the four-way GPWA Tag Team Championship match, the held record's only record of the pairing.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-man-and-the-myth-icbinr",
+  "type": "unit",
+  "name": "The Man & The Myth",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1999",
+    "last_seen": "1999",
+    "source": "the fed's own served Site Index page (promotions/icbinr/archive/index.html)",
+    "note": "The museum's own reading, not the held record's explicit statement: two of these two names correspond exactly to two of the three names in \"Man, Myth & Legend,\" a trio the card text separately stages (man-myth-legend-icbinr). Filed as a SEPARATE unit on that presumed-only correspondence — never merged, and membership here stays honestly unknown rather than asserted from the other unit's own roster."
+   }
+  ],
+  "caption": "Named the GPWA's own Tag Team Champions by the site index; no document in the held record shows how the pairing took the belt from Thunder & Lightning, or names its own roster.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "time-stands-still-icbinr",
+  "type": "unit",
+  "name": "Time Stands Still",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "role": "tag team",
+    "grade": "primary-source",
+    "first_seen": "1998-10-05",
+    "last_seen": "1999",
+    "source": "the fed's own served Regional News page, 5/28/1999 (promotions/icbinr/archive/regional-news-1999-05-28.html); the fed's own served Site Index page (promotions/icbinr/archive/index.html)"
+   }
+  ],
+  "caption": "Beat the Princes of Darkness by DQ at Topeka, ranked #2 in the GPWA's own tag-team rankings by the site index's later snapshot, no roster surviving in the held record.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sex-and-violence-icbinr",
+  "type": "unit",
+  "name": "Sex and Violence",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Sex",
+    "character_id": "sex-icbinr"
+   },
+   {
+    "name": "Violence",
+    "character_id": "violence-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "grade": "primary-source",
+    "first_seen": "1999-02-07",
+    "last_seen": "1999-05-16",
+    "source": "/promotions/icbinr/archive/icbinr-iowa-squared-circle-1999-02-07-part-1.html; /promotions/icbinr/archive/icbinr-iowa-squared-circle-1999-02-07-part-2.html; /promotions/icbinr/archive/icbinr-iowa-smackdown-1999-02-21-part-1.html; /promotions/icbinr/archive/icbinr-iowa-smackdown-1999-02-21-part-3.html; /promotions/icbinr/archive/icbinr-iowa-slamfest-1999-03-21-part-2.html; /promotions/icbinr/archive/icbinr-iowa-smackdown-1999-05-16-part-1.html",
+    "entrance_music": {
+     "verbatim": "White Zombie's \"More Human Than Human\"",
+     "title": "More Human Than Human",
+     "artist": "White Zombie"
+    }
+   }
+  ],
+  "caption": "A Michigan tag team of Sex and Violence who beat the Death Jesters on 16 May 1999.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sex-and-violence-chz",
+     "sex-and-violence-cwa-revival-2007",
+     "sex-and-violence-nacw-1999",
+     "sex-and-violence-pcw",
+     "sex-and-violence-pwa-pioneer",
+     "sex-and-violence-stw-iwf-1997",
+     "sex-and-violence-uga",
+     "sex-and-violence-uwlzone-2009",
+     "sex-and-violence-wu-2008",
+     "sex-and-violence-wwa"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this ICBINR record to any of them (billing, gimmick or a named link), so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: sex-and-violence-atlantic-pacific-wrestling-association-1998, sex-and-violence-sow-1998."
+   }
+  ]
+ },
+ {
+  "id": "death-jesters-icbinr",
+  "type": "unit",
+  "name": "The Death Jesters",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Mocker",
+    "character_id": "mocker-icbinr"
+   },
+   {
+    "name": "Heckler",
+    "character_id": "heckler-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "grade": "primary-source",
+    "first_seen": "1999-02-21",
+    "last_seen": "1999-05-16",
+    "source": "/promotions/icbinr/archive/icbinr-iowa-smackdown-1999-02-21-part-1.html; /promotions/icbinr/archive/icbinr-iowa-smackdown-1999-05-16-part-1.html"
+   }
+  ],
+  "caption": "A skull-painted tag team of Mocker and Heckler, managed by Mr. Andrews.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "bad-to-the-bone-icbinr",
+  "type": "unit",
+  "name": "Bad to the Bone",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Stray Cat\" Sid Starr",
+    "character_id": "sid-starr-icbinr"
+   },
+   {
+    "name": "\"Fantastic\" Frank Knight"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "grade": "primary-source",
+    "first_seen": "1998-12-31",
+    "last_seen": "1999-03-21",
+    "source": "/promotions/icbinr/archive/icbinr-end-of-the-beginning-1999-01-05-pt1of9.html; /promotions/icbinr/archive/icbinr-end-of-the-beginning-1999-01-05-pt6of9.html; /promotions/icbinr/archive/icbinr-iowa-squared-circle-1999-02-07-part-1.html; /promotions/icbinr/archive/icbinr-iowa-squared-circle-1999-02-07-part-2.html; /promotions/icbinr/archive/icbinr-iowa-smackdown-1999-02-21-part-3.html; /promotions/icbinr/archive/icbinr-iowa-slamfest-1999-03-21-part-2.html",
+    "entrance_music": {
+     "verbatim": "\"Bad to the bone\" by George Thorogood and The Destroyers",
+     "title": "Bad to the bone",
+     "artist": "George Thorogood and The Destroyers"
+    }
+   }
+  ],
+  "caption": "Sid Starr and \"Fantastic\" Frank Knight, managed by Terry James, who lost the first IOWA Great Lakes tag title match to Fire & Ice in a cage.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-arsenal-icbinr",
+  "type": "unit",
+  "name": "The Arsenal",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Gregg \"The Comet\" Matthews",
+    "character_id": "gregg-matthews-giwf-weeklywar-1995"
+   },
+   {
+    "name": "Sal DeFazio",
+    "character_id": "sal-defazio-giwf-weeklywar-1995"
+   },
+   {
+    "name": "Joe Williams",
+    "character_id": "joe-williams-icbinr"
+   },
+   {
+    "name": "Wheels"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "icbinr",
+    "grade": "primary-source",
+    "first_seen": "1998-12-31",
+    "last_seen": "1999-05-28",
+    "source": "/promotions/icbinr/archive/icbinr-end-of-the-beginning-1999-01-05-pt7of9.html; /promotions/icbinr/archive/regional-news-1999-05-28.html"
+   },
+   {
+    "promotion": "aapw",
+    "first_seen": "1998-06-07",
+    "last_seen": "1998-06-15",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/aapw/archive/aapw-desert-swarm-night-one-1998-06-07-part-2.html; /promotions/aapw/archive/aapw-desert-swarm-night-one-1998-06-15-part-4.html",
+    "note": "Joe Williams of The Arsenal wins with Angelo Vega on the Desert Swarm card; the Rumble field names all three members of the Arsenal, Joe Williams, Sal Defazio and Gregg Matthews."
+   }
+  ],
+  "caption": "Gregg \"The Comet\" Matthews, Sal DeFazio, Joe Williams and Wheels, who come out together at End of the Beginning.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "arsenal-rdw"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this ICBINR record to any of them (billing, gimmick or a named link), so the records stay apart."
+   }
+  ]
+ }
+]

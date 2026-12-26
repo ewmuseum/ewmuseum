@@ -1,0 +1,66 @@
+[
+ {
+  "id": "live-the-wrestling-2009-tercera-lucha-5-contra-5-2009-04-26",
+  "type": "show",
+  "name": "Tercera Lucha 5 Contra 5",
+  "promotion": "live-the-wrestling-2009",
+  "page": "/promotions/live-the-wrestling-2009/archive/tercera-lucha-5-contra-5-post-7298-2009-04-26.html",
+  "collection": "0345",
+  "date": {
+   "date": "2009-04-26",
+   "precision": "exact",
+   "source": "the post date"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/live-the-wrestling-2009/archive/tercera-lucha-5-contra-5-post-7298-2009-04-26.html",
+    "note": "A long report of John Morrison against Jeff Hardy on Raw: Morrison dominates with kicks, a leg drop and an enzuguiri, Jeff bleeds, commentators give the ratings of WrestleMania, and the post ends with the pinfall."
+   },
+   {
+    "source": "/promotions/live-the-wrestling-2009/rp/tercera-lucha-5-contra-5-post-7194-2009-04-24.html",
+    "note": "The same thread's opening: Hugo and Carlos call John Morrison's entrance as world heavyweight champion for the five on five match."
+   },
+   {
+    "source": "/promotions/live-the-wrestling-2009/rp/tercera-lucha-5-contra-5-post-7258-2009-04-25.html",
+    "note": "The same thread: two commentators wait for Jeff Hardy's entrance in the five on five match."
+   }
+  ],
+  "notes": "One match of the Monday Night five on five thread, told in three posts (24 to 26 April 2009). The last post (7298) is the long report of John Morrison against Jeff Hardy, ending on the line 'pinfall a jeff', so Morrison is entered as the winner. The other two posts of the thread stay in the roleplay archive: they are entrances and commentary, and one of them lists a five on five field (Morrison, Helms, Kane, Evan Bourne, Jeff Hardy) that the report post does not play out, so only the Morrison and Hardy match is entered.",
+  "appearances": [
+   {
+    "who": "john-morrison-live-the-wrestling-2009",
+    "kind": "match"
+   },
+   {
+    "who": "jeff-hardy-live-the-wrestling-2009",
+    "kind": "match"
+   },
+   {
+    "who": "hugo-savinovich-live-the-wrestling-2009",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "carlos-cabrera-live-the-wrestling-2009",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "john-morrison-live-the-wrestling-2009"
+     ],
+     [
+      "jeff-hardy-live-the-wrestling-2009"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "note": "John Morrison beat Jeff Hardy; the report ends '*****pinfall a jeff*****' (post 7298)."
+   }
+  ]
+ }
+]

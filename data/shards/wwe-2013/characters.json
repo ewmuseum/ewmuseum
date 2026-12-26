@@ -1,0 +1,3256 @@
+[
+ {
+  "id": "triple-h-wwe-2013",
+  "type": "character",
+  "name": "Triple H",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2013-05-18",
+    "last_seen": "2018-05-16",
+    "grade": "primary-source",
+    "roles": [
+     "authority-figure",
+     "wrestler"
+    ],
+    "role": "WWE COO; the fed's Raw authority figure",
+    "source": "promotions/wwe-2013/archive/rule-book-2013-05-18.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html; promotions/wwe-2013/rp/man-of-the-hour-jeremy-baltimore-s-first-interview-2018-05-16.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 12 served pages.",
+    "entrance_music": {
+     "verbatim": "TIME TO PLAY THE GAME"
+    }
+   }
+  ],
+  "caption": "Triple H, the WWE COO of the fed's fiction, who runs Raw and stops Kevin Owens from cheating at Hell in the Cell",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "triple-h-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "triple-h-real",
+  "portrayal_role": "authority-figure",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hhh-chwe",
+     "hhh-dpw-2003",
+     "hhh-faw",
+     "triple-h-abf-primetime-2002",
+     "triple-h-agw",
+     "triple-h-ccwf-fantasy-2009",
+     "triple-h-cws-2009",
+     "triple-h-e-fed-nuestra-2008",
+     "triple-h-ebwf-2001",
+     "triple-h-eew-eagleeye-2011",
+     "triple-h-era-actitude-2009",
+     "triple-h-evolution-wrestling-fantasy-2009",
+     "triple-h-extreme-fed-2006",
+     "triple-h-fob",
+     "triple-h-fwec-foroactivo-2010",
+     "triple-h-gcw-livewire-2000",
+     "triple-h-gwf-forosactivos-2010",
+     "triple-h-iwa-icon",
+     "triple-h-iwf-independent-2001",
+     "triple-h-league-of-champions-2007",
+     "triple-h-lucha-libre-the-game-2008",
+     "triple-h-luchamania-2008",
+     "triple-h-new-generation-attitude-2019",
+     "triple-h-new-roads-of-wrestling-2013",
+     "triple-h-new-ruthless-aggression-2023",
+     "triple-h-nlf-2009",
+     "triple-h-nwwa-1998",
+     "triple-h-portugal-wrestling-fed-2008",
+     "triple-h-pro-wrestling-simulation-2012",
+     "triple-h-pwe-inc",
+     "triple-h-pwr-fed-2008",
+     "triple-h-rampage-pro-2004",
+     "triple-h-resefed-2015",
+     "triple-h-rol-de-simulacion-de-la-wwe-2010",
+     "triple-h-simulacion-de-wrestling-2010",
+     "triple-h-simulacion-wwe-2009",
+     "triple-h-simuwwe-2008",
+     "triple-h-sws-2009",
+     "triple-h-taw-foroactivo-2009",
+     "triple-h-tna-total-nonstop-action-2008",
+     "triple-h-total-wrestling-action-2009",
+     "triple-h-uwf-uwow",
+     "triple-h-uwl",
+     "triple-h-uwlzone-2009",
+     "triple-h-uwow",
+     "triple-h-wcc-chile-2010",
+     "triple-h-wcf-tu-efed-2008",
+     "triple-h-wcw-nitro-2001",
+     "triple-h-wewf-worldefed",
+     "triple-h-world-wrestling-advanced-2011",
+     "triple-h-world-wrestling-efed-2010",
+     "triple-h-world-wrestling-expert-2009",
+     "triple-h-world-wrestling-gifs-2008",
+     "triple-h-worldxtremewrestling-2007",
+     "triple-h-wrestling-and-romance-2013",
+     "triple-h-wrestling-simulacion-2010",
+     "triple-h-wrestling-xtreme-federation-2008",
+     "triple-h-wrestlingcuatro-2008",
+     "triple-h-wrestlingextreme-foroactivo-2009",
+     "triple-h-wrestlingstruggels-2008",
+     "triple-h-wwgen-2010",
+     "triple-h-xwf-2014",
+     "triple-h-xwf-xtremewar-2010",
+     "triple-h-zwf"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "stephanie-mcmahon-wwe-2013",
+  "type": "character",
+  "name": "Stephanie McMahon",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2018-05-16",
+    "grade": "primary-source",
+    "roles": [
+     "authority-figure"
+    ],
+    "role": "co-head of The Authority",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html; promotions/wwe-2013/archive/contract-roman-reigns-the-big-dog-2018-05-16.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 11 served pages.",
+    "entrance_music": {
+     "verbatim": "The King of Kings"
+    }
+   }
+  ],
+  "caption": "Stephanie McMahon, Triple H's wife and partner in The Authority",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "stephanie-mcmahon-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "stephanie-mcmahon-real",
+  "portrayal_role": "authority-figure",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "stephanie-mcmahon-abf-primetime-2002",
+     "stephanie-mcmahon-ccwf-fantasy-2009",
+     "stephanie-mcmahon-cwf-chile-2008",
+     "stephanie-mcmahon-ebwf-2001",
+     "stephanie-mcmahon-ipw-2015",
+     "stephanie-mcmahon-lucha-libre-the-game-2008",
+     "stephanie-mcmahon-luchamania-2008",
+     "stephanie-mcmahon-new-ruthless-aggression-2023",
+     "stephanie-mcmahon-pro-wrestling-simulation-2012",
+     "stephanie-mcmahon-rspwwcw",
+     "stephanie-mcmahon-tna-total-nonstop-action-2008",
+     "stephanie-mcmahon-ufwa-2010",
+     "stephanie-mcmahon-uwf-uwow",
+     "stephanie-mcmahon-uwlzone-2009",
+     "stephanie-mcmahon-uwow",
+     "stephanie-mcmahon-world-wrestling-gifs-2008",
+     "stephanie-mcmahon-wrestlingcuatro-2008",
+     "stephanie-mcmahon-wrestlingstruggels-2008"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "michael-cole-wwe-2013",
+  "type": "character",
+  "name": "Michael Cole",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2018-05-16",
+    "grade": "primary-source",
+    "roles": [
+     "commentator"
+    ],
+    "role": "Raw commentator",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html; promotions/wwe-2013/rp/man-of-the-hour-jeremy-baltimore-s-first-interview-2018-05-16.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 11 served pages."
+   }
+  ],
+  "caption": "Michael Cole, the voice of Raw on commentary",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "michael-cole-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "michael-cole-real",
+  "portrayal_role": "commentator",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "michael-cole-ccwf-fantasy-2009",
+     "michael-cole-era-actitude-2009",
+     "michael-cole-ewf-2011",
+     "michael-cole-faw",
+     "michael-cole-fwec-foroactivo-2010",
+     "michael-cole-gwf-forosactivos-2010",
+     "michael-cole-iwa-icon",
+     "michael-cole-iwf-independent-2001",
+     "michael-cole-latin-wrestling-2009",
+     "michael-cole-league-of-champions-2007",
+     "michael-cole-live-the-wrestling-2009",
+     "michael-cole-new-roads-of-wrestling-2013",
+     "michael-cole-new-ruthless-aggression-2023",
+     "michael-cole-nlf-2009",
+     "michael-cole-pro-wrestling-simulation-2012",
+     "michael-cole-real-quality-wrestling-2012",
+     "michael-cole-resefed-2015",
+     "michael-cole-simulacion-de-wrestling-2010",
+     "michael-cole-simulacion-wwe-2009",
+     "michael-cole-sws-2009",
+     "michael-cole-taw-foroactivo-2009",
+     "michael-cole-total-wrestling-action-2009",
+     "michael-cole-ufwa-2010",
+     "michael-cole-uwe-foroactivo-2010",
+     "michael-cole-uwlzone-2009",
+     "michael-cole-waw-2010",
+     "michael-cole-wiw-ng",
+     "michael-cole-world-wrestling-advanced-2011",
+     "michael-cole-world-wrestling-expert-2009",
+     "michael-cole-wrestling-and-romance-2013",
+     "michael-cole-wrestling-international-federation-2014",
+     "michael-cole-wrestling-simulacion-2010",
+     "michael-cole-wrestlingstruggels-2008",
+     "michael-cole-wwc-corporation-2012",
+     "michael-cole-wwgen-2010",
+     "michael-cole-xwf-2014",
+     "michael-cole-xwf-xtremewar-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "jbl-wwe-2013",
+  "type": "character",
+  "name": "JBL",
+  "aka": [
+   "John Bradshaw Layfield"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "commentator"
+    ],
+    "role": "Raw commentator",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "John 'Bradshaw' Layfield, Michael Cole's partner on Raw commentary",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "jbl-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "jbl-real",
+  "portrayal_role": "commentator",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jbl-ccwf-fantasy-2009",
+     "jbl-ewf-2011",
+     "jbl-lucha-libre-the-game-2008",
+     "jbl-nlf-2009",
+     "jbl-portugal-wrestling-fed-2008",
+     "jbl-pwe-inc",
+     "jbl-pwr-fed-2008",
+     "jbl-resefed-2015",
+     "jbl-rol-de-simulacion-de-la-wwe-2010",
+     "jbl-ucw-pweboard",
+     "jbl-ufwa-2010",
+     "jbl-uwf-uwow",
+     "jbl-uwow",
+     "jbl-worldxtremewrestling-2007",
+     "jbl-wrestling-xtreme-federation-2008",
+     "jbl-wrestlingstruggels-2008",
+     "jbl-wwe-irp-2008",
+     "john-bradshaw-layfield-pro-wrestling-simulation-2012",
+     "john-bradshaw-layfield-tpg",
+     "john-bradshaw-layfield-wrestling-and-romance-2013"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "lilian-garcia-wwe-2013",
+  "type": "character",
+  "name": "Lilian Garcia",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "other"
+    ],
+    "role": "ring announcer",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "Lilian Garcia, the ring announcer",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "lillian-garcia-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "lillian-garcia-real",
+  "portrayal_role": "ring-announcer",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "lilian-garcia-fwec-foroactivo-2010",
+     "lilian-garcia-live-the-wrestling-2009",
+     "lilian-garcia-lucha-libre-the-game-2008",
+     "lilian-garcia-pro-wrestling-simulation-2012",
+     "lilian-garcia-pwa-2011",
+     "lilian-garcia-rol-de-simulacion-de-la-wwe-2010",
+     "lilian-garcia-simulacion-de-wrestling-2010",
+     "lilian-garcia-taw-foroactivo-2009",
+     "lilian-garcia-waw-2010",
+     "lilian-garcia-wcc-chile-2010",
+     "lilian-garcia-world-wrestling-expert-2009",
+     "lilian-garcia-worldxtremewrestling-2007",
+     "lilian-garcia-wrestling-simulacion-2010",
+     "lilian-garcia-wrestling-xtreme-federation-2008",
+     "lilian-garcia-wrestlingextreme-foroactivo-2009",
+     "lilian-garcia-wrestlingstruggels-2008",
+     "lilian-garcia-wwgen-2010",
+     "lillian-garcia-ccwf-fantasy-2009",
+     "lillian-garcia-era-actitude-2009",
+     "lillian-garcia-gwf-forosactivos-2010",
+     "lillian-garcia-latin-wrestling-2009",
+     "lillian-garcia-new-roads-of-wrestling-2013",
+     "lillian-garcia-new-ruthless-aggression-2023",
+     "lillian-garcia-nlf-2009",
+     "lillian-garcia-sws-2009",
+     "lillian-garcia-uwlzone-2009",
+     "lillian-garcia-world-wrestling-efed-2010",
+     "lillian-garcia-wrestlingcuatro-2008",
+     "lillian-garcia-ww-forum-2008"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "renee-young-wwe-2013",
+  "type": "character",
+  "name": "Renee Young",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "other"
+    ],
+    "role": "backstage interviewer",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "Renee Young, the backstage interviewer",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "renee-young-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "renee-young-real",
+  "portrayal_role": "public-figure",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "renee-young-aew-attitude-era-2015",
+     "renee-young-black-society-of-wrestling-2016",
+     "renee-young-new-roads-of-wrestling-2013",
+     "renee-young-wrestling-and-romance-2013"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "tom-phillips-wwe-2013",
+  "type": "character",
+  "name": "Tom Phillips",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "other"
+    ],
+    "role": "backstage interviewer",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "Tom Phillips, a backstage interviewer",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "tom-phillips-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "tom-phillips-real",
+  "portrayal_role": "public-figure",
+  "identity": []
+ },
+ {
+  "id": "paul-heyman-wwe-2013",
+  "type": "character",
+  "name": "Paul Heyman",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "manager"
+    ],
+    "role": "advocate and manager of Brock Lesnar",
+    "source": "promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 3 served pages."
+   }
+  ],
+  "caption": "Paul Heyman, Brock Lesnar's advocate",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "paul-heyman-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "paul-heyman-real",
+  "portrayal_role": "manager",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "paul-heyman-all-elite-wrestling-rol-2021",
+     "paul-heyman-black-society-of-wrestling-2016",
+     "paul-heyman-ccwf-fantasy-2009",
+     "paul-heyman-cwf-chile-2008",
+     "paul-heyman-ecw-worldwide-nevermore",
+     "paul-heyman-evolution-wrestling-fantasy-2009",
+     "paul-heyman-ipw-2015",
+     "paul-heyman-iwf-independent-2001",
+     "paul-heyman-league-of-champions-2007",
+     "paul-heyman-new-roads-of-wrestling-2013",
+     "paul-heyman-nlf-2009",
+     "paul-heyman-pro-wrestling-simulation-2012",
+     "paul-heyman-resefed-2015",
+     "paul-heyman-tna-total-nonstop-action-2008",
+     "paul-heyman-tpg",
+     "paul-heyman-ufwa-2010",
+     "paul-heyman-uwow",
+     "paul-heyman-wla-foroactivo-2010",
+     "paul-heyman-wlc-1999",
+     "paul-heyman-wrestling-and-romance-2013",
+     "paul-heyman-xwf-uwow",
+     "paul-heyman-xwf-xtremewar-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "john-cena-wwe-2013",
+  "type": "character",
+  "name": "John Cena",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "TIME IS NOW"
+    }
+   }
+  ],
+  "caption": "John Cena, who loses to Kevin Owens inside Hell in a Cell and returns on Raw to even the odds against Bray Wyatt. Results: lost to Kevin Owens (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "john-cena-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "john-cena-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "john-cena-aaw-2014",
+     "john-cena-ccwf-fantasy-2009",
+     "john-cena-cwa-2011",
+     "john-cena-cwf-chile-2008",
+     "john-cena-czwf-2005",
+     "john-cena-ebwf-2001",
+     "john-cena-era-actitude-2009",
+     "john-cena-evolution-wrestling-fantasy-2009",
+     "john-cena-extreme-fed-2006",
+     "john-cena-fwec-foroactivo-2010",
+     "john-cena-gwf-forosactivos-2010",
+     "john-cena-icwc",
+     "john-cena-league-of-champions-2007",
+     "john-cena-lucha-libre-mundial-2016",
+     "john-cena-lucha-libre-the-game-2008",
+     "john-cena-new-roads-of-wrestling-2013",
+     "john-cena-new-ruthless-aggression-2023",
+     "john-cena-nlf-2009",
+     "john-cena-portugal-wrestling-fed-2008",
+     "john-cena-pro-wrestling-simulation-2012",
+     "john-cena-pwe-inc",
+     "john-cena-pwr-fed-2008",
+     "john-cena-resefed-2015",
+     "john-cena-rol-de-simulacion-de-la-wwe-2010",
+     "john-cena-simulacion-de-wrestling-2010",
+     "john-cena-simuwwe-2008",
+     "john-cena-sws-2009",
+     "john-cena-taw-foroactivo-2009",
+     "john-cena-tna-total-nonstop-action-2008",
+     "john-cena-total-wrestling-action-2009",
+     "john-cena-ufwa-2010",
+     "john-cena-uwe-foroactivo-2010",
+     "john-cena-uwow",
+     "john-cena-wcc-chile-2010",
+     "john-cena-wcw-nitro-2001",
+     "john-cena-world-wrestling-advanced-2011",
+     "john-cena-world-wrestling-efed-2010",
+     "john-cena-world-wrestling-expert-2009",
+     "john-cena-world-wrestling-extreme-league-2012",
+     "john-cena-world-wrestling-gifs-2008",
+     "john-cena-worldxtremewrestling-2007",
+     "john-cena-wrestling-international-federation-2014",
+     "john-cena-wrestling-simulacion-2010",
+     "john-cena-wrestling-xtreme-federation-2008",
+     "john-cena-wrestlingextreme-foroactivo-2009",
+     "john-cena-ww-forum-2008",
+     "john-cena-wwgen-2010",
+     "john-cena-xwf-2014",
+     "john-cena-xwf-uwow"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: john-cena-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "kevin-owens-wwe-2013",
+  "type": "character",
+  "name": "Kevin Owens",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages.",
+    "entrance_music": {
+     "verbatim": "FIGHT"
+    }
+   }
+  ],
+  "caption": "Kevin Owens, the Prizefighter and Raw tag team champion with Seth Rollins. Results: beat John Cena (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "portrays": {
+   "figure": "kevin-steen-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "kevin-steen-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "kevin-owens-aew-attitude-era-2015",
+     "kevin-owens-new-ruthless-aggression-2023",
+     "kevin-owens-resefed-2015",
+     "kevin-owens-ufwa-2010",
+     "kevin-owens-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "seth-rollins-wwe-2013",
+  "type": "character",
+  "name": "Seth Rollins",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "SECOND COMING"
+    }
+   }
+  ],
+  "caption": "Seth Rollins, Mr. Money in the Bank and the man who cashes in to take the WWE Championship from The Rock. Results: lost to Sting (20 Nov 2016); beat The Rock (20 Nov 2016); beat The Miz and Maryse (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 3
+   }
+  },
+  "portrays": {
+   "figure": "seth-rollins-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "seth-rollins-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "seth-rollins-black-society-of-wrestling-2016",
+     "seth-rollins-lucha-libre-mundial-2016",
+     "seth-rollins-new-roads-of-wrestling-2013",
+     "seth-rollins-new-ruthless-aggression-2023",
+     "seth-rollins-pro-wrestling-simulation-2012",
+     "seth-rollins-resefed-2015",
+     "seth-rollins-wrestling-and-romance-2013",
+     "seth-rollins-wrestling-international-federation-2014",
+     "seth-rollins-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: seth-rollins-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "sting-wwe-2013",
+  "type": "character",
+  "name": "Sting",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 9 served pages.",
+    "entrance_music": {
+     "verbatim": "OUT FROM THE SHADOWS"
+    }
+   }
+  ],
+  "caption": "Sting, the vigilante who beats Seth Rollins inside Hell in a Cell. Results: beat Seth Rollins (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "sting-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "sting-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sting-action-extreme-wrestling",
+     "sting-agw",
+     "sting-all-elite-wrestling-rol-2021",
+     "sting-black-society-of-wrestling-2016",
+     "sting-ccw-wednesdaynightfight-1995",
+     "sting-dreamcard",
+     "sting-ebwf-2001",
+     "sting-evolution-wrestling-fantasy-2009",
+     "sting-ewa-email",
+     "sting-ewf-2011",
+     "sting-fwec-foroactivo-2010",
+     "sting-iwa-icon",
+     "sting-live-the-wrestling-2009",
+     "sting-luchamania-2008",
+     "sting-new-generation-attitude-2019",
+     "sting-new-roads-of-wrestling-2013",
+     "sting-newcowf-1997",
+     "sting-nlf-2009",
+     "sting-pwe-inc",
+     "sting-resefed-2015",
+     "sting-rol-de-simulacion-de-la-wwe-2010",
+     "sting-ssdrr-1996",
+     "sting-tna-total-nonstop-action-2008",
+     "sting-total-wrestling-action-2009",
+     "sting-uwf-uwow",
+     "sting-uwlzone-2009",
+     "sting-uwow",
+     "sting-wcc-chile-2010",
+     "sting-wcf-tu-efed-2008",
+     "sting-wcw-nitro-2001",
+     "sting-wewa-alliance-2010",
+     "sting-world-wrestling-expert-2009",
+     "sting-wpwf",
+     "sting-wrestling-xtreme-federation-2008",
+     "sting-wrestlingcuatro-2008",
+     "sting-wrestlingstruggels-2008",
+     "sting-ww-forum-2008",
+     "sting-wwe-irp-2008",
+     "sting-wwwf-1997",
+     "sting-xwf-2014",
+     "sting-zwf",
+     "stinger-ufwa-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: sting-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "the-rock-wwe-2013",
+  "type": "character",
+  "name": "The Rock",
+  "aka": [
+   "Rocky"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages.",
+    "entrance_music": {
+     "verbatim": "IF YA SMELLLLL"
+    }
+   }
+  ],
+  "caption": "The Rock, the WWE Champion who survives The Miz inside Hell in a Cell. Results: beat The Miz (20 Nov 2016); lost to Seth Rollins (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "the-rock-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "the-rock-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "rocky-ecw-worldwide-nevermore",
+     "rocky-iwf-hostiletakeover-2004",
+     "rocky-maivia-ewa-email",
+     "the-rock-abf-primetime-2002",
+     "the-rock-agw",
+     "the-rock-aiwl-1999",
+     "the-rock-black-society-of-wrestling-2016",
+     "the-rock-chwe",
+     "the-rock-decw",
+     "the-rock-dpw-2003",
+     "the-rock-ebwf-2001",
+     "the-rock-eiw-rspwf",
+     "the-rock-era-actitude-2009",
+     "the-rock-evolution-wrestling-fantasy-2009",
+     "the-rock-ewf-2011",
+     "the-rock-faw",
+     "the-rock-fwec-foroactivo-2010",
+     "the-rock-gcw-livewire-2000",
+     "the-rock-iwa-icon",
+     "the-rock-iwf-independent-2001",
+     "the-rock-latin-wrestling-2009",
+     "the-rock-lcw-legends-2005",
+     "the-rock-lucha-libre-the-game-2008",
+     "the-rock-new-generation-attitude-2019",
+     "the-rock-new-roads-of-wrestling-2013",
+     "the-rock-nlf-2009",
+     "the-rock-nwwa-1998",
+     "the-rock-portugal-wrestling-fed-2008",
+     "the-rock-pro-wrestling-simulation-2012",
+     "the-rock-rampage-pro-2004",
+     "the-rock-raw-foroactivo-2009",
+     "the-rock-resefed-2015",
+     "the-rock-rol-de-simulacion-de-la-wwe-2010",
+     "the-rock-simulacion-wwe-2009",
+     "the-rock-simuwwe-2008",
+     "the-rock-taw-foroactivo-2009",
+     "the-rock-tna-total-nonstop-action-2008",
+     "the-rock-total-wrestling-action-2009",
+     "the-rock-ufwa-2010",
+     "the-rock-uwe-foroactivo-2010",
+     "the-rock-uwf-uwow",
+     "the-rock-uwlzone-2009",
+     "the-rock-uwow",
+     "the-rock-wcc-chile-2010",
+     "the-rock-wcf-tu-efed-2008",
+     "the-rock-wcotw",
+     "the-rock-wcw-nitro-2001",
+     "the-rock-wiw-ng",
+     "the-rock-wla-foroactivo-2010",
+     "the-rock-wlc-1999",
+     "the-rock-world-wrestling-extreme-league-2012",
+     "the-rock-world-wrestling-gifs-2008",
+     "the-rock-worldxtremewrestling-2007",
+     "the-rock-wrestling-xtreme-federation-2008",
+     "the-rock-wrestlingcuatro-2008",
+     "the-rock-wrestlingstruggels-2008",
+     "the-rock-wwc-corporation-2012",
+     "the-rock-wwgen-2010",
+     "the-rock-xwf-2014",
+     "the-rock-xwf-xtremewar-2010",
+     "the-rock-ywa-2010",
+     "the-rock-zwf"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: the-rock-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "the-miz-wwe-2013",
+  "type": "character",
+  "name": "The Miz",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2018-05-15",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html; promotions/wwe-2013/rp/thy-kingdom-calls-the-miz-and-alex-riley-at-the-network-office-2018-05-15.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 11 served pages.",
+    "entrance_music": {
+     "verbatim": "I CAME TO PLAY"
+    }
+   }
+  ],
+  "caption": "The Miz, the self-proclaimed A-Lister and 2017 Royal Rumble winner. Results: lost to The Rock (20 Nov 2016); lost to Seth Rollins and Alexa Bliss (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "portrays": {
+   "figure": "the-miz-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "the-miz-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-miz-aew-attitude-era-2015",
+     "the-miz-ccwf-fantasy-2009",
+     "the-miz-cwf-chile-2008",
+     "the-miz-cws-2009",
+     "the-miz-ebwf-2001",
+     "the-miz-eew-eagleeye-2011",
+     "the-miz-evolution-wrestling-fantasy-2009",
+     "the-miz-fwec-foroactivo-2010",
+     "the-miz-gwf-forosactivos-2010",
+     "the-miz-latin-wrestling-2009",
+     "the-miz-lucha-libre-mundial-2016",
+     "the-miz-luchamania-2008",
+     "the-miz-new-roads-of-wrestling-2013",
+     "the-miz-nlf-2009",
+     "the-miz-pro-wrestling-simulation-2012",
+     "the-miz-pwr-fed-2008",
+     "the-miz-real-quality-wrestling-2012",
+     "the-miz-resefed-2015",
+     "the-miz-rol-de-simulacion-de-la-wwe-2010",
+     "the-miz-simulacion-de-wrestling-2010",
+     "the-miz-sws-2009",
+     "the-miz-total-wrestling-action-2009",
+     "the-miz-ufwa-2010",
+     "the-miz-uwe-foroactivo-2010",
+     "the-miz-uwlzone-2009",
+     "the-miz-wcc-chile-2010",
+     "the-miz-worldxtremewrestling-2007",
+     "the-miz-wrestling-and-romance-2013",
+     "the-miz-wrestling-international-federation-2014",
+     "the-miz-wrestlingstruggels-2008",
+     "the-miz-wwgen-2010",
+     "the-miz-xwf-2014",
+     "the-miz-xwf-xtremewar-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "alexa-bliss-wwe-2013",
+  "type": "character",
+  "name": "Alexa Bliss",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "\"Spiteful\" by CFO$",
+     "title": "Spiteful",
+     "artist": "CFO$"
+    }
+   }
+  ],
+  "caption": "Alexa Bliss, the Divas Champion with the sadistic smirk. Results: beat Eva Marie (20 Nov 2016); beat The Miz and Maryse (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "portrays": {
+   "figure": "alexa-bliss-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "alexa-bliss-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "alexa-bliss-resefed-2015"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: alexa-bliss-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "eva-marie-wwe-2013",
+  "type": "character",
+  "name": "Eva Marie",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages.",
+    "entrance_music": {
+     "verbatim": "\"Time To Rise\" by CFO$",
+     "title": "Time To Rise",
+     "artist": "CFO$"
+    }
+   }
+  ],
+  "caption": "Eva Marie, the challenger for the Divas Championship at Hell in the Cell. Results: lost to Alexa Bliss (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "eva-marie-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "eva-marie-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "eva-marie-ufwa-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: eva-marie-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "aj-lee-wwe-2013",
+  "type": "character",
+  "name": "AJ Lee",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "Light It Up"
+    }
+   }
+  ],
+  "caption": "AJ Lee, the Black Widow, a former Divas tag team champion. Results: drew with Natalya and Zahra Schreiber (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "aj-lee-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "aj-lee-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "aj-all-elite-wrestling-rol-2021",
+     "aj-lee-ipw-2015",
+     "aj-lee-new-roads-of-wrestling-2013",
+     "aj-lee-pro-wrestling-simulation-2012",
+     "aj-lee-resefed-2015",
+     "aj-lee-ufwa-2010",
+     "aj-lee-wrestling-and-romance-2013",
+     "aj-lee-wrestling-international-federation-2014",
+     "aj-lee-wwc-corporation-2012"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "sasha-banks-wwe-2013",
+  "type": "character",
+  "name": "Sasha Banks",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2018-04-04",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html; promotions/wwe-2013/archive/contract-sasha-banks-the-legit-boss-2018-04-04.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 11 served pages.",
+    "entrance_music": {
+     "verbatim": "The Sky Is The Limit"
+    }
+   }
+  ],
+  "caption": "Sasha Banks, The Boss from Boston. Results: drew with Natalya and Zahra Schreiber (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "sasha-banks-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "sasha-banks-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sasha-banks-ipw-2015",
+     "sasha-banks-new-roads-of-wrestling-2013",
+     "sasha-banks-ufwa-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: sasha-banks-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "natalya-wwe-2013",
+  "type": "character",
+  "name": "Natalya",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages."
+   }
+  ],
+  "caption": "Natalya, Divas Tag Team Champion with Zahra Schreiber. Results: drew with AJ Lee and Sasha Banks (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "natalya-neidhart-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "natalya-neidhart-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "natalya-ccwf-fantasy-2009",
+     "natalya-evolution-wrestling-fantasy-2009",
+     "natalya-league-of-champions-2007",
+     "natalya-live-the-wrestling-2009",
+     "natalya-neidhart-portugal-wrestling-fed-2008",
+     "natalya-neidhart-total-wrestling-action-2009",
+     "natalya-nlf-2009",
+     "natalya-pro-wrestling-simulation-2012",
+     "natalya-pwr-fed-2008",
+     "natalya-rol-de-simulacion-de-la-wwe-2010",
+     "natalya-sws-2009",
+     "natalya-ufwa-2010",
+     "natalya-world-wrestling-expert-2009"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: natalya-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "zahra-schreiber-wwe-2013",
+  "type": "character",
+  "name": "Zahra Schreiber",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "Zahra Schreiber, Divas Tag Team Champion with Natalya. Results: drew with AJ Lee and Sasha Banks (20 Nov 2016); lost to Layla (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "zahra-schreiber-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "zahra-schreiber-real",
+  "identity": []
+ },
+ {
+  "id": "madison-rayne-wwe-2013",
+  "type": "character",
+  "name": "Madison Rayne",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "Angel On My Shoulder"
+    }
+   }
+  ],
+  "caption": "Madison Rayne, a Raw Diva. Results: lost to Paul Burchill (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "madison-rayne-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "madison-rayne-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "madison-rayne-pro-wrestling-simulation-2012",
+     "madison-rayne-simulacion-de-wrestling-2010",
+     "madison-rayne-sws-2009",
+     "madison-rayne-ufwa-2010",
+     "madison-rayne-uwlzone-2009",
+     "madison-rayne-world-wrestling-efed-2010",
+     "madison-rayne-ww-forum-2008"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "maryse-wwe-2013",
+  "type": "character",
+  "name": "Maryse",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "Maryse, The Miz's wife. Results: lost to Seth Rollins and Alexa Bliss (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "maryse-ouellet-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "maryse-ouellet-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "maryse-ccwf-fantasy-2009",
+     "maryse-era-actitude-2009",
+     "maryse-evolution-wrestling-fantasy-2009",
+     "maryse-league-of-champions-2007",
+     "maryse-luchamania-2008",
+     "maryse-new-roads-of-wrestling-2013",
+     "maryse-ouellet-fwec-foroactivo-2010",
+     "maryse-ouellet-gwf-forosactivos-2010",
+     "maryse-ouellet-lucha-libre-mundial-2016",
+     "maryse-ouellet-nlf-2009",
+     "maryse-ouellet-raw-foroactivo-2009",
+     "maryse-ouellet-waw-2010",
+     "maryse-ouellet-wrestling-international-federation-2014",
+     "maryse-pcw-posting-2001",
+     "maryse-portugal-wrestling-fed-2008",
+     "maryse-pro-wrestling-simulation-2012",
+     "maryse-pwr-fed-2008",
+     "maryse-resefed-2015",
+     "maryse-simulacion-de-wrestling-2010",
+     "maryse-sws-2009",
+     "maryse-total-wrestling-action-2009",
+     "maryse-ufwa-2010",
+     "maryse-uwe-foroactivo-2010",
+     "maryse-uwlzone-2009",
+     "maryse-wcc-chile-2010",
+     "maryse-world-wrestling-efed-2010",
+     "maryse-world-wrestling-expert-2009",
+     "maryse-world-wrestling-gifs-2008",
+     "maryse-wrestling-simulacion-2010",
+     "maryse-wrestlingstruggels-2008",
+     "maryse-ww-forum-2008",
+     "maryse-wwgen-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: maryse-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "charlotte-wwe-2013",
+  "type": "character",
+  "name": "Charlotte",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2018-04-04",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/contract-sasha-banks-the-legit-boss-2018-04-04.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 8 served pages."
+   }
+  ],
+  "caption": "Charlotte, the royal friend of Cody Rhodes in the Raw Divas division",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "charlotte-flair-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "charlotte-flair-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "charlotte-flair-resefed-2015",
+     "charlotte-nticw-2000"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "paige-wwe-2013",
+  "type": "character",
+  "name": "Paige",
+  "aka": [
+   "Paigey"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages."
+   }
+  ],
+  "caption": "Paige, the SmackDown Women's Champion and Baron Corbin's girlfriend",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "paige-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "paige-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "paige-aaw-2014",
+     "paige-all-elite-wrestling-rol-2021",
+     "paige-emwc",
+     "paige-epw-exevent",
+     "paige-lucha-libre-mundial-2016",
+     "paige-mwe",
+     "paige-new-roads-of-wrestling-2013",
+     "paige-pro-wrestling-simulation-2012",
+     "paige-wrestling-and-romance-2013",
+     "paige-wrestling-international-federation-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: paige-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "baron-corbin-wwe-2013",
+  "type": "character",
+  "name": "Baron Corbin",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 9 served pages."
+   }
+  ],
+  "caption": "Baron Corbin, the Lone Wolf. Results: beat Roman Reigns (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "baron-corbin-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "baron-corbin-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "baron-corbin-black-society-of-wrestling-2016",
+     "baron-corbin-resefed-2015"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: baron-corbin-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "roman-reigns-wwe-2013",
+  "type": "character",
+  "name": "Roman Reigns",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2018-05-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/contract-roman-reigns-2018-02-21.html; promotions/wwe-2013/archive/contract-roman-reigns-the-big-dog-2018-05-16.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 9 served pages.",
+    "entrance_music": {
+     "verbatim": "Truth Reigns"
+    }
+   }
+  ],
+  "caption": "Roman Reigns, the Big Dog. Results: lost to Baron Corbin (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "roman-reigns-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "roman-reigns-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "roman-reigns-aew-attitude-era-2015",
+     "roman-reigns-new-roads-of-wrestling-2013",
+     "roman-reigns-pro-wrestling-simulation-2012",
+     "roman-reigns-resefed-2015",
+     "roman-reigns-ufwa-2010",
+     "roman-reigns-wrestling-and-romance-2013",
+     "roman-reigns-wrestling-international-federation-2014",
+     "roman-reigns-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "sami-zayn-wwe-2013",
+  "type": "character",
+  "name": "Sami Zayn",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages."
+   }
+  ],
+  "caption": "Sami Zayn, who beats Shelton Benjamin and Cody Rhodes. Results: beat Shelton Benjamin (20 Nov 2016); beat Cody Rhodes (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "sami-zayn-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "sami-zayn-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sami-zayn-new-roads-of-wrestling-2013",
+     "sami-zayn-resefed-2015",
+     "sami-zayn-wrestling-and-romance-2013",
+     "sami-zayn-wrestling-international-federation-2014",
+     "sami-zayn-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "shelton-benjamin-wwe-2013",
+  "type": "character",
+  "name": "Shelton Benjamin",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages."
+   }
+  ],
+  "caption": "Shelton Benjamin, on the Hell in the Cell kickoff show. Results: lost to Sami Zayn (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "shelton-benjamin-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "shelton-benjamin-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "shelton-benjamin-ccwf-fantasy-2009",
+     "shelton-benjamin-evolution-wrestling-fantasy-2009",
+     "shelton-benjamin-lucha-libre-the-game-2008",
+     "shelton-benjamin-nlf-2009",
+     "shelton-benjamin-portugal-wrestling-fed-2008",
+     "shelton-benjamin-pro-wrestling-simulation-2012",
+     "shelton-benjamin-pwe-inc",
+     "shelton-benjamin-pwr-fed-2008",
+     "shelton-benjamin-ufwa-2010",
+     "shelton-benjamin-uwf-uwow",
+     "shelton-benjamin-wcw-nitro-2001",
+     "shelton-benjamin-wrestlingextreme-foroactivo-2009",
+     "shelton-benjamin-wrestlingstruggels-2008"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "paul-burchill-wwe-2013",
+  "type": "character",
+  "name": "Paul Burchill",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages."
+   }
+  ],
+  "caption": "Paul Burchill, newly signed winner of the Hell in the Cell kickoff battle royal. Results: beat Madison Rayne (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "paul-burchill-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "paul-burchill-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "paul-burchill-ccwf-fantasy-2009",
+     "paul-burchill-ecw-worldwide-nevermore",
+     "paul-burchill-fwec-foroactivo-2010",
+     "paul-burchill-nlf-2009",
+     "paul-burchill-pwr-fed-2008",
+     "paul-burchill-simulacion-de-wrestling-2010",
+     "paul-burchill-sws-2009",
+     "paul-burchill-ufwa-2010",
+     "paul-burchill-xwf-uwow"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "cody-rhodes-wwe-2013",
+  "type": "character",
+  "name": "Cody Rhodes",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "Kingdom"
+    }
+   }
+  ],
+  "caption": "Cody Rhodes, the Prince, who loses to CM Punk at Hell in the Cell and to Sami Zayn on Raw. Results: lost to CM Punk (20 Nov 2016); lost to Sami Zayn (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "cody-rhodes-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "cody-rhodes-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "cody-rhodes-ccwf-fantasy-2009",
+     "cody-rhodes-cwa-2011",
+     "cody-rhodes-gwf-forosactivos-2010",
+     "cody-rhodes-icwc",
+     "cody-rhodes-live-the-wrestling-2009",
+     "cody-rhodes-new-roads-of-wrestling-2013",
+     "cody-rhodes-portugal-wrestling-fed-2008",
+     "cody-rhodes-pro-wrestling-simulation-2012",
+     "cody-rhodes-pwr-fed-2008",
+     "cody-rhodes-simulacion-de-wrestling-2010",
+     "cody-rhodes-sws-2009",
+     "cody-rhodes-taw-foroactivo-2009",
+     "cody-rhodes-total-wrestling-action-2009",
+     "cody-rhodes-ufwa-2010",
+     "cody-rhodes-uwf-uwow",
+     "cody-rhodes-uwlzone-2009",
+     "cody-rhodes-uwow",
+     "cody-rhodes-waw-2010",
+     "cody-rhodes-wcw-nitro-2001",
+     "cody-rhodes-world-wrestling-advanced-2011",
+     "cody-rhodes-world-wrestling-expert-2009",
+     "cody-rhodes-wrestling-and-romance-2013",
+     "cody-rhodes-wrestling-international-federation-2014",
+     "cody-rhodes-wrestlingstruggels-2008",
+     "cody-rhodes-wwc-corporation-2012",
+     "cody-rhodes-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "cm-punk-wwe-2013",
+  "type": "character",
+  "name": "CM Punk",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 9 served pages.",
+    "entrance_music": {
+     "verbatim": "Cult Of Personality"
+    }
+   }
+  ],
+  "caption": "CM Punk, the Best in the World. Results: beat Cody Rhodes (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "cm-punk-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "cm-punk-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "cm-punk-aaw-2014",
+     "cm-punk-black-society-of-wrestling-2016",
+     "cm-punk-ccwf-fantasy-2009",
+     "cm-punk-cwf-chile-2008",
+     "cm-punk-cws-2009",
+     "cm-punk-ebwf-2001",
+     "cm-punk-ecw-worldwide-nevermore",
+     "cm-punk-eew-eagleeye-2011",
+     "cm-punk-era-actitude-2009",
+     "cm-punk-evolution-wrestling-fantasy-2009",
+     "cm-punk-extreme-fed-2006",
+     "cm-punk-fob",
+     "cm-punk-fwec-foroactivo-2010",
+     "cm-punk-gwf-forosactivos-2010",
+     "cm-punk-latin-wrestling-2009",
+     "cm-punk-league-of-champions-2007",
+     "cm-punk-live-the-wrestling-2009",
+     "cm-punk-lucha-libre-the-game-2008",
+     "cm-punk-luchamania-2008",
+     "cm-punk-new-roads-of-wrestling-2013",
+     "cm-punk-nlf-2009",
+     "cm-punk-portugal-wrestling-fed-2008",
+     "cm-punk-pro-wrestling-simulation-2012",
+     "cm-punk-pwr-fed-2008",
+     "cm-punk-raw-foroactivo-2009",
+     "cm-punk-resefed-2015",
+     "cm-punk-rol-de-simulacion-de-la-wwe-2010",
+     "cm-punk-simulacion-de-wrestling-2010",
+     "cm-punk-simuwwe-2008",
+     "cm-punk-sws-2009",
+     "cm-punk-taw-foroactivo-2009",
+     "cm-punk-tna-total-nonstop-action-2008",
+     "cm-punk-total-wrestling-action-2009",
+     "cm-punk-ufwa-2010",
+     "cm-punk-uwe-foroactivo-2010",
+     "cm-punk-uwf-uwow",
+     "cm-punk-uwlzone-2009",
+     "cm-punk-uwow",
+     "cm-punk-waw-2010",
+     "cm-punk-wcc-chile-2010",
+     "cm-punk-wcf-tu-efed-2008",
+     "cm-punk-world-wrestling-advanced-2011",
+     "cm-punk-world-wrestling-efed-2010",
+     "cm-punk-world-wrestling-extreme-league-2012",
+     "cm-punk-world-wrestling-gifs-2008",
+     "cm-punk-worldxtremewrestling-2007",
+     "cm-punk-wrestling-and-romance-2013",
+     "cm-punk-wrestling-extreme-society-2011",
+     "cm-punk-wrestling-international-federation-2014",
+     "cm-punk-wrestling-simulacion-2010",
+     "cm-punk-wrestlingcuatro-2008",
+     "cm-punk-wrestlingextreme-foroactivo-2009",
+     "cm-punk-wrestlingstruggels-2008",
+     "cm-punk-ww-forum-2008",
+     "cm-punk-wwgen-2010",
+     "cm-punk-xbooker-efed-2008",
+     "cm-punk-xwf-2014",
+     "cm-punk-xwf-xtremewar-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "bray-wyatt-wwe-2013",
+  "type": "character",
+  "name": "Bray Wyatt",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "Broken Out in Love"
+    }
+   }
+  ],
+  "caption": "Bray Wyatt, the Eater of Worlds. Results: beat Batista (20 Nov 2016); drew with Batista (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "bray-wyatt-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "bray-wyatt-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "bray-wyatt-black-society-of-wrestling-2016",
+     "bray-wyatt-new-roads-of-wrestling-2013",
+     "bray-wyatt-resefed-2015",
+     "bray-wyatt-ufwa-2010",
+     "bray-wyatt-wrestling-international-federation-2014",
+     "bray-wyatt-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "batista-wwe-2013",
+  "type": "character",
+  "name": "Batista",
+  "aka": [
+   "The Animal"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "I WALK ALOOOOOONE"
+    }
+   }
+  ],
+  "caption": "Batista, the Animal. Results: lost to Bray Wyatt (20 Nov 2016); drew with Bray Wyatt (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "dave-batista-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "dave-batista-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "batista-ccwf-fantasy-2009",
+     "batista-ebwf-2001",
+     "batista-era-actitude-2009",
+     "batista-extreme-fed-2006",
+     "batista-live-the-wrestling-2009",
+     "batista-lucha-libre-the-game-2008",
+     "batista-luchamania-2008",
+     "batista-new-roads-of-wrestling-2013",
+     "batista-nlf-2009",
+     "batista-portugal-wrestling-fed-2008",
+     "batista-pro-wrestling-simulation-2012",
+     "batista-pwr-fed-2008",
+     "batista-resefed-2015",
+     "batista-simulacion-de-wrestling-2010",
+     "batista-simuwwe-2008",
+     "batista-sws-2009",
+     "batista-taw-foroactivo-2009",
+     "batista-tna-total-nonstop-action-2008",
+     "batista-total-wrestling-action-2009",
+     "batista-tpg",
+     "batista-uwlzone-2009",
+     "batista-uwow",
+     "batista-wcf-tu-efed-2008",
+     "batista-world-wrestling-advanced-2011",
+     "batista-world-wrestling-efed-2010",
+     "batista-world-wrestling-gifs-2008",
+     "batista-worldxtremewrestling-2007",
+     "batista-wrestling-simulacion-2010",
+     "batista-wrestlingcuatro-2008",
+     "batista-wrestlingextreme-foroactivo-2009",
+     "batista-wrestlingstruggels-2008",
+     "batista-ww-forum-2008",
+     "batista-wwgen-2010",
+     "batista-xwf-2014",
+     "dave-batista-uwf-uwow",
+     "rated-animal-619-evolution-wrestling-fantasy-2009",
+     "the-animal-cwf-chile-2008",
+     "the-animal-sccw-2005",
+     "the-animal-wwc-corporation-2012",
+     "tom-the-animal-brown"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "kazuchika-okada-wwe-2013",
+  "type": "character",
+  "name": "Kazuchika Okada",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages.",
+    "entrance_music": {
+     "verbatim": "RAIN MAKER"
+    }
+   }
+  ],
+  "caption": "Kazuchika Okada, who enters the six-pack challenge with Abraham Washington. Results: lost the six-pack challenge (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "kazuchika-okada-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "kazuchika-okada-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "kazuchika-okada-wrestling-and-romance-2013"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "aj-styles-wwe-2013",
+  "type": "character",
+  "name": "AJ Styles",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "PHENOMENAL"
+    }
+   }
+  ],
+  "caption": "AJ Styles, the Phenomenal One. Results: lost the six-pack challenge (20 Nov 2016); lost to Finn Bálor (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "aj-styles-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "aj-styles-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "aj-styles-black-society-of-wrestling-2016",
+     "aj-styles-ccwf-fantasy-2009",
+     "aj-styles-ebwf-2001",
+     "aj-styles-ecw-worldwide-nevermore",
+     "aj-styles-era-actitude-2009",
+     "aj-styles-extreme-fed-2006",
+     "aj-styles-latin-wrestling-2009",
+     "aj-styles-league-of-champions-2007",
+     "aj-styles-luchamania-2008",
+     "aj-styles-new-roads-of-wrestling-2013",
+     "aj-styles-nlf-2009",
+     "aj-styles-portugal-wrestling-fed-2008",
+     "aj-styles-pro-wrestling-simulation-2012",
+     "aj-styles-resefed-2015",
+     "aj-styles-rol-de-simulacion-de-la-wwe-2010",
+     "aj-styles-simulacion-de-wrestling-2010",
+     "aj-styles-sws-2009",
+     "aj-styles-taw-foroactivo-2009",
+     "aj-styles-tna-total-nonstop-action-2008",
+     "aj-styles-total-wrestling-action-2009",
+     "aj-styles-tpg",
+     "aj-styles-ufwa-2010",
+     "aj-styles-uwf-uwow",
+     "aj-styles-uwlzone-2009",
+     "aj-styles-uwow",
+     "aj-styles-wcc-chile-2010",
+     "aj-styles-wcf-tu-efed-2008",
+     "aj-styles-world-wrestling-advanced-2011",
+     "aj-styles-world-wrestling-efed-2010",
+     "aj-styles-world-wrestling-extreme-league-2012",
+     "aj-styles-world-wrestling-gifs-2008",
+     "aj-styles-worldxtremewrestling-2007",
+     "aj-styles-wrestling-international-federation-2014",
+     "aj-styles-wrestling-simulacion-2010",
+     "aj-styles-wrestlingcuatro-2008",
+     "aj-styles-wrestlingstruggels-2008",
+     "aj-styles-ww-forum-2008",
+     "aj-styles-xbooker-efed-2008",
+     "aj-styles-xwf-2014",
+     "aj-styles-xwf-xtremewar-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "finn-balor-wwe-2013",
+  "type": "character",
+  "name": "Finn Bálor",
+  "aka": [
+   "Finn Balor"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "Catch Your Breath"
+    }
+   }
+  ],
+  "caption": "Finn Bálor, the Demon King. Results: lost the six-pack challenge (20 Nov 2016); beat AJ Styles (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "finn-balor-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "finn-balor-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "finn-balor-black-society-of-wrestling-2016",
+     "finn-balor-resefed-2015"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "dolph-ziggler-wwe-2013",
+  "type": "character",
+  "name": "Dolph Ziggler",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 20 Nov 2016, 22 May 2017 (match or segment); named on 10 served pages.",
+    "entrance_music": {
+     "verbatim": "Here to show the world"
+    }
+   }
+  ],
+  "caption": "Dolph Ziggler, the Show Off and Intercontinental Champion at Hell in the Cell. Results: lost the six-pack challenge (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "dolph-ziggler-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "dolph-ziggler-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dolph-ziggler-aaw-2014",
+     "dolph-ziggler-black-society-of-wrestling-2016",
+     "dolph-ziggler-ccwf-fantasy-2009",
+     "dolph-ziggler-cws-2009",
+     "dolph-ziggler-evolution-wrestling-fantasy-2009",
+     "dolph-ziggler-latin-wrestling-2009",
+     "dolph-ziggler-new-roads-of-wrestling-2013",
+     "dolph-ziggler-pro-wrestling-simulation-2012",
+     "dolph-ziggler-resefed-2015",
+     "dolph-ziggler-rol-de-simulacion-de-la-wwe-2010",
+     "dolph-ziggler-simulacion-de-wrestling-2010",
+     "dolph-ziggler-total-wrestling-action-2009",
+     "dolph-ziggler-uwe-foroactivo-2010",
+     "dolph-ziggler-uwlzone-2009",
+     "dolph-ziggler-waw-2010",
+     "dolph-ziggler-wcc-chile-2010",
+     "dolph-ziggler-world-wrestling-advanced-2011",
+     "dolph-ziggler-wrestling-and-romance-2013",
+     "dolph-ziggler-wwgen-2010",
+     "dolph-ziggler-xwf-2014",
+     "dolph-ziggler-ywa-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "austin-aries-wwe-2013",
+  "type": "character",
+  "name": "Austin Aries",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages."
+   }
+  ],
+  "caption": "Austin Aries, who wins the Intercontinental Championship at Hell in the Cell. Results: won the six-pack challenge (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "austin-aries-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "austin-aries-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "austin-aries-aew-attitude-era-2015",
+     "austin-aries-black-society-of-wrestling-2016",
+     "austin-aries-ebwf-2001",
+     "austin-aries-ecw-worldwide-nevermore",
+     "austin-aries-evolution-wrestling-fantasy-2009",
+     "austin-aries-fwec-foroactivo-2010",
+     "austin-aries-latin-wrestling-2009",
+     "austin-aries-pro-wrestling-simulation-2012",
+     "austin-aries-ufwa-2010",
+     "austin-aries-uwf-uwow",
+     "austin-aries-uwlzone-2009",
+     "austin-aries-world-wrestling-extreme-league-2012"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "dude-love-wwe-2013",
+  "type": "character",
+  "name": "Dude Love",
+  "aka": [
+   "Foley"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-11-20",
+    "last_seen": "2016-11-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-2-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-3-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-7-of-7-2016-12-09.html",
+    "note": "On the board's shows of 20 Nov 2016 (match or segment); named on 7 served pages."
+   }
+  ],
+  "caption": "Dude Love, the tie-dyed face of Foley in the six-pack challenge. Results: lost the six-pack challenge (20 Nov 2016)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "mick-foley-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "mick-foley-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dude-love-ewa-email",
+     "mick-foley-black-society-of-wrestling-2016",
+     "mick-foley-lucha-libre-the-game-2008",
+     "mick-foley-new-generation-attitude-2019",
+     "mick-foley-nlf-2009",
+     "mick-foley-simulacion-de-wrestling-2010",
+     "mick-foley-taw-foroactivo-2009",
+     "mick-foley-total-wrestling-action-2009",
+     "mick-foley-waw-2010",
+     "mick-foley-wcc-chile-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "layla-wwe-2013",
+  "type": "character",
+  "name": "Layla",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 3 served pages."
+   }
+  ],
+  "caption": "Layla, who beats Zahra Schreiber on Raw with Summer Rae at ringside. Results: beat Zahra Schreiber (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "layla-el-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "layla-el-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "layla-ccwf-fantasy-2009",
+     "layla-ecw-eww-2011",
+     "layla-el-cwa-2011",
+     "layla-el-lucha-libre-mundial-2016",
+     "layla-evolution-wrestling-fantasy-2009",
+     "layla-live-the-wrestling-2009",
+     "layla-new-roads-of-wrestling-2013",
+     "layla-pwa-2011",
+     "layla-pwr-fed-2008",
+     "layla-real-quality-wrestling-2012",
+     "layla-simulacion-de-wrestling-2010",
+     "layla-sws-2009",
+     "layla-taw-foroactivo-2009",
+     "layla-world-wrestling-gifs-2008",
+     "layla-xwf-uwow",
+     "layla-ywa-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "dean-ambrose-wwe-2013",
+  "type": "character",
+  "name": "Dean Ambrose",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 4 served pages."
+   }
+  ],
+  "caption": "Dean Ambrose, the Lunatic Fringe. Results: lost to Pastor William Eaver (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "dean-ambrose-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "dean-ambrose-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dean-ambrose-black-society-of-wrestling-2016",
+     "dean-ambrose-new-roads-of-wrestling-2013",
+     "dean-ambrose-pro-wrestling-simulation-2012",
+     "dean-ambrose-resefed-2015",
+     "dean-ambrose-ufwa-2010",
+     "dean-ambrose-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: dean-ambrose-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "pastor-william-eaver-wwe-2013",
+  "type": "character",
+  "name": "Pastor William Eaver",
+  "aka": [
+   "William Eaver"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 3 served pages."
+   }
+  ],
+  "caption": "Pastor William Eaver, the Hardcore Champion. Results: beat Dean Ambrose (22 May 2017)",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "pastor-william-eaver-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "pastor-william-eaver-real",
+  "identity": []
+ },
+ {
+  "id": "shawn-michaels-wwe-2013",
+  "type": "character",
+  "name": "Shawn Michaels",
+  "aka": [
+   "HBK"
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-1-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 4 served pages."
+   }
+  ],
+  "caption": "Shawn Michaels, Mr. WrestleMania",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "shawn-michaels-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "shawn-michaels-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hbk-forever-cwf-chile-2008",
+     "hbk-gcw-livewire-2000",
+     "hbk-iwf-independent-2001",
+     "heartbreak-kid-xuw",
+     "shawn-michaels-agw",
+     "shawn-michaels-black-society-of-wrestling-2016",
+     "shawn-michaels-ccw-wednesdaynightfight-1995",
+     "shawn-michaels-ccwf-fantasy-2009",
+     "shawn-michaels-cwa-2011",
+     "shawn-michaels-dpw-2003",
+     "shawn-michaels-ebwf-2001",
+     "shawn-michaels-ecw-worldwide-nevermore",
+     "shawn-michaels-era-actitude-2009",
+     "shawn-michaels-evolution-wrestling-fantasy-2009",
+     "shawn-michaels-extreme-fed-2006",
+     "shawn-michaels-fwec-foroactivo-2010",
+     "shawn-michaels-gwf-forosactivos-2010",
+     "shawn-michaels-iwa-icon",
+     "shawn-michaels-latin-wrestling-2009",
+     "shawn-michaels-league-of-champions-2007",
+     "shawn-michaels-lucha-libre-the-game-2008",
+     "shawn-michaels-luchamania-2008",
+     "shawn-michaels-new-generation-attitude-2019",
+     "shawn-michaels-new-roads-of-wrestling-2013",
+     "shawn-michaels-nlf-2009",
+     "shawn-michaels-olwa-1997",
+     "shawn-michaels-portugal-wrestling-fed-2008",
+     "shawn-michaels-pro-wrestling-simulation-2012",
+     "shawn-michaels-pwe-inc",
+     "shawn-michaels-pwr-fed-2008",
+     "shawn-michaels-rampage-pro-2004",
+     "shawn-michaels-raw-foroactivo-2009",
+     "shawn-michaels-resefed-2015",
+     "shawn-michaels-rol-de-simulacion-de-la-wwe-2010",
+     "shawn-michaels-simulacion-de-wrestling-2010",
+     "shawn-michaels-simuwwe-2008",
+     "shawn-michaels-ssdrr-1996",
+     "shawn-michaels-sws-2009",
+     "shawn-michaels-taw-foroactivo-2009",
+     "shawn-michaels-total-wrestling-action-2009",
+     "shawn-michaels-ufwa-2010",
+     "shawn-michaels-uwf-uwow",
+     "shawn-michaels-uwl",
+     "shawn-michaels-uwow",
+     "shawn-michaels-vwa-virtual-1995",
+     "shawn-michaels-wcc-chile-2010",
+     "shawn-michaels-wcf-tu-efed-2008",
+     "shawn-michaels-wcw-nitro-2001",
+     "shawn-michaels-wewa-alliance-2010",
+     "shawn-michaels-wla-foroactivo-2010",
+     "shawn-michaels-world-wrestling-advanced-2011",
+     "shawn-michaels-world-wrestling-efed-2010",
+     "shawn-michaels-world-wrestling-expert-2009",
+     "shawn-michaels-world-wrestling-gifs-2008",
+     "shawn-michaels-worldxtremewrestling-2007",
+     "shawn-michaels-wpwf",
+     "shawn-michaels-wrestling-simulacion-2010",
+     "shawn-michaels-wrestling-xtreme-federation-2008",
+     "shawn-michaels-wrestlingcuatro-2008",
+     "shawn-michaels-wrestlingextreme-foroactivo-2009",
+     "shawn-michaels-wrestlingstruggels-2008",
+     "shawn-michaels-ww-forum-2008",
+     "shawn-michaels-wwgen-2010",
+     "shawn-michaels-wwwf-1997",
+     "shawn-michaels-xbooker-efed-2008",
+     "shawn-michaels-xwf-2014",
+     "shawn-michaels-xwf-xtremewar-2010",
+     "the-hbk-shawn-michaels-abf-primetime-2002",
+     "the-hbk-wla-foroactivo-2010"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: shawn-michaels-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "the-undertaker-wwe-2013",
+  "type": "character",
+  "name": "The Undertaker",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-4-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 4 served pages."
+   }
+  ],
+  "caption": "The Undertaker, who calls AJ Styles out from the titantron",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "the-undertaker-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "the-undertaker-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-undertaker-abf-primetime-2002",
+     "the-undertaker-apw",
+     "the-undertaker-black-society-of-wrestling-2016",
+     "the-undertaker-ccwf-fantasy-2009",
+     "the-undertaker-chwe",
+     "the-undertaker-ebwf-2001",
+     "the-undertaker-evolution-wrestling-fantasy-2009",
+     "the-undertaker-ewa-email",
+     "the-undertaker-faw",
+     "the-undertaker-fwec-foroactivo-2010",
+     "the-undertaker-iwf-independent-2001",
+     "the-undertaker-latin-wrestling-2009",
+     "the-undertaker-live-the-wrestling-2009",
+     "the-undertaker-lucha-libre-the-game-2008",
+     "the-undertaker-new-generation-attitude-2019",
+     "the-undertaker-new-roads-of-wrestling-2013",
+     "the-undertaker-nlf-2009",
+     "the-undertaker-portugal-wrestling-fed-2008",
+     "the-undertaker-pro-wrestling-simulation-2012",
+     "the-undertaker-raw-foroactivo-2009",
+     "the-undertaker-resefed-2015",
+     "the-undertaker-rol-de-simulacion-de-la-wwe-2010",
+     "the-undertaker-simuwwe-2008",
+     "the-undertaker-taw-foroactivo-2009",
+     "the-undertaker-ufwa-2010",
+     "the-undertaker-uwe-foroactivo-2010",
+     "the-undertaker-waw-2010",
+     "the-undertaker-wcc-chile-2010",
+     "the-undertaker-wewa-alliance-2010",
+     "the-undertaker-wiw-ng",
+     "the-undertaker-wla-foroactivo-2010",
+     "the-undertaker-world-wrestling-advanced-2011",
+     "the-undertaker-world-wrestling-efed-2010",
+     "the-undertaker-world-wrestling-expert-2009",
+     "the-undertaker-worldxtremewrestling-2007",
+     "the-undertaker-wrestling-international-federation-2014",
+     "the-undertaker-wrestling-simulacion-2010",
+     "the-undertaker-wrestlingcuatro-2008",
+     "the-undertaker-wrestlingextreme-foroactivo-2009",
+     "the-undertaker-wrestlingstruggels-2008",
+     "the-undertaker-ww-forum-2008",
+     "the-undertaker-wwgen-2010",
+     "the-undertaker-xwf-2014",
+     "the-undertaker-zwf",
+     "undertaker-dreamcard",
+     "undertaker-sws-2009",
+     "undertaker-total-wrestling-action-2009",
+     "undertaker-wcf-tu-efed-2008",
+     "undertaker-wcwf-dainja",
+     "undertaker-wpwf",
+     "undertaker-wwwf-1997"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: the-undertaker-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "brock-lesnar-wwe-2013",
+  "type": "character",
+  "name": "Brock Lesnar",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2017-05-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-5-of-7-2016-12-09.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-1-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-2-of-3-2017-05-22.html; promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html",
+    "note": "On the board's shows of 22 May 2017 (match or segment); named on 4 served pages.",
+    "entrance_music": {
+     "verbatim": "Next Big Thing"
+    }
+   }
+  ],
+  "caption": "Brock Lesnar, the Beast fined for what he did to CM Punk",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "brock-lesnar-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "brock-lesnar-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "brock-lesnar-cwf-chile-2008",
+     "brock-lesnar-ebwf-2001",
+     "brock-lesnar-ecw-worldwide-nevermore",
+     "brock-lesnar-extreme-fed-2006",
+     "brock-lesnar-fwec-foroactivo-2010",
+     "brock-lesnar-icwc",
+     "brock-lesnar-luchamania-2008",
+     "brock-lesnar-new-roads-of-wrestling-2013",
+     "brock-lesnar-nlf-2009",
+     "brock-lesnar-pro-wrestling-simulation-2012",
+     "brock-lesnar-pwe-inc",
+     "brock-lesnar-resefed-2015",
+     "brock-lesnar-ufwa-2010",
+     "brock-lesnar-uwf-uwow",
+     "brock-lesnar-uwow",
+     "brock-lesnar-wcc-chile-2010",
+     "brock-lesnar-wcw-nitro-2001",
+     "brock-lesnar-world-wrestling-gifs-2008",
+     "brock-lesnar-worldxtremewrestling-2007",
+     "brock-lesnar-xwf-2014",
+     "brock-lesnar-xwf-uwow",
+     "brock-lesnar-zwf"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: brock-lesnar-wgl-2011."
+   }
+  ]
+ },
+ {
+  "id": "alex-riley-wwe-2013",
+  "type": "character",
+  "name": "Alex Riley",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2018-05-15",
+    "last_seen": "2018-05-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; The Miz's assistant",
+    "source": "promotions/wwe-2013/rp/thy-kingdom-calls-the-miz-and-alex-riley-at-the-network-office-2018-05-15.html; promotions/wwe-2013/archive/contract-roman-reigns-the-big-dog-2018-05-16.html",
+    "note": "Staged in the sample roleplay of 15 May 2018, in which he is kicked from ringside, pleads for his job and breaks down an office door for The Miz, and named as Hulk Hogan's pick for the Royal Rumble in the sample roleplay of 16 May 2018; named on 2 served pages."
+   }
+  ],
+  "caption": "Alex Riley, The Miz's assistant, who pleads to keep his job after failing him at ringside and breaks down a network executive's office door for him, and the man Hulk Hogan picks to win the Royal Rumble in a sample roleplay",
+  "caption_asof": {
+   "written": "2026-10-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "alex-riley-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "alex-riley-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "alex-riley-ufwa-2010",
+     "alex-riley-wrestling-and-romance-2013"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: alex-riley-new-wwe-2008."
+   }
+  ]
+ },
+ {
+  "id": "hulk-hogan-wwe-2013",
+  "type": "character",
+  "name": "Hulk Hogan",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2017-05-22",
+    "last_seen": "2018-05-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "legend; guest host of WrestleMania",
+    "source": "promotions/wwe-2013/archive/monday-night-raw-22-may-2017-part-3-of-3-2017-05-22.html; promotions/wwe-2013/rp/man-of-the-hour-jeremy-baltimore-s-first-interview-2018-05-16.html; promotions/wwe-2013/archive/contract-roman-reigns-the-big-dog-2018-05-16.html",
+    "note": "Staged on the Raw of 22 May 2017 (the guest host announcement, to his entrance theme) and on the Legends of the Roundtable panel of the sample roleplay of 16 May 2018, and named among the WWE champions in the sample roleplay of 16 May 2018; named on 3 served pages.",
+    "entrance_music": {
+     "verbatim": "I AM A REAL AMERICAN"
+    }
+   }
+  ],
+  "caption": "Hulk Hogan, the Hulkster, who returns to Monday Night Raw on 22 May 2017 to be named the guest host of WrestleMania and sits on the Legends of the Roundtable panel beside Stone Cold Steve Austin and Roddy Piper in a sample roleplay",
+  "caption_asof": {
+   "written": "2026-10-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "hulk-hogan-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "hulk-hogan-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hollywood-hulk-hogan-abf-primetime-2002",
+     "hulk-gcw-livewire-2000",
+     "hulk-hogan-ccw-wednesdaynightfight-1995",
+     "hulk-hogan-dewf-motor-city-1994",
+     "hulk-hogan-dreamcard",
+     "hulk-hogan-ebwf-2001",
+     "hulk-hogan-icwc",
+     "hulk-hogan-luchamania-2008",
+     "hulk-hogan-new-roads-of-wrestling-2013",
+     "hulk-hogan-nfw",
+     "hulk-hogan-nlf-2009",
+     "hulk-hogan-pro-wrestling-simulation-2012",
+     "hulk-hogan-resefed-2015",
+     "hulk-hogan-rswa",
+     "hulk-hogan-simuwwe-2008",
+     "hulk-hogan-tna-total-nonstop-action-2008",
+     "hulk-hogan-uwf-uwow",
+     "hulk-hogan-uwow",
+     "hulk-hogan-wewa-alliance-2010",
+     "hulk-hogan-wrestlingcuatro-2008",
+     "hulk-hogan-xwf-2014"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "dana-brooke-wwe-2013",
+  "type": "character",
+  "name": "Dana Brooke",
+  "tenures": [
+   {
+    "promotion": "wwe-2013",
+    "first_seen": "2016-12-09",
+    "last_seen": "2018-04-04",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wwe-2013/archive/hell-in-the-cell-20-november-2016-part-6-of-7-2016-12-09.html; promotions/wwe-2013/archive/contract-sasha-banks-the-legit-boss-2018-04-04.html",
+    "note": "At the ringside of the Lumberjill match of 20 Nov 2016, where she and two other Divas attack Eva Marie, and in the sample roleplay of 4 April 2018, in which she and Charlotte accept Sasha Banks's challenge to a tag team match; named on 2 served pages."
+   }
+  ],
+  "caption": "Dana Brooke, one of the thirteen Raw Divas around the ring in the Lumberjill match at Hell in the Cell and Charlotte's partner against Sasha Banks and Bayley in a sample roleplay",
+  "caption_asof": {
+   "written": "2026-10-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "portrays": {
+   "figure": "dana-brooke-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "dana-brooke-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dana-brooke-new-roads-of-wrestling-2013"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ }
+]

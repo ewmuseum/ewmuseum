@@ -1,0 +1,149 @@
+[
+ {
+  "id": "world-wrestling-expert-2009-backlash-2009-05-07",
+  "type": "show",
+  "name": "Backlash",
+  "promotion": "world-wrestling-expert-2009",
+  "date": {
+   "date": "2009-05-07",
+   "precision": "exact",
+   "source": "The date of the results post on the board, 7 May 2009 (the post titled Resultados Backlash); the show's own date is not printed."
+  },
+  "page": "/promotions/world-wrestling-expert-2009/archive/resultados-backlash-post-1075-2009-05-07.html",
+  "collection": "0450",
+  "evidence": [
+   {
+    "source": "/promotions/world-wrestling-expert-2009/archive/resultados-backlash-post-1075-2009-05-07.html",
+    "note": "The results of the pay-per-view as posted, served in full."
+   }
+  ],
+  "notes": "The first pay-per-view, told in a results post of eight matches. Several wrestlers did not appear: Batista against Christian is void, Chris Jericho wins against AJ Styles and Triple H takes the World Heavyweight Championship over John Morrison and Ted Dibiase by default (those three matches name wrestlers with no record here and are not entered as matches). Shawn Michaels beats Jeff Hardy, Natalya wins the Divas three-way, Sting wins the Intercontinental triple threat, Kelly Kelly's side wins the mixed tag and Edge retains the WWE Championship over The Undertaker.",
+  "appearances": [
+   {
+    "who": "shawn-michaels-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "jeff-hardy-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "natalya-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "shelly-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "maryse-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "cody-rhodes-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "sting-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "kelly-kelly-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "randy-orton-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "edge-world-wrestling-expert-2009",
+    "kind": "match"
+   },
+   {
+    "who": "the-undertaker-world-wrestling-expert-2009",
+    "kind": "match"
+   }
+  ],
+  "matches": [
+   {
+    "order": 4,
+    "sides": [
+     [
+      "shawn-michaels-world-wrestling-expert-2009"
+     ],
+     [
+      "jeff-hardy-world-wrestling-expert-2009"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Single Match",
+    "note": "Michaels wins because Jeff Hardy did not leave the ring."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "natalya-world-wrestling-expert-2009"
+     ],
+     [
+      "shelly-world-wrestling-expert-2009"
+     ],
+     [
+      "maryse-world-wrestling-expert-2009"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Divas Championship, Three-Way Match",
+    "method": "submission",
+    "note": "Shelly is disqualified, and Natalya wins with el francotirador over Maryse."
+   },
+   {
+    "order": 6,
+    "sides": [
+     [
+      "shawn-michaels-world-wrestling-expert-2009"
+     ],
+     [
+      "cody-rhodes-world-wrestling-expert-2009"
+     ],
+     [
+      "sting-world-wrestling-expert-2009"
+     ]
+    ],
+    "winner_side": 2,
+    "stipulation": "Intercontinental Championship, Triple Threat Match",
+    "note": "Sting wins with his finisher before Cody can use his."
+   },
+   {
+    "order": 7,
+    "sides": [
+     [
+      "kelly-kelly-world-wrestling-expert-2009",
+      "sting-world-wrestling-expert-2009"
+     ],
+     [
+      "natalya-world-wrestling-expert-2009",
+      "randy-orton-world-wrestling-expert-2009"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Mixed Tag Team Match",
+    "note": "John Cena, billed with Kelly Kelly, did not appear and Sting replaced him; Kelly Kelly's side wins because Natalya and Orton did not attack."
+   },
+   {
+    "order": 8,
+    "sides": [
+     [
+      "edge-world-wrestling-expert-2009"
+     ],
+     [
+      "the-undertaker-world-wrestling-expert-2009"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "WWE Championship, Last Man Standing Match",
+    "note": "Edge retains the WWE Championship with a Spear from the height of a ladder."
+   }
+  ]
+ }
+]

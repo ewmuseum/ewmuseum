@@ -1,0 +1,3337 @@
+[
+ {
+  "id": "uncivil-disobedience",
+  "name": "Uncivil Disobedience",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "The Firm",
+    "character_id": "the-firm"
+   },
+   {
+    "name": "Rax Justice",
+    "character_id": "rax-justice"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998",
+    "last_seen": "1999",
+    "role": "tag team — stole the WWO International People's Tag Team Titles outright; later WWO World Tag Team Champions (1998–99)",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html; promotions/wwo/archive/title-history-world-tag-team.html)",
+    "entrance_music": {
+     "verbatim": "\"Da Funk\" by Daft Punk",
+     "title": "Da Funk",
+     "artist": "Daft Punk"
+    }
+   }
+  ],
+  "caption": "The Firm and Rax Justice — stole the WWO International People's Tag Team Titles outright and later won the World Tag Team Titles from Don't You Wish You Were Us in Los Angeles.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 2,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "civil-disobedience-osw"
+    ],
+    "note": "The registry's own decorated-aka guard reads this name as a normalized substring match against civil-disobedience-osw — a different, unrelated federation's own team. Recorded distinct, not merged."
+   }
+  ]
+ },
+ {
+  "id": "physicians-advocating-innovative-neoprocedures",
+  "name": "Physicians Advocating Innovative Neoprocedures",
+  "type": "unit",
+  "aka": [
+   "P.A.I.N."
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Dr.\" Ohno Ow",
+    "character_id": "dr-ohno-ow"
+   },
+   {
+    "name": "Dr. Mal Practice MD",
+    "character_id": "dr-mal-practice-md"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — WWO World Tag Team Champions (2001)",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html; promotions/wwo/archive/title-history-world-tag-team.html)"
+   }
+  ],
+  "caption": "Billed on the WWO's own tag roster as P.A.I.N. — took the World Tag Team Titles from Vegas Connection in Washington, D.C. and lost them back six weeks later in Milwaukee.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "vegas-connection-wwo",
+  "name": "Vegas Connection",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "primary-source",
+    "with": [
+     "vegas-connection"
+    ],
+    "note": "A separate entity from vegas-connection (AAWC), not a merge. Re-verified 2026-09-02 on the identity-join test and UPGRADED from presumed to primary-source: the earlier filing rested on \"no corroborating link beyond the shared name\", but both feds' own documents name their own team's members, and the two memberships do not overlap. This team is \"Lounge Lizard\" Lester Leary and Larry Lowbrow — WWO's own tag-team roster page bills them under this name, each man's own bio card gives \"Tag Team Name: The Vegas Connection\" and names the other as his partner, and both are led by the manager Rimshot. The AAWC's team is Aaron Reno and Steven Gage, walked out by the manager Lady Luck on that fed's own Oktoberfest '96 (Night 1) card of 25 October 1996. Different eras and platforms too — the AAWC pair runs 1995-96 on the PRODIGY boards, this one holds the WWO World Tag Team titles in 2001 — and this row's own bio-card travelogue of where the team had been (the ECCWF, the STWF, the MBC, the PMCW/RCCW/BDCW) names neither the AAWC nor the CSWA. NOTE FOR ENRICHMENT: this row still carries membership_unknown, which the fed's own roster and bio cards contradict; left standing here because this pass was scoped to the guard alone, and flagged for the WWO wing."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — WWO World Tag Team Champions (2001)",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/title-history-world-tag-team.html)"
+   }
+  ],
+  "caption": "Traded the WWO World Tag Team Titles with Physicians Advocating Innovative Neoprocedures twice in six weeks during the summer of 2001; no individual member survives in the held record.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-amazing-romanis",
+  "name": "The Amazing Romanis",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Niklos \"Ricochet\" Romani",
+    "character_id": "niklos-ricochet-romani-rspwf"
+   },
+   {
+    "name": "\"The Wild Card\" Ravnos Romani",
+    "character_id": "the-wild-card-ravnos-romani-rspwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — billed together on the WWO's own tag roster",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html)"
+   },
+   {
+    "promotion": "uwf-mar96",
+    "first_seen": "2004-10-20",
+    "last_seen": "2006-06-07",
+    "source": "/promotions/uwf-mar96/archive/uwf-meltdown-2006-06-07.html",
+    "note": "Lost a challenge for the UWF World Tag Team Championship to the Sons of Cacophony by pinfall (the Sky Hammer, on Niklos Romani) on 7 June 2006.",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "Brothers out of what their own cards list as home address the Gypsy Caravan, billed together on the WWO's own tag roster.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "grief-brothers",
+  "name": "Grief Brothers",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Sparkling Danny Grief",
+    "character_id": "sparkling-danny-grief"
+   },
+   {
+    "name": "Big Dave Grief",
+    "character_id": "big-dave-grief"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — billed together on the WWO's own tag roster",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html)"
+   }
+  ],
+  "caption": "Dan and Dave Grief, billed together on the WWO's own tag roster, both out of Australia.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-kailin-collective",
+  "name": "The Kai'Lin Collective",
+  "type": "unit",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "The Spectre",
+    "character_id": "the-spectre"
+   },
+   {
+    "name": "\"The Egyptian Enigma\" Dehan Anubis",
+    "character_id": "the-egyptian-enigma-dehan-anubis"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "stable — billed together on the WWO's own tag roster",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html)"
+   }
+  ],
+  "caption": "The Spectre and Dehan Anubis, billed together on the WWO's own tag roster under a name the held record otherwise leaves unexplained.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "final-justice",
+  "name": "Final Justice",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Action\" Adam Barney",
+    "character_id": "action-adam-barney"
+   },
+   {
+    "name": "Mike Hall"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — billed together on the WWO's own tag roster; no individual card survives for Mike Hall",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html)"
+   }
+  ],
+  "caption": "\"Action\" Adam Barney and Mike Hall, billed together on the WWO's own tag roster; no individual card survives for Hall in the held capture.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "justice-ewa-extreme"
+    ],
+    "note": "The registry's own decorated-aka guard reads this name as a normalized substring match against justice-ewa-extreme — a different, unrelated federation's own wrestler sharing a common ring-name word. Recorded distinct, not merged."
+   }
+  ]
+ },
+ {
+  "id": "new-generation-wwo",
+  "name": "New Generation",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Lance Van Majors",
+    "character_id": "lance-van-majors"
+   },
+   {
+    "name": "Kyle Rogers",
+    "character_id": "kyle-rogers"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — billed together on the WWO's own tag roster, both managed by Lexus Anderson",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html)"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "\"New Generation\" is a generic era-descriptor name several unrelated feds could plausibly reuse; qualified at mint per the generic-names doctrine rather than left bare.",
+    "with": []
+   }
+  ],
+  "caption": "Lance Van Majors and Kyle Rogers, billed together on the WWO's own tag roster — both managed by Lexus Anderson.",
+  "caption_asof": {
+   "written": "2026-08-25",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "dark-haven-wwo",
+  "name": "Dark Haven",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"San Malo\" Michael Donovan",
+    "character_id": "san-malo-michael-donovan"
+   },
+   {
+    "name": "Sigma",
+    "character_id": "sigma"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — billed together on the WWO's own tag roster; lost to Apex and the Amazing Romanis at the 24 August 2001 Superstar Showcase",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html); promotions/wwo/archive/results-superstar-showcase.html"
+   }
+  ],
+  "caption": "\"San Malo\" Michael Donovan and Sigma, two childhood outcasts turned tag partners, staged as a team by the fed's own roster page.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "fire-and-ice-wwo",
+  "name": "Fire and Ice",
+  "type": "unit",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Iceman\" Michael Ice",
+    "character_id": "michael-ice-wwo"
+   },
+   {
+    "name": "\"Red Hot\" Alex Perkins",
+    "character_id": "alex-perkins-wwo"
+   },
+   {
+    "name": "\"Frozen\" Shade Roberts",
+    "character_id": "shade-roberts",
+    "note": "an original 1997 three-man line-up member per the fed's own stables page and Shade Roberts' own bio card; gone by the team's later two-man World Tag Team Title run."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997",
+    "last_seen": "1999",
+    "role": "stable — one of the WWO's original face stables, WWO Six-Man Tag Team Champions (1997) as a three-man line-up, later WWO World Tag Team Champions (1999) as a two-man team",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own stables page (promotions/wwo/archive/stables.html); promotions/wwo/archive/title-history-six-man-tag.html; promotions/wwo/archive/title-history-world-tag-team.html; /promotions/wwo/archive/superstar-showcase-1998-07-28-part-1.html; /promotions/wwo/archive/superstar-showcase-1998-07-28-part-3.html",
+    "note": "Its own two-man configuration (\"Iceman\" Michael Ice and \"Red Hot\" Alex Perkins) later formed the core of the Fun Loving Criminals stable per the fed's own stables page. On the Superstar Showcase of 28 July 1998 (part 1) \"Iceman\" Michael Ice and \"Red Hot\" Alex Perkins return to the WWO in red and blue tights with Rachel Edwards, to \"Smells Like Teen Spirit\", saying they left on a sour note, spent almost a year in Japan, and came back after calling President Stone, who was vice president when they left; they tell Ric Studd and Warren Hayes the World Tag Team titles will one day belong to the team that is truly Simply the Best, Fire and Ice, and Sam Bradley says it ruins his night. The part 3 pay-per-view advertisement bills Heat Wave 1998 as Fire and Ice, Juneau, Alaska, 8 September 1998.",
+    "entrance_music": {
+     "verbatim": "\"Smells Like Teen Spirit\"",
+     "title": "Smells Like Teen Spirit"
+    }
+   }
+  ],
+  "caption": "One of the WWO's first face stables — Six-Man Tag Team Champions as a three-man line-up in 1997, later World Tag Team Champions as a two-man team.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 2,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "roberts-and-cameron-wwo",
+  "name": "Roberts and Cameron",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Shade Roberts",
+    "character_id": "shade-roberts"
+   },
+   {
+    "name": "\"Dominator\" Don Cameron",
+    "character_id": "dominator-don-cameron-nwwf-national-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team — two ring veterans reuniting in the revival, introduced through Cameron's own wrestling school",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own tag-team roster page (promotions/wwo/archive/tag-team-roster.html)",
+    "note": "Both men met when Cameron staged an event at Shade Roberts' mentor Erick Cunningham's wrestling school; both are billed as retired ring veterans returning \"to prove to the world that they can still wrestle with the best of them,\" per Shade Roberts' own bio card."
+   }
+  ],
+  "caption": "Two retired ring veterans, \"Dominator\" Don Cameron and Shade Roberts, reuniting for one more run in the WWO's revival.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "les-canadians-wwo",
+  "name": "Les Canadians",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Great White\" Alain MacDonald",
+    "character_id": "great-white-alain-macdonald"
+   },
+   {
+    "name": "\"Little Big Man\" Marc Denis"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997",
+    "last_seen": "2001",
+    "role": "tag team — a bilingual (one French name, one English name) Canadian duo, defeated the Armed Forces at the 17 March 2000 Superstar Showcase in Sydney",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own bio card (promotions/wwo/archive/bio-card-alain-mcdonald.html); the-source-v3-i6.html's own \"This Week in WWO History\" column",
+    "note": "Formed in 1992 in the (unheld) WCWA before joining the WWO; the name is deliberately bilingual, \"one word French the other English,\" per MacDonald's own bio card."
+   }
+  ],
+  "caption": "A bilingual Canadian tag team, \"Great White\" Alain MacDonald and \"Little Big Man\" Marc Denis, whose partnership predates the WWO itself.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "operation-scorched-earth-wwo",
+  "name": "Operation Scorched Earth",
+  "type": "unit",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Problem Child\" Chris Stringer",
+    "character_id": "problem-child-chris-stringer-rspwf"
+   },
+   {
+    "name": "Glen Peeps (\"Private Peeps\")",
+    "character_id": "glen-peeps-wwo"
+   },
+   {
+    "name": "Luke Morningstar",
+    "character_id": "luke-morningstar-wwo"
+   },
+   {
+    "name": "William Craven (\"Major Damage\")",
+    "character_id": "william-craven-acwa-atlantic-1999"
+   },
+   {
+    "name": "Dr. Victor Schwartz (\"General Mayhem\")",
+    "character_id": "dr-victor-schwartz-acwa-atlantic-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "stable — a military-gimmick alliance uniting Chris Stringer's own crew with the masked \"Major Damage\" and his manager \"General Mayhem\"",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own bio card (promotions/wwo/archive/bio-card-william-craven.html); the-source-v3-i6.html",
+    "note": "William Craven's own bio card names it directly: Stringer gave the order to \"release the beast,\" and \"the premise of 'Operation Scorched Earth' being a military force was dropped\" when Schwartz unmasked Craven from behind the Major Damage gimmick. Feuded on-air with Dark Soul and the Quesada brothers."
+   }
+  ],
+  "caption": "A military-gimmick stable uniting Chris Stringer's own crew with the masked \"Major Damage\" and his manager, \"General Mayhem\" — until the fed unmasked Damage as William Craven mid-storyline.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  }
+ },
+ {
+  "id": "carnage-a-trois-wwo",
+  "name": "Carnage-a-Trois",
+  "type": "unit",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"The Rod\" Todd Johnstone",
+    "character_id": "todd-the-rod-johnstone"
+   },
+   {
+    "name": "Tyrone \"Purple\" Hayes",
+    "character_id": "tyrone-purple-hayes"
+   },
+   {
+    "name": "Latex Lex",
+    "character_id": "latex-lex"
+   },
+   {
+    "name": "\"Prodigy\" Tracy Hudson",
+    "character_id": "tracy-hudson-rspwf",
+    "note": "second-version member, per the fed's own stables page."
+   },
+   {
+    "name": "\"Dios Loco\" Rob James",
+    "note": "second-version member, per the fed's own stables page."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1999",
+    "last_seen": "2001",
+    "role": "stable — WWO Simply the Best Award-winning stable (Best Stable, 1999); \"one of the biggest heat-causing stables\" per the fed's own stables page, disbanded by Tyrone Hayes and reunited in the revival",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "the fed's own stables page (promotions/wwo/archive/stables.html); the fed's own bio cards for Tyrone Hayes and Latex Lex",
+    "note": "Managed by Todd Johnstone throughout. Tyrone Hayes's own bio card credits its late-1999 formation to Todd Johnstone reconnecting him with Latex Lex; the stables page's own \"Version 2\" adds Tracy Hudson and Rob James before the fed's own account has Hayes disband it \"after Latex Lex went into hiatus, and Hudson and James failed to live up to 'his' standards.\""
+   }
+  ],
+  "caption": "Todd Johnstone's stable of Tyrone \"Purple\" Hayes and Latex Lex (later joined by Tracy Hudson), voted the WWO's own Best Stable of 1999.",
+  "caption_asof": {
+   "written": "2026-08-31",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 1,
+    "relationships": 0
+   },
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "carnage",
+     "carnage-fob",
+     "carnage-icw-pweboard",
+     "carnage-pwf"
+    ],
+    "note": "The registry's own decorated-aka guard reads this name as a normalized substring match against carnage, carnage-fob, carnage-icw-pweboard, carnage-pwf — four different, unrelated federations' own \"Carnage\"-named entities, with no shared record. Recorded distinct, not merged."
+   }
+  ]
+ },
+ {
+  "id": "damage-incorporated-wwo",
+  "name": "Damage, Inc.",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "primary-source",
+    "note": "Shares a name with unrelated held tag teams at three other wings; no shared operator, roster, or era links any of them.",
+    "with": [
+     "damage-inc-iwf1296",
+     "damage-incorporated-icw-tacoma-1995",
+     "damage-incorporated-agw"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "name": "Kevin Sanders",
+    "character_id": "kevin-sanders-wwo"
+   },
+   {
+    "name": "Shawn Harris",
+    "character_id": "shawn-harris-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2001",
+    "last_seen": "2001",
+    "role": "tag team on the WWO's own roster, also named on the fed's own November 2001 tag-team recruitment post",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/wwo/archive/wwo-looking-for-a-stablemate-2001-07-25.html; promotions/wwo/archive/wwo-tag-teams-welcomed-2001-11-08.html"
+   }
+  ],
+  "caption": "A WWO tag team pairing a rich, cocky technical wrestler with a manic-depressive, risk-taking suplex specialist.",
+  "caption_asof": {
+   "written": "2026-09-21",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0
+   }
+  }
+ },
+ {
+  "id": "kokusai-kyoofu-wwo",
+  "type": "unit",
+  "name": "Kokusai Kyoofu",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Tyrant",
+    "character_id": "tyrant-wwo"
+   },
+   {
+    "name": "Arakida Yoshio",
+    "character_id": "arakida-yoshio-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-06-16",
+    "last_seen": "2001-10-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/war-of-the-ages-2-1998-part-1.html; /promotions/wwo/archive/war-of-the-ages-2-1998-part-5.html; /promotions/wwo/archive/the-source-v3-i20-2001-10-17.html",
+    "note": "Tyrant and Arakida Yoshio appear as the Kokusai Kyoofu on 16 June 1998.",
+    "entrance_music": {
+     "verbatim": "311's \"Nutsymtom\"",
+     "title": "Nutsymtom",
+     "artist": "311"
+    }
+   }
+  ],
+  "caption": "Tyrant and Arakida Yoshio's stable, who come out in matching gear at War of the Ages 2; 311's \"Nutsymtom\" brings Yoshio and Tyrant out for the main event, which Yoshio wins with Fury.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "moshpit-wwo",
+  "type": "unit",
+  "name": "The Moshpit",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Kayoss",
+    "character_id": "kayoss-wwo"
+   },
+   {
+    "name": "Anarchy",
+    "character_id": "anarchy-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-06-16",
+    "last_seen": "2001-10-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/war-of-the-ages-2-1998-part-3.html; /promotions/wwo/archive/the-source-v3-i15-2001-07-25.html; /promotions/wwo/archive/the-source-v3-i20-2001-10-17.html; /promotions/wwo/archive/the-source-v3-i3-2001-02-14.html",
+    "note": "Lose the WWO World Tag Team Championship to Simply the Best on 16 June 1998.",
+    "entrance_music": {
+     "verbatim": "Rancid's \"Maxwell Murder\"",
+     "title": "Maxwell Murder",
+     "artist": "Rancid"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "Serial Thrilla's \"Rancid Murder\"",
+      "first_page": "/promotions/wwo/archive/superstar-showcase-1998-08-04-part-2.html",
+      "title": "Rancid Murder",
+      "artist": "Serial Thrilla"
+     }
+    ]
+   }
+  ],
+  "caption": "Kayoss and Anarchy, WWO World Tag Team Champions entering War of the Ages 2 to Rancid's \"Maxwell Murder\", who lose the titles to Simply the Best in a lumberjack match.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "only-sure-thing-wwo",
+  "type": "unit",
+  "name": "The Only Sure Thing",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jason McKnight",
+    "character_id": "jason-mcknight-wwo"
+   },
+   {
+    "name": "Ryan Lewis",
+    "character_id": "ryan-lewis-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-06-16",
+    "last_seen": "1998-06-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team, billed from the NLWA",
+    "source": "/promotions/wwo/archive/war-of-the-ages-2-1998-part-1.html; /promotions/wwo/archive/war-of-the-ages-2-1998-part-2.html",
+    "note": "Billed from the NLWA on 16 June 1998: lose the first NLWA World Tag Team title match to Loaded.",
+    "entrance_music": {
+     "verbatim": "\"Sure Shot\" by the Beastie Boys",
+     "title": "Sure Shot",
+     "artist": "the Beastie Boys"
+    }
+   }
+  ],
+  "caption": "Jason McKnight and \"The Asshole\" Ryan Lewis, NLWA tag team who interfere in the Great Lakes title match and, entering to the Beastie Boys' \"Sure Shot\", lose to Loaded for the first NLWA World Tag Team titles at War of the Ages 2.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "loaded-wwo",
+  "type": "unit",
+  "name": "Loaded",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Bellamy",
+    "character_id": "bellamy-wwo"
+   },
+   {
+    "name": "CJ Gesner",
+    "character_id": "cj-gesner-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-06-16",
+    "last_seen": "1998-06-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team, NLWA World Tag Team Champions (1998), billed from the NLWA",
+    "source": "/promotions/wwo/archive/war-of-the-ages-2-1998-part-1.html; /promotions/wwo/archive/war-of-the-ages-2-1998-part-2.html; /promotions/wwo/archive/war-of-the-ages-2-1998-part-4.html; /promotions/wwo/archive/war-of-the-ages-2-1998-part-7.html",
+    "note": "Billed from the NLWA on 16 June 1998: win the first NLWA World Tag Team titles.",
+    "entrance_music": {
+     "verbatim": "\"You Wanna Make $?\" by Puff Daddy",
+     "title": "You Wanna Make $?",
+     "artist": "Puff Daddy"
+    }
+   }
+  ],
+  "caption": "Bellamy and CJ Gesner, NLWA tag team who enter to Puff Daddy's \"You Wanna Make $?\" and beat the Only Sure Thing for the first NLWA World Tag Team titles at War of the Ages 2 when Gesner pins Ryan Lewis.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "loaded-rspwf"
+    ],
+    "note": "Same-named records are on file under other wings or are not yet served; none is tied to the WWO's own by a document of the WWO, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "trailer-park-mutants-wwo",
+  "type": "unit",
+  "name": "Trailer Park Mutants",
+  "unit_kind": "stable",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "2000-01-18",
+    "last_seen": "2001-08-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/the-source-v2-i3-2000-01-18.html; /promotions/wwo/archive/catalog-t-shirts-2001-04-26.html; /promotions/wwo/archive/wwo-rewind-2001-08-02.html",
+    "note": "Named on 3 served WWO pages dated 18 January 2000 to 2 August 2001. No page names its members: an interview of January 2000 asks Tigress whether she has been asked to join them, the fed sold their T-shirt in April 2001, and a show of August 2001 names them among the old teams the fans remember."
+   }
+  ],
+  "caption": "A WWO group of 2000 that Tigress was asked about joining, whose T-shirt the fed sold in 2001; no surviving page names its members.",
+  "caption_asof": {
+   "written": "2026-11-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "simply-the-best-wwo",
+  "type": "unit",
+  "name": "Simply the Best",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Ravishing\" Ric Studd",
+    "character_id": "ravishing-crippler-ric-studd-rspwf"
+   },
+   {
+    "name": "\"Mr. Ratings\" Warren Hayes",
+    "character_id": "warren-hayes-wwo"
+   },
+   {
+    "name": "Andros",
+    "character_id": "andros-wwo"
+   },
+   {
+    "name": "CJ Gesner",
+    "character_id": "cj-gesner-wwo"
+   },
+   {
+    "name": "\"The Future\" Chris Johnson",
+    "character_id": "chris-johnson-wwo"
+   },
+   {
+    "name": "Anthony Edwards",
+    "character_id": "anthony-edwards-wwo"
+   },
+   {
+    "name": "Missi Dominichi",
+    "character_id": "missi-dominichi-wwo"
+   },
+   {
+    "name": "Sexie Sasha",
+    "character_id": "sexie-sasha-wwo"
+   },
+   {
+    "name": "Robert d'Artois",
+    "character_id": "robert-d-artois-rspwf"
+   },
+   {
+    "name": "L'Ordonnateur",
+    "character_id": "l-ordonnateur-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-14",
+    "last_seen": "1998-07-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-14.html; /promotions/wwo/archive/flashzone-1998-07-16.html; /promotions/wwo/archive/flashzone-1998-07-18.html; /promotions/wwo/archive/superstar-showcase-1998-07-21-part-1.html",
+    "note": "The stable's own name runs through the July 1998 Flashzones as Ric Studd's and Warren Hayes's: they took the World Tag Team titles from the Moshpit at War of the Ages 2 with Chris Johnson's help, and Studd takes the stable's aim as every title in the fed. On the Superstar Showcase of 21 July 1998 Hayes introduces the whole stable on the Ratings Box to \"Feels So Good\" by Mase, with Andros, CJ Gesner, Sexie Sasha and Missi Dominichi; Chris Johnson, introduced by Anthony Edwards, is announced as a new member; and Robert d'Artois, the World Heavyweight champion, announces the Revolution is dead and joins with L'Ordonnateur.",
+    "entrance_music": {
+     "verbatim": "\"Feels So Good\" by Mase",
+     "title": "Feels So Good",
+     "artist": "Mase"
+    }
+   }
+  ],
+  "caption": "The WWO stable of Ric Studd and Warren Hayes, whose Don't You Wish You Were Us pair hold the World Tag Team titles, with Andros, CJ Gesner, Chris Johnson, valets and a bodyguard, joined at Halifax by World champion Robert d'Artois and L'Ordonnateur.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "james-pillow-inwi",
+     "simply-the-best-mvw"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO unit to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: simply-the-best-efw-3."
+   }
+  ]
+ },
+ {
+  "id": "world-leaders-wwo",
+  "type": "unit",
+  "name": "The World Leaders",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Napoleon",
+    "character_id": "napoleon-wwo"
+   },
+   {
+    "name": "Hussein",
+    "character_id": "hussein-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-14",
+    "last_seen": "1998-07-21",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-14.html; /promotions/wwo/archive/flashzone-1998-07-16.html; /promotions/wwo/archive/flashzone-1998-07-18.html; /promotions/wwo/archive/superstar-showcase-1998-07-21-part-1.html",
+    "note": "Across the July 1998 Flashzones they answer Warren Hayes and Ric Studd's insults, saying the WWO's tag titles were theirs and that they will take them back or go through the gauntlet; the Halifax match with Simply the Best is changed by Studd to a non-title bout. On the Superstar Showcase of 21 July 1998 they come out in Thug Life Organization clothing, call for TLO leader Michael Fulton to answer whether he is still TLO for life, and are chaired and DDT'd by Fulton.",
+    "entrance_music": {
+     "verbatim": "\"When We Ride\" by 2pac Shakur",
+     "title": "When We Ride",
+     "artist": "2pac Shakur"
+    }
+   },
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-05-10",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-05-10-part-1.html",
+    "note": "Napoleon and Hussein, with Andre Knight, come out to \"Bomb First\" and beat the Gangstas in their first match on 10 May 1997.",
+    "entrance_music": {
+     "verbatim": "\"Bomb First\"",
+     "title": "Bomb First"
+    }
+   },
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-05-20",
+    "last_seen": "1997-05-20",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwo/archive/tuesday-night-conflict-1997-05-20-part-1.html",
+    "note": "Comes out to the theme this page prints at the Tuesday Night Conflict from the Colosseum in Rome on 20 May 1997.",
+    "entrance_music": {
+     "verbatim": "\"Bomb First\"",
+     "title": "Bomb First"
+    }
+   }
+  ],
+  "caption": "Napoleon and Hussein, three time WWO World Tag Team champions of the Thug Life Organization, who claim to have been the whole tag division, say Simply the Best owe them their belts, and are ambushed by Michael Fulton in Halifax.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dummkopfs-wwo",
+  "type": "unit",
+  "name": "The Dummkopfs",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Schweinhund",
+    "character_id": "schweinhund-wwo"
+   },
+   {
+    "name": "Gefaerliches Ding",
+    "character_id": "gefaerliches-ding-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-14",
+    "last_seen": "1998-07-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-14.html; /promotions/wwo/archive/flashzone-1998-07-16.html; /promotions/wwo/archive/flashzone-1998-07-18.html",
+    "note": "Introduced in Capone and Noreaga's own promos of 14 and 18 July 1998 as the Halifax opponents, who joke about their names; their own segment on the Flashzone of 16 July is a Berlin street sketch and a botched New York break-in. Hayes and Studd name them among the fed's new tag teams.",
+    "entrance_music": {
+     "verbatim": "Oasis' \"Morning Glory\"",
+     "title": "Morning Glory",
+     "artist": "Oasis"
+    }
+   }
+  ],
+  "caption": "A new German tag team of the WWO who send up Capone and Noreaga in costume, talk like American gangsters, and try to blow up the wrong apartment in New York before their debut against the pair in Halifax.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "capone-and-noreaga-wwo",
+  "type": "unit",
+  "name": "Capone and Noreaga",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Capone",
+    "character_id": "capone-wwo"
+   },
+   {
+    "name": "Noreaga",
+    "character_id": "noreaga-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-14",
+    "last_seen": "1998-07-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-14.html; /promotions/wwo/archive/flashzone-1998-07-16.html; /promotions/wwo/archive/flashzone-1998-07-18.html",
+    "note": "Introduced on the Flashzone of 14 July 1998 as the Wu Tang Clan emblem wearing newcomers from New York, with Maria; on 16 and 18 July Warren Hayes and Ric Studd call them hip-hop ghetto rejects, and the team answers from a New York mall. The first match on the Halifax card is against the Dummkopfs.",
+    "entrance_music": {
+     "verbatim": "\"24 Hours to Live\" by Mase f/ DMX, Black Rob, and the Lox",
+     "title": "24 Hours to Live",
+     "artist": "Mase f/ DMX, Black Rob, and the Lox"
+    }
+   }
+  ],
+  "caption": "A New York tag team new to the WWO and managed by Maria, who say they will be the best on the sport and take the World Tag Team titles after beating the Dummkopfs in Halifax.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "tko-inc-wwo",
+  "type": "unit",
+  "name": "TKO, Inc.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Tabor \"Take 2\" Talon"
+   },
+   {
+    "name": "Talis \"Technique\" Talon"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-24",
+    "last_seen": "1998-07-28",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-24.html; /promotions/wwo/archive/flashzone-1998-07-27.html; /promotions/wwo/archive/superstar-showcase-1998-07-28-part-1.html",
+    "note": "Listed on the Flashzones of 24 and 27 July 1998 for the Quebec card against Uncivil Disobedience and for the Ottawa card of 4 August against the debuting Alien Nation. On the Superstar Showcase of 28 July (part 1) Calhoun announces Tabor \"Take 2\" Talon and Talis \"Technique\" Talon, otherwise known as TKO, Incorporated; Rax Justice charges the ring ahead of his partner and the Firm double clotheslines the brothers from behind while they are busy with him; with Hirosaki refereeing, the brothers are beaten down through a string of tags, Justice turns a piledriver into a spiked one, a somersault cross body takes Talis out on the floor, and the Firm covers Tabor for the pin; Justice then stomps Tabor and throws Talis out beside him.",
+    "entrance_music": {
+     "verbatim": "Wu-Tang Clan's \"C.R.E.A.M\"",
+     "title": "C.R.E.A.M.",
+     "artist": "Wu-Tang Clan"
+    }
+   }
+  ],
+  "caption": "A tag team of the brothers Tabor and Talis Talon, billed from Silicon Valley, Washington at 530 pounds, who come out to Wu-Tang Clan's C.R.E.A.M. with their hands overhead and are beaten by Uncivil Disobedience on the Quebec Showcase of 28 July 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "nato-wwo",
+  "type": "unit",
+  "name": "NATO",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Blaine Warhol"
+   },
+   {
+    "name": "Eric \"Semtex\" Rudolph"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-24",
+    "last_seen": "1998-07-28",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-24.html; /promotions/wwo/archive/flashzone-1998-07-27.html; /promotions/wwo/archive/superstar-showcase-1998-07-28-part-3.html",
+    "note": "The Flashzone of 16 July 1998 carries the fed's spoof FBI notice, which names Blaine Warhol and Eric \"Semtex\" Rudolph as the duo commonly called NATO, the North American Totalitarian Organization, and warns Ixion/Priam, who are due to meet them on 28 July; the Flashzones of 24 and 27 July repeat the booking. On the Superstar Showcase of 28 July (part 3) they come out to Guns N' Roses's \"Coma\" in three piece suits, Warhol's lapel button reading \"President in 2000\", and strip to their trunks while the announcers ask which party; Ixion and Priam beat them down with armbars, a splash and a legdrop, Rudolph turns it with a double clothesline, a spinning heel kick and a reverse bulldog, and a leaping leg lariat by Warhol sends Ixion backwards over Rudolph, who is awarded the pin with a pull of the tights. Sam Bradley hopes they will help run Fire and Ice off again.",
+    "entrance_music": {
+     "verbatim": "\"Coma\" by Guns `N Roses",
+     "title": "Coma",
+     "artist": "Guns N' Roses"
+    }
+   }
+  ],
+  "caption": "A new tag team of Blaine Warhol and Eric Semtex Rudolph, billed from the Velvet Underground at 510 pounds, who debut at Quebec on 28 July 1998 in three piece suits and a President in 2000 button and beat the Greek team Ixion and Priam with a pull of the tights.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "ixion-and-priam-wwo",
+  "type": "unit",
+  "name": "Ixion and Priam",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Ixion",
+    "character_id": "ixion-wwo"
+   },
+   {
+    "name": "Priam",
+    "character_id": "priam-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-24",
+    "last_seen": "1998-07-28",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-24.html; /promotions/wwo/archive/flashzone-1998-07-27.html; /promotions/wwo/archive/superstar-showcase-1998-07-28-part-3.html",
+    "note": "Listed on every Flashzone card from 14 July 1998 to 27 July against NATO on the Quebec card. On the Superstar Showcase of 28 July (part 3) Calhoun announces them from Athens, Greece at a combined 620 pounds, the crowd cheers the pair, Ixion refuses all fan contact and wants at NATO from the apron while Sicoli keeps him out, Priam is hurt in the hamstring (Sam Bradley says he lost his manager in Mentor), and the pair lose when Warhol and Rudolph turn the match with a leaping leg lariat and Sicoli counts the pin.",
+    "entrance_music": {
+     "verbatim": "\"Tristesse Etude\"",
+     "title": "Tristesse Etude"
+    }
+   }
+  ],
+  "caption": "A Greek tag team billed at 620 pounds from Athens, the fans' choice at Quebec on 28 July 1998, who come out to Tristesse Etude, work NATO over with armbars, a splash and a legdrop, and lose when Ixion is pinned with the help of a pull of the tights.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "thug-life-organization-wwo",
+  "type": "unit",
+  "name": "Thug Life Organization",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Napoleon",
+    "character_id": "napoleon-wwo"
+   },
+   {
+    "name": "Hussein",
+    "character_id": "hussein-wwo"
+   },
+   {
+    "name": "Kurupt",
+    "character_id": "kurupt-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-30",
+    "last_seen": "1998-08-04",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-30.html; /promotions/wwo/archive/flashzone-1998-08-02.html; /promotions/wwo/archive/superstar-showcase-1998-08-04-part-3.html",
+    "note": "The Flashzone of 30 July 1998 shows Napoleon and Hussein in New York to talk TLO business with Kurupt: Hussein says the World Leaders will go into singles after the gauntlet, that the TLO dropped the dead weight known as Fulton, and that Capone and Noreaga can have money, power, respect and a TLO t-shirt on Monday if they join; Hussein then names Fulton, whom he believes was the man in the mask who cost them a match, for a one on one. The Flashzone of 2 August has the Genius promising the TLO a Dangerous Alliance style beating. On the Superstar Showcase of 4 August (part 3) Fulton, on the Ratings Box, answers that he was the heart and engine of the TLO, that he made it and can end it with a snap of the fingers, and that the TLO is dead and he will make sure of it; he lists Hussein, Napoleon and Kurupt among the men he will beat by September."
+   }
+  ],
+  "caption": "The WWO stable of Napoleon and Hussein, the World Leaders, with Kurupt, which Michael Fulton founded and says he ended, and which in New York courts Capone and Noreaga for a new, younger TLO while Hussein and Fulton trade challenges.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dangerous-alliance-wwo",
+  "type": "unit",
+  "name": "Dangerous Alliance",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Genius",
+    "character_id": "genius-wwo"
+   },
+   {
+    "name": "Mr. Destruction",
+    "character_id": "mr-destruction-wwo"
+   },
+   {
+    "name": "Mr. Arrogant"
+   },
+   {
+    "name": "The Perfect One"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-05-05",
+    "last_seen": "1998-08-04",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-30.html; /promotions/wwo/archive/flashzone-1998-08-02.html; /promotions/wwo/archive/superstar-showcase-1998-08-04-part-3.html",
+    "note": "On the Flashzone of 30 July 1998 Genius tells Michael Fulton that the Dangerous Alliance was the first stable in the WWO, that he was here before Fulton and that he was the first Californian stable, the first preaching westside; on 2 August he promises the TLO a big brutal beating Dangerous Alliance style. On the Superstar Showcase of 4 August (part 3) Calhoun announces Genius from Fremont, California with Mr. Destruction, and Genius threatens Hayes with pain Dangerous Alliance style; Mr. Destruction, Mr. Arrogant and the Perfect One come to the cage with him, are sent out of the ring by the referee, smirk at Hayes's beating, shake the cage walls and keep the lock shut on Bryson and Warren while Genius is knocked out.",
+    "entrance_music": {
+     "verbatim": "\"Natural Born Killaz\"",
+     "title": "Natural Born Killaz"
+    }
+   },
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-03-22",
+    "last_seen": "1997-03-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-03-22-part-1.html",
+    "note": "The Perfect One and Mr. Arrogant come out to the theme of 2001 and lose to the Continental Connection on 22 March 1997, with the Genius at their corner.",
+    "entrance_music": {
+     "verbatim": "the theme of 2001"
+    }
+   }
+  ],
+  "caption": "The Genius's stable, which he calls the first in the WWO and the first Californian one, and whose brutal beatings he promises Fulton and the TLO; Mr. Destruction, Mr. Arrogant and the Perfect One walk Genius to the cage at the Ottawa Showcase of 4 August 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dangerous-alliance-wcotw"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO unit to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: the-dangerous-alliance-ufwf-1995."
+   }
+  ]
+ },
+ {
+  "id": "total-package-wwo",
+  "type": "unit",
+  "name": "Total Package",
+  "unit_kind": "team",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-08-04",
+    "last_seen": "1998-10-26",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/superstar-showcase-1998-08-04-part-3.html; /promotions/wwo/archive/calm-before-the-anarchy-1998-10-26-part-2.html",
+    "note": "On the Superstar Showcase of 4 August 1998 (part 3) Mickey Ralph calls them a pair of experienced athletes among the crowd, Sam Bradley answers that they are ex-champs of an ex-federation, and Ralph then calls the Total Package team moving on Studd and Hayes; the team starts in on Hayes but Crisper climbs out of the cage to keep the two teams separated, which lets Genius open the match with the chair. No member of the team is named on any page of this packet. Part 2 of the Calm before the Anarchy preview of 26 October 1998 has the Genius berate the Total Package in the press conference room and the team answer him, and he names them his insurance for October Anarchy."
+   }
+  ],
+  "caption": "The tag team that moves in on Warren Hayes during the steel cage match at the Ottawa Superstar Showcase of 4 August 1998, called ex-champs of an ex-federation by Sam Bradley on commentary and kept off Hayes by the referee.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "lex-luger-dreamcard",
+     "total-package-agw",
+     "total-package-newf"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO unit to any of them, so the records stay apart."
+   }
+  ],
+  "membership_unknown": true
+ },
+ {
+  "id": "alien-nation-wwo",
+  "type": "unit",
+  "name": "Alien Nation",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Vagabond\" Jason Storm"
+   },
+   {
+    "name": "\"Chaos\" Chris Williams"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-08-04",
+    "last_seen": "1998-08-06",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/superstar-showcase-1998-08-04-part-1.html; /promotions/wwo/archive/flashzone-1998-08-06.html; /promotions/wwo/archive/ringside-magazine-1998-08-06.html",
+    "note": "The Flashzones of 21 July to 3 August list Alien Nation's debut against TKO, Inc. at Ottawa; on the Superstar Showcase of 4 August 1998 (part 1) Johnny Calhoun announces Jason Storm in a purple singlet marked Vagabond and Chris Williams in a black singlet marked Chaos, 502 pounds combined, to the Scorpions' Alien Nation, and TKO, Inc. beat them with the Bounced Check while the LA Wrecking Crew watch from the walkway; the 6 August Flashzone shows them in the LA Wrecking Crew's video; Lenny Wacus's Hot Shots column in the 6 August magazine lists Alien Nation with Capone and Noreaga, the Dummkopfs and the Fabulous Canadians as teams that packed their bags after less than two weeks because of contract obligations elsewhere.",
+    "entrance_music": {
+     "verbatim": "\"Alien Nation\" by the Scorpions",
+     "title": "Alien Nation",
+     "artist": "the Scorpions"
+    }
+   }
+  ],
+  "caption": "The tag team of \"Vagabond\" Jason Storm and \"Chaos\" Chris Williams, billed from Seattle and Atlanta, who debut at the Ottawa Showcase of 4 August 1998 and lose to TKO, Inc. while the LA Wrecking Crew watch; a column of 6 August counts them among the teams that quit within two weeks.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "alien-nation-atlantic-pacific-wrestling-association-1998"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO unit to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "la-wrecking-crew-wwo",
+  "type": "unit",
+  "name": "LA Wrecking Crew",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Cannonball",
+    "character_id": "cannonball-wwo"
+   },
+   {
+    "name": "Eclipse",
+    "character_id": "eclipse-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-08-04",
+    "last_seen": "1998-08-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/superstar-showcase-1998-08-04-part-1.html; /promotions/wwo/archive/flashzone-1998-08-06.html; /promotions/wwo/archive/ringside-magazine-1998-08-06.html; /promotions/wwo/archive/flashzone-1998-08-08.html",
+    "note": "On the Superstar Showcase of 4 August 1998 (part 1) Mickey Ralph names Cannonball and Eclipse, the LA Wrecking Crew, as they step out on the walkway wearing belts that are not the WWO's while Alien Nation and TKO, Inc. wrestle; Sam Bradley calls them the CWC World champions out to prove the WWO short of tag team talent, and they go back to the arena's rear unimpressed after TKO, Inc. win. The 6 August Flashzone prints their first Flashzone appearance, a blind old herald in a monk's hood warning of their coming over footage of the Showcase, ending 'THE-WRECKIN-CREW-RULES-THE-WORLD'; both Flashzones list NATO against the LA Wrecking Crew at Winnipeg on 18 August; the 6 August magazine's Gossipzone says CWC stars like the LA Wrecking Crew are joining the WWO after the CWC shut down.",
+    "entrance_music": {
+     "verbatim": "theme music of \"Halloween\""
+    }
+   }
+  ],
+  "caption": "The tag team of Cannonball and Eclipse, announced as the CWC's World champions, who make a surprise visit to the Ottawa Showcase of 4 August 1998 with their belts, leave unimpressed, appear in a herald's video on the 6 August Flashzone and are booked against NATO at Winnipeg on 18 August.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "la-wrecking-crew-cwc-championship-1998"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO unit to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "mystery-tag-team-wwo",
+  "type": "unit",
+  "name": "The Mystery Tag Team",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Enigma"
+   },
+   {
+    "name": "Mystery"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-08-20",
+    "last_seen": "1998-08-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/rewind-1998-08-20.html; /promotions/wwo/archive/strait-talk-1998-08-22.html",
+    "note": "On the Re-Wind of 20 August 1998 a Re-Wind exclusive shows two men at a table in a dark room whom the programme calls Enigma and Mystery until they are revealed: they say they were never champions, blame the champions for the league's cheating since President Pearson left, name Ric Studd, Warren Hayes, Andros, Chris Johnson, CJ Gesner, Robert d'Artois and L'Ordonnateur, and say they entered the Gauntlet to win the tag titles from Hayes and Studd. On Strait Talk of 22 August they speak again, masked in black body suits in a garage with a boombox playing blues, say Stone does not know who they are, that they came on their own, and tell Studd he is no longer the hunter but the hunted, recalling the Ravishing Champions with Tony Tobis and that Studd won his tag title by a switch of partners; they will SEARCH out and DESTROY him. Ralph says the pieces hint they were once part of the WWO; they are not named."
+   }
+  ],
+  "caption": "The masked old WWO tag team, never champions, signed in secret for the Tag Team Gauntlet at Heatwave 98 and called Enigma and Mystery until they are revealed; they come back to teach Simply the Best, Hayes and Studd above all, a lesson.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "thunderstorm-wwo",
+  "type": "unit",
+  "name": "Thunderstorm",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Marcus \"Thunder\" Thorn",
+    "character_id": "marcus-thorn-wwo"
+   },
+   {
+    "name": "David \"Hurricane\" Holmes",
+    "character_id": "david-holmes-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-08-27",
+    "last_seen": "1998-08-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/rewind-1998-08-27.html; /promotions/wwo/archive/strait-talk-1998-08-30.html",
+    "note": "On the Re-Wind of 27 August 1998 the WWO's first view of the team is a flash that opens on footage of high winds and floods: David \"Hurricane\" Holmes, cocky and arrogant, and Marcus \"Thunder\" Thorn, eight inches taller and deadly serious, say they are the newest tag team sensation and will beat the rest of the division before they take the belts. Holmes says the front office has put them in the battle royale at Fire and Ice, sneers at the Moshpit, Anarchy and Kayoss, Hussein and Napoleon, NATO and the Revolution, and promises the team will rage on. Strait Talk of 30 August lists Thunderstorm among the confirmed teams for the Heatwave Tag Team Gauntlet, and Fire and Ice, in Portland, dismiss the new men as \"just new guys\" who have been calling Heatwave \"Fire and Ice\".",
+    "entrance_music": {
+     "verbatim": "\"Black Steel In the Hour of Chaos\"",
+     "title": "Black Steel In the Hour of Chaos"
+    }
+   }
+  ],
+  "caption": "The newest WWO tag team, \"Thunder\" Marcus Thorn and \"Hurricane\" David Holmes, introduced in a weather-footage flash with Hurricane Bonnie behind it: Holmes does the talking, Thorn the hurting, and they are put in the Fire and Ice battle royale.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "thunderstorm-cwc-continental-1998",
+     "thunderstorm-scw-entity-a",
+     "thunderstorm-whcw-1996"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO unit to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "homeless-and-dangerous-wwo",
+  "type": "unit",
+  "name": "Homeless and Dangerous",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Steven Mercury"
+   },
+   {
+    "name": "Eddie Parrish"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-08-30",
+    "last_seen": "1998-09-01",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/ringside-magazine-1998-08-30.html; /promotions/wwo/archive/strait-talk-1998-08-30.html; /promotions/wwo/archive/superstar-showcase-1998-09-01-part-1.html",
+    "note": "The card on Strait Talk of 30 August 1998 for Vancouver lists Night Stalker and Tracy Hudson against Homeless and Dangerous, and the same date's Ringside magazine reads the team as Steven Mercury and Eddie Parrish, \"the WWO's official underachieving rookies\". On the Showcase of 1 September (part 1) the team is announced at 505 pounds combined (Mercury from upstate New York, Parrish from Sacramento, California) to Daft Punk's \"Around the World\" with Mercury in a Nirvana T-shirt, and loses to Night Stalker and Tracy Hudson: Parrish takes the early beating, Mercury lands a leaping knee drop, a DDT, a senton and several two counts on Hudson, Parrish a bulldog and a leg drop, and Hudson wins with a spinning leg lariat and a lariat that drives Parrish face first into the mat."
+   }
+  ],
+  "caption": "Steven Mercury and the 300 pound Eddie Parrish, the WWO rookies Ringside calls its official underachievers: Mercury, from upstate New York, flashy and loved by women in the crowd, and Parrish, from Sacramento, in a yellow robe and singlet.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-business-men-wwo",
+  "type": "unit",
+  "name": "The Business Men",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Grant",
+    "character_id": "grant-wwo"
+   },
+   {
+    "name": "Lariot",
+    "character_id": "lariot-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-09-08",
+    "last_seen": "1998-09-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/heatwave-1998-09-08-part-1.html; /promotions/wwo/archive/heatwave-1998-09-08-part-2.html; /promotions/wwo/archive/heatwave-1998-09-08-part-3.html; /promotions/wwo/archive/heatwave-1998-09-08-part-5.html; /promotions/wwo/archive/heatwave-1998-09-08-part-7.html",
+    "note": "Named on the Superstar Showcase and Rewind pages of the summer as the mystery team the announcers guess at. On Heat Wave 98 (8 September 1998) they are announced as Grant and Lariot, the longtime WWO superstar team, \"The Business Men\", 420 pounds combined, to AC/DC's \"Money Talks\", with a money-talks pageant behind them: the first battle royal is won by Grant (the Business Men advance), the semi-final over Uncivil Disobedience by Lariot's pin (Fire and Ice hold Rax Justice out), and the World Tag Team title match with Hayes and Studd ends in a double disqualification when a second pair of Business Men comes to the ring with Bellamy and Rock named by Ralph and is unmasked as Andros and CJ Gesner. Ralph says the pair would have a chance at the tag titles for a fourth time; Bradley says Grant and Lariot bribed Fire and Ice, the World Leaders, Tyrant and Arakida Yoshio and a team in each battle royal.",
+    "entrance_music": {
+     "verbatim": "AC/DC's \"Money Talks\"",
+     "title": "Money Talks",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "caption": "A long-time WWO tag team of Grant and Lariot, three times World Tag Team champions by Ralph's count, who return at Heat Wave 98 on 8 September 1998 as the mystery team of the Tag Team Gauntlet, win it with help from Fire and Ice, and are bought, Bradley says, half the federation.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "business-men-kawf"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO record to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "the-madhouse-wwo",
+  "type": "unit",
+  "name": "The Madhouse",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jose Garces",
+    "character_id": "jose-garces-wwo"
+   },
+   {
+    "name": "Latin Lightning Al Perez",
+    "character_id": "al-perez-wwo"
+   },
+   {
+    "name": "Eclipse",
+    "character_id": "eclipse-wwo"
+   },
+   {
+    "name": "Cannonball",
+    "character_id": "cannonball-wwo"
+   },
+   {
+    "name": "Scotty Williams",
+    "character_id": "scotty-williams-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-09-08",
+    "last_seen": "1998-09-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/heatwave-1998-09-08-part-0.html; /promotions/wwo/archive/heatwave-1998-09-08-part-4.html",
+    "note": "At Heat Wave 98 (8 September 1998) Eclipse and Cannonball come to the announcers' table in T-shirts reading \"THE MADHOUSE\" on the front and \"No one here gets out alive!\" on the back (part 0), and on part 4, after Latin Lightning Al Perez unmasks the masked fan as Jose Garces, Lightning says \"we here in the Madhouse\" and Garces says \"we are THE MADHOUSE, and indeed nobody here is getting out alive\", that it is \"the Revolution\" and that the WWO should start handing over its titles, and gestures to the whole group, Lightning, Eclipse, Cannonball and Scotty Williams with him, before they leave; Ralph calls it the Madhouse \"officially formed in the WWO\" and Detson the first target."
+   }
+  ],
+  "caption": "A stable announced at Heat Wave 98 on 8 September 1998 by the unmasked Jose Garces, whose shirts Eclipse and Cannonball wear at the opening: Garces, Latin Lightning, Eclipse, Cannonball and Scotty Williams, former CWC men who say they will take the WWO's titles.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-centurions-wwo",
+  "type": "unit",
+  "name": "The Centurions",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Mad Dog Davis",
+    "character_id": "mad-dog-davis-wwo"
+   },
+   {
+    "name": "Chopper Christie",
+    "character_id": "chopper-christie-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-09-21",
+    "last_seen": "1998-09-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/warren-hayes-show-1998-09-21.html; /promotions/wwo/archive/superstar-showcase-1998-09-22-part-3.html",
+    "note": "On the Warren Hayes Show of 21 September 1998 the Centurions are \"the newest WWO tag team signees\": an article from the North Star Journal, the paper of the NLWA, and its follow-up report tell how Mad Dog and Chopper, with their silent friend Clive, signed with the NLWA's President Horan and then with the WWO's President Stone after correspondence among the three, and say the name is the name of their gang. On the Superstar Showcase of 22 September (part 3) Ralph and Bradley describe them (leather vests and chaps, bandannas, jailhouse tattoos, a worn Roman centurion on the jackets) and they open the segment with an open challenge to the WWO's tag teams for next week's card, with Clyde at the top of the ramp.",
+    "entrance_music": {
+     "verbatim": "\"Roundhouse Blues\" by the Doors",
+     "title": "Roundhouse Blues",
+     "artist": "the Doors"
+    }
+   }
+  ],
+  "caption": "A biker tag team of Mad Dog Davis and Chopper Christie, fresh out of LA County and named for their motorcycle gang, signed by the WWO in September 1998 after the NLWA folded, who debut with an open challenge to the tag teams on the Seattle Showcase of 22 September.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "true-european-excellence-ii-wwo",
+  "type": "unit",
+  "name": "True European Excellence II",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Joaquim Cerventes",
+    "character_id": "joaquim-cerventes-wwo"
+   },
+   {
+    "name": "Reiner Van Magnusson",
+    "character_id": "reiner-van-magnusson-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-09-14",
+    "last_seen": "1998-09-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/warren-hayes-show-1998-09-14.html; /promotions/wwo/archive/strait-talk-1998-09-17.html; /promotions/wwo/archive/strait-talk-1998-09-19.html; /promotions/wwo/archive/superstar-showcase-1998-09-22-part-3.html",
+    "note": "Booked on the card of 22 September at Seattle that Strait Talk of 17 and 19 September print (the Moshpit against True European Excellence II, bout 7), and called by the Moshpit on the Warren Hayes Show of 14 September \"True European something II\". On the Superstar Showcase of 22 September (part 3), where the announcer's list reads \"Total European Excellence II\" and Ralph says it is the debut \"the Extreme Measures group\" had promised, Calhoun introduces Joaquim Cerventes from Madrid, Spain and Reiner Ver Magnusson, who \"claims to be the World's Strongest Man\", from Bonn, Germany, at 514 pounds combined, to Bach's \"Toccata and Fugue in D Minor\", and the match with the Moshpit ends in a double countout with all four men brawling on.",
+    "entrance_music": {
+     "verbatim": "JS Bach's \"Toccata & Fugue in D Minor\"",
+     "title": "Toccata & Fugue in D Minor",
+     "artist": "JS Bach"
+    }
+   }
+  ],
+  "caption": "A tag team of Joaquim Cerventes of Madrid and Reiner Van Magnusson of Bonn, the \"World's Strongest Man\", the debut promised by Lugen Karnovasch's Extreme Measures group: they fight the Moshpit to a double countout on the Seattle Showcase of 22 September 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "extreme-measures-wwo",
+  "type": "unit",
+  "name": "Extreme Measures",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Lugen Karnovasch",
+    "character_id": "lugen-karnovasch-wwo"
+   },
+   {
+    "name": "Joaquim Cerventes",
+    "character_id": "joaquim-cerventes-wwo"
+   },
+   {
+    "name": "Reiner Van Magnusson",
+    "character_id": "reiner-van-magnusson-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-09-22",
+    "last_seen": "1998-09-25",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/superstar-showcase-1998-09-22-part-1.html; /promotions/wwo/archive/superstar-showcase-1998-09-22-part-3.html; /promotions/wwo/archive/strait-talk-1998-09-25.html",
+    "note": "On the Superstar Showcase of 22 September 1998 (part 1) the announcers show the three men in the crowd as the \"various members of Extreme Measures\" and Karnovasch asks President Mark Stone for a contract after what he did to Robert d'Artois, lists the three men's credits (the Bar Room Brawl, the LWC, the IIWF, the EWUK) and offers Cerventes and Magnusson as the second True European Excellence tag team; Stone gives the pair a debut that night and Karnovasch says \"Extreme measures are gonna be taken!!!\" On Strait Talk of 25 September 1998 the unit is the banner's \"Extreme Measures\" and its three men train together: Karnovasch resents his debut against the Underground Kingpin, Magnusson and Cerventes boast, and the three vow to destroy Simply the Best, win the tag titles and avenge their trainer Robert d'Artois. On part 3 of the Showcase Ralph calls the debut the one \"the Extreme Measures group\" had promised."
+   }
+  ],
+  "caption": "The group of Lugen Karnovasch, Joaquim Cerventes and Reiner Van Magnusson, the trainees and avengers of Robert d'Artois: they demand WWO contracts from President Mark Stone at Seattle on 22 September 1998 and are given the tag debut of Cerventes and Magnusson that night.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "extreme-measures-dsw"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO record to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "the-ultimates-wwo",
+  "type": "unit",
+  "name": "The Ultimates",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Marshall Duncan",
+    "character_id": "marshall-duncan-wwo"
+   },
+   {
+    "name": "Mark Rock",
+    "character_id": "mark-rock-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-09-25",
+    "last_seen": "1999-05-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/strait-talk-1998-09-25.html; /promotions/wwo/archive/wwo-rewind-1999-05-02.html",
+    "note": "On Strait Talk of 25 September 1998 the banner lists the Ultimates and the flash opens on the word in neon green: Duncan and Rock stand on the site of the U.S. Metro Center in New York, say they scouted Heatwave 98 on tape, tell the World Tag Team champions Don't You Wish You Were Us they would have lost without Andros and CJ Gesner, make fun of Darkness and Fury, and book their first match against the World Leaders in Duncan's hometown (the city is not named). On the Re-Wind of 2 May 1999 the Ultimates \"return twice\" (the live pages of Marshall Duncan and Mark Rock), the same two men under the same team name in the same fed.",
+    "entrance_music": {
+     "verbatim": "\"Number One\"",
+     "title": "Number One"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"This Means War\" by AC/DC",
+      "first_page": "/promotions/wwo/archive/superstar-showcase-1998-10-06-part-1.html",
+      "title": "This Means War",
+      "artist": "AC/DC"
+     }
+    ]
+   }
+  ],
+  "caption": "The tag team of Marshall Duncan and Mark Rock, newcomers who say in a flash from a New York building site on 25 September 1998 that they will climb tag team by tag team to the top of the WWO, beginning against the World Leaders in Duncan's hometown.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "lethal-weapons-wwo",
+  "type": "unit",
+  "name": "Lethal Weapons",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Billy Club"
+   },
+   {
+    "name": "Blade"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-07-16",
+    "last_seen": "1998-10-13",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/flashzone-1998-07-16.html; /promotions/wwo/archive/flashzone-1998-07-18.html; /promotions/wwo/archive/ringside-magazine-1998-08-06.html; /promotions/wwo/archive/ringside-magazine-1998-08-21.html; /promotions/wwo/archive/superstar-showcase-1998-10-13-part-2.html",
+    "note": "Before October 1998 the team is only a name: on the Flashzones of 16 and 18 July 1998 Hussein and Ric Studd list the Lethal Weapons among the old tag teams the World Leaders and Simply the Best beat or wave away (Studd: wanted for child support), Ringside of 6 August 1998 calls them the upstart team the Bionic Team beat in the middle of the ring for the IP tag title, and Ringside of 21 August guesses they might be the Gauntlet's mystery team. On the Showcase of 13 October 1998 (part 2) Billy Club and Blade come down to the ring in the Television title match of Tracy Hudson and Night Stalker; Mickey Ralph names them (\"What are they doing back here?\"), Sam Bradley says everyone wants a shot at Warren Hayes and Ric Studd, Billy Club holds the top rope so that Hudson straddles it, and Rusty Bowman and Wuzho run out to fight them while Stalker and the Lethal Weapons brawl on the floor against Hudson, Bowman and Wuzho until the match is declared a double countout.",
+    "entrance_music": {
+     "verbatim": "\"Superman's Dead\" by Our Lady Peace",
+     "title": "Superman's Dead",
+     "artist": "Our Lady Peace"
+    }
+   },
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-03-29",
+    "last_seen": "1997-03-29",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-03-29-part-2.html",
+    "entrance_music": {
+     "verbatim": "\"Dead\" by Superman",
+     "title": "Dead",
+     "artist": "Superman"
+    }
+   }
+  ],
+  "caption": "Billy Club and Blade, an older WWO tag team that the World Leaders and Simply the Best list among the beaten, Ringside calls upstarts the Bionic Team beat for the IP tag belts, and who return to ringside on 13 October 1998 to help Night Stalker.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "hells-gate-wwo",
+  "type": "unit",
+  "name": "Hell's Gate",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Night Stalker"
+   },
+   {
+    "name": "Billy Club"
+   },
+   {
+    "name": "Blade"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-10-15",
+    "last_seen": "1998-10-31",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/strait-talk-1998-10-15.html; /promotions/wwo/archive/warren-hayes-show-1998-10-19.html; /promotions/wwo/archive/warren-hayes-show-1998-10-27.html; /promotions/wwo/archive/october-anarchy-1998-10-31-part-6.html",
+    "note": "Hell's Gate is first a name from the past: Rusty Bowman on Strait Talk of 15 October 1998 tells Night Stalker that he did not fear Hell's Gate a year ago, and on the Warren Hayes Show of 19 October 1998 he calls it \"the former Hell's Gate\". On the Warren Hayes Show of 27 October 1998 Night Stalker tells Tracy Hudson that he will be the first to feel the power of \"a near complete Hell's Gate, yes the original 3 are working together again\", the Lethal Weapons ready to do damage and himself ready to keep his belt. At October Anarchy (part 6) the Lethal Weapons, Billy Club and Blade, ambush Hudson at the ring before the Television title match and fight for Stalker throughout, and Mickey Ralph calls the trio \"all three of the 'Hell's Gate' members\" as they kick Hudson up the aisle."
+   },
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-11-17",
+    "last_seen": "1997-11-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/monday-night-extravaganza-1997-11-17-part-3.html",
+    "note": "Named on the Monday Night Extravaganza of 17 November 1997: as Golem and Night Stalker double-team Spawn, the colour commentator answers the upset with \"Hell's Gate is the group to watch for the upcoming year\". Night Stalker, one of the three members of the group, is at Golem's side throughout and hands him the match with a spray of mace. The page puts no other member of the group in the building."
+   }
+  ],
+  "caption": "Night Stalker's stable: Stalker, Billy Club and Blade, the original three of a Hell's Gate Rusty Bowman did not fear a year before, reunited by 27 October 1998 and fighting for the Television champion at October Anarchy.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dragonfire-wwo",
+  "type": "unit",
+  "name": "Dragonfire",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-11-11",
+    "last_seen": "1998-11-12",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/superstar-showcase-1998-11-11-part-1.html; /promotions/wwo/archive/strait-talk-1998-11-12.html",
+    "note": "On Strait Talk of 12 November 1998 Dragonfire is listed against the Ultimates on the card of 18 November (and the Lethal Weapons' flash calls them \"some team named Dragonfire\" they have never heard of, a sure mark in the win column). At Superstar Showcase of 11 November 1998 in Lafayette, Louisiana, Cordon refereeing, Michael Thomas (\"Powerhouse\", Salt Lake City) and Shawn Wilcox (\"Gargantuan\", Chicago), in full bodysuits with the word on the front and to Led Zeppelin's \"Heartbreaker\", make their WWO debut against Billy Club and Blade, the Lethal Weapons: Ralph says they come from one of Bradley's least favourite organizations, the Weapons work Wilcox's leg and below the belt, Blade piledrives Thomas out of a telegraphed back drop (the call reads \"Piledriver from Thomas\", but Powerhouse is the man left down), and the Weapons win by pinfall with the Assault, a kneelift on Wilcox in the ropes after a spinning heel kick and spinebuster combination on Thomas.",
+    "entrance_music": {
+     "verbatim": "Led Zeppelin's \"Heartbreaker\"",
+     "title": "Heartbreaker",
+     "artist": "Led Zeppelin"
+    }
+   }
+  ],
+  "caption": "\"Powerhouse\" Michael Thomas and \"Gargantuan\" Shawn Wilcox, 656 pounds combined from Salt Lake City and Chicago, new to the WWO from an unnamed federation Bradley sneers at, who lose their debut to the Lethal Weapons on 11 November 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Michael Thomas"
+   },
+   {
+    "name": "Shawn Wilcox"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dragonfire-cwc-championship-1998"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1998 WWO record to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "hounds-of-hell-wwo",
+  "type": "unit",
+  "name": "Hounds of Hell",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-05-24",
+    "last_seen": "1997-06-11",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-05-24-part-1.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-1.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-2.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-3.html",
+    "note": "Dated from the promotion's own card banner, printed at the head of the posting this tenure is read from.",
+    "entrance_music": {
+     "verbatim": "\"Hell's Bells\" by AC/DC",
+     "title": "Hell's Bells",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "caption": "The Hounds of Hell, a WWO tag team of Death and Hell's Angel who came out to AC/DC's \"Hell's Bells\" behind a casket, beat the Lethal Weapons by countout at Madison Square Garden on 24 May 1997, and beat and buried the Damn Yankees on 11 June 1997.",
+  "caption_asof": {
+   "written": "2026-12-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Death",
+    "character_id": "death-wwo"
+   },
+   {
+    "name": "Hell's Angel",
+    "character_id": "hell-s-angel-wwo"
+   }
+  ]
+ },
+ {
+  "id": "outlaw-immortalz-wwo",
+  "type": "unit",
+  "name": "Outlaw Immortalz",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-06-11",
+    "last_seen": "1997-06-11",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-1.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-2.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-3.html",
+    "note": "Dated from the promotion's own card banner, printed at the head of the posting this tenure is read from.",
+    "entrance_music": {
+     "verbatim": "\"Hit Em Up\"",
+     "title": "Hit Em Up"
+    }
+   }
+  ],
+  "caption": "The Outlaw Immortalz, a WWO tag team of Outlaw and Immortal who came to the ring to \"Hit Em Up\" and lost to Vader X and Wolverine on 11 June 1997.",
+  "caption_asof": {
+   "written": "2026-12-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Outlaw",
+    "character_id": "outlaw-wwo"
+   },
+   {
+    "name": "Immortal",
+    "character_id": "immortal-wwo"
+   }
+  ]
+ },
+ {
+  "id": "damn-yankees-wwo",
+  "type": "unit",
+  "name": "Damn Yankees",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-06-11",
+    "last_seen": "1997-06-11",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-1.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-2.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-3.html",
+    "note": "Dated from the promotion's own card banner, printed at the head of the posting this tenure is read from."
+   }
+  ],
+  "caption": "The Damn Yankees, a WWO tag team of \"Big\" Brandon Frank and \"Yankee Pride\" Greg Bernard, who were beaten and laid in the Hounds of Hell's casket on 11 June 1997.",
+  "caption_asof": {
+   "written": "2026-12-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Big\" Brandon Frank",
+    "character_id": "big-brandon-frank-wwo"
+   },
+   {
+    "name": "\"Yankee Pride\" Greg Bernard",
+    "character_id": "yankee-pride-greg-bernard-wwo"
+   }
+  ]
+ },
+ {
+  "id": "men-from-borneo-wwo",
+  "type": "unit",
+  "name": "Men From Borneo",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-06-11",
+    "last_seen": "1997-06-11",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-1.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-2.html; /promotions/wwo/archive/midweek-extravaganza-1997-06-11-part-3.html",
+    "note": "Dated from the promotion's own card banner, printed at the head of the posting this tenure is read from."
+   }
+  ],
+  "caption": "The Men From Borneo, a WWO tag team of Kain: The Bounty Hunter and Mental Insanity, whose match with the World Leaders on 11 June 1997 ended in a double countout and a brawl into the crowd.",
+  "caption_asof": {
+   "written": "2026-12-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Kain: The Bounty Hunter",
+    "character_id": "kain-the-bounty-hunter-wwo"
+   },
+   {
+    "name": "Mental Insanity",
+    "character_id": "mental-insanity-wwo"
+   }
+  ]
+ },
+ {
+  "id": "continental-connection-wwo",
+  "type": "unit",
+  "name": "Continental Connection",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-03-22",
+    "last_seen": "1997-03-22",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-03-22-part-1.html",
+    "note": "\"Crosscheck\" Randy Bryson and Christopher Stonebreaker, with the Cajun as manager, come out to \"Get Ready for This\" and beat the Dangerous Alliance with a belly to back suplex.",
+    "entrance_music": {
+     "verbatim": "\"Get Ready for This\"",
+     "title": "Get Ready for This"
+    }
+   }
+  ],
+  "caption": "The Continental Connection, Randy Bryson and Christopher Stonebreaker, a WWO tag team who beat the Dangerous Alliance on 22 March 1997.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Randy Bryson",
+    "character_id": "randy-bryson-wwo"
+   },
+   {
+    "name": "Christopher Stonebreaker",
+    "character_id": "christopher-stonebreaker-wwo"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "continental-connection-faw"
+    ],
+    "note": "Shares this billing with records of other federations; nothing on this page joins them, so each stands apart until a page says otherwise."
+   }
+  ]
+ },
+ {
+  "id": "gangstas-wwo",
+  "type": "unit",
+  "name": "Gangstas",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-05-10",
+    "last_seen": "1997-05-10",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-05-10-part-1.html",
+    "note": "Makaveli and Acid Rein, from Los Angeles, come out to \"The World is Mine\" and lose to the World Leaders.",
+    "entrance_music": {
+     "verbatim": "\"The World is Mine\" by the Ice Cubes",
+     "title": "The World is Mine",
+     "artist": "the Ice Cubes"
+    }
+   }
+  ],
+  "caption": "The Gangstas, Makaveli and Acid Rein, a WWO tag team who lost to the World Leaders on 10 May 1997.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Makaveli",
+    "character_id": "makaveli-wwo"
+   },
+   {
+    "name": "Acid Rein",
+    "character_id": "acid-rein-wwo"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "gangstas-eiw-1996"
+    ],
+    "note": "Shares this billing with records of other federations; nothing on this page joins them, so each stands apart until a page says otherwise."
+   }
+  ]
+ },
+ {
+  "id": "ringmasters-wwo",
+  "type": "unit",
+  "name": "RingMasters",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-01-05",
+    "last_seen": "1997-01-05",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-01-05-part-1.html",
+    "note": "The Crippler and Stone Cold lose to the Allies on 5 January 1997 when a clothesline by the Crippler hits his partner."
+   }
+  ],
+  "caption": "The RingMasters, the Crippler and Stone Cold, a WWO tag team who lost to the Allies on 5 January 1997.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "The Crippler",
+    "character_id": "the-crippler-wwo"
+   },
+   {
+    "name": "Stone Cold",
+    "character_id": "stone-cold-wwo"
+   }
+  ]
+ },
+ {
+  "id": "allies-wwo",
+  "type": "unit",
+  "name": "Allies",
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-01-05",
+    "last_seen": "1997-01-05",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwo/archive/saturday-night-slam-1997-01-05-part-1.html",
+    "note": "The American Eagle and Rock Solid Rusty Bowman beat the RingMasters on 5 January 1997 with a bulldog off the top rope by Bowman."
+   }
+  ],
+  "caption": "The Allies, the American Eagle and Rusty Bowman, a WWO tag team who beat the RingMasters on 5 January 1997.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "The American Eagle",
+    "character_id": "the-american-eagle-wwo"
+   },
+   {
+    "name": "Rusty Bowman",
+    "character_id": "rusty-bowman-wwo"
+   }
+  ]
+ },
+ {
+  "id": "bionic-team-wwo",
+  "type": "unit",
+  "name": "Bionic Team",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Stunning\" Stu Stevenson",
+    "character_id": "stu-stevenson-wwo"
+   },
+   {
+    "name": "Pinman",
+    "character_id": "pinman-wwo"
+   }
+  ],
+  "caption": "Stunning Stu Stevenson and Pinman, who beat Insane in the Membrane for the WWO International People's Tag Team Championships on 30 April 1997 after Captain America had made it a title match.",
+  "caption_asof": {
+   "written": "2026-12-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-04-30",
+    "last_seen": "1997-04-30",
+    "source": "the fed's own Wednesday Night Extravaganza script of 30 April 1997 (part 2 of 3), served at /promotions/wwo/archive/wednesday-night-extravaganza-1997-04-30-part-2.html",
+    "note": "Came to the ring with their manager to Jimi Hendrix's \"Purple Haze\" and took the belts from Insane in the Membrane by pinfall at the end of a match in which Pinman cleared Perfect from the floor with a frankensteiner and then used the walking stick on Captain America.",
+    "entrance_music": {
+     "verbatim": "\"Purple Haze\" by Jimi Hendrix",
+     "title": "Purple Haze",
+     "artist": "Jimi Hendrix"
+    }
+   }
+  ]
+ },
+ {
+  "id": "insane-in-the-membrane-wwo",
+  "type": "unit",
+  "name": "Insane in the Membrane",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Captain America",
+    "character_id": "captain-america-wwo"
+   },
+   {
+    "name": "Mental Insanity",
+    "character_id": "mental-insanity-wwo"
+   }
+  ],
+  "caption": "Captain America and Mental Insanity, the defending WWO International People's Tag Team champions, who lost the belts to the Bionic Team on 30 April 1997.",
+  "caption_asof": {
+   "written": "2026-12-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-04-30",
+    "last_seen": "1997-04-30",
+    "source": "the fed's own Wednesday Night Extravaganza script of 30 April 1997 (part 2 of 3), served at /promotions/wwo/archive/wednesday-night-extravaganza-1997-04-30-part-2.html",
+    "note": "Entered as champions to \"Hit Em High\" by the Monstars with Mental Insanity on a leash and a feedbag, and lost the title when Sicoli counted the three on Stevenson's cover.",
+    "entrance_music": {
+     "verbatim": "\"Hit Em High\" by the Monstars",
+     "title": "Hit Em High",
+     "artist": "Monstars"
+    }
+   }
+  ]
+ },
+ {
+  "id": "insiders-wwo",
+  "type": "unit",
+  "name": "The Insiders",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Mean Mason",
+    "character_id": "mean-mason-wwo"
+   },
+   {
+    "name": "Department of Corrections",
+    "character_id": "department-of-corrections-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-11-17",
+    "last_seen": "1997-11-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/monday-night-extravaganza-1997-11-17-part-3.html",
+    "note": "Mean Mason and the Department of Corrections, introduced as the team of the Insiders on the Monday Night Extravaganza of 17 November 1997, where they lose the first round of the International People's Tag Team Championship tournament to Search and Destroy after a brawl that takes in a steel chair and flattens the referee.",
+    "entrance_music": {
+     "verbatim": "\"Destruction to Hell\"",
+     "title": "Destruction to Hell"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-insiders-bcw-newa",
+     "the-insiders-dave-2002",
+     "the-insiders-dwf-motr",
+     "the-insiders-ewa-email",
+     "the-insiders-lcw-1997",
+     "the-insiders-my-world-order-1997",
+     "insiders-wwa-1998",
+     "the-insiders-xrw-1999"
+    ],
+    "note": "Same-named records are held elsewhere; no document of this wing ties this 1997 WWO record to any of them, so the records stay apart."
+   }
+  ],
+  "caption": "Mean Mason and the 421-pound Department of Corrections, beaten by Search and Destroy in the opening round of the WWO's International People's tag team tournament on 17 November 1997.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "search-and-destroy-wwo",
+  "type": "unit",
+  "name": "Search and Destroy",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Search",
+    "character_id": "search-wwo"
+   },
+   {
+    "name": "Destroy",
+    "character_id": "destroy-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1997-11-17",
+    "last_seen": "1997-11-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/monday-night-extravaganza-1997-11-17-part-3.html",
+    "note": "Search and Destroy, who come racing out of the back with Roundhouse and Lancaster Bomber behind them on the Monday Night Extravaganza of 17 November 1997 and beat the Insiders in the first round of the International People's Tag Team Championship tournament, Destroy pinning the Department of Corrections with a reverse bulldog.",
+    "entrance_music": {
+     "verbatim": "the Hoodoo Guru's \"It's all Mine\"",
+     "title": "It's all Mine",
+     "artist": "the Hoodoo Guru"
+    }
+   }
+  ],
+  "caption": "The tag team of Search and Destroy, who turned their International People's tag team tournament match of 17 November 1997 into a brawl and won it on a reverse bulldog.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-good-the-bad-and-the-ugly-wwo",
+  "type": "unit",
+  "name": "The Good, the Bad, and the Ugly",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jim \"The Jailbird\" Bradley",
+    "character_id": "jim-bradley-wwo"
+   },
+   {
+    "name": "Matthew Bradley",
+    "character_id": "matthew-bradley-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Led out by \"Momma\" Maria Bradley."
+   }
+  ],
+  "caption": "Jim \"The Jailbird\" Bradley and Matthew Bradley, who reached the gauntlet final's semi-final at Heatwave 1999 by winning the first battle royal and lost it to Thunderstorm.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "almost-better-wwo",
+  "type": "unit",
+  "name": "Almost Better",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Vanilla Stalka",
+    "character_id": "stalka-wwo"
+   },
+   {
+    "name": "\"Techno\" Nic B",
+    "character_id": "techno-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Billed as a team in the broadcast's own opening video."
+   }
+  ],
+  "caption": "Vanilla Stalka and \"Techno\" Nic B, who entered both Heatwave Gauntlet battle royals in 1999 and whose interference decided the triangle match for \"Mr. Ratings\" Warren Hayes.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "armed-forces-wwo",
+  "type": "unit",
+  "name": "Armed Forces",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "DefCon",
+    "character_id": "defcon-wwo"
+   },
+   {
+    "name": "NavCom",
+    "character_id": "navcom-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "The broadcast announces the battle royal entrant as DefCon and the commentary calls the same man NavCom."
+   }
+  ],
+  "caption": "DefCon and NavCom, the military-gimmick team who entered both Heatwave Gauntlet battle royals in 1999 and brawled at ringside in the World Tag Team Title final.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "armed-forces-cswa",
+     "armed-forces-iiwf"
+    ],
+    "note": "Shares its name with units held in other promotions, whose pages were read: a 1996 CSWA tag team of Battleship and Submarine, and a 1996-97 IIWF military-gimmick team the pages name as NavCom and DefCon, managed by Aaron the Caddy. The IIWF pair's two ring names are the same two this team carries, which is a lead and nothing more; the records stay apart under the no-merge default."
+   }
+  ]
+ },
+ {
+  "id": "made-in-america-wwo",
+  "type": "unit",
+  "name": "Made In America",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Mr. America\" Ilya Olenskaya",
+    "character_id": "ilya-olenskaya-wwo"
+   },
+   {
+    "name": "\"Comrade\" Alexi Gorbachevski",
+    "character_id": "alexi-gorbachevski-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Billed as a team in the broadcast's own opening video."
+   }
+  ],
+  "caption": "\"Mr. America\" Ilya Olenskaya and \"Comrade\" Alexi Gorbachevski, who entered one Heatwave Gauntlet battle royal each in 1999 and won neither.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "will-job-for-food-wwo",
+  "type": "unit",
+  "name": "Will Job For Food",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Izzy",
+    "character_id": "izzy-wwo"
+   },
+   {
+    "name": "Marvin",
+    "character_id": "marvin-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Billed as a team in the broadcast's own opening video."
+   }
+  ],
+  "caption": "Izzy and Marvin, who entered one Heatwave Gauntlet battle royal each in 1999 and both lasted into the closing minutes.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "wild-cards-wwo",
+  "type": "unit",
+  "name": "Wild Cards",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Black\" Jack Baldwin",
+    "character_id": "jack-baldwin-wwo"
+   },
+   {
+    "name": "\"The Gambler\" Judd Marley",
+    "character_id": "judd-marley-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Billed as a team in the broadcast's own opening video."
+   }
+  ],
+  "caption": "\"Black\" Jack Baldwin and \"The Gambler\" Judd Marley, led out by \"The Godfather\" Vido Scapelli, who entered one Heatwave Gauntlet battle royal each in 1999.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "wild-cards-cwo"
+    ],
+    "note": "Shares its name with records held in other promotions; no roster, operator or document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "fruits-and-nuts-wwo",
+  "type": "unit",
+  "name": "Fruits and Nuts",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Roger \"The Squirrel Boy\" Panagua",
+    "character_id": "roger-panagua-wwo"
+   },
+   {
+    "name": "\"The Mighty Wombat\" Doug Squib",
+    "character_id": "doug-squib-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Billed as a team in the broadcast's own opening video."
+   }
+  ],
+  "caption": "Roger \"The Squirrel Boy\" Panagua and \"The Mighty Wombat\" Doug Squib, whose Heatwave Gauntlet ended with Panagua thrown out first and Squib attacked before his own bell.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "gentlemens-club-wwo",
+  "type": "unit",
+  "name": "Gentlemen's Club",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Latin Lightning\" Al Perez",
+    "character_id": "al-perez-wwo"
+   },
+   {
+    "name": "\"Playboy\" Jude St. Claire",
+    "character_id": "jude-st-claire-wwo"
+   },
+   {
+    "name": "Johnny Detson",
+    "character_id": "johnny-detson-rspwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "St. Claire and Detson sided with \"Money Driven\" Mike Sebastian in the six-man tag."
+   }
+  ],
+  "caption": "\"Latin Lightning\" Al Perez, \"Playboy\" Jude St. Claire and Johnny Detson, whose two Heatwave 1999 matches ended in a loss for Perez and a win in the six-man tag.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-outlaws-wwo",
+  "type": "unit",
+  "name": "The Outlaws",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Doc Holliday",
+    "character_id": "doc-holliday-wwo"
+   },
+   {
+    "name": "Brett Maverick",
+    "character_id": "brett-maverick-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1999-10-24",
+    "last_seen": "1999-10-24",
+    "source": "The promotion's own Heatwave 1999 broadcast, posted to rec.sport.pro-wrestling.fantasy on 24 October 1999 (message G0uDAKNtGBMJ\t1999-10-24\twwo\t56512\t[WWO] Heatwave 1999), read cover to cover.",
+    "note": "Billed by the ring announcer as the Outlaws."
+   }
+  ],
+  "caption": "Doc Holliday and Brett Maverick, who walked out as a team at Heatwave 1999 in Cleveland, Ohio.",
+  "caption_asof": {
+   "written": "2026-12-12",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-outlaws-hiwf",
+     "the-outlaws-iwalliance-2007",
+     "the-outlaws-raw-florida-2002",
+     "the-outlaws-rspwf",
+     "the-outlaws-uwf-mar96",
+     "the-outlaws-wcwf-world-class-2000"
+    ],
+    "note": "Shares its name with units held in other promotions, whose pages were read: a hardcore HIWF stable of 1997-98, a 2008 Evolution tag team, a 2002 RAW-Florida pair, a 2006 UWF gunslinger team of Doc Holliday and Brent Maverick, a 2001 WCWF pair, and a team ranked in the RSPWF Top 200 Tag Teams for 1998 as Brent Maverick and Doc Holliday. The two gunslinger ring names are a lead and nothing more; the records stay apart under the no-merge default."
+   }
+  ]
+ },
+ {
+  "id": "the-revolution-wwo",
+  "type": "unit",
+  "name": "The Revolution",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "L'Ordonnateur",
+    "character_id": "l-ordonnateur-wwo"
+   },
+   {
+    "name": "Priam",
+    "character_id": "priam-wwo"
+   },
+   {
+    "name": "Ixion",
+    "character_id": "ixion-wwo"
+   },
+   {
+    "name": "Mentor",
+    "character_id": "mentor-wwo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwo",
+    "first_seen": "1998-05-05",
+    "last_seen": "1998-05-05",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/wwo/archive/superstar-showcase-1998-05-05-part-1.html",
+    "note": "Announced on the Superstar Showcase of 5 May 1998 as L'Ordonnateur, Priam and Ixion at a combined 889 pounds with Mentor beside them, and they beat the Dangerous Alliance when Priam pins Mr. Arrogant after an Airbomb jumping powerbomb.",
+    "entrance_music": {
+     "verbatim": "\"Trisette Etude\" by Chopin",
+     "title": "Trisette Etude",
+     "artist": "Chopin"
+    }
+   }
+  ],
+  "caption": "The stable of L'Ordonnateur, Priam and Ixion, who come to the ring with Mentor at a combined 889 pounds and beat the Dangerous Alliance in a six-man tag at the Mexico City Showcase of 5 May 1998.",
+  "caption_asof": {
+   "written": "2026-12-18",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-revolution-armageddon-1999",
+     "the-revolution-cwo",
+     "euwc-the-revolution",
+     "the-r-p-a",
+     "aj-morales-guerreros-of-lucha-2016",
+     "the-rev-pwsr-2008",
+     "revolution-swf-baltimore-1997",
+     "josie-saito-tswf-2011",
+     "the-revolution-wiwo-1997"
+    ],
+    "note": "Same-named records are on file under other wings or are not yet served; none is tied to the WWO's own by a document of the WWO, so the records stay apart."
+   }
+  ]
+ }
+]

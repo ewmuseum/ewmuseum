@@ -1,0 +1,945 @@
+[
+ {
+  "id": "stud-stable-wcl",
+  "type": "unit",
+  "name": "The Stud Stable",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Francine",
+    "character_id": "francine-wcl"
+   },
+   {
+    "name": "Steve Austin",
+    "character_id": "steve-austin-wcl"
+   },
+   {
+    "name": "Hunter Hearst Helmsley",
+    "character_id": "hunter-hearst-helmsley-wcl"
+   },
+   {
+    "name": "Chris Benoit",
+    "character_id": "chris-benoit-wcl"
+   },
+   {
+    "name": "Too Cold Scorpio",
+    "character_id": "too-cold-scorpio-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-04-29",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Steve Austin, Hunter Hearst Helmsley, Chris Benoit, Too Cold Scorpio",
+    "source": "/promotions/wcl/archive/wcw-listen-up-1997-04-29.html; /promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Steve Austin, Hunter Hearst Helmsley, Chris Benoit, Too Cold Scorpio, managed by Francine."
+   }
+  ],
+  "caption": "The Stud Stable, a stable of World Class Wrestling in May 1997: Steve Austin, Hunter Hearst Helmsley, Chris Benoit, Too Cold Scorpio, managed by Francine.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "stud-stable-apw"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: the-stud-stable-extremely-violent-championship-wrestling-1999."
+   }
+  ]
+ },
+ {
+  "id": "extreme-team-wcl",
+  "type": "unit",
+  "name": "The Extreme Team",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Beulah",
+    "character_id": "beulah-wcl"
+   },
+   {
+    "name": "The Sandman",
+    "character_id": "the-sandman-wcl"
+   },
+   {
+    "name": "Tommy Dreamer",
+    "character_id": "tommy-dreamer-wcl"
+   },
+   {
+    "name": "Taz",
+    "character_id": "taz-wcl"
+   },
+   {
+    "name": "Sabu",
+    "character_id": "sabu-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: The Sandman, Tommy Dreamer, Taz, Sabu",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: The Sandman, Tommy Dreamer, Taz, Sabu, managed by Beulah."
+   }
+  ],
+  "caption": "The Extreme Team, a stable of World Class Wrestling in May 1997: The Sandman, Tommy Dreamer, Taz, Sabu, managed by Beulah.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "extreme-team-empire-state-1997",
+     "extreme-team-wiw-1997",
+     "wpwf-extreme-team"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: the-extreme-team-brutal-wrestling-federation-1998."
+   }
+  ]
+ },
+ {
+  "id": "new-horsemen-wcl",
+  "type": "unit",
+  "name": "The New Horsemen",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Sable",
+    "character_id": "sable-wcl"
+   },
+   {
+    "name": "Ric Flair",
+    "character_id": "ric-flair-wcl"
+   },
+   {
+    "name": "The Giant",
+    "character_id": "the-giant-wcl"
+   },
+   {
+    "name": "Dean Malenko",
+    "character_id": "dean-malenko-wcl"
+   },
+   {
+    "name": "Sid",
+    "character_id": "sid-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Ric Flair, The Giant, Dean Malenko, Sid",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Ric Flair, The Giant, Dean Malenko, Sid, managed by Sable."
+   }
+  ],
+  "caption": "The New Horsemen, a stable of World Class Wrestling in May 1997: Ric Flair, The Giant, Dean Malenko, Sid, managed by Sable.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "hart-foundation-wcl",
+  "type": "unit",
+  "name": "The Hart Foundation",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Sunny",
+    "character_id": "sunny-wcl"
+   },
+   {
+    "name": "Bret Hart",
+    "character_id": "bret-hart-wcl"
+   },
+   {
+    "name": "Brian Pillman",
+    "character_id": "brian-pillman-wcl"
+   },
+   {
+    "name": "Owen Hart",
+    "character_id": "owen-hart-wcl"
+   },
+   {
+    "name": "Davey Boy Smith",
+    "character_id": "davey-boy-smith-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Bret Hart, Brian Pillman, Owen Hart, Davey Boy Smith",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Bret Hart, Brian Pillman, Owen Hart, Davey Boy Smith, managed by Sunny."
+   }
+  ],
+  "caption": "The Hart Foundation, a stable of World Class Wrestling in May 1997: Bret Hart, Brian Pillman, Owen Hart, Davey Boy Smith, managed by Sunny.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hart-foundation-lcw-legends-2005",
+     "the-hart-foundation-ebwf-2001",
+     "the-hart-foundation-ecw-worldwide-nevermore",
+     "the-hart-foundation-rswa"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: the-hart-foundation-my-world-order-1997."
+   }
+  ]
+ },
+ {
+  "id": "brute-force-wcl",
+  "type": "unit",
+  "name": "Brute Force",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Bobby Heenan",
+    "character_id": "bobby-heenan-wcl"
+   },
+   {
+    "name": "Raven",
+    "character_id": "raven-wcl"
+   },
+   {
+    "name": "Rocky Maivia",
+    "character_id": "rocky-maivia-wcl"
+   },
+   {
+    "name": "The Undertaker",
+    "character_id": "the-undertaker-wcl"
+   },
+   {
+    "name": "Ahmed Johnson",
+    "character_id": "ahmed-johnson-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Raven, Rocky Maivia, The Undertaker, Ahmed Johnson",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Raven, Rocky Maivia, The Undertaker, Ahmed Johnson, managed by Bobby Heenan."
+   }
+  ],
+  "caption": "Brute Force, a stable of World Class Wrestling in May 1997: Raven, Rocky Maivia, The Undertaker, Ahmed Johnson, managed by Bobby Heenan.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "brute-force",
+     "brute-force-fwlnet"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "mysterious-militia-wcl",
+  "type": "unit",
+  "name": "The Mysterious Militia",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "JJ Dillon",
+    "character_id": "jj-dillon-wcl"
+   },
+   {
+    "name": "Sting",
+    "character_id": "sting-wcl"
+   },
+   {
+    "name": "Glacier",
+    "character_id": "glacier-wcl"
+   },
+   {
+    "name": "Scott Steiner",
+    "character_id": "scott-steiner-wcl"
+   },
+   {
+    "name": "Rick Steiner",
+    "character_id": "rick-steiner-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Sting, Glacier, Scott Steiner, Rick Steiner",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Sting, Glacier, Scott Steiner, Rick Steiner, managed by JJ Dillon."
+   }
+  ],
+  "caption": "The Mysterious Militia, a stable of World Class Wrestling in May 1997: Sting, Glacier, Scott Steiner, Rick Steiner, managed by JJ Dillon.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "bwo-wcl",
+  "type": "unit",
+  "name": "bWo",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Missy Hyatt",
+    "character_id": "missy-hyatt-wcl"
+   },
+   {
+    "name": "Big Stevie Cool",
+    "character_id": "big-stevie-cool-wcl"
+   },
+   {
+    "name": "Rick Rude",
+    "character_id": "rick-rude-wcl"
+   },
+   {
+    "name": "Shane Douglass",
+    "character_id": "shane-douglass-wcl"
+   },
+   {
+    "name": "Brian Lee",
+    "character_id": "brian-lee-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-04-19",
+    "last_seen": "1997-05-03",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Big Stevie Cool, Rick Rude, Shane Douglass, Brian Lee",
+    "source": "/promotions/wcl/rp/wcl-signings-interview-1997-04-19.html; /promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html",
+    "note": "Listed as a stable on the fed's roster: Big Stevie Cool, Rick Rude, Shane Douglass, Brian Lee, managed by Missy Hyatt."
+   }
+  ],
+  "caption": "bWo, a stable of World Class Wrestling in May 1997: Big Stevie Cool, Rick Rude, Shane Douglass, Brian Lee, managed by Missy Hyatt.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "bwo-fwo-1998",
+     "bwo-pwe-inc"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: bwo-piwa."
+   }
+  ]
+ },
+ {
+  "id": "madusas-stable-wcl",
+  "type": "unit",
+  "name": "Madusa's Stable",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Madusa",
+    "character_id": "madusa-wcl"
+   },
+   {
+    "name": "Marty Jannetty",
+    "character_id": "marty-jannetty-wcl"
+   },
+   {
+    "name": "Chris Candido",
+    "character_id": "chris-candido-wcl"
+   },
+   {
+    "name": "Steven Regal",
+    "character_id": "steven-regal-wcl"
+   },
+   {
+    "name": "Al Snow",
+    "character_id": "al-snow-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Marty Jannetty, Chris Candido, Steven Regal, Al Snow",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Marty Jannetty, Chris Candido, Steven Regal, Al Snow, managed by Madusa."
+   }
+  ],
+  "caption": "Madusa's Stable, a stable of World Class Wrestling in May 1997: Marty Jannetty, Chris Candido, Steven Regal, Al Snow, managed by Madusa.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "marlenas-stable-wcl",
+  "type": "unit",
+  "name": "Marlena's Stable",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Marlena",
+    "character_id": "marlena-wcl"
+   },
+   {
+    "name": "Goldust",
+    "character_id": "goldust-wcl"
+   },
+   {
+    "name": "Randy Savage",
+    "character_id": "randy-savage-wcl"
+   },
+   {
+    "name": "Ultimate Warrior",
+    "character_id": "ultimate-warrior-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Goldust, Randy Savage, Ultimate Warrior",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Goldust, Randy Savage, Ultimate Warrior, managed by Marlena."
+   }
+  ],
+  "caption": "Marlena's Stable, a stable of World Class Wrestling in May 1997: Goldust, Randy Savage, Ultimate Warrior, managed by Marlena.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "the-boyz-wcl",
+  "type": "unit",
+  "name": "The Boyz",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Harvey Wippleman",
+    "character_id": "harvey-wippleman-wcl"
+   },
+   {
+    "name": "Shawn Michaels",
+    "character_id": "shawn-michaels-wcl"
+   },
+   {
+    "name": "Scott Hall",
+    "character_id": "scott-hall-wcl"
+   },
+   {
+    "name": "Lex Luger",
+    "character_id": "lex-luger-wcl"
+   },
+   {
+    "name": "Buff Bagwell",
+    "character_id": "buff-bagwell-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-03",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Shawn Michaels, Scott Hall, Lex Luger, Buff Bagwell",
+    "source": "/promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Shawn Michaels, Scott Hall, Lex Luger, Buff Bagwell, managed by Harvey Wippleman."
+   }
+  ],
+  "caption": "The Boyz, a stable of World Class Wrestling in May 1997: Shawn Michaels, Scott Hall, Lex Luger, Buff Bagwell, managed by Harvey Wippleman.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "the-untouchables-wcl",
+  "type": "unit",
+  "name": "The Untouchables",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jim Cornette",
+    "character_id": "jim-cornette-wcl"
+   },
+   {
+    "name": "Chris Jericho",
+    "character_id": "chris-jericho-wcl"
+   },
+   {
+    "name": "Syxx",
+    "character_id": "syxx-wcl"
+   },
+   {
+    "name": "Kevin Nash",
+    "character_id": "kevin-nash-wcl"
+   },
+   {
+    "name": "Diamond Dallas Page",
+    "character_id": "diamond-dallas-page-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-03",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Chris Jericho, Syxx, Kevin Nash, Diamond Dallas Page",
+    "source": "/promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Chris Jericho, Syxx, Kevin Nash, Diamond Dallas Page, managed by Jim Cornette."
+   }
+  ],
+  "caption": "The Untouchables, a stable of World Class Wrestling in May 1997: Chris Jericho, Syxx, Kevin Nash, Diamond Dallas Page, managed by Jim Cornette.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-untouchables-aawc",
+     "the-untouchables-bcw-newa",
+     "the-untouchables-chz",
+     "the-untouchables-core-wrestling-2002",
+     "the-untouchables-iga-2003",
+     "the-untouchables-pwa-pioneer"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "legion-of-doom-wcl",
+  "type": "unit",
+  "name": "The Legion of Doom",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Paul Ellering",
+    "character_id": "paul-ellering-wcl"
+   },
+   {
+    "name": "Hawk",
+    "character_id": "hawk-wcl"
+   },
+   {
+    "name": "Animal",
+    "character_id": "animal-wcl"
+   },
+   {
+    "name": "Yokozuna",
+    "character_id": "yokozuna-wcl"
+   },
+   {
+    "name": "Nikita Koloff",
+    "character_id": "nikita-koloff-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-03",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Hawk, Animal, Yokozuna, Nikita Koloff",
+    "source": "/promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Hawk, Animal, Yokozuna, Nikita Koloff, managed by Paul Ellering."
+   }
+  ],
+  "caption": "The Legion of Doom, a stable of World Class Wrestling in May 1997: Hawk, Animal, Yokozuna, Nikita Koloff, managed by Paul Ellering.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legion-of-doom-wcotw",
+     "the-legion-of-doom-ewa-email",
+     "the-legion-of-doom-wewa-alliance-2010",
+     "wpwf-legion-of-doom"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "money-inc-wcl",
+  "type": "unit",
+  "name": "Money Inc.",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Debra McMichael"
+   },
+   {
+    "name": "Ted DiBiase",
+    "character_id": "ted-dibiase-wcl"
+   },
+   {
+    "name": "Irwin R. Schyster",
+    "character_id": "irwin-r-schyster-wcl"
+   },
+   {
+    "name": "Rocco Rock",
+    "character_id": "rocco-rock-wcl"
+   },
+   {
+    "name": "Johnny Grunge"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-10",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable: Ted DiBiase, Irwin R. Schyster, Rocco Rock, Johnny Grunge",
+    "source": "/promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Listed as a stable on the fed's roster: Ted DiBiase, Irwin R. Schyster, Rocco Rock, Johnny Grunge, managed by Debra McMichael."
+   }
+  ],
+  "caption": "Money Inc., a stable of World Class Wrestling in May 1997: Ted DiBiase, Irwin R. Schyster, Rocco Rock, Johnny Grunge, managed by Debra McMichael.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "money-inc-cwo",
+     "money-inc-iaw-1999"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "steiner-brothers-wcl",
+  "type": "unit",
+  "name": "The Steiner Brothers",
+  "aka": [
+   "The Steiner Bros."
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Scott Steiner",
+    "character_id": "scott-steiner-wcl"
+   },
+   {
+    "name": "Rick Steiner",
+    "character_id": "rick-steiner-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-01",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "source": "/promotions/wcl/archive/wcw-wrestlepainia-1997-05-01.html; /promotions/wcl/archive/wcw-saturday-night-showdown-newsletter-1-1997-05-03.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Billed as a tag team on the fed's cards and newsletters: Scott Steiner and Rick Steiner."
+   }
+  ],
+  "caption": "The Steiner Brothers, a tag team of World Class Wrestling in May 1997: Scott Steiner and Rick Steiner.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "steiner-bros-xwf-uwow",
+     "steiner-brothers-uwow",
+     "steiner-brothers-vwa-virtual-1995",
+     "the-steiner-brothers-wewa-alliance-2010"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: steiner-brothers-rwa-1997."
+   }
+  ]
+ },
+ {
+  "id": "harlem-heat-wcl",
+  "type": "unit",
+  "name": "Harlem Heat",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Booker T",
+    "character_id": "booker-t-wcl"
+   },
+   {
+    "name": "Stevie Ray",
+    "character_id": "stevie-ray-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-10",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "source": "/promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Billed as a tag team on the fed's cards and newsletters: Booker T and Stevie Ray."
+   }
+  ],
+  "caption": "Harlem Heat, a tag team of World Class Wrestling in May 1997: Booker T and Stevie Ray.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "harlem-heat-ewa-email",
+     "harlem-heat-uwow",
+     "harlem-heat-vwa-virtual-1995",
+     "harlem-heat-xwf-uwow",
+     "newcowf-1997-harlem-heat",
+     "stevie-ray-xwf-uwow"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: harlem-heat-rwa-1997."
+   }
+  ]
+ },
+ {
+  "id": "road-warriors-wcl",
+  "type": "unit",
+  "name": "The Road Warriors",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Hawk",
+    "character_id": "hawk-wcl"
+   },
+   {
+    "name": "Animal",
+    "character_id": "animal-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-10",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "source": "/promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Billed as a tag team on the fed's cards and newsletters: Hawk and Animal."
+   }
+  ],
+  "caption": "The Road Warriors, a tag team of World Class Wrestling in May 1997: Hawk and Animal.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legion-of-doom-uwow",
+     "road-warriors-ecw-efed-2024",
+     "road-warriors-uwf-uwow",
+     "road-warriors-wcotw",
+     "the-legion-of-doom-ewa-email",
+     "the-road-warriors-rswa",
+     "the-road-warriors-wewa-alliance-2010"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it."
+   }
+  ]
+ },
+ {
+  "id": "demolition-wcl",
+  "type": "unit",
+  "name": "Demolition",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Ax",
+    "character_id": "ax-wcl"
+   },
+   {
+    "name": "Smash",
+    "character_id": "smash-wcl"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wcl",
+    "first_seen": "1997-05-10",
+    "last_seen": "1997-05-10",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "source": "/promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-1.html; /promotions/wcl/archive/wcw-newsletter-2-saturday-night-showdown-1997-05-10-part-2.html",
+    "note": "Billed as a tag team on the fed's cards and newsletters: Ax and Smash."
+   }
+  ],
+  "caption": "Demolition, a tag team of World Class Wrestling in May 1997: Ax and Smash.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "ax-xwf-uwow",
+     "crush-xwf-uwow",
+     "demolition-cwo",
+     "demolition-lcw-legends-2005",
+     "demolition-paw",
+     "demolition-rspwf",
+     "demolition-rswa",
+     "demolition-uwf-uwow",
+     "demolition-uwow",
+     "demolition-vwa-virtual-1995",
+     "demolition-wiw-ng",
+     "demolition-xwf-uwow",
+     "smash-xwf-uwow",
+     "wpwf-demolition"
+    ],
+    "note": "A same-named unit of another fed; this fed's unit of the real performers on its own roster and cards shares no storyline with it. The same-named units of other leagues not yet on the site: demolition-triple-a-wrestling-1998, demolition-wfoew-1995. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: demolition-mbc-1998."
+   }
+  ]
+ }
+]

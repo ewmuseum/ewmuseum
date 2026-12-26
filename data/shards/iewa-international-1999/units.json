@@ -1,0 +1,292 @@
+[
+ {
+  "id": "the-force-iewa-international-1999",
+  "type": "unit",
+  "name": "The Force",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Omen",
+    "character_id": "omen-iewa-international-1999"
+   },
+   {
+    "name": "Boltz",
+    "character_id": "boltz-rspwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-03-20",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/update-3-1999-03-20.html; /promotions/iewa-international-1999/archive/update-4-1999-03-26.html; /promotions/iewa-international-1999/archive/tnu-1999-04-07-part-1.html",
+    "note": "Loses the first IEWA tag match to Hostile Takeover, Tuesday Night Unchained, 7 April 1999."
+   }
+  ],
+  "caption": "The Force, Omen and Boltz, who meet Hostile Takeover in the first tag team match in IEWA history on Tuesday Night Unchained of 7 April 1999 and lose when Outlaw hits Omen with a chair behind the referee's back.",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "hostile-takeover-iewa-international-1999",
+  "type": "unit",
+  "name": "Hostile Takeover",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Outlaw",
+    "character_id": "outlaw-iewa-international-1999"
+   },
+   {
+    "name": "Bullet",
+    "character_id": "bullet-iewa-international-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-04-07",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/fne-1999-04-07-hour-1-part-2.html; /promotions/iewa-international-1999/archive/fne-1999-04-07-hour-1-part-3.html; /promotions/iewa-international-1999/archive/tnu-1999-04-07-part-1.html",
+    "note": "Beats The Force in the first IEWA tag match on Tuesday Night Unchained and teams up in the Friday Night Explosion battle royal, 7 April 1999."
+   }
+  ],
+  "caption": "Hostile Takeover, Bullet and Outlaw, who announce themselves from the shadows on Tuesday Night Unchained of 7 April 1999, win the first IEWA tag team match over The Force, and work as a team in the Friday battle royal.",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hostile-takeover-mcw-motor-city",
+     "hostile-takeover-re-raw"
+    ],
+    "note": "Same-named teams are on record elsewhere; no served document ties this IEWA team to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "hooligans-y2k-iewa-international-1999",
+  "type": "unit",
+  "name": "Hooligans Y2K",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Scotty Johnson",
+    "character_id": "scotty-johnson-iewa-international-1999"
+   },
+   {
+    "name": "\"Trouble\" Travis Stone",
+    "character_id": "travis-stone-iewa-international-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-04-07",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/update-7-1999-04-07.html; /promotions/iewa-international-1999/archive/update-9-1999-04-07.html",
+    "note": "On the tag team roster of Updates 7 and 9 and booked against the Brotherhood Clan, 7 April 1999."
+   }
+  ],
+  "caption": "Hooligans Y2K, Scotty Johnson and \"Truoble\" Travis Stone, a tag team on the IEWA roster of Updates 7 and 9 (7 April 1999), booked against the Brotherhood Clan on the coming Tuesday Night Unchained.",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hooligans-y2k-ilpw-1999"
+    ],
+    "note": "Same-named teams are on record elsewhere; no served document ties this IEWA team to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "brotherhood-clan-iewa-international-1999",
+  "type": "unit",
+  "name": "The Brotherhood Clan",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Tu Pac\" Shorty Knight",
+    "character_id": "tupac-knight-iewa-international-1999"
+   },
+   {
+    "name": "Wasp",
+    "character_id": "the-wasp-iewa-international-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-04-07",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/update-7-1999-04-07.html; /promotions/iewa-international-1999/archive/update-9-1999-04-07.html",
+    "note": "On the tag team roster of Updates 7 and 9 and booked against Hooligans Y2K, 7 April 1999."
+   }
+  ],
+  "caption": "The Brotherhood Clan, \"Tu Pac\" Shorty Knight and the Wasp, a tag team on the IEWA roster of Updates 7 and 9 (7 April 1999), booked against Hooligans Y2K on the coming Tuesday Night Unchained.",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "bad-blood-association-iewa-international-1999",
+  "type": "unit",
+  "name": "Bad Blood Association",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Volitale\" Steven Stryker",
+    "character_id": "steven-stryker-iewa-international-1999"
+   },
+   {
+    "name": "\"Mr X-Treme\" Jake Cage",
+    "character_id": "jake-cage-iewa-international-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-04-07",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/update-9-1999-04-07.html",
+    "note": "On the tag team roster of Update 9, 7 April 1999."
+   }
+  ],
+  "caption": "The Bad Blood Association, \"Volitale\" Steven Stryker and \"Mr X-Treme\" Jake Cage, a tag team listed on the IEWA roster of Update 9 (7 April 1999) with a 0-0-0 record.",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "hardcore-badasses-iewa-international-1999",
+  "type": "unit",
+  "name": "Hardcore Badasses",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Steve Timmons",
+    "character_id": "steve-timmons-iewa-international-1999"
+   },
+   {
+    "name": "RJ \"HoTRoD\" RiCaRdo",
+    "character_id": "rj-ricardo-iewa-international-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-03-20",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/update-3-1999-03-20.html; /promotions/iewa-international-1999/archive/update-4-1999-03-26.html; /promotions/iewa-international-1999/archive/update-7-1999-04-07.html; /promotions/iewa-international-1999/archive/update-9-1999-04-07.html",
+    "note": "First on the tag team roster of Updates 7 and 9, 7 April 1999."
+   }
+  ],
+  "caption": "The Hardcore Badasses, Steve Timmons and RJ \"HoTRoD\" RiCaRdo, the first tag team on the IEWA roster of Updates 7 and 9 (7 April 1999).",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sexy-and-stunning-iewa-international-1999",
+  "type": "unit",
+  "name": "Sexy And Stunning",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Fletch Johnson",
+    "character_id": "fletch-johnson-iewa-international-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "iewa-international-1999",
+    "first_seen": "1999-03-20",
+    "last_seen": "1999-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/iewa-international-1999/archive/update-3-1999-03-20.html; /promotions/iewa-international-1999/archive/update-4-1999-03-26.html; /promotions/iewa-international-1999/archive/update-7-1999-04-07.html; /promotions/iewa-international-1999/archive/update-9-1999-04-07.html",
+    "note": "On the tag team roster of Updates 7 and 9, 7 April 1999; the partner prints as ?????."
+   }
+  ],
+  "caption": "Sexy And Stunning, a tag team on the IEWA roster of Updates 7 and 9 (7 April 1999) at 0-0-0: Fletch Johnson and a partner the roster prints only as ?????.",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

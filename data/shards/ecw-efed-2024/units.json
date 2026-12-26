@@ -1,0 +1,204 @@
+[
+ {
+  "id": "undisputed-era-ecw-efed-2024",
+  "type": "unit",
+  "name": "Undisputed Era",
+  "unit_kind": "tag-team",
+  "caption": "EC F'N W's staging of the tag team of Kyle O'Reilly and Bobby Fish, who beat the Dudley Boys on the first ECW Anarchy of December 2024 and were billed for the four-corners match for the ECW World Tag Team Titles.",
+  "tenures": [
+   {
+    "promotion": "ecw-efed-2024",
+    "first_seen": "2024-12-15",
+    "last_seen": "2024-12-29",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/ecw-efed-2024/archive/anarchy-2024-12-15.html; promotions/ecw-efed-2024/archive/huge-development-for-tag-team-scene-2024-12-16.html; promotions/ecw-efed-2024/archive/anarchy-card-2024-12-29.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Kyle O'Reilly",
+    "character_id": "kyle-oreilly-ecw-efed-2024"
+   },
+   {
+    "name": "Bobby Fish",
+    "character_id": "bobby-fish-ecw-efed-2024"
+   }
+  ]
+ },
+ {
+  "id": "dudley-boys-ecw-efed-2024",
+  "type": "unit",
+  "name": "Dudley Boys",
+  "unit_kind": "tag-team",
+  "caption": "EC F'N W's staging of the tag team of Bubba Ray and D-Von, who lost the new era's first match at Barely Legal in December 2024 and lost again on ECW Anarchy, Bubba with his knee hurt.",
+  "tenures": [
+   {
+    "promotion": "ecw-efed-2024",
+    "first_seen": "2024-12-01",
+    "last_seen": "2024-12-15",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/ecw-efed-2024/archive/barely-legal-2024-12-01.html; promotions/ecw-efed-2024/archive/anarchy-2024-12-15.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Bubba Ray Dudley",
+    "character_id": "bubba-ray-dudley-ecw-efed-2024"
+   },
+   {
+    "name": "D-Von Dudley",
+    "character_id": "d-von-dudley-ecw-efed-2024"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-dudley-boys-ebwf-2001",
+     "the-dudley-boys-ecw-worldwide-nevermore",
+     "the-dudley-boys-wewa-alliance-2010"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own character, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "age-of-the-fall-ecw-efed-2024",
+  "type": "unit",
+  "name": "Age of the Fall",
+  "unit_kind": "tag-team",
+  "caption": "EC F'N W's staging of the team of Jimmy Jacobs and Tyler Black, with Lacey, Mandy Leon and Delirious at their side, who beat the Dudley Boys at Barely Legal in December 2024 and fought the Road Warriors to no contest.",
+  "tenures": [
+   {
+    "promotion": "ecw-efed-2024",
+    "first_seen": "2024-12-01",
+    "last_seen": "2024-12-16",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/ecw-efed-2024/archive/barely-legal-2024-12-01.html; promotions/ecw-efed-2024/archive/anarchy-2024-12-15.html; promotions/ecw-efed-2024/archive/huge-development-for-tag-team-scene-2024-12-16.html",
+    "entrance_music": {
+     "verbatim": "\"The Haunted\" by Walls of Jericho",
+     "title": "The Haunted",
+     "artist": "Walls of Jericho"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Jimmy Jacobs",
+    "character_id": "jimmy-jacobs-ecw-efed-2024"
+   },
+   {
+    "name": "Tyler Black",
+    "character_id": "tyler-black-ecw-efed-2024"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-age-of-the-fall-league-of-champions-2007"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own character, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "road-warriors-ecw-efed-2024",
+  "type": "unit",
+  "name": "Road Warriors",
+  "unit_kind": "tag-team",
+  "caption": "EC F'N W's staging of the tag team of Hawk and Animal, with Luna Vachon, whose ECW Anarchy match with the Age of the Fall in December 2024 was thrown out.",
+  "tenures": [
+   {
+    "promotion": "ecw-efed-2024",
+    "first_seen": "2024-12-01",
+    "last_seen": "2024-12-16",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/ecw-efed-2024/archive/barely-legal-2024-12-01.html; promotions/ecw-efed-2024/archive/anarchy-2024-12-15.html; promotions/ecw-efed-2024/archive/huge-development-for-tag-team-scene-2024-12-16.html",
+    "entrance_music": {
+     "verbatim": "\"Highway to Hell\" by AC/DC",
+     "title": "Highway to Hell",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Hawk",
+    "character_id": "hawk-ecw-efed-2024"
+   },
+   {
+    "name": "Animal",
+    "character_id": "animal-ecw-efed-2024"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legion-of-doom-uwow",
+     "road-warriors-uwf-uwow",
+     "road-warriors-wcotw",
+     "the-legion-of-doom-ewa-email",
+     "the-road-warriors-rswa",
+     "the-road-warriors-wewa-alliance-2010"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own character, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "old-school-heroes-ecw-efed-2024",
+  "type": "unit",
+  "name": "Old School Heroes",
+  "unit_kind": "tag-team",
+  "caption": "EC F'N W's staging of the tag team of Steve Corino and Dusty Rhodes, who beat Matt Menard and Angelo Parker on the first ECW Anarchy of December 2024.",
+  "tenures": [
+   {
+    "promotion": "ecw-efed-2024",
+    "first_seen": "2024-12-01",
+    "last_seen": "2024-12-16",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/ecw-efed-2024/archive/barely-legal-2024-12-01.html; promotions/ecw-efed-2024/archive/anarchy-2024-12-15.html; promotions/ecw-efed-2024/archive/huge-development-for-tag-team-scene-2024-12-16.html",
+    "entrance_music": {
+     "verbatim": "\"Old School Style\" by Boner",
+     "title": "Old School Style",
+     "artist": "Boner"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Steve Corino",
+    "character_id": "steve-corino-ecw-efed-2024"
+   },
+   {
+    "name": "Dusty Rhodes",
+    "character_id": "dusty-rhodes-ecw-efed-2024"
+   }
+  ]
+ }
+]

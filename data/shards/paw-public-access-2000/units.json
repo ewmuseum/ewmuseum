@@ -1,0 +1,120 @@
+[
+ {
+  "id": "rising-sons-paw-public-access-2000",
+  "type": "unit",
+  "name": "the Rising Sons",
+  "caption": "The tag team of Hiroshima Nagasaki and Jake Morgan, feuding with Justin Hart and Drake Russell through the promotion's early 2001 cards.",
+  "caption_asof": {
+   "written": "2026-09-21",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Hiroshima Nagasaki",
+    "character_id": "hiroshima-nagasaki-paw-public-access-2000"
+   },
+   {
+    "name": "Jake Morgan",
+    "character_id": "jake-morgan-30mc-2001"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "paw-public-access-2000",
+    "first_seen": "2001-01-21",
+    "last_seen": "2001-02-04",
+    "role": "other",
+    "roles": [
+     "other"
+    ],
+    "source": "the promotion's own January-February 2001 television tapings; named by the promotion's own authority figure"
+   }
+  ]
+ },
+ {
+  "id": "black-ravens-paw-public-access-2000",
+  "type": "unit",
+  "name": "the Black Ravens",
+  "caption": "A masked tag team aligned with Hiroshima Nagasaki's faction.",
+  "caption_asof": {
+   "written": "2026-09-21",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0
+   }
+  },
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "paw-public-access-2000",
+    "first_seen": "2001-01-07",
+    "last_seen": "2001-01-07",
+    "role": "other",
+    "roles": [
+     "other"
+    ],
+    "source": "the promotion's own 7 January 2001 television taping"
+   }
+  ]
+ },
+ {
+  "id": "state-club-boyz-paw-public-access-2000",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "State Club Boyz",
+  "members": [
+   {
+    "name": "Joe",
+    "character_id": "joe-paw-public-access-2000"
+   },
+   {
+    "name": "Curtis",
+    "character_id": "curtis-paw-public-access-2000"
+   },
+   {
+    "name": "Tony",
+    "character_id": "tony-paw-public-access-2000"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "paw-public-access-2000",
+    "grade": "primary-source",
+    "first_seen": "2000-03-03",
+    "last_seen": "2000-03-03",
+    "source": "the promotion's own 3 March 2000 house show"
+   }
+  ],
+  "caption": "A three-man stable that worked over a newcomer after his match on the 3 March 2000 house show and fought the main tag match with its manager and a valet at ringside.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "state-club-boyz-hkw-2001"
+    ],
+    "note": "Not settled: another record carries the same name; no page read ties the two together or tells them apart, so none is joined."
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-29",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1
+   }
+  }
+ }
+]

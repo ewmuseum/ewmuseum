@@ -1,0 +1,334 @@
+[
+ {
+  "id": "ewcw-tuesday-night-fights-1997-01-28",
+  "type": "show",
+  "name": "EWCW Tuesday Night Fights",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-01-28",
+   "precision": "exact",
+   "source": "The post's own dateline."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-tuesday-night-fights-1997-01-28.html",
+  "collection": "0148",
+  "no_appearances_reason": "appearances not structured (holdings decide accession, not exhaustion)",
+  "notes": "An early-1997 broadcast naming the fed's own announce team (Vince Lawler, Jerry McMahon)."
+ },
+ {
+  "id": "ewcw-ring-wars-1997-07-07",
+  "type": "show",
+  "name": "EWCW Ring Wars 1997 (PPV)",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-07-06",
+   "precision": "exact",
+   "source": "The federation's Saturday card of 5 July closes on Ring Wars the next day, and its Monday card of 7 July speaks of Ring Wars as the night before."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-ring-wars-1997-07-07.html",
+  "collection": "0148",
+  "venue": "Pepsi Arena",
+  "no_appearances_reason": "appearances not structured (holdings decide accession, not exhaustion)",
+  "notes": "The fed's own mid-year pay-per-view, staging a six-man tag opener and the fed's own Dark Force Rising storyline."
+ },
+ {
+  "id": "ewcw-the-big-one-part1-1997-11-01",
+  "type": "show",
+  "name": "EWCW: The Big One",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-11-01",
+   "precision": "exact",
+   "source": "The post's own dateline."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-the-big-one-part1-1997-11-01.html",
+  "collection": "0148",
+  "no_appearances_reason": "appearances not structured (holdings decide accession, not exhaustion)",
+  "notes": "All three parts of the broadcast are served: part one with its title matches, part two with the first round of the Lightweight Tournament, and part three, which closes on The Crippler turning on the Horsemen after Cactus Jack Capone takes the World Title from The Ghetto Boy.",
+  "evidence": [
+   {
+    "source": "/promotions/ewcw/archive/ewcw-the-big-one-part1-1997-11-01.html",
+    "note": "Part one of three."
+   },
+   {
+    "source": "/promotions/ewcw/archive/ewcw-the-big-one-part2-1997-11-01.html",
+    "note": "Part two: the first round of the Lightweight Tournament."
+   },
+   {
+    "source": "/promotions/ewcw/archive/ewcw-the-big-one-part3-1997-11-01.html",
+    "note": "Part three: the closing title matches."
+   }
+  ]
+ },
+ {
+  "id": "ewcw-wrestlefest-ppv-part2-1997-12-01",
+  "type": "show",
+  "name": "EWCW Wrestlefest PPV, Part Two",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-11-30",
+   "precision": "exact",
+   "source": "The federation's cards of 19 and 26 November 1997 name Sunday 30 November for Wrestlefest, and its card of 3 December speaks of that Sunday."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-wrestlefest-ppv-part2-1997-12-01.html",
+  "collection": "0148",
+  "no_appearances_reason": "appearances not structured (holdings decide accession, not exhaustion)",
+  "notes": "The fed's own year-end pay-per-view, staging the United States Championship mystery-challenger reveal (Aztek) against 'Franchise' Shane Stud.",
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "westside-ewcw"
+     ],
+     [
+      "the-dominator-ewcw"
+     ]
+    ],
+    "result": "draw",
+    "method": "time-limit",
+    "stipulation": "EWCW Television Title",
+    "note": "The time limit expires, the match is ruled a draw and the champion keeps the title."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "zeus-ewcw",
+      "hades-ewcw"
+     ],
+     [
+      "pimp-daddy-ewcw",
+      "hustler-ewcw"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Tag Team Match, number one contenders for the EWCW Tag Team Titles",
+    "note": "The Olympic Gods win and become the number one contenders."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "gunslinger-billy-mcnamara-ewcw"
+     ],
+     [
+      "juvy-guerrera-ewcw"
+     ],
+     [
+      "rey-guerrera-jr-ewcw"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Three way dance, EWCW Lightweight Title",
+    "note": "Rey Guerrera Jr. is eliminated first; Gunslinger Billy McNamara pins Juvy Guerrera and takes the title."
+   }
+  ],
+  "appearances": [
+   {
+    "who": "westside-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "the-dominator-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "zeus-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "hades-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "pimp-daddy-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "hustler-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "gunslinger-billy-mcnamara-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "juvy-guerrera-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "rey-guerrera-jr-ewcw",
+    "kind": "match"
+   },
+   {
+    "who": "russ-t-hinge-ewcw",
+    "kind": "angle"
+   },
+   {
+    "who": "johnny-train-ewcw",
+    "kind": "angle"
+   },
+   {
+    "who": "howard-buffer-ewcw",
+    "kind": "angle"
+   },
+   {
+    "who": "iron-mike-schiffler-ewcw",
+    "kind": "angle"
+   },
+   {
+    "who": "chris-furman-ewcw",
+    "kind": "angle"
+   },
+   {
+    "who": "paul-e-dangerously-ewcw",
+    "kind": "angle"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/ewcw/archive/ewcw-wrestlefest-ppv-part1-1997-12-01.html",
+    "note": "The first half of the card, as posted in full: three matches and the segments between them."
+   },
+   {
+    "source": "/promotions/ewcw/archive/ewcw-wrestlefest-ppv-part2-1997-12-01.html",
+    "note": "The second half of the same pay-per-view, posted separately."
+   }
+  ],
+  "venue": "Convention Center",
+  "city": "Atlantic City, New Jersey"
+ },
+ {
+  "id": "ewcw-wednesday-house-show-1997-07-02",
+  "type": "show",
+  "name": "EWCW Wednesday House Show",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-07-02",
+   "precision": "exact",
+   "source": "A report of that evening's house show, headed Wednesday and posted on Wednesday 2 July 1997."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-wednesday-house-show-1997-07-02.html",
+  "collection": "0148",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Results of fourteen matches, among them two fifteen-man battle royals and a closing non-title cage match that Mason Storm wins."
+ },
+ {
+  "id": "ewcw-saturday-night-main-event-1997-07-05",
+  "type": "show",
+  "name": "EWCW Saturday Night: The Main Event",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-07-05",
+   "precision": "exact",
+   "source": "Headed Saturday Night, posted on Sunday 6 July 1997, and closing on Ring Wars the next day."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-saturday-night-main-event-1997-07-05.html",
+  "collection": "0148",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Saturday show before Ring Wars: Bull Dozier wins a fifteen-man battle royal, and the night closes on the Prince of Darkness joining the Dark Force Rising."
+ },
+ {
+  "id": "ewcw-monday-night-madness-1997-07-07",
+  "type": "show",
+  "name": "EWCW Monday Night Madness",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-07-07",
+   "precision": "exact",
+   "source": "Headed Monday Night, posted on Tuesday 8 July 1997, and speaking of Ring Wars as the night before."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-monday-night-madness-part1-1997-07-07.html",
+  "collection": "0148",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
+  "notes": "The first hour is served; the rest of the night is not served. NC-17 take the Tag Team Titles from The Public Enemy."
+ },
+ {
+  "id": "ewcw-wednesday-warfare-1997-11-19",
+  "type": "show",
+  "name": "EWCW Wednesday Warfare",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-11-19",
+   "precision": "exact",
+   "source": "The card's own date line."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-wednesday-warfare-1997-11-19.html",
+  "collection": "0148",
+  "venue": "The Civic Center",
+  "city": "Asheville, North Carolina",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Semi-finals of the Lightweight and Super Junior Tag tournaments, a United States Title defence by Shane Stud and a six-man main event for the Dark Force Rising."
+ },
+ {
+  "id": "ewcw-friday-night-fights-1997-11-21",
+  "type": "show",
+  "name": "EWCW Friday Night Fights",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-11-21",
+   "precision": "exact",
+   "source": "The programme is the Friday show: it follows the Wednesday card of 19 November and was posted on Saturday 22 November 1997. A commentator's remark that the giant was seen last night does not fit that Wednesday."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-friday-night-fights-1997-11-21.html",
+  "collection": "0148",
+  "venue": "USAir Arena",
+  "city": "Landover, MD",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
+  "notes": "Westside keeps the Television Title and Zooter Harris beats Erik Rickson. The commentary names a United States Title match for the night that is not served.",
+  "venue_id": "us-air-arena"
+ },
+ {
+  "id": "ewcw-wednesday-warfare-1997-11-26",
+  "type": "show",
+  "name": "EWCW Wednesday Warfare",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-11-26",
+   "precision": "exact",
+   "source": "The card's own date line."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-wednesday-warfare-1997-11-26.html",
+  "collection": "0148",
+  "venue": "Manhattan Center",
+  "city": "Manhattan NY",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The King of Light wins a four-way match, and the Nature Boy beats The Crippler, who is to leave the federation after Wrestlefest."
+ },
+ {
+  "id": "ewcw-wednesday-warfare-1997-12-03",
+  "type": "show",
+  "name": "EWCW Wednesday Warfare",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-12-03",
+   "precision": "exact",
+   "source": "The card's own date line."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-wednesday-warfare-1997-12-03.html",
+  "collection": "0148",
+  "venue": "The Civic Center",
+  "city": "Springfield, MA",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Wednesday after Wrestlefest: Mac Namara beats Shane Stud, Gunslinger Billy McNamara keeps the Lightweight Title and The Ghetto Boy beats The Enforcer."
+ },
+ {
+  "id": "ewcw-friday-night-fights-1997-12-05",
+  "type": "show",
+  "name": "EWCW Friday Night Fights",
+  "promotion": "ewcw",
+  "date": {
+   "date": "1997-12-05",
+   "precision": "exact",
+   "source": "The card's date line reads 11-5-97, but it follows the Wednesday show of 3 December, stages the match set there for Friday and was posted on Saturday 6 December 1997."
+  },
+  "page": "/promotions/ewcw/archive/ewcw-friday-night-fights-1997-12-05.html",
+  "collection": "0148",
+  "venue": "Fleet Center",
+  "city": "Boston MA",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Rey Guerrera Jr. wins the Lightweight Title, The Dominator keeps the Television Title and the Tag Team Title match ends at the time limit."
+ }
+]

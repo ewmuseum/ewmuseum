@@ -1,0 +1,625 @@
+[
+  {
+    "id": "the-warlords-scw-entity-a",
+    "type": "unit",
+    "name": "The Warlords",
+    "members": [
+      "taurus-scw-entity-a",
+      "irish-pride-scw-entity-a"
+    ],
+    "caption": "Unsuccessful challengers for the SCW Florida Tag-Team Titles on the CWF branch show.",
+    "caption_asof": {
+      "written": "2026-09-05",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0,
+        "awards": 0,
+        "relationships": 0
+      }
+    },
+    "tenures": [
+      {
+        "promotion": "scw-entity-a"
+      }
+    ]
+  },
+  {
+    "id": "westside-bulldogs-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Westside Bulldogs",
+    "members": [
+      "westside-wavalan-scw-entity-a",
+      "bart-simmons-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-02-28",
+        "last_seen": "1999-03-21",
+        "source": "Won the Television Tag Team Championship on 28 February 1999, then defended it into March."
+      }
+    ],
+    "caption": "A tag team that won the Television Tag Team Championship in a title match turned by two masked interferers.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 1,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "corruption-and-violence-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "Corruption and Violence",
+    "members": [
+      "sabbath-scw-entity-a",
+      "furious-steele-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-03-14",
+        "last_seen": "1999-05-22",
+        "source": "Reached the Continental Cup semifinals, then challenged for the National Tag Team Championship and the vacant Southern States Tag Team Championship.",
+        "entrance_music": {
+          "verbatim": "\"Master of Puppets\"",
+          "title": "Master of Puppets"
+        },
+        "entrance_music_later": [
+          {
+            "verbatim": "\"Wild Child\" by The Doors",
+            "first_page": "/promotions/scw-entity-a/archive/sunday-night-slam-1999-04-25.html",
+            "title": "Wild Child",
+            "artist": "The Doors"
+          },
+          {
+            "verbatim": "\"Dead Skin Music\" by Slayer",
+            "first_page": "/promotions/scw-entity-a/archive/sunday-night-slam-1999-05-09.html",
+            "title": "Dead Skin Music",
+            "artist": "Slayer"
+          }
+        ]
+      }
+    ],
+    "caption": "A tag team that reached the Continental Cup semifinals before challenging for both the National and vacant Southern States Tag Team Championships.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "domination-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "Domination",
+    "members": [
+      "wick-scw-entity-a",
+      "blade-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-03-14",
+        "last_seen": "1999-05-22",
+        "source": "Reached the Continental Cup semifinals, then challenged for the National Tag Team Championship at the promotion's own first pay-per-view.",
+        "entrance_music": {
+          "verbatim": "\"Cowboys from Hell\" by Pantera",
+          "title": "Cowboys from Hell",
+          "artist": "Pantera"
+        }
+      },
+      {
+        "promotion": "grw",
+        "first_seen": "1998-09-20",
+        "last_seen": "1998-09-26",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/grw/archive/grw-sunday-night-special-1998-09-20.html; /promotions/grw/archive/grw-georgia-regional-wrestling-1998-09-26-part-1.html; /promotions/grw/archive/grw-georgia-regional-wrestling-1998-09-26-part-4.html",
+        "note": "On the GRW cards of September 1998: this record's own Domination of the Southern Championship Wrestling alliance, whose Wick the wing's own Friday Night Showdown page names beside it; on these cards its two masked men are billed Domination #1 and Domination #2, and its entrance song is \"Running with the Devil\".",
+        "entrance_music": {
+          "verbatim": "\"Running with the Devil\" by Van Halen",
+          "title": "Running with the Devil",
+          "artist": "Van Halen"
+        }
+      }
+    ],
+    "caption": "A tag team that reached the Continental Cup semifinals before falling short of the National Tag Team Championship at the promotion's own first pay-per-view.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    },
+    "identity": [
+      {
+        "assertion": "distinct",
+        "grade": "presumed",
+        "note": "Name collision only: a same-named entity in another wing (domination-newf); no shared operator, chronology or storyline evidence in this wing's documents.",
+        "with": [
+          "domination-newf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electric-mayhem-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Electric Mayhem",
+    "members": [
+      "jayson-rave-scw-entity-a",
+      "raymond-kanyon-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-02-28",
+        "last_seen": "1999-02-28",
+        "source": "Part of the Mayhem Inc. stable; lost a rematch to Silfverling Dines and Myth Maker PWK on 28 February 1999."
+      }
+    ],
+    "caption": "Part of the Mayhem Inc. stable, managed by Jessica, who lost a rematch to a returning Silfverling Dines and Myth Maker PWK.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "frasier-brothers-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Frasier Brothers",
+    "members": [
+      "boyd-frasier-scw-entity-a",
+      "david-frasier-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-03-14",
+        "last_seen": "1999-05-22",
+        "source": "Held the Southern States Tag Team Championship entering the Continental Cup, and the National Tag Team Championship by the promotion's own first pay-per-view."
+      }
+    ],
+    "caption": "A tag team that held both the Southern States and National Tag Team Championships during 1999, retaining the latter by disqualification at the promotion's own first pay-per-view.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 1,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "thunderstorm-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "Thunderstorm",
+    "members": [
+      "crash-scw-entity-a",
+      "blast-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-05-22",
+        "last_seen": "1999-05-22",
+        "source": "Won the vacant Southern States Tag Team Championship at the promotion's own first pay-per-view.",
+        "entrance_music": {
+          "verbatim": "\"Smells Like Teen Spirit\" by Nirvana",
+          "title": "Smells Like Teen Spirit",
+          "artist": "Nirvana"
+        }
+      },
+      {
+        "promotion": "grw",
+        "first_seen": "1998-08-18",
+        "last_seen": "1998-09-26",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/grw/archive/grw-georgia-cup-day1-1998-08-18-part-2.html; /promotions/grw/archive/grw-georgia-cup-day2-1998-08-18.html; /promotions/grw/archive/grw-heat-wave-98-1998-08-23.html; /promotions/grw/archive/grw-saturday-night-special-1998-09-05.html; /promotions/grw/archive/grw-georgia-regional-wrestling-1998-09-26-part-1.html; /promotions/grw/archive/grw-georgia-regional-wrestling-1998-09-26-part-3.html; /promotions/grw/archive/grw-sunday-night-slam-1998-09-14.html; /promotions/grw/archive/grw-georgia-regional-wrestling-1998-09-20-part-2.html; /promotions/grw/rp/grw-flashes-1998-08-17-part-3.html",
+        "note": "On the GRW cards of August 1998: this record's own pair, Crash and Blast, managed on these cards by Rod Thunder.",
+        "entrance_music": {
+          "verbatim": "\"Smells Like Teen Spirit\" by Nirvana",
+          "title": "Smells Like Teen Spirit",
+          "artist": "Nirvana"
+        }
+      }
+    ],
+    "caption": "A tag team that won the vacant Southern States Tag Team Championship at the promotion's own first pay-per-view by tricking an opponent into a blind tag.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 1,
+        "appearances": 1,
+        "rps": 0
+      }
+    },
+    "identity": [
+      {
+        "assertion": "distinct",
+        "grade": "presumed",
+        "note": "Shares a bare unit name with an already-held stable of a different, earlier promotion; no operator, roster or storyline axis ties the two.",
+        "with": [
+          "thunderstorm-whcw-1996"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acid-rayne-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "Acid Rayne",
+    "members": [
+      "chris-rayne-scw-entity-a",
+      "chad-smith-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-02-28",
+        "last_seen": "1999-05-22",
+        "source": "A recurring tag team through 1999, later a challenger for the vacant Southern States Tag Team Championship.",
+        "entrance_music": {
+          "verbatim": "\"Gimme Some Mo\" by Busta Rhymes",
+          "title": "Gimme Some Mo",
+          "artist": "Busta Rhymes"
+        },
+        "entrance_music_later": [
+          {
+            "verbatim": "\"Iron Man\" by Black Sabbath",
+            "first_page": "/promotions/scw-entity-a/archive/sunday-night-slam-1999-03-07.html",
+            "title": "Iron Man",
+            "artist": "Black Sabbath"
+          }
+        ]
+      }
+    ],
+    "caption": "A recurring tag team through 1999 that fell short of the vacant Southern States Tag Team Championship at the promotion's own first pay-per-view.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "the-playpen-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Playpen",
+    "members": [
+      "ike-harris-scw-entity-a",
+      "lance-walker-scw-entity-a",
+      "ric-donovan-cwc-continental-1998",
+      "frankie-cash-cwc-continental-1998",
+      {
+        "name": "Dice"
+      },
+      "david-smith-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-05-22",
+        "last_seen": "1999-05-22",
+        "source": "Billed as reigning Television Tag Team Champions entering the promotion's own first pay-per-view, where they lost the title."
+      },
+      {
+        "promotion": "cwc-continental-1998",
+        "first_seen": "1998-05-15",
+        "last_seen": "1998-05-30",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/cwc-continental-1998/archive/cwc-mid-atlantic-review-2-of-2-1998-05-15.html; /promotions/cwc-continental-1998/archive/cwc-mapw-mid-atlantic-showcase-1-of-2-1998-05-30.html",
+        "note": "The stable of Ric Donovan, the High Rollers and David Smith, who on 15 May 1998 hold the Chesapeake Bay, Mid-Atlantic Tag-Team and Pennsylvania titles between them, valeted by Miss April with Hoss Strickland at ringside; its men interfere in the High Rollers' defence and the Lane and Smith title match."
+      }
+    ],
+    "caption": "A tag team, led by Rick Showboat's own faction, that lost the Television Tag Team Championship at the promotion's own first pay-per-view.",
+    "caption_asof": {
+      "written": "2026-09-12",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 1,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "the-root-of-all-evil-scw-entity-a",
+    "type": "unit",
+    "name": "The Root of All Evil",
+    "unit_kind": "stable",
+    "aka": [
+      "Root of All Evil"
+    ],
+    "members": [
+      {
+        "name": "David Smith",
+        "character_id": "david-smith-scw-entity-a"
+      },
+      {
+        "name": "Gary Grace",
+        "character_id": "gary-grace-scw-entity-a"
+      },
+      {
+        "name": "The Carolina Crusher",
+        "character_id": "carolina-crusher-scw-entity-a"
+      },
+      {
+        "name": "The Mercenary",
+        "character_id": "the-mercenary-scw-entity-a"
+      }
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1999-05-09",
+        "last_seen": "1999-05-22",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/scw-entity-a/archive/sunday-night-slam-1999-05-09.html; /promotions/scw-entity-a/archive/sunday-night-slam-1999-05-16.html; /promotions/scw-entity-a/archive/one-1999-05-22.html",
+        "note": "Named by the 16 May 1999 preview as David Smith's new alliance; comes through the crowd at One on 22 May 1999, with the Mercenary leading the procession."
+      }
+    ],
+    "caption": "Alliance of David Smith, Gary Grace, the Carolina Crusher and the Mercenary, announced by Smith as the cause of all problems, who storm the ring at One and fight Hoss Strickland.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 0,
+        "rps": 0,
+        "awards": 0,
+        "relationships": 0
+      }
+    }
+  },
+  {
+    "id": "the-midnight-runners-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Midnight Runners",
+    "members": [
+      "curtis-henry-scw-entity-a",
+      "jake-crawford-scw-entity-a"
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1998-08-25",
+        "last_seen": "1998-09-17",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/scw-entity-a/archive/flashes-1998-08-25.html; /promotions/scw-entity-a/archive/carolina-update-1998-08-27.html; /promotions/scw-entity-a/archive/carolina-flashes-1998-09-02.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-08.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-17.html",
+        "note": "Named SCW Appalachian Tag-Team Champions in the served weekly update of 27 August 1998 (1-0-0-0-2) and billed there against the Electric Mayhem and the Murderous Myers in a title match at Coastal Combat; Curtis Henry and Jake Crawford cut their own promo on the served interview packet of 8 September 1998, and Michael Drexus says on the packets of 2 and 17 September that they deserve a tag title shot."
+      }
+    ],
+    "caption": "SCW Appalachian Tag-Team Champions of the Carolina region in August and September 1998, Curtis Henry and Jake Crawford, billed in the three-way title match of the fed's own Coastal Combat card box.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    }
+  },
+  {
+    "id": "the-murderous-myers-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Murderous Myers",
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1998-08-25",
+        "last_seen": "1998-09-13",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/scw-entity-a/archive/flashes-1998-08-25.html; /promotions/scw-entity-a/archive/carolina-update-1998-08-27.html; /promotions/scw-entity-a/archive/carolina-flashes-1998-09-02.html; /promotions/scw-entity-a/archive/coastal-combat-1998-09-13.html",
+        "note": "Ranked second among the Carolina region's tag teams in the served weekly update of 27 August 1998 (1-0-0-0-0) and billed there against the Midnight Runners and the Electric Mayhem for the Appalachian Tag Team Titles at Coastal Combat; on the served card of that show they come in with the Playpen after the K-Fresh and Brian Rich double count-out until Gary Grace clears the ring. No member is named on any served page."
+      }
+    ],
+    "caption": "The number two ranked tag team of the Carolina region, billed in the three-way Appalachian Tag Team Title match at Coastal Combat, who interfere in the K-Fresh and Brian Rich match on the card itself.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    },
+    "membership_unknown": true
+  },
+  {
+    "id": "the-japanese-dragons-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Japanese Dragons",
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1998-08-27",
+        "last_seen": "1998-09-17",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/scw-entity-a/archive/carolina-update-1998-08-27.html; /promotions/scw-entity-a/archive/carolina-flashes-1998-09-02.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-17.html",
+        "note": "Ranked third among the Carolina region's tag teams in the served weekly update of 27 August 1998 (0-1-0-1-0); on the served interview packet of 17 September 1998 they cut their own promo in front of the CCW banner, say they came into the four-way as a surprise and took the gold, and challenge for the Carolina tag titles in a no disqualification steel cage match, while the Electric Mayhem's promo on the same packet calls them out for stealing the Appalachian belts. Neither man is named on any served page."
+      }
+    ],
+    "caption": "A tag team of the Carolina region, ranked third, who take a promo of their own on 17 September 1998 to claim the four-way match and challenge for the Carolina tag titles in a no disqualification steel cage match.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    },
+    "identity": [
+      {
+        "assertion": "distinct",
+        "grade": "presumed",
+        "with": [
+          "japanese-dragons-iwf-wow-1997"
+        ],
+        "note": "Same-named teams are on record elsewhere; no served document ties this Carolina region team to any of them, so the records stay apart."
+      }
+    ],
+    "membership_unknown": true
+  },
+  {
+    "id": "the-high-rollers-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The High Rollers",
+    "members": [
+      {
+        "name": "Frankie Cash",
+        "character_id": "frankie-cash-cwc-continental-1998"
+      },
+      {
+        "name": "Dice"
+      }
+    ],
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1998-08-18",
+        "last_seen": "1998-09-17",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/scw-entity-a/archive/flashes-1998-08-18.html; /promotions/scw-entity-a/archive/flashes-1998-08-25.html; /promotions/scw-entity-a/archive/carolina-update-1998-08-27.html; /promotions/scw-entity-a/archive/carolina-flashes-1998-09-02.html; /promotions/scw-entity-a/archive/pre-coastal-combat-1998-09-08.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-17.html",
+        "note": "Billed as Carolinas Tag Team Champions in the UPCOMING CARDS box of the served weekly update of 27 August 1998 against Dan Starr and Jimmy Slider at Coastal Combat, and named again on the served preview show of 8 September 1998; the same update names the team Cash and Dice."
+      }
+    ],
+    "caption": "Carolinas Tag Team Champions of the Carolina region in August 1998, named Cash and Dice by the fed's own weekly update and billed there against Dan Starr and Jimmy Slider at Coastal Combat.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    },
+    "identity": [
+      {
+        "assertion": "distinct",
+        "grade": "presumed",
+        "with": [
+          "the-high-rollers-cwc-continental-1998"
+        ],
+        "note": "The sibling wing cwc-continental-1998 holds a record of this name. Identity comes from a record link only, never from a name: no served page and no record edge ties this Carolina region name to that record, so the records stay apart and this one is minted here."
+      }
+    ]
+  },
+  {
+    "id": "the-hot-house-scw-entity-a",
+    "type": "unit",
+    "unit_kind": "tag-team",
+    "name": "The Hot House",
+    "membership_unknown": true,
+    "tenures": [
+      {
+        "promotion": "scw-entity-a",
+        "first_seen": "1998-08-25",
+        "last_seen": "1998-10-11",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/scw-entity-a/archive/flashes-1998-08-25.html; /promotions/scw-entity-a/archive/carolina-update-1998-08-27.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-01.html; /promotions/scw-entity-a/archive/carolina-flashes-1998-09-02.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-08.html; /promotions/scw-entity-a/archive/pre-coastal-combat-1998-09-08.html; /promotions/scw-entity-a/archive/coastal-combat-1998-09-13.html; /promotions/scw-entity-a/archive/carolina-interviews-1998-09-17.html; /promotions/scw-entity-a/archive/the-south-will-rise-again-1998-10-11-part-8.html",
+        "note": "Billed as champions in the UPCOMING CARDS box of the served weekly update of 27 August 1998 against Ric Studd and Malcolm D at Coastal Combat and named again on the served preview of 8 September; on the served card they run into the dog collar match with chairs on both men. No member of the team is named on any served page.",
+        "entrance_music": {
+          "verbatim": "\"Get down tonight\" by KC and The Sunshine band",
+          "title": "Get down tonight",
+          "artist": "KC and The Sunshine band"
+        }
+      }
+    ],
+    "caption": "Southern States Tag Team Champions of the Carolina region, billed against Malcolm D and Ric Studd at Coastal Combat, who run into the dog collar match on that card with chairs.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0
+      }
+    },
+    "identity": [
+      {
+        "assertion": "distinct",
+        "grade": "presumed",
+        "with": [
+          "the-hot-house-cwc-continental-1998"
+        ],
+        "note": "The sibling wing cwc-continental-1998 holds a record of this name. Identity comes from a record link only, never from a name: no served page and no record edge ties this Carolina region name to that record, so the records stay apart and this one is minted here."
+      }
+    ]
+  }
+]

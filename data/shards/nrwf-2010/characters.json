@@ -1,0 +1,433 @@
+[
+ {
+  "id": "johnny-revolver-nrwf-2010",
+  "type": "character",
+  "name": "Johnny Revolver",
+  "aka": [
+   "J-Rev"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; top babyface",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-1-2010-11.html; promotions/nrwf-2010/archive/nrwf-roster-part-2-2010-11.html; promotions/nrwf-2010/archive/your-segments-2010-11.html; promotions/nrwf-2010/archive/carnage-week-two-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-four-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-six-recap-2011.html",
+    "note": "Billed from Los Angeles, a rock musician who sold over five million albums before wrestling, 'well on his way to headlining the show'. The Week Three memo says he suffered a horrific leg injury at High Voltage and gives his name as John Rivas; he returns on crutches to open the Week Six show, hand-picks Hale as Jericho Price's opponent and, in the Week Six memo, is said to hate Hale in real life. His own feedback on the interns' scripts runs through the recap memos."
+   }
+  ],
+  "caption": "The NRWF's top babyface, a former rock musician from Los Angeles billed at 6 feet 3 inches and 233 pounds, whom the memos call its most universally praised worker until a leg injury at High Voltage puts him on crutches.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 6,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 3
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "hale-nrwf-2010",
+  "type": "character",
+  "name": "Hale",
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; heel turned lone-wolf babyface",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-1-2010-11.html; promotions/nrwf-2010/archive/nrwf-roster-part-2-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-six-recap-second-memo-2011.html",
+    "note": "Billed from Chicago as one of the roster's most cerebral heels, whose promos 'should sound right out of a chapter of The Art of War'. He is part of the three-way main event that Darrius King wins in the Week Two results, turns babyface in the Week Four show (per its recap), comes back 'scarred, battered, and bruised' in Week Five to tell Chance Delfino to beat King, and in the final-week memo is in the tournament's semi-finals against Chance Delfino."
+   }
+  ],
+  "caption": "A Chicago heel billed at 6 feet 1 inch and 232 pounds, known for a slow, philosophical delivery, who after a beating by Darrius King is turned into the NRWF's lone-wolf main event babyface and reaches the world title tournament's semi-finals.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 8,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hale-pcw"
+    ],
+    "note": "A character of this wing's own pages. Every same-name record in another wing is its own character, and characters are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "darrius-king-nrwf-2010",
+  "type": "character",
+  "name": "Darrius King",
+  "aka": [
+   "DK",
+   "King of Bling"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; NRWF Champion, then left for the TFWF",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-1-2010-11.html; promotions/nrwf-2010/archive/nrwf-roster-part-3-2010-11.html; promotions/nrwf-2010/archive/carnage-week-two-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-four-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-five-assignments-2011-02.html; promotions/nrwf-2010/rp/week-five-darrius-king-opens-court-2011-02.html",
+    "note": "Billed from Pittsburgh as a former college linebacker and the company's most hated main eventer; Johnny Revolver and Hale are his foils. He wins the Week Two three-way, is the new NRWF champion by Week Five (opening the show with Chance Delfino as his challenger), and the Week Five memo says that as of 1 March 2011 he and Bones O'Brien are no longer with the NRWF, having signed with the TFWF; the Week Seven memo has him leading the J.O.B. squad."
+   }
+  ],
+  "caption": "The NRWF's most hated main eventer, a 6-foot-4 Pittsburgh heel with a 'bling' gimmick who wins the NRWF title and then, on 1 March 2011, leaves with Bones O'Brien to sign with the TFWF.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 6,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "jinx-holiday-nrwf-2010",
+  "type": "character",
+  "name": "Jinx Holiday",
+  "aka": [
+   "Jinx"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; comic relief",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-1-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-six-recap-second-memo-2011.html; promotions/nrwf-2010/rp/week-five-salem-goodson-and-anthony-backstage-2011-02.html",
+    "note": "Billed with 'only a handful of matches' won in three years and nicknamed Jinx by the announcers as a rib. He wins the Week Two match against Jericho Price by disqualification, takes a beating from Bones O'Brien and Grant Goodson in the Week Four show, plays a Gameboy in the Week Six backstage script and, per the final-week memo, eliminates Greg Anthony in the tournament after Goodson interferes for him."
+   }
+  ],
+  "caption": "The NRWF's underdog and comic relief from Lexington, Kentucky, billed at 5 feet 10 inches and 195 pounds, with a lopsided win-loss record and the crowd firmly on his side, who beats Greg Anthony in the world title tournament with Grant Goodson's help.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 7,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jinx-evo-2002",
+     "jinx-osf-2003",
+     "jinx-ucwf",
+     "jinx-wu-2008"
+    ],
+    "note": "A character of this wing's own pages. Every same-name record in another wing is its own character, and characters are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "greg-anthony-nrwf-2010",
+  "type": "character",
+  "name": "Greg Anthony",
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; mixed martial artist",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-2-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-six-recap-second-memo-2011.html; promotions/nrwf-2010/rp/week-five-salem-goodson-and-anthony-backstage-2011-02.html",
+    "note": "Billed as awkward in front of a camera and best kept short on the mic. He beats Harlem by submission in the Week Two results with a Grant Goodson run-in, is Jinx Holiday's old tag partner in the Week Five brief, corners Goodson backstage there, and per the final-week memo is eliminated from the tournament by Jinx after Goodson interferes."
+   }
+  ],
+  "caption": "A mixed martial artist from Oklahoma City, billed at 5 feet 11 inches and 215 pounds, whom the memos call the NRWF's closest thing to a legitimate fighter, strong in the ring and wooden on the microphone.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 6,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "grant-goodson-nrwf-2010",
+  "type": "character",
+  "name": "Grant Goodson",
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; third-generation heel",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-1-2010-11.html; promotions/nrwf-2010/archive/nrwf-roster-part-2-2010-11.html; promotions/nrwf-2010/archive/carnage-week-two-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-four-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-six-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-five-assignments-2011-02.html",
+    "note": "Billed at 204 pounds from Atlanta, the 'only worker in the history of the NRWF' to have pulled restraining orders on fans. Week Five finds him allied with Bones O'Brien and Salem; in the Week Six brief he confirms a tournament bye granted through his family's legacy; the final-week memo has his bye into the semi-finals and his interference for Jinx Holiday against Greg Anthony."
+   }
+  ],
+  "caption": "A 6-foot-1 Atlanta heel billed as the son of Hall-of-Famer Grizzly Goodson, a coward who antagonizes crowds and who, through his family's influence, holds a bye into the world title tournament's later rounds.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 7,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "lee-gardner-nrwf-2010",
+  "type": "character",
+  "name": "Lee “The Law” Gardner",
+  "aka": [
+   "Lee Gardner"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; veteran babyface",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-3-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-six-recap-second-memo-2011.html; promotions/nrwf-2010/rp/week-five-lee-gardner-and-bones-obrien-in-the-ring-2011-02.html",
+    "note": "Billed at 245 pounds as the roster's veteran, who had his time in the sun nearly twenty years earlier. In the Week Five script he comes to the ring after an attack by Bones O'Brien and challenges him with Salem at his side; in Week Six he warns of the cycle of 'assholes, sociopaths, cowards'; the final-week memo says Chance Delfino went over him in another 'Match of the Night'."
+   }
+  ],
+  "caption": "The NRWF's most experienced worker, a 6-foot-2 St. Louis brawler and old-school babyface billed as a soon-to-be Hall-of-Famer, who feuds with Bones O'Brien.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 6,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "jericho-price-nrwf-2010",
+  "type": "character",
+  "name": "Jericho Price",
+  "aka": [
+   "The Union Jackal"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; heel booked to win the tournament",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-2-2010-11.html; promotions/nrwf-2010/archive/nrwf-roster-part-3-2010-11.html; promotions/nrwf-2010/archive/carnage-week-two-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-four-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-six-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-five-assignments-2011-02.html",
+    "note": "Billed with a knee injury the year before and a 'take-no-prisoners' heel turn; the memos have him lose to Jinx Holiday by disqualification in Week Two, resent Chance Delfino's main event in Week Five, blindside Chance in Week Six, and in the final-week memo be 'booked to win the whole thing', having eliminated Z-Dawg."
+   }
+  ],
+  "caption": "'The Union Jackal', a Manchester, England worker billed at 5 feet 11 inches and 236 pounds, who has turned from line-walking babyface into a soccer-hooligan heel and is booked to win the world title tournament.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 8,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "chance-delfino-nrwf-2010",
+  "type": "character",
+  "name": "Chance Delfino",
+  "aka": [
+   "Mr. Highlight"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; rookie turned gambler gimmick",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-3-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-six-recap-second-memo-2011.html; promotions/nrwf-2010/rp/week-five-chance-delfino-and-hale-backstage-2011-02.html",
+    "note": "Billed at 185 pounds as the company's go-to gatekeeper still hunting a gimmick; his feedback in the first three recaps asks for one. He beats Bones O'Brien in the Week Two results, receives the 'wagering' gimmick in Week Four, challenges Darrius King in Week Five, is blindsided by Jericho Price in the Week Six script, and in the final-week memo is 'Mr. Highlight' facing Hale in the semi-finals."
+   }
+  ],
+  "caption": "A 5-foot-9 San Diego high-flyer billed as the IWC's Most Exciting Rookie of 2009, handed a gambler gimmick and the catchphrase 'Leave it up to Chance', who wins one 'Match of the Night' after another and challenges Darrius King for the NRWF title.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 8,
+    "rps": 3,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "bones-obrien-nrwf-2010",
+  "type": "character",
+  "name": "Bones O'Brien",
+  "aka": [
+   "Kip O'Brien",
+   "BOB"
+  ],
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; biker heel, left for the TFWF",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-3-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-five-assignments-2011-02.html; promotions/nrwf-2010/rp/week-five-lee-gardner-and-bones-obrien-in-the-ring-2011-02.html",
+    "note": "Billed at 267 pounds, nearly twenty years out of the business before a 'King Darrius' promo shocked the wrestling world. He loses to Chance Delfino in the Week Two results, is allied with Grant Goodson and Salem and feuds with Lee Gardner in Week Five, and the Week Five memo says he left with Darrius King for the TFWF; the Week Seven memo says he has been written out of the TFWF."
+   }
+  ],
+  "caption": "A 6-foot-5 Detroit biker and former 1980s babyface Kip O'Brien reborn as 'Bones', a heel with his girlfriend Salem at his side, who leaves the NRWF on 1 March 2011 with Darrius King to sign with the TFWF.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 6,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "bob-cwc-championship-1998",
+     "bob-evo-2002",
+     "bob-gwo-global-2004",
+     "bob-hammer-wrestling-2001",
+     "bob-pcw",
+     "bob-wwa"
+    ],
+    "note": "A character of this wing's own pages. Every same-name record in another wing is its own character, and characters are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "salem-nrwf-2010",
+  "type": "character",
+  "name": "Salem",
+  "tenures": [
+   {
+    "promotion": "nrwf-2010",
+    "first_seen": "2010-11",
+    "last_seen": "2011",
+    "grade": "primary-source",
+    "roles": [
+     "manager"
+    ],
+    "role": "valet and mouthpiece of Bones O'Brien",
+    "source": "promotions/nrwf-2010/archive/nrwf-roster-part-3-2010-11.html; promotions/nrwf-2010/archive/carnage-week-one-recap-2010-12.html; promotions/nrwf-2010/archive/carnage-week-three-recap-2011-01.html; promotions/nrwf-2010/archive/carnage-week-four-recap-2011.html; promotions/nrwf-2010/archive/carnage-week-five-recap-2011-03.html; promotions/nrwf-2010/archive/carnage-week-five-assignments-2011-02.html",
+    "note": "Billed with Bones O'Brien, the memo advises that 'if he's talking more than she is, you're doing it wrong'. In Week Five she walks the corridors with Grant Goodson, takes the microphone to answer Lee Gardner in the ring, and says she wants her Hall of Fame ring."
+   }
+  ],
+  "caption": "The biker-chick girlfriend and mouthpiece of Bones O'Brien, in leather at his side, whom a road agent calls his X-factor and who joins Grant Goodson in a bargain over a Hall of Fame ring.",
+  "caption_asof": {
+   "written": "2026-10-24",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "salem-dzw-2001",
+     "salem-njwa-1999"
+    ],
+    "note": "A character of this wing's own pages. Every same-name record in another wing is its own character, and characters are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ }
+]

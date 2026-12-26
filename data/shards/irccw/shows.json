@@ -1,0 +1,274 @@
+[
+ {
+  "id": "irccw-irccwmania-ii-1997-05-20",
+  "type": "show",
+  "name": "IRCCWMania II",
+  "promotion": "irccw",
+  "date": {
+   "date": "1997-05-20",
+   "precision": "exact",
+   "source": "The post's own dateline; a five-part transcript of the fed's own second annual pay-per-view."
+  },
+  "page": "/promotions/irccw/archive/irccw-irccwmania-ii-1997-05-20.html",
+  "collection": "0148",
+  "venue": "CoreStates Center",
+  "city": "Philadelphia, Pennsylvania",
+  "notes": "Real-wrestler-portrayal roster: Stone Cold Steve Austin retains the World Heavyweight Championship over Hollywood Hulk Hogan; Chris Benoit wins the North American Heavyweight Championship from Scott Hall in a steel-cage War Match; Hakushi retains the Cruiserweight Championship in a three-ladder match; Harlem Heat retains the World Tag Team Championship over The Gangstas; Kronus & Saturn (the Eliminators) win the inaugural Continental Tag-Team Championship over Deadly Force (Big Bubba Rogers & Bam Bam Bigelow) in a Philadelphia street fight. No appearances[]/matches[] structuring in this delta: the per-promotion portrayal rule requires each portrayed wrestler to carry a portrayal_of edge into external-figures.json, a shared spine file outside this delta's own shard scope -- the coordinator's fold pass should mint the roster and structure this show's own match ledger.",
+  "venue_id": "first-union-center"
+ },
+ {
+  "id": "irccw-monday-night-cooked-1997-05-26",
+  "type": "show",
+  "name": "IRCCW Monday Night Cooked, 26 May 1997",
+  "promotion": "irccw",
+  "date": {
+   "date": "1997-05-26",
+   "precision": "exact",
+   "source": "The post's own text (\"Monday Night Cooked -- 5/26/97\"), posted to the newsgroup 27 May 1997."
+  },
+  "page": "/promotions/irccw/archive/irccw-monday-night-cooked-1997-05-27.html",
+  "collection": "0148",
+  "notes": "A weekly broadcast, self-dated by the color commentator's own on-air retrospective to a February 1996 founding; closes on a hardcore tag brawl between the Gangstas and the Eliminators won by the Eliminators. No appearances[]/matches[] structuring in this delta, for the same reason as IRCCWMania II above; deferred."
+ },
+ {
+  "id": "irccw-friday-night-fury-olympic-edition-1996-07-19",
+  "type": "show",
+  "name": "IRCCW Friday Night Fury: Olympic Edition",
+  "promotion": "irccw",
+  "page": "/promotions/irccw/archive/irccw-friday-night-fury-olympic-edition-1996-07-19.html",
+  "collection": "0148",
+  "date": {
+   "date": "1996-07-19",
+   "precision": "exact",
+   "source": "The broadcast is billed as a special Olympic edition of Friday Night Fury, live in Atlanta; the IRCCW President dates the preceding Wednesday as the 17th of July and the show closes on the coming Monday, which puts the Friday at 19 July 1996. The posting went to the newsgroup on the Monday after it."
+  },
+  "city": "Atlanta, Georgia",
+  "appearances": [
+   {
+    "who": "marty-jannetty-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "the-sandman-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "sable-irccw",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "fatu-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "2-cold-scorpio-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "psycho-sid-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "dean-malenko-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "remy-irccw",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "jerry-lawler-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "bret-hart-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "luna-vachon-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "rey-misterio-jr-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "rick-steiner-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "scott-steiner-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "ax-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "smash-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "crush-irccw",
+    "kind": "match"
+   },
+   {
+    "who": "kevin-sullivan-irccw",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "woman-irccw",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "elizabeth-irccw",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "rocco-rock-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "johnny-grunge-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "british-bulldog-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "owen-hart-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "jushin-liger-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "brian-pillman-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "tommy-dreamer-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "rick-rude-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "goldust-irccw",
+    "kind": "angle"
+   },
+   {
+    "who": "etheria-irccw",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "roguex-irccw",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "rob-spare-irccw",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "jorge-fields-irccw",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   },
+   {
+    "who": "dork-hendrix-irccw",
+    "kind": "angle",
+    "capacity": "interviewer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "marty-jannetty-irccw"
+     ],
+     [
+      "the-sandman-irccw"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "note": "The Sandman beats Marty Jannetty in 8:31. Sable comes to the apron with a can of beer, distracts the referee and passes the Sandman his Singapore cane; the cane shot goes unseen and the Sandman covers."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "fatu-irccw",
+      "2-cold-scorpio-irccw"
+     ],
+     [
+      "psycho-sid-irccw",
+      "dean-malenko-irccw"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "stipulation": "Tag team",
+    "note": "Psycho Sid and Dean Malenko, billed as half of the Mob and walked to the ring by Remy, beat Fatu and 2 Cold Scorpio in 7:51; Sid pins Scorpio after a chokeslam. The broadcast calls it a rematch from the previous Friday Night Fury."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "jerry-lawler-irccw"
+     ],
+     [
+      "bret-hart-irccw"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "submission",
+    "note": "Bret Hart beats Jerry Lawler in 10:16, taking the Sharpshooter. Lawler ambushes him before the bell with a foreign object and opens him up; Hart answers with four piledrivers and both men are bleeding at the finish."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "luna-vachon-irccw"
+     ],
+     [
+      "rey-misterio-jr-irccw"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "dq",
+    "stipulation": "IRCCW World Cruiserweight Championship Tournament, opening round",
+    "note": "Rey Misterio Jr. beats Luna Vachon by disqualification in 3:59 when Goldust runs in and drives a double axhandle into his back. Misterio, the eighth seed, advances to the quarter-finals against the winner of Dean Malenko and Marc Mero."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "rick-steiner-irccw",
+      "scott-steiner-irccw"
+     ],
+     [
+      "ax-irccw",
+      "smash-irccw",
+      "crush-irccw"
+     ]
+    ],
+    "stipulation": "Tag team",
+    "note": "The Steiner Brothers against Demolition, walked out by Kevin Sullivan, with Woman and Elizabeth in the Steiners' corner. All three Demolition men come down in identical black masks and work the match in place of two; Public Enemy run in with a steel trash can, the bell goes and the match ends in a seven-man brawl with no decision announced. The Steiners had asked for the match because Demolition's interference cost them a tag title bout the week before."
+   }
+  ],
+  "notes": "A special Olympic edition of IRCCW's Friday Night Fury, live from Atlanta, called by RogueX and Rob Spare with Jorge Fields announcing. The Sandman beat Marty Jannetty; Psycho Sid and Dean Malenko beat Fatu and 2 Cold Scorpio in a rematch; Bret Hart made Jerry Lawler submit to the Sharpshooter; Rey Misterio Jr. went through Luna Vachon by disqualification in the opening round of the Cruiserweight Championship Tournament; and the feature tag match between the Steiner Brothers and Demolition ended in a seven-man brawl with no decision. Segments: the British Bulldog accepts Steve Austin's challenge; Etheria speaks for the Elite; the IRCCW President rules that Rick Rude unwittingly signed a contract to meet Goldust at A Midsummer Night's Scream on 25 August; and Brian Pillman taunts Tommy Dreamer in a corridor. The sixteen-man Cruiserweight Tournament bracket is printed in full."
+ }
+]

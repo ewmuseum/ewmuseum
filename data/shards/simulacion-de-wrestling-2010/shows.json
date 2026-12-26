@@ -1,0 +1,554 @@
+[
+ {
+  "id": "simulacion-de-wrestling-2010-resultados-de-raw-n-2010-07-28",
+  "type": "show",
+  "name": "Resultados de RAW nº1",
+  "promotion": "simulacion-de-wrestling-2010",
+  "page": "/promotions/simulacion-de-wrestling-2010/archive/resultados-de-raw-n1-post-5389-2010-07-28.html",
+  "collection": "0354",
+  "date": {
+   "date": "2010-07-28",
+   "precision": "exact",
+   "source": "the post date"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-de-raw-n1-post-5389-2010-07-28.html",
+    "note": "The first Raw as a show report: the commentators open, Ashley Massaro as general manager presents the card, Eve Torres beats Trish Stratus, John Morrison boasts to the camera and to Theodore Long, and Shannon Moore and Christian Cage beat The Miz and Mr. Anderson."
+   },
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-de-raw-n1-post-5390-2010-07-28.html",
+    "note": "The first Raw report goes on: LayCool backstage, John Morrison beats John Cena for the WWE Championship, Evan Bourne's promo, Michelle McCool wins the women's title over Maryse with Layla's help, and Ashley Massaro stops Jeff Hardy against Evan Bourne and moves it to SummerSlam."
+   }
+  ],
+  "notes": "The first Raw as a show report in two posts (28 July 2010, posts 5389 and 5390). Ashley Massaro is the Raw general manager. Eve Torres beat Trish Stratus; Shannon Moore and Christian Cage beat The Miz and Mr. Anderson; John Morrison beat John Cena for the WWE Championship; Michelle McCool, helped by Layla, beat Maryse for the women's title; and Jeff Hardy against Evan Bourne for the U.S. title was stopped by Ashley Massaro, who moved it to SummerSlam as an Extreme Rules match.",
+  "appearances": [
+   {
+    "who": "eve-torres-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "trish-stratus-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "shannon-moore-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "christian-cage-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "the-miz-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "mr-anderson-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "john-morrison-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "john-cena-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "michelle-mccool-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "maryse-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "jeff-hardy-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "evan-bourne-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "ashley-massaro-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "theodore-long-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "layla-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "michael-cole-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "jerry-lawler-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "matches": [
+   {
+    "sides": [
+     [
+      "eve-torres-simulacion-de-wrestling-2010"
+     ],
+     [
+      "trish-stratus-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "note": "Eve Torres beat Trish Stratus (post 5389).",
+    "order": 1
+   },
+   {
+    "sides": [
+     [
+      "shannon-moore-simulacion-de-wrestling-2010",
+      "christian-cage-simulacion-de-wrestling-2010"
+     ],
+     [
+      "the-miz-simulacion-de-wrestling-2010",
+      "mr-anderson-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Tag team match",
+    "note": "Shannon Moore and Christian Cage beat The Miz and Mr. Anderson (post 5389).",
+    "order": 2
+   },
+   {
+    "sides": [
+     [
+      "john-morrison-simulacion-de-wrestling-2010"
+     ],
+     [
+      "john-cena-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "WWE Championship",
+    "note": "John Morrison beat John Cena and won the WWE Championship (post 5390).",
+    "order": 3
+   },
+   {
+    "sides": [
+     [
+      "michelle-mccool-simulacion-de-wrestling-2010"
+     ],
+     [
+      "maryse-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Women's Championship",
+    "note": "Michelle McCool beat Maryse with Layla's help and won the women's title (post 5390).",
+    "order": 4
+   },
+   {
+    "sides": [
+     [
+      "jeff-hardy-simulacion-de-wrestling-2010"
+     ],
+     [
+      "evan-bourne-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "result": "no-contest",
+    "stipulation": "U.S. Championship",
+    "note": "Ashley Massaro stopped the match and moved it to SummerSlam as an Extreme Rules match (post 5390).",
+    "order": 5
+   }
+  ]
+ },
+ {
+  "id": "simulacion-de-wrestling-2010-resultados-1-2010-08-01",
+  "type": "show",
+  "name": "Resultados 1º Smackdown",
+  "promotion": "simulacion-de-wrestling-2010",
+  "page": "/promotions/simulacion-de-wrestling-2010/archive/resultados-1-smackdown-post-7386-2010-08-01.html",
+  "collection": "0354",
+  "date": {
+   "date": "2010-08-01",
+   "precision": "exact",
+   "source": "the post date"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-1-smackdown-post-7386-2010-08-01.html",
+    "note": "The first SmackDown as a show report: Candice Michelle beats Maria, Randy Orton cuts two promos on Jack Swagger, Todd Grishman interviews Ashley Massaro, who then writes her diary and phones Madison Rayne, and Randy Orton beats Swagger for the Intercontinental title."
+   },
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-1-smackdown-post-7412-2010-08-01.html",
+    "note": "The SmackDown report goes on: Edge and Madison Rayne confront Tiffany and Edge opens a Cutting Edge, Ashley Massaro beats Beth Phoenix for the Divas title, Edge wins the three-way main event, and Zack Ryder announces himself as the new general manager."
+   }
+  ],
+  "notes": "The first SmackDown as a show report in two posts (1 August 2010, posts 7386 and 7412), with Todd Grisham and Matt Striker commentating. Candice Michelle beat Maria Kanellis in her debut; Randy Orton, who cut two promos on Jack Swagger, beat Swagger and won the Intercontinental title; Ashley Massaro, interviewed by Todd Grisham, beat Beth Phoenix for the Divas title with Madison Rayne at ringside; Edge and Madison Rayne met the general manager Tiffany and Edge opened a Cutting Edge; Edge won the three-way main event against Alex Shelley and CM Punk; and Zack Ryder announced himself as the new general manager. The report ends with the line that Edge would defend the title at SummerSlam against Alex Shelley.",
+  "appearances": [
+   {
+    "who": "candice-michelle-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "maria-kanellis-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "randy-orton-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "jack-swagger-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "ashley-massaro-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "beth-phoenix-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "edge-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "alex-shelley-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "cm-punk-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "madison-rayne-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "tiffany-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "zack-ryder-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "tony-chimel-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   },
+   {
+    "who": "todd-grisham-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "matt-striker-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "matches": [
+   {
+    "sides": [
+     [
+      "candice-michelle-simulacion-de-wrestling-2010"
+     ],
+     [
+      "maria-kanellis-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "note": "Candice Michelle beat Maria Kanellis in her debut (post 7386).",
+    "order": 1
+   },
+   {
+    "sides": [
+     [
+      "randy-orton-simulacion-de-wrestling-2010"
+     ],
+     [
+      "jack-swagger-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Intercontinental Championship",
+    "note": "Randy Orton beat Jack Swagger and became the new Intercontinental Champion (post 7386).",
+    "order": 2
+   },
+   {
+    "sides": [
+     [
+      "ashley-massaro-simulacion-de-wrestling-2010"
+     ],
+     [
+      "beth-phoenix-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Divas Championship",
+    "note": "Ashley Massaro hit Beth Phoenix with the title while Madison Rayne drew the referee away, and became the new Divas Champion (post 7412).",
+    "order": 3
+   },
+   {
+    "participants": [
+     "alex-shelley-simulacion-de-wrestling-2010",
+     "cm-punk-simulacion-de-wrestling-2010",
+     "edge-simulacion-de-wrestling-2010"
+    ],
+    "winner": "edge-simulacion-de-wrestling-2010",
+    "stipulation": "World Heavyweight Championship, three-way main event",
+    "note": "Alex Shelley and Edge first attacked CM Punk; Edge won (post 7412).",
+    "order": 4
+   }
+  ]
+ },
+ {
+  "id": "simulacion-de-wrestling-2010-resultados-summerslam-09-08-2010-2010-08-09",
+  "type": "show",
+  "name": "Resultados Summerslam 09.08.2010",
+  "promotion": "simulacion-de-wrestling-2010",
+  "page": "/promotions/simulacion-de-wrestling-2010/archive/resultados-summerslam-09-08-2010-post-12595-2010-08-09.html",
+  "collection": "0354",
+  "date": {
+   "date": "2010-08-09",
+   "precision": "exact",
+   "source": "the fed's own thread title ('09.08.2010')"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-summerslam-09-08-2010-post-12595-2010-08-09.html",
+    "note": "SummerSlam results, first part: the commentators open, Evan Bourne is interviewed, CM Punk wins the four-way opening match against Christian Cage, Triple H and L.A. Park, and Zack Ryder talks backstage with Tommy Dreamer and Christy Hemme and in the ring."
+   },
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-summerslam-09-08-2010-post-12597-2010-08-09.html",
+    "note": "SummerSlam results, second part: Shawn Michaels's press conference and entrance (naming Lita and Triple H), Ric Flair's visit, Edge keeping the world title against Alex Shelley, Randy Orton's promo, Paul Burchill beating Chris Jericho and the tag title match."
+   },
+   {
+    "source": "/promotions/simulacion-de-wrestling-2010/archive/resultados-summerslam-09-08-2010-post-12599-2010-08-09.html",
+    "note": "SummerSlam results, third part: Zack Ryder beats Shawn Michaels, the bikini contest ends in a tie and a water fight, Evan Bourne beats Jeff Hardy in an extreme match, and the writers say who wrote which match."
+   }
+  ],
+  "notes": "SummerSlam, the first pay-per-view of the league, as a show report in three posts (9 August 2010): Evan Bourne is interviewed, Shawn Michaels gives a press conference and enters, Ric Flair visits his dressing room, and the writers say who wrote which match. CM Punk won the four-way opening match against Christian Cage, Triple H and L.A. Park; Edge beat Alex Shelley and kept the World Heavyweight title; Paul Burchill beat Chris Jericho by submission in the interleague match; Randy Orton and Cody Rhodes beat AJ Styles and Jack Swagger in the tag title match; Zack Ryder beat Shawn Michaels and kept the WWE Championship; Evan Bourne beat Jeff Hardy in the Extreme Rules match and became the new U.S. Champion. The bikini contest between Christy Hemme, Eve Torres, Madison Rayne and Ashley Massaro ended in a tie between Madison Rayne and Ashley Massaro. Tommy Dreamer and Ric Flair appear backstage.",
+  "appearances": [
+   {
+    "who": "cm-punk-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "christian-cage-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "triple-h-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "l-a-park-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "edge-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "alex-shelley-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "paul-burchill-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "chris-jericho-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "randy-orton-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "cody-rhodes-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "aj-styles-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "jack-swagger-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "zack-ryder-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "shawn-michaels-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "evan-bourne-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "jeff-hardy-simulacion-de-wrestling-2010",
+    "kind": "match"
+   },
+   {
+    "who": "madison-rayne-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "ashley-massaro-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "christy-hemme-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "eve-torres-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "tommy-dreamer-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "ric-flair-simulacion-de-wrestling-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "michael-cole-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "jerry-lawler-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "matt-striker-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "justin-roberts-simulacion-de-wrestling-2010",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   }
+  ],
+  "matches": [
+   {
+    "participants": [
+     "christian-cage-simulacion-de-wrestling-2010",
+     "triple-h-simulacion-de-wrestling-2010",
+     "l-a-park-simulacion-de-wrestling-2010",
+     "cm-punk-simulacion-de-wrestling-2010"
+    ],
+    "winner": "cm-punk-simulacion-de-wrestling-2010",
+    "stipulation": "Fatal four way opening match",
+    "note": "CM Punk won (post 12595).",
+    "order": 1
+   },
+   {
+    "sides": [
+     [
+      "alex-shelley-simulacion-de-wrestling-2010"
+     ],
+     [
+      "edge-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "stipulation": "World Heavyweight Championship",
+    "note": "Edge beat Alex Shelley and kept the title (post 12597).",
+    "order": 2
+   },
+   {
+    "sides": [
+     [
+      "chris-jericho-simulacion-de-wrestling-2010"
+     ],
+     [
+      "paul-burchill-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "submission",
+    "stipulation": "Interleague match",
+    "note": "Paul Burchill won by submission and Raw took the interleague win (post 12597).",
+    "order": 3
+   },
+   {
+    "sides": [
+     [
+      "randy-orton-simulacion-de-wrestling-2010",
+      "cody-rhodes-simulacion-de-wrestling-2010"
+     ],
+     [
+      "aj-styles-simulacion-de-wrestling-2010",
+      "jack-swagger-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "Tag team championship match",
+    "note": "Randy Orton and Cody Rhodes won (post 12597).",
+    "order": 4
+   },
+   {
+    "sides": [
+     [
+      "shawn-michaels-simulacion-de-wrestling-2010"
+     ],
+     [
+      "zack-ryder-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "stipulation": "WWE Championship",
+    "note": "Zack Ryder beat Shawn Michaels and kept the WWE Championship (post 12599).",
+    "order": 5
+   },
+   {
+    "sides": [
+     [
+      "jeff-hardy-simulacion-de-wrestling-2010"
+     ],
+     [
+      "evan-bourne-simulacion-de-wrestling-2010"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "stipulation": "U.S. Championship, Extreme Rules match",
+    "note": "Evan Bourne beat Jeff Hardy and became the new U.S. Champion (post 12599).",
+    "order": 6
+   }
+  ]
+ }
+]

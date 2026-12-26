@@ -1,0 +1,85 @@
+[
+ {
+  "id": "rough-riders-awa-apex-1999",
+  "type": "unit",
+  "name": "The Rough Riders",
+  "unit_kind": "stable",
+  "caption": "A stable led unofficially by Luc Stevens; its members take the Television, Hard Knocks and United States titles in the same week.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "awa-apex-1999",
+    "first_seen": "1999-03-14",
+    "last_seen": "1999-03-21",
+    "grade": "primary-source",
+    "source": "AWA broadcast pages: /promotions/awa-apex-1999/archive/sunday-night-sizzler-1999-03-14.html; /promotions/awa-apex-1999/archive/the-rage-part-2-1999-03-21.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Luc Stevens",
+    "character_id": "luc-stevens-awa-apex-1999"
+   },
+   {
+    "name": "Jake Force",
+    "character_id": "jake-force-awa-apex-1999"
+   },
+   {
+    "name": "Asylum",
+    "character_id": "asylum-awa-apex-1999"
+   },
+   {
+    "name": "\"Monster\" Joe Lane",
+    "character_id": "joe-lane-awa-apex-1999"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-rough-riders-epw-excite-2002",
+     "the-rough-riders-uiwf-1998"
+    ],
+    "note": "Shares a label with records in other wings; nothing on these pages ties it to any of them, so it is filed apart under the collision doctrine (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "badasses-awa-apex-1999",
+  "type": "unit",
+  "name": "The Badasses",
+  "unit_kind": "stable",
+  "caption": "A stable led by World Heavyweight Champion Big Bully Brandon.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "awa-apex-1999",
+    "first_seen": "1999-03-14",
+    "last_seen": "1999-03-21",
+    "grade": "primary-source",
+    "source": "AWA broadcast pages: /promotions/awa-apex-1999/archive/sunday-night-sizzler-1999-03-14.html; /promotions/awa-apex-1999/archive/the-rage-part-2-1999-03-21.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Big Bully Brandon",
+    "character_id": "big-bully-brandon-rspwf"
+   },
+   {
+    "name": "Darryn \"The Cajun Sensation\" LaSalle",
+    "character_id": "darryn-lasalle-awa-apex-1999"
+   },
+   {
+    "name": "Snakeye",
+    "character_id": "snakeye-awa-apex-1999"
+   }
+  ]
+ }
+]

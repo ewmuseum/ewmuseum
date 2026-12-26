@@ -1,0 +1,403 @@
+[
+ {
+  "id": "duo-of-annihilation-ewuk",
+  "type": "unit",
+  "name": "The Duo of Annihilation",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "The Finisher",
+    "character_id": "the-finisher-ewuk"
+   },
+   {
+    "name": "The Atomic Annihilator",
+    "character_id": "atomic-annihilator-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-08-23",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27.html",
+    "note": "Tag team champions by 27 August 1997, when the Atomic Annihilation on Chip Syske retains the titles."
+   }
+  ],
+  "caption": "The Atomic Annihilator and the Finisher, EWUK Tag Team Champions who keep the belts against the Moral Majority on 27 August 1997.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "moral-majority-ewuk",
+  "type": "unit",
+  "name": "The Moral Majority",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Tony Dylan",
+    "character_id": "tony-dylan-ewuk"
+   },
+   {
+    "name": "Chip Syske",
+    "character_id": "chip-syske-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-total-kaos-97-part2-1997-06-30.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27.html",
+    "note": "Walk out of Total Kaos '97 with Arresting Development; challenge the Duo of Annihilation on 27 August 1997."
+   }
+  ],
+  "caption": "Tony Dylan and Chip Syske, managed by Amber Miller, who walk out with Arresting Development at Total Kaos '97 and lose a tag title challenge to the Duo of Annihilation on 27 August 1997.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "moral-majority-uscw-1998"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this unit to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "immoral-majority-ewuk",
+  "type": "unit",
+  "name": "The Immoral Majority",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Senator Johnson",
+    "character_id": "senator-johnson-ewuk"
+   },
+   {
+    "name": "Justice Served",
+    "character_id": "justice-served-ewuk"
+   },
+   {
+    "name": "The Devil",
+    "character_id": "the-devil-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-total-kaos-97-part1-1997-06-30.html; /promotions/ewuk/archive/ewuk-total-kaos-97-part2-1997-06-30.html; /promotions/ewuk/archive/ewuk-total-kaos-97-part3-1997-06-30.html; /promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27-part2.html",
+    "note": "Justice Served and the Devil win the vacant EWUK Tag Team Titles at Total Kaos '97; the Devil, with Ron Stevens, breaks away by 23 August 1997."
+   }
+  ],
+  "caption": "Senator Johnson's stable with Justice Served and the Devil, who win the vacant tag titles at Total Kaos '97 while Johnson holds the world title; the Devil breaks away by 23 August 1997.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "arresting-development-ewuk",
+  "type": "unit",
+  "name": "Arresting Development",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Johnathon Kidd",
+    "character_id": "johnathon-kidd-ewuk"
+   },
+   {
+    "name": "Mark McBain",
+    "character_id": "mark-mcbain-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-total-kaos-97-part2-1997-06-30.html; /promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27.html",
+    "note": "Walk out of Total Kaos '97; run in on the Tax Collectors on 23 August 1997; beat Harper and Workman on 27 August 1997."
+   }
+  ],
+  "caption": "Johnathon Kidd and Mark McBain, the fan favorites who walk out with the Moral Majority at Total Kaos '97 and beat James Harper and Jack Workman on 27 August 1997.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "assassinators-ewuk",
+  "type": "unit",
+  "name": "The AssAssinators",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Devious",
+    "character_id": "devious-ewuk"
+   },
+   {
+    "name": "Treason",
+    "character_id": "treason-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-total-kaos-97-part2-1997-06-30.html; /promotions/ewuk/archive/ewuk-total-kaos-97-part3-1997-06-30.html; /promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27-part2.html",
+    "note": "Lose to the Wolfpack at Total Kaos '97; double count-out with the Dawgs on 23 August 1997."
+   }
+  ],
+  "caption": "Devious and Treason, J.Assassin's partners, beaten by the Wolfpack at Total Kaos '97 and counted out with the Dawgs on 23 August 1997.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "wolfpack-ewuk",
+  "type": "unit",
+  "name": "The Wolfpack",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Hutch Hoskins"
+   },
+   {
+    "name": "Nolan Davidson"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-total-kaos-97-part2-1997-06-30.html; /promotions/ewuk/archive/ewuk-total-kaos-97-part3-1997-06-30.html",
+    "note": "Beat the AssAssinators at Total Kaos '97; the closing recap reel shows the finish."
+   }
+  ],
+  "caption": "Hutch Hoskins and Nolan Davidson, who beat the AssAssinators at Total Kaos '97 when Hutch pins Treason after Nolan's spin kick.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-wolfpack-ywa-2010",
+     "wolf-pack-dwa-1997"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this unit to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "tax-collectors-ewuk",
+  "type": "unit",
+  "name": "The Tax Collectors",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Audit",
+    "character_id": "audit-ewuk"
+   },
+   {
+    "name": "Write Off",
+    "character_id": "write-off-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-08-23",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27-part2.html",
+    "note": "Beat Malone and Winston on 23 August 1997; the briefcase attack on Arresting Development on 27 August 1997."
+   }
+  ],
+  "caption": "Audit and Write Off, under the Taxman's guidance, who beat Johnny Malone and Eddy Winston on 23 August 1997 and attack Arresting Development on 27 August.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dawgs-ewuk",
+  "type": "unit",
+  "name": "The Dawgs",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Top Dawg",
+    "character_id": "top-dawg-ewuk"
+   },
+   {
+    "name": "Big Dawg",
+    "character_id": "big-dawg-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-08-23",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27.html",
+    "note": "Double count-out with the AssAssinators on 23 August 1997; the eight-man tag of 27 August 1997."
+   }
+  ],
+  "caption": "Top Dawg and Big Dawg of Flint, Michigan, counted out with the AssAssinators on 23 August 1997 and in the drawn eight-man tag of 27 August.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dodgems-ewuk",
+  "type": "unit",
+  "name": "The Dodgems",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "James Dodge",
+    "character_id": "james-dodge-ewuk"
+   },
+   {
+    "name": "Lloyd Dodge",
+    "character_id": "lloyd-dodge-ewuk"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewuk",
+    "first_seen": "1997-08-23",
+    "last_seen": "1997-08-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewuk/archive/ewuk-saturday-morning-slam-1997-08-23.html; /promotions/ewuk/archive/ewuk-wednesday-night-warriors-1997-08-27.html",
+    "note": "Win the six-man tag with Destructor on 23 August 1997; the eight-man tag of 27 August 1997."
+   }
+  ],
+  "caption": "James and Lloyd Dodge, who win a six-man tag with Destructor on 23 August 1997 and are in the drawn eight-man tag of 27 August.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

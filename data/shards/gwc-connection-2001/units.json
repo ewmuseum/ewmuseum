@@ -1,0 +1,225 @@
+[
+ {
+  "id": "inclement-weather-gwcc",
+  "type": "unit",
+  "name": "Inclement Weather",
+  "members": [
+   {
+    "id": "tornado-oconner"
+   },
+   {
+    "id": "hurricane-brovlowski"
+   }
+  ],
+  "caption": "The inaugural GWC Global Tag Team Champions, crowned at Extreme Challenge I.",
+  "caption_asof": {
+   "written": "2026-09-21",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "gwc-connection-2001",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": null,
+    "last_seen": "2001-09-01",
+    "source": "Billed on the promotion's own cards."
+   }
+  ]
+ },
+ {
+  "id": "los-dos-bros-gwc-connection-2001",
+  "type": "unit",
+  "name": "Los Dos Bros",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Los Conquistador Magnifico",
+    "character_id": "los-conquistador-magnifico-rspwf"
+   },
+   {
+    "name": "The Hooded Hatstand",
+    "character_id": "the-hooded-hatstand-rspwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gwc-connection-2001",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "first_seen": "2001-09-01",
+    "last_seen": "2002-03-21",
+    "source": "/promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-01-31.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-01-10.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-02-09-hour-two.html; /promotions/gwc-connection-2001/archive/gwc-connection-glory-daze-2002-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-02-09-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-03-21-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-saturday-night-fury-2001-09-01.html; /promotions/gwc-connection-2001/archive/gwc-connection-glory-daze-2002-hour-two.html",
+    "note": "GWC/MPW tag team: the Global Tag Team Champions Team Extreme beat them for the belts (Glory Daze 2002, hour two), and the scripts first introduce them as the newest GWC/MPW tag team on the 1 September 2001 show (lot 0630)"
+   }
+  ],
+  "caption": "A team on Global Wrestling Connection's own cards from 2001-09-01."
+ },
+ {
+  "id": "team-extreme-gwc-connection-2001",
+  "type": "unit",
+  "name": "Team Extreme",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Ace of Hearts",
+    "character_id": "ace-of-hearts-wwo"
+   },
+   {
+    "name": "Andy Slauenwhite",
+    "character_id": "andy-slauenwhite-superslam-2002"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gwc-connection-2001",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "first_seen": "2002-01-31",
+    "last_seen": "2002-03-21",
+    "source": "/promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-01-31.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-02-09-hour-two.html; /promotions/gwc-connection-2001/archive/gwc-connection-glory-daze-2002-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-02-09-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-03-21-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-glory-daze-2002-hour-two.html",
+    "note": "Ace of Hearts and \"Mr. Extreme\" Andy Slauenwhite, billed the new GWC/MPW Global Tag Team Champions after beating Los Dos Bros (lot 0630)"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "team-extreme-chz",
+     "team-extreme-iwo-online",
+     "team-extreme-wewa-alliance-2010"
+    ],
+    "note": "The same team name stands on other wings' records with other members: team-extreme-chz is Don Rossi's CHZ stable of 2001-2002, team-extreme-iwo-online is Shawn Arrows' IWO tag team, team-extreme-wewa-alliance-2010 is Kit Carson and Khris Germany's WeWA team; this team is Ace of Hearts and Andy Slauenwhite, so the shared name is not identity."
+   }
+  ],
+  "caption": "A team on Global Wrestling Connection's own cards from 2002-01-31."
+ },
+ {
+  "id": "national-trust-gwc-connection-2001",
+  "type": "unit",
+  "name": "National Trust",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Snake Taylor",
+    "character_id": "snake-taylor"
+   },
+   {
+    "name": "Mike \"First Degree\" Burns",
+    "character_id": "mike-burns"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gwc-connection-2001",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "first_seen": "2001-07-14",
+    "last_seen": "2002-03-21",
+    "source": "/promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-01-10.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-01-17.html; /promotions/gwc-connection-2001/archive/gwc-connection-glory-daze-2002-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-03-21-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-saturday-night-fury-2001-07-14.html",
+    "note": "Snake Taylor and Mike \"First Degree\" Burns, \"the two members of National Trust\" in the 17 January 2002 tag match (lot 0630)",
+    "entrance_music": {
+     "verbatim": "\"Highway to Hell\" by AC/DC",
+     "title": "Highway to Hell",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "caption": "A team on Global Wrestling Connection's own cards from 2001-07-14."
+ },
+ {
+  "id": "south-west-death-machine-gwc-connection-2001",
+  "type": "unit",
+  "name": "South West Death Machine",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Adam Whitaker"
+   },
+   {
+    "name": "Mark Caputo"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gwc-connection-2001",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team",
+    "first_seen": "2002-04-11",
+    "last_seen": "2002-05-08",
+    "source": "/promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-04-11.html; /promotions/gwc-connection-2001/archive/gwc-connection-board-ppv-predictions-2002-05-06.html; /promotions/gwc-connection-2001/archive/gwc-connection-board-ppv-predictions-2002-05-07.html; /promotions/gwc-connection-2001/archive/gwc-connection-board-ppv-predictions-2002-05-08.html",
+    "entrance_music": {
+     "verbatim": "Method Man's, \"Judgment Day\""
+    },
+    "note": "\"Apocalypse\" Adam Whitaker and \"The Ghost\" Mark Caputo, newly signed, beat Brandon Franklin and Mark Haley on 11 April 2002; the board's predictions of May 2002 bill them against Debonair in a dog collar tag team grudge match."
+   }
+  ],
+  "caption": "\"Apocalypse\" Adam Whitaker and \"The Ghost\" Mark Caputo, a GWC/MPW tag team that won its April 2002 debut over Brandon Franklin and Mark Haley with a handful of tights.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0
+   }
+  }
+ },
+ {
+  "id": "the-cradle-gwc-connection-2001",
+  "type": "unit",
+  "name": "The Cradle",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Mr. Spize"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gwc-connection-2001",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "2002-03-21",
+    "last_seen": "2002-04-11",
+    "source": "/promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-03-21-hour-one.html; /promotions/gwc-connection-2001/archive/gwc-connection-collision-course-2002-04-11.html",
+    "entrance_music": {
+     "verbatim": "Slayer's \"Dead Skin Mask\"",
+     "title": "Dead Skin Mask",
+     "artist": "Slayer"
+    },
+    "note": "Foretold by a candle-lit vignette on 21 March 2002 (\"you have yet... left... The Cradle\"); on 11 April 2002 its mouthpiece Mr. Spize brings a masked man in a trench coat to the stage while an unmasked ally chairs both Global Tag Team Champions."
+   }
+  ],
+  "caption": "A masked GWC/MPW faction of spring 2002, foretold in a candle-lit vignette and unveiled by its mouthpiece Mr. Spize, whose unmasked ally laid out both tag champions with a chair.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0
+   }
+  }
+ }
+]

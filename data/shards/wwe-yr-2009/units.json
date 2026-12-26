@@ -1,0 +1,526 @@
+[
+ {
+  "id": "the-midnight-express-wwe-yr-2009",
+  "type": "unit",
+  "name": "The Midnight Express",
+  "aka": [
+   "Midnight Express"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "RateDX",
+    "character_id": "ratedx-wwe-yr-2009"
+   },
+   {
+    "name": "Straight Savior"
+   },
+   {
+    "name": "Sokercution"
+   },
+   {
+    "name": "Criki",
+    "character_id": "criki-wwe-yr-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-09-24",
+    "last_seen": "2010-10-05",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11858-2010-09-24.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11878-2010-09-25.html; promotions/wwe-yr-2009/archive/wwe-night-of-champions-2010-cartelera-post-12131-2010-10-05.html",
+    "note": "Named on 3 served pages of the wing from 2010-09-24 to 2010-10-05 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "The Midnight Express en WWE Y!R: el «nuevo grupo» de SmackDown que RateDX y Straight Savior presentan en septiembre de 2010 con Sokercution; derrotan a Creed y a Jaime I, y desde RAW se suma Criki, con quien se proclaman «la excelencia en persona». Se miden a 100% Indy y a The American Wolves 2.0 por los títulos por parejas unificados en Night of Champions.",
+  "caption_en": "The Midnight Express in WWE Y!R: the \"new group\" of SmackDown that RateDX and Straight Savior present in September 2010 with Sokercution; they beat Creed and Jaime I, and Criki joins them from RAW, with whom they proclaim themselves \"excellence in person\". They face 100% Indy and The American Wolves 2.0 for the Unified Tag Team titles at Night of Champions.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "midnight-express-lcw-legends-2005",
+     "midnight-express-vwa-virtual-1995",
+     "the-midnight-express-rswa",
+     "the-midnight-express-wewa-alliance-2010"
+    ],
+    "note": "A unit of this wing: another wing's unit of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "100-indy-wwe-yr-2009",
+  "type": "unit",
+  "name": "100% Indy",
+  "aka": [
+   "100 % Indy"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Ken Anderson"
+   },
+   {
+    "name": "Devil Iori"
+   },
+   {
+    "name": "Aitor"
+   },
+   {
+    "name": "Sabu Michaels Original"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-03-23",
+    "last_seen": "2010-10-05",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/wwe-wrestlemania-opener-mach-battle-royal-for-the-wwe-post-3185-2010-03-23.html; promotions/wwe-yr-2009/archive/wwe-extreme-rules-2010-resultados-post-4321-2010-05-17.html; promotions/wwe-yr-2009/archive/wwe-raw-25-07-10-post-8027-2010-07-25.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11858-2010-09-24.html; promotions/wwe-yr-2009/archive/wwe-night-of-champions-2010-cartelera-post-12131-2010-10-05.html",
+    "note": "Named on 5 served pages of the wing from 2010-03-23 to 2010-10-05 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "100% Indy en WWE Y!R: el stable que a finales de 2008 idea Aitor con Sabu Michaels Original y Ken Anderson vuelve en marzo de 2010 como pareja de Devil Iori y Ken Anderson, que llegan a WrestleMania, retienen los títulos por parejas unificados ante H8 y GoodStars Domination en Extreme Rules 2010, vencen a Los Willys en julio y los defienden en Night of Champions frente a The Midnight Express y The American Wolves 2.0.",
+  "caption_en": "100% Indy in WWE Y!R: the stable that Aitor devised in late 2008 with Sabu Michaels Original and Ken Anderson returns in March 2010 as the pair of Devil Iori and Ken Anderson, who reach WrestleMania, keep the Unified Tag Team titles against H8 and GoodStars Domination at Extreme Rules 2010, beat Los Willys in July and defend them at Night of Champions against The Midnight Express and The American Wolves 2.0.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "american-wolves-2-0-wwe-yr-2009",
+  "type": "unit",
+  "name": "American Wolves 2.0",
+  "aka": [
+   "The American Wolves",
+   "American Wolves"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Legend Killer Lashley",
+    "character_id": "the-legend-killer-lashley-ywa-2010"
+   },
+   {
+    "name": "Big Evil",
+    "character_id": "big-evil-wwe-yr-2009"
+   },
+   {
+    "name": "Evil",
+    "character_id": "evil-wwe-yr-2009"
+   },
+   {
+    "name": "The Rock",
+    "character_id": "the-rock-wwe-yr-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-03-23",
+    "last_seen": "2011-08-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/wwe-wrestlemania-opener-mach-battle-royal-for-the-wwe-post-3185-2010-03-23.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11858-2010-09-24.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11878-2010-09-25.html; promotions/wwe-yr-2009/archive/extreme-championship-wrestling-resultados-3-octubre-2010-post-12071-2010-10-03.html; promotions/wwe-yr-2009/archive/wwe-night-of-champions-2010-cartelera-post-12131-2010-10-05.html; promotions/wwe-yr-2009/archive/cartelera-extreme-rules-2011-post-18840-2011-05-25.html; promotions/wwe-yr-2009/archive/wwe-monday-night-raw-cartelera-31-julio-2011-post-20035-2011-07-31.html; promotions/wwe-yr-2009/rp/wwe-monday-night-raw-cartelera-31-julio-2011-post-20041-2011-08-01.html; promotions/wwe-yr-2009/rp/wwe-monday-night-raw-cartelera-31-julio-2011-post-21071-2011-08-08.html",
+    "note": "Named on 9 served pages of the wing from 2010-03-23 to 2011-08-08 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "The American Wolves 2.0 en WWE Y!R: el nombre de pareja que en marzo de 2010 Ken Anderson cita para Lashley y The Lionheart en WrestleMania y que en octubre Lashley propone reformar con Big Evil, con quien disputa los títulos por parejas en Night of Champions. En 2011 pelean por esos títulos con Scarred Suicidals en la Punjabi Prison de Extreme Rules y, ya con Evil y The Rock como campeones unificados, salvan el RAW de julio entrando en el evento estelar y se miden a Creed y Ken Anderson.",
+  "caption_en": "The American Wolves 2.0 in WWE Y!R: the pair name that Ken Anderson cites in March 2010 for Lashley and The Lionheart at WrestleMania and that in October Lashley proposes to re-form with Big Evil, with whom he contests the tag titles at Night of Champions. In 2011 they fight Scarred Suicidals for those titles in the Punjabi Prison of Extreme Rules and, with Evil and The Rock as Unified Tag Team Champions, save the July RAW by entering its main event and face Creed and Ken Anderson.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 5,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-american-wolves-league-of-champions-2007"
+    ],
+    "note": "A unit of this wing: another wing's unit of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "scarred-suicidals-wwe-yr-2009",
+  "type": "unit",
+  "name": "Scarred Suicidals",
+  "aka": [
+   "Scarred Suicidal"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Xtreme Tiger Checo",
+    "character_id": "xtreme-tiger-checo-wwe-yr-2009"
+   },
+   {
+    "name": "Smooka"
+   },
+   {
+    "name": "The J.E.M"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-09-24",
+    "last_seen": "2011-08-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11858-2010-09-24.html; promotions/wwe-yr-2009/archive/cartelera-extreme-rules-2011-post-18840-2011-05-25.html; promotions/wwe-yr-2009/archive/wwe-monday-night-raw-cartelera-31-julio-2011-post-20035-2011-07-31.html; promotions/wwe-yr-2009/rp/wwe-monday-night-raw-cartelera-31-julio-2011-post-20055-2011-08-02.html",
+    "note": "Named on 4 served pages of the wing from 2010-09-24 to 2011-08-02 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "Scarred Suicidals en WWE Y!R: el equipo que RateDX desprecia en septiembre de 2010 y en el que nombra a Xtreme Tiger Checo; en 2011 son Smooka y The J.E.M, campeones por parejas unificados que defienden el título contra American Wolves 2.0 en la Punjabi Prison de Extreme Rules y, a finales de julio, luchan contra Los Willys por ser aspirantes a esos títulos; una promo de agosto cierra con «I am one Scarred Suicidal».",
+  "caption_en": "Scarred Suicidals in WWE Y!R: the team RateDX disparages in September 2010, naming Xtreme Tiger Checo among them; in 2011 it is Smooka and The J.E.M, Unified Tag Team Champions who defend against American Wolves 2.0 in the Punjabi Prison of Extreme Rules and, in late July, fight Los Willys to be contenders for those titles; an August promo closes with \"I am one Scarred Suicidal\".",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "goodstars-domination-wwe-yr-2009",
+  "type": "unit",
+  "name": "GoodStars Domination",
+  "aka": [
+   "God Stars Domination",
+   "The GoodStars Domination"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Creed",
+    "character_id": "creed-wwe-yr-2009"
+   },
+   {
+    "name": "Red Styles",
+    "character_id": "red-styles-wwe-yr-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-03-23",
+    "last_seen": "2010-05-27",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/wwe-wrestlemania-opener-mach-battle-royal-for-the-wwe-post-3185-2010-03-23.html; promotions/wwe-yr-2009/archive/wwe-extreme-rules-2010-resultados-post-4321-2010-05-17.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-24-05-10-post-4931-2010-05-27.html",
+    "note": "Named on 3 served pages of the wing from 2010-03-23 to 2010-05-27 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "GoodStars Domination en WWE Y!R: la pareja de Creed y Red Styles, que Ken Anderson llama en marzo de 2010 la más peligrosa de Wrestlemania después de él mismo, aunque cree que a Red Styles le falta experiencia. En Extreme Rules 2010 figuran como God Stars Domination en el triple threat Falls Count Anywhere por los títulos por parejas unificados, que retiene 100% Indy, y en mayo Red Styles, en una promo, recuerda sus grandes momentos como GoodStars Domination y dice que quiere tomar su propio rumbo y no ser el segundón de Creed.",
+  "caption_en": "GoodStars Domination in WWE Y!R: the pair of Creed and Red Styles, whom Ken Anderson calls in March 2010 the most dangerous pair at Wrestlemania after himself, although he thinks Red Styles lacks experience. At Extreme Rules 2010 they are billed as God Stars Domination in the Falls Count Anywhere triple threat for the Unified Tag Team titles, which 100% Indy keeps, and in May Red Styles, in a promo, recalls their great moments as GoodStars Domination and says he wants to take his own path and not be Creed's second.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "h8-wwe-yr-2009",
+  "type": "unit",
+  "name": "H8",
+  "aka": [],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Evan Sydal"
+   },
+   {
+    "name": "Candice Michelle",
+    "character_id": "candice-michelle-wwe-yr-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-01-04",
+    "last_seen": "2010-05-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/archive/resultados-house-show-final-wwe-yr-premios-slammy-post-773-2010-01-04.html; promotions/wwe-yr-2009/rp/wwe-wrestlemania-opener-mach-battle-royal-for-the-wwe-post-3185-2010-03-23.html; promotions/wwe-yr-2009/archive/wwe-extreme-rules-2010-resultados-post-4321-2010-05-17.html",
+    "note": "Named on 3 served pages of the wing from 2010-01-04 to 2010-05-17 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "H8 en WWE Y!R: en los premios Slammy de 2009 figura como pareja del año con Evan Sydal; en marzo de 2010 Ken Anderson, en su promo de 100% Indy para WrestleMania, dice que dejaron algo de ilusión a H8 y se burla de Candice; en Extreme Rules 2010 Evan Sydal, campeón de Estados Unidos, y Candice Michelle forman H8 en el triple combate por parejas de falls count anywhere contra 100% Indy y GoodStars Domination.",
+  "caption_en": "H8 in WWE Y!R: at the 2009 Slammy Awards it is listed as tag team of the year with Evan Sydal; in March 2010 Ken Anderson, in his 100% Indy WrestleMania promo, says they left some hope to H8 and mocks Candice; at Extreme Rules 2010 Evan Sydal, United States Champion, and Candice Michelle form H8 in the triple threat falls count anywhere tag match against 100% Indy and GoodStars Domination.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "damage-inc-wwe-yr-2009",
+  "type": "unit",
+  "name": "Damage Inc.",
+  "aka": [],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Alex Sydal"
+   },
+   {
+    "name": "Mizard"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-03-14",
+    "last_seen": "2010-03-23",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/anuncio-de-alex-sydal-para-los-tag-team-champions-post-2679-2010-03-14.html; promotions/wwe-yr-2009/rp/wwe-wrestlemania-opener-mach-battle-royal-for-the-wwe-post-3185-2010-03-23.html",
+    "note": "Named on 2 served pages of the wing from 2010-03-14 to 2010-03-23 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "Damage Inc. en WWE Y!R: en marzo de 2010 Alex Sydal anuncia en su promo que él, con Mizard, se enfrentará a los campeones por parejas, y que Damage Inc. y él vienen con todo, mientras Jim Ross habla de dos de sus tres miembros; Ken Anderson, en su promo de 100% Indy de la misma semana, los cuenta entre los equipos de WrestleMania y dice que les falta experiencia.",
+  "caption_en": "Damage Inc. in WWE Y!R: in March 2010 Alex Sydal announces in his promo that he and Mizard will face the tag champions, and that Damage Inc. and he come with everything, while Jim Ross speaks of two of its three members; Ken Anderson, in his 100% Indy promo of the same week, counts them among the WrestleMania teams and says they lack experience.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "damage-inc-iga-2003",
+     "damage-inc-niwf-1998",
+     "damage-inc-spring-classic-2002"
+    ],
+    "note": "A unit of this wing: another wing's unit of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "tijuana-world-order-wwe-yr-2009",
+  "type": "unit",
+  "name": "Tijuana World Order",
+  "aka": [
+   "TWO"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Xtreme Chavez",
+    "character_id": "xtreme-chavez-wwe-yr-2009"
+   },
+   {
+    "name": "Sickest Tijuana Warrior",
+    "character_id": "sickest-tijuana-warrior-wwe-yr-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-09-18",
+    "last_seen": "2010-09-25",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/rp/wwe-florida-championship-wrestling-cartelera-18-post-11656-2010-09-18.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11858-2010-09-24.html; promotions/wwe-yr-2009/rp/wwe-smackdown-cartelera-21-09-10-post-11878-2010-09-25.html",
+    "note": "Named on 3 served pages of the wing from 2010-09-18 to 2010-09-25 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "Tijuana World Order en WWE Y!R: en septiembre de 2010 Xtreme Chavez, en su promo de FCW, habla de Sickest como alguien que fue su compañero «de TWO»; RateDX la menciona como equipo de jobbers que quiere meterse en el feudo de The Midnight Express y Straight Savior dice que su llegada, como la de American Wolves 2.0, es inminente.",
+  "caption_en": "Tijuana World Order in WWE Y!R: in September 2010 Xtreme Chavez, in his FCW promo, speaks of Sickest as someone who was his partner “in TWO”; RateDX mentions it as a team of jobbers that wants to join The Midnight Express feud and Straight Savior says its arrival, like American Wolves 2.0's, is imminent.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 3,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "two-ywa-2010"
+    ],
+    "note": "A unit of this wing: another wing's unit of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "los-willys-wwe-yr-2009",
+  "type": "unit",
+  "name": "Los Willys",
+  "aka": [],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Willy \"Bradshaw\" Layfield"
+   },
+   {
+    "name": "Criki",
+    "character_id": "criki-wwe-yr-2009"
+   },
+   {
+    "name": "Jr."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2010-07-25",
+    "last_seen": "2011-08-08",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/wwe-yr-2009/archive/wwe-raw-25-07-10-post-8027-2010-07-25.html; promotions/wwe-yr-2009/archive/wwe-monday-night-raw-cartelera-31-julio-2011-post-20035-2011-07-31.html; promotions/wwe-yr-2009/rp/wwe-monday-night-raw-cartelera-31-julio-2011-post-21071-2011-08-08.html",
+    "note": "Named on 3 served pages of the wing from 2010-07-25 to 2011-08-08 (cards, results and promos); the source lists every one."
+   }
+  ],
+  "caption": "Los Willys en WWE Y!R: en julio de 2010 son una pareja nueva que ataca a 100% Indy y a El Benjas y que, con Willy «Bradshaw» Layfield y Criki, se mide a 100% Indy en RAW; Los Willys ganan el control con un combo de Powerbomb y Neckbreaker pero pierden con el Green Bay Plunge. En 2011 se anuncian como Willy y Jr. contra Scarred Suicidals en un aspirante número uno a los títulos por parejas y The Rock los llama payasos sin nivel.",
+  "caption_en": "Los Willys in WWE Y!R: in July 2010 they are a new pair that attacks 100% Indy and El Benjas and, with Willy “Bradshaw” Layfield and Criki, face 100% Indy on RAW; Los Willys take control with a Powerbomb/Neckbreaker combo but lose to the Green Bay Plunge. In 2011 they are billed as Willy and Jr. against Scarred Suicidals in a number one contender match for the tag titles and The Rock calls them clowns with no level.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "the-flashlights-wwe-yr-2009",
+  "type": "unit",
+  "name": "The FlashLights",
+  "aka": [
+   "FlashLights"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Flashlight Hunter",
+    "character_id": "flashlight-hunter-wwe-yr-2009"
+   },
+   {
+    "name": "Awesome Wirful Mexican",
+    "character_id": "awesome-wirful-mexican-wwe-yr-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwe-yr-2009",
+    "first_seen": "2012-06-14",
+    "last_seen": "2012-06-14",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "the pair's own name for itself, given in its debut promo",
+    "source": "promotions/wwe-yr-2009/archive/raw-8-6-12-pagina-2-2012-06-11.html",
+    "note": "Named on one served page of the card thread of 8 June 2012."
+   }
+  ],
+  "caption": "The FlashLights en WWE Y!R: la pareja de Flashlight Hunter y Awesome Wirful Mexican, que debuta en el RAW del 8 de junio de 2012 retando a Criki y RateDX por los campeonatos unificados en parejas y se presenta como «el futuro de wwe» y «las joyas de la empresa».",
+  "caption_en": "The FlashLights in WWE Y!R: the pair of Flashlight Hunter and Awesome Wirful Mexican, who debut on the Raw of 8 June 2012 challenging Criki and RateDX for the Unified Tag Team Championships and introduce themselves as \"the future of wwe\" and \"the jewels of the company\".",
+  "caption_en_author": "ai"
+ }
+]

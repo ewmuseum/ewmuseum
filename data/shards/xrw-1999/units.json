@@ -1,0 +1,95 @@
+[
+ {
+  "id": "the-insiders-xrw-1999",
+  "type": "unit",
+  "name": "The Insiders",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Gorman",
+    "character_id": "gorman-xrw-1999"
+   },
+   {
+    "name": "\"Gorgeous\" Grimsley",
+    "character_id": "gorgeous-grimsley-xrw-1999"
+   }
+  ],
+  "caption": "The tag team of Gorman and \"Gorgeous\" Grimsley, who beat the Smooth Rollers in the first round of the XRW Tag Team Title Tournament and are warned by two masked men.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "xrw-1999",
+    "first_seen": "1999-12-17",
+    "last_seen": "1999-12-17",
+    "entrance_music": {
+     "verbatim": "\"U Understand\" by Juvenile",
+     "title": "U Understand",
+     "artist": "Juvenile"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "insiders-wwa-1998",
+     "the-insiders-bcw-newa",
+     "the-insiders-dave-2002",
+     "the-insiders-dwf-motr",
+     "the-insiders-ewa-email",
+     "the-insiders-lcw-1997",
+     "the-insiders-my-world-order-1997"
+    ],
+    "note": "Shares a label with records in other wings; nothing on this page ties it to any of them, so it is filed apart under the collision doctrine (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "smooth-rollers-xrw-1999",
+  "type": "unit",
+  "name": "The Smooth Rollers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Speedy\" Citgo",
+    "character_id": "speedy-citgo-xrw-1999"
+   },
+   {
+    "name": "Tim Rock",
+    "character_id": "tim-rock-xrw-1999"
+   }
+  ],
+  "caption": "The tag team of \"Speedy\" Citgo and Tim Rock, billed at a combined 437 pounds, who lose the first-round tag tournament match to the Insiders.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "xrw-1999",
+    "first_seen": "1999-12-17",
+    "last_seen": "1999-12-17"
+   }
+  ]
+ }
+]

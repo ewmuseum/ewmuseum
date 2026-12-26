@@ -1,0 +1,4666 @@
+{
+  "_schema_version": 1,
+  "_note": "THE PLACES REGISTRY, minted EMPTY (hook c321, step W0 of the venues design plan; the Janitor 2026-10-12: clean data now, a page later). One row per city or town: {id, type: \"place\", kind: real|fictional, name, region?, country? (ISO 3166-1 alpha-2 or null), geonames_id?, coords? (GeoNames, CC BY 4.0, attributed; never on a fictional row), provenance_notes?}. Venues point here, and so does a city-only show through place_id. docs/SCHEMA.md holds the shape; scripts/registry-validate.mjs section 8g holds the law. Nothing is served from this file.",
+  "places": [
+    {
+      "id": "anaheim-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Anaheim",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "atlanta-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Atlanta",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "atlantic-city-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Atlantic City",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "austin-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Austin",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "baltimore-md-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Baltimore",
+      "region": "Maryland",
+      "country": "US"
+    },
+    {
+      "id": "binghamton-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Binghamton",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "birmingham-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Birmingham",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "bloomington-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bloomington",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "boston-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Boston",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "bowling-green-ky-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bowling Green",
+      "region": "Kentucky",
+      "country": "US"
+    },
+    {
+      "id": "bridgeport-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bridgeport",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "bronx-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bronx",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "buffalo-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Buffalo",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "camden-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Camden",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "cedar-rapids-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Cedar Rapids",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "champaign-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Champaign",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "charlotte-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Charlotte",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "cincinnati-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Cincinnati",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "cleveland-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Cleveland",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "columbus-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Columbus",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "dallas-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Dallas",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "daly-city-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Daly City",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "delhi-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Delhi",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "detroit-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Detroit",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "duluth-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Duluth",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "east-rutherford-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "East Rutherford",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "fort-wayne-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fort Wayne",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "glendale-az-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Glendale",
+      "region": "Arizona",
+      "country": "US"
+    },
+    {
+      "id": "green-bay-wi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Green Bay",
+      "region": "Wisconsin",
+      "country": "US"
+    },
+    {
+      "id": "greensboro-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Greensboro",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "greenville-sc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Greenville",
+      "region": "South Carolina",
+      "country": "US"
+    },
+    {
+      "id": "guadalajara-jal-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Guadalajara",
+      "region": "Jalisco",
+      "country": "MX"
+    },
+    {
+      "id": "halifax-ns-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Halifax",
+      "region": "Nova Scotia",
+      "country": "CA"
+    },
+    {
+      "id": "hamilton-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Hamilton",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "hartford-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hartford",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "hershey-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hershey",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "honolulu-hi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Honolulu",
+      "region": "Hawaii",
+      "country": "US"
+    },
+    {
+      "id": "houston-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Houston",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "indianapolis-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Indianapolis",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "inglewood-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Inglewood",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "kansas-city-mo-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Kansas City",
+      "region": "Missouri",
+      "country": "US"
+    },
+    {
+      "id": "lake-havasu-city-az-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lake Havasu City",
+      "region": "Arizona",
+      "country": "US"
+    },
+    {
+      "id": "las-vegas-nv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Las Vegas",
+      "region": "Nevada",
+      "country": "US"
+    },
+    {
+      "id": "los-angeles-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Los Angeles",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "louisville-ky-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Louisville",
+      "region": "Kentucky",
+      "country": "US"
+    },
+    {
+      "id": "madison-wi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Madison",
+      "region": "Wisconsin",
+      "country": "US"
+    },
+    {
+      "id": "manchester-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Manchester",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "memphis-tn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Memphis",
+      "region": "Tennessee",
+      "country": "US"
+    },
+    {
+      "id": "mexico-city-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Mexico City",
+      "region": "Ciudad de Mexico",
+      "country": "MX"
+    },
+    {
+      "id": "miami-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Miami",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "milwaukee-wi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Milwaukee",
+      "region": "Wisconsin",
+      "country": "US"
+    },
+    {
+      "id": "minneapolis-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Minneapolis",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "mobile-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Mobile",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "montreal-qc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Montreal",
+      "region": "Quebec",
+      "country": "CA"
+    },
+    {
+      "id": "nashville-tn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Nashville",
+      "region": "Tennessee",
+      "country": "US"
+    },
+    {
+      "id": "new-york-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "New York City",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "north-little-rock-ar-us",
+      "type": "place",
+      "kind": "real",
+      "name": "North Little Rock",
+      "region": "Arkansas",
+      "country": "US"
+    },
+    {
+      "id": "oklahoma-city-ok-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Oklahoma City",
+      "region": "Oklahoma",
+      "country": "US"
+    },
+    {
+      "id": "orlando-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Orlando",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "osaka-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Osaka",
+      "region": "Osaka",
+      "country": "JP"
+    },
+    {
+      "id": "ottawa-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Ottawa",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "philadelphia-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Philadelphia",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "phoenix-az-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Phoenix",
+      "region": "Arizona",
+      "country": "US"
+    },
+    {
+      "id": "pittsburgh-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pittsburgh",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "portland-or-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Portland",
+      "region": "Oregon",
+      "country": "US"
+    },
+    {
+      "id": "queens-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Queens",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "rio-de-janeiro-rj-br",
+      "type": "place",
+      "kind": "real",
+      "name": "Rio de Janeiro",
+      "region": "Rio de Janeiro",
+      "country": "BR"
+    },
+    {
+      "id": "rosemont-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Rosemont",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "sacramento-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Sacramento",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "salt-lake-city-ut-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Salt Lake City",
+      "region": "Utah",
+      "country": "US"
+    },
+    {
+      "id": "san-antonio-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "San Antonio",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "seattle-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Seattle",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "st-louis-mo-us",
+      "type": "place",
+      "kind": "real",
+      "name": "St. Louis",
+      "region": "Missouri",
+      "country": "US"
+    },
+    {
+      "id": "syracuse-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Syracuse",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "tampa-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tampa",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "tokyo-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Tokyo",
+      "region": "Tokyo",
+      "country": "JP"
+    },
+    {
+      "id": "toronto-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Toronto",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "uncasville-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Uncasville",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "university-park-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "University Park",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "vancouver-bc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Vancouver",
+      "region": "British Columbia",
+      "country": "CA"
+    },
+    {
+      "id": "washington-dc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Washington",
+      "region": "District of Columbia",
+      "country": "US"
+    },
+    {
+      "id": "west-valley-city-ut-us",
+      "type": "place",
+      "kind": "real",
+      "name": "West Valley City",
+      "region": "Utah",
+      "country": "US"
+    },
+    {
+      "id": "winnipeg-mb-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Winnipeg",
+      "region": "Manitoba",
+      "country": "CA"
+    },
+    {
+      "id": "worcester-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Worcester",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "albany-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Albany",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "albuquerque-nm-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Albuquerque",
+      "region": "New Mexico",
+      "country": "US"
+    },
+    {
+      "id": "auburn-hills-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Auburn Hills",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "calgary-ab-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Calgary",
+      "region": "Alberta",
+      "country": "CA"
+    },
+    {
+      "id": "chicago-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Chicago",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "colorado-springs-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Colorado Springs",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "columbus-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Columbus",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "daytona-beach-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Daytona Beach",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "denver-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Denver",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "des-moines-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Des Moines",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "edmonton-ab-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Edmonton",
+      "region": "Alberta",
+      "country": "CA"
+    },
+    {
+      "id": "grand-rapids-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Grand Rapids",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "iowa-city-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Iowa City",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "jacksonville-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Jacksonville",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "knoxville-tn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Knoxville",
+      "region": "Tennessee",
+      "country": "US"
+    },
+    {
+      "id": "landover-md-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Landover",
+      "region": "Maryland",
+      "country": "US"
+    },
+    {
+      "id": "lexington-ky-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lexington",
+      "region": "Kentucky",
+      "country": "US"
+    },
+    {
+      "id": "london-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "London",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "lowell-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lowell",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "new-haven-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "New Haven",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "new-orleans-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "New Orleans",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "newark-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Newark",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "norfolk-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Norfolk",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "north-charleston-sc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "North Charleston",
+      "region": "South Carolina",
+      "country": "US"
+    },
+    {
+      "id": "omaha-ne-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Omaha",
+      "region": "Nebraska",
+      "country": "US"
+    },
+    {
+      "id": "peoria-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Peoria",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "pontiac-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pontiac",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "providence-ri-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Providence",
+      "region": "Rhode Island",
+      "country": "US"
+    },
+    {
+      "id": "raleigh-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Raleigh",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "reno-nv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Reno",
+      "region": "Nevada",
+      "country": "US"
+    },
+    {
+      "id": "richmond-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Richmond",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "san-diego-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "San Diego",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "san-jose-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "San Jose",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "sapporo-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Sapporo",
+      "region": "Hokkaido",
+      "country": "JP"
+    },
+    {
+      "id": "shanghai-cn",
+      "type": "place",
+      "kind": "real",
+      "name": "Shanghai",
+      "region": "Shanghai",
+      "country": "CN"
+    },
+    {
+      "id": "sioux-falls-sd-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Sioux Falls",
+      "region": "South Dakota",
+      "country": "US"
+    },
+    {
+      "id": "springfield-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Springfield",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "st-paul-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "St. Paul",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "st-petersburg-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "St. Petersburg",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "sunrise-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Sunrise",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "sydney-nsw-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Sydney",
+      "region": "New South Wales",
+      "country": "AU"
+    },
+    {
+      "id": "tacoma-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tacoma",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "tempe-az-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tempe",
+      "region": "Arizona",
+      "country": "US"
+    },
+    {
+      "id": "toledo-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Toledo",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "trenton-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Trenton",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "uniondale-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Uniondale",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "yokohama-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Yokohama",
+      "region": "Kanagawa",
+      "country": "JP"
+    },
+    {
+      "id": "santa-fe-nm-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Santa Fe",
+      "region": "New Mexico",
+      "country": "US"
+    },
+    {
+      "id": "ames-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Ames",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "amsterdam-nl",
+      "type": "place",
+      "kind": "real",
+      "name": "Amsterdam",
+      "region": "North Holland",
+      "country": "NL"
+    },
+    {
+      "id": "ann-arbor-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Ann Arbor",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "arlington-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Arlington",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "auckland-nz",
+      "type": "place",
+      "kind": "real",
+      "name": "Auckland",
+      "region": "Auckland",
+      "country": "NZ"
+    },
+    {
+      "id": "barcelona-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Barcelona",
+      "region": "Catalonia",
+      "country": "ES"
+    },
+    {
+      "id": "baton-rouge-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Baton Rouge",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "belfast-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Belfast",
+      "region": "Northern Ireland",
+      "country": "GB"
+    },
+    {
+      "id": "boise-id-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Boise",
+      "region": "Idaho",
+      "country": "US"
+    },
+    {
+      "id": "bossier-city-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bossier City",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "brampton-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Brampton",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "cardiff-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Cardiff",
+      "region": "Wales",
+      "country": "GB"
+    },
+    {
+      "id": "casper-wy-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Casper",
+      "region": "Wyoming",
+      "country": "US"
+    },
+    {
+      "id": "chapel-hill-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Chapel Hill",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "chattanooga-tn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Chattanooga",
+      "region": "Tennessee",
+      "country": "US"
+    },
+    {
+      "id": "college-park-md-us",
+      "type": "place",
+      "kind": "real",
+      "name": "College Park",
+      "region": "Maryland",
+      "country": "US"
+    },
+    {
+      "id": "columbia-mo-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Columbia",
+      "region": "Missouri",
+      "country": "US"
+    },
+    {
+      "id": "dayton-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Dayton",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "dekalb-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "DeKalb",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "durham-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Durham",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "east-lansing-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "East Lansing",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "fargo-nd-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fargo",
+      "region": "North Dakota",
+      "country": "US"
+    },
+    {
+      "id": "florence-sc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Florence",
+      "region": "South Carolina",
+      "country": "US"
+    },
+    {
+      "id": "fresno-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fresno",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "fukuoka-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Fukuoka",
+      "region": "Fukuoka",
+      "country": "JP"
+    },
+    {
+      "id": "glassboro-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Glassboro",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "glens-falls-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Glens Falls",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "grand-forks-nd-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Grand Forks",
+      "region": "North Dakota",
+      "country": "US"
+    },
+    {
+      "id": "guangzhou-cn",
+      "type": "place",
+      "kind": "real",
+      "name": "Guangzhou",
+      "region": "Guangdong",
+      "country": "CN"
+    },
+    {
+      "id": "hampton-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hampton",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "helsinki-fi",
+      "type": "place",
+      "kind": "real",
+      "name": "Helsinki",
+      "region": "Uusimaa",
+      "country": "FI"
+    },
+    {
+      "id": "hung-hom-hk",
+      "type": "place",
+      "kind": "real",
+      "name": "Hung Hom",
+      "region": "Hong Kong",
+      "country": "HK"
+    },
+    {
+      "id": "huntington-wv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Huntington",
+      "region": "West Virginia",
+      "country": "US"
+    },
+    {
+      "id": "huntsville-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Huntsville",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "irving-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Irving",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "lawrence-ks-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lawrence",
+      "region": "Kansas",
+      "country": "US"
+    },
+    {
+      "id": "lincoln-ne-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lincoln",
+      "region": "Nebraska",
+      "country": "US"
+    },
+    {
+      "id": "little-rock-ar-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Little Rock",
+      "region": "Arkansas",
+      "country": "US"
+    },
+    {
+      "id": "liverpool-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Liverpool",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "long-beach-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Long Beach",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "loveland-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Loveland",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "madrid-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Madrid",
+      "region": "Community of Madrid",
+      "country": "ES"
+    },
+    {
+      "id": "marquette-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Marquette",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "melbourne-vic-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Melbourne",
+      "region": "Victoria",
+      "country": "AU"
+    },
+    {
+      "id": "miami-gardens-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Miami Gardens",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "moline-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Moline",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "morgantown-wv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Morgantown",
+      "region": "West Virginia",
+      "country": "US"
+    },
+    {
+      "id": "nampa-id-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Nampa",
+      "region": "Idaho",
+      "country": "US"
+    },
+    {
+      "id": "newcastle-upon-tyne-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Newcastle upon Tyne",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "norman-ok-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Norman",
+      "region": "Oklahoma",
+      "country": "US"
+    },
+    {
+      "id": "oakland-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Oakland",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "ocean-city-md-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Ocean City",
+      "region": "Maryland",
+      "country": "US"
+    },
+    {
+      "id": "paris-fr",
+      "type": "place",
+      "kind": "real",
+      "name": "Paris",
+      "region": "Ile-de-France",
+      "country": "FR"
+    },
+    {
+      "id": "pasadena-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pasadena",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "piscataway-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Piscataway",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "portland-me-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Portland",
+      "region": "Maine",
+      "country": "US"
+    },
+    {
+      "id": "poughkeepsie-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Poughkeepsie",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "provo-ut-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Provo",
+      "region": "Utah",
+      "country": "US"
+    },
+    {
+      "id": "quebec-city-qc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Quebec City",
+      "region": "Quebec",
+      "country": "CA"
+    },
+    {
+      "id": "renfrew-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Renfrew",
+      "region": "Scotland",
+      "country": "GB"
+    },
+    {
+      "id": "revere-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Revere",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "roanoke-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Roanoke",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "rochester-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Rochester",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "rockford-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Rockford",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "rome-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Rome",
+      "region": "Lazio",
+      "country": "IT"
+    },
+    {
+      "id": "saginaw-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Saginaw",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "santo-domingo-do",
+      "type": "place",
+      "kind": "real",
+      "name": "Santo Domingo",
+      "region": "Distrito Nacional",
+      "country": "DO"
+    },
+    {
+      "id": "saskatoon-sk-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Saskatoon",
+      "region": "Saskatchewan",
+      "country": "CA"
+    },
+    {
+      "id": "savannah-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Savannah",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "sheffield-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Sheffield",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "spokane-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Spokane",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "springfield-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Springfield",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "storrs-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Storrs",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "topeka-ks-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Topeka",
+      "region": "Kansas",
+      "country": "US"
+    },
+    {
+      "id": "tucson-az-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tucson",
+      "region": "Arizona",
+      "country": "US"
+    },
+    {
+      "id": "tulsa-ok-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tulsa",
+      "region": "Oklahoma",
+      "country": "US"
+    },
+    {
+      "id": "wildwood-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wildwood",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "wilkes-barre-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wilkes-Barre",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "windsor-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Windsor",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "adelaide-sa-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Adelaide",
+      "region": "South Australia",
+      "country": "AU"
+    },
+    {
+      "id": "akita-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Akita",
+      "region": "Akita",
+      "country": "JP"
+    },
+    {
+      "id": "allentown-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Allentown",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "amarillo-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Amarillo",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "ano-liosia-gr",
+      "type": "place",
+      "kind": "real",
+      "name": "Ano Liosia",
+      "region": "Attica",
+      "country": "GR"
+    },
+    {
+      "id": "asheville-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Asheville",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "athens-gr",
+      "type": "place",
+      "kind": "real",
+      "name": "Athens",
+      "region": "Attica",
+      "country": "GR"
+    },
+    {
+      "id": "bangor-me-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bangor",
+      "region": "Maine",
+      "country": "US"
+    },
+    {
+      "id": "barakaldo-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Barakaldo",
+      "region": "Basque Country",
+      "country": "ES"
+    },
+    {
+      "id": "barrie-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Barrie",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "beaumont-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Beaumont",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "belgrade-rs",
+      "type": "place",
+      "kind": "real",
+      "name": "Belgrade",
+      "region": "Belgrade",
+      "country": "RS"
+    },
+    {
+      "id": "belton-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Belton",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "berlin-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Berlin",
+      "region": "Berlin",
+      "country": "DE"
+    },
+    {
+      "id": "blacksburg-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Blacksburg",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "bobruisk-by",
+      "type": "place",
+      "kind": "real",
+      "name": "Bobruisk",
+      "region": "Mogilev Region",
+      "country": "BY"
+    },
+    {
+      "id": "boulder-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Boulder",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "bournemouth-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Bournemouth",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "bowling-green-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bowling Green",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "brighton-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Brighton",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "brisbane-qld-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Brisbane",
+      "region": "Queensland",
+      "country": "AU"
+    },
+    {
+      "id": "bristol-tn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bristol",
+      "region": "Tennessee",
+      "country": "US"
+    },
+    {
+      "id": "brooklyn-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Brooklyn",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "cape-town-za",
+      "type": "place",
+      "kind": "real",
+      "name": "Cape Town",
+      "region": "Western Cape",
+      "country": "ZA"
+    },
+    {
+      "id": "caracas-ve",
+      "type": "place",
+      "kind": "real",
+      "name": "Caracas",
+      "region": "Capital District",
+      "country": "VE"
+    },
+    {
+      "id": "central-islip-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Central Islip",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "charleston-wv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Charleston",
+      "region": "West Virginia",
+      "country": "US"
+    },
+    {
+      "id": "columbia-sc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Columbia",
+      "region": "South Carolina",
+      "country": "US"
+    },
+    {
+      "id": "concord-nh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Concord",
+      "region": "New Hampshire",
+      "country": "US"
+    },
+    {
+      "id": "copenhagen-dk",
+      "type": "place",
+      "kind": "real",
+      "name": "Copenhagen",
+      "region": "Capital Region",
+      "country": "DK"
+    },
+    {
+      "id": "coral-gables-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Coral Gables",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "corpus-christi-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Corpus Christi",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "darlington-sc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Darlington",
+      "region": "South Carolina",
+      "country": "US"
+    },
+    {
+      "id": "dublin-ie",
+      "type": "place",
+      "kind": "real",
+      "name": "Dublin",
+      "region": "Leinster",
+      "country": "IE"
+    },
+    {
+      "id": "duluth-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Duluth",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "el-paso-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "El Paso",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "everett-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Everett",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "fairbanks-ak-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fairbanks",
+      "region": "Alaska",
+      "country": "US"
+    },
+    {
+      "id": "fayetteville-ar-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fayetteville",
+      "region": "Arkansas",
+      "country": "US"
+    },
+    {
+      "id": "fayetteville-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fayetteville",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "fort-worth-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fort Worth",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "foxborough-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Foxborough",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "gary-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Gary",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "gdynia-pl",
+      "type": "place",
+      "kind": "real",
+      "name": "Gdynia",
+      "region": "Pomeranian",
+      "country": "PL"
+    },
+    {
+      "id": "greeley-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Greeley",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "hidalgo-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hidalgo",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "indio-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Indio",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "istanbul-tr",
+      "type": "place",
+      "kind": "real",
+      "name": "Istanbul",
+      "region": "Istanbul",
+      "country": "TR"
+    },
+    {
+      "id": "johannesburg-za",
+      "type": "place",
+      "kind": "real",
+      "name": "Johannesburg",
+      "region": "Gauteng",
+      "country": "ZA"
+    },
+    {
+      "id": "killarney-ie",
+      "type": "place",
+      "kind": "real",
+      "name": "Killarney",
+      "region": "Munster",
+      "country": "IE"
+    },
+    {
+      "id": "lafayette-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lafayette",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "laramie-wy-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Laramie",
+      "region": "Wyoming",
+      "country": "US"
+    },
+    {
+      "id": "leduc-ab-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Leduc",
+      "region": "Alberta",
+      "country": "CA"
+    },
+    {
+      "id": "ledyard-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Ledyard",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "leeds-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Leeds",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "lillehammer-no",
+      "type": "place",
+      "kind": "real",
+      "name": "Lillehammer",
+      "region": "Innlandet",
+      "country": "NO"
+    },
+    {
+      "id": "limerick-ie",
+      "type": "place",
+      "kind": "real",
+      "name": "Limerick",
+      "region": "Munster",
+      "country": "IE"
+    },
+    {
+      "id": "milan-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Milan",
+      "region": "Lombardy",
+      "country": "IT"
+    },
+    {
+      "id": "mississauga-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Mississauga",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "missoula-mt-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Missoula",
+      "region": "Montana",
+      "country": "US"
+    },
+    {
+      "id": "monterrey-nl-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Monterrey",
+      "region": "Nuevo Leon",
+      "country": "MX"
+    },
+    {
+      "id": "moon-township-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Moon Township",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "moscow-id-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Moscow",
+      "region": "Idaho",
+      "country": "US"
+    },
+    {
+      "id": "moscow-ru",
+      "type": "place",
+      "kind": "real",
+      "name": "Moscow",
+      "region": "Moscow",
+      "country": "RU"
+    },
+    {
+      "id": "newark-de-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Newark",
+      "region": "Delaware",
+      "country": "US"
+    },
+    {
+      "id": "norwich-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Norwich",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "omsk-ru",
+      "type": "place",
+      "kind": "real",
+      "name": "Omsk",
+      "region": "Omsk Oblast",
+      "country": "RU"
+    },
+    {
+      "id": "orchard-park-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Orchard Park",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "oslo-no",
+      "type": "place",
+      "kind": "real",
+      "name": "Oslo",
+      "region": "Oslo",
+      "country": "NO"
+    },
+    {
+      "id": "perth-wa-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Perth",
+      "region": "Western Australia",
+      "country": "AU"
+    },
+    {
+      "id": "pesaro-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Pesaro",
+      "region": "Marche",
+      "country": "IT"
+    },
+    {
+      "id": "regina-sk-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Regina",
+      "region": "Saskatchewan",
+      "country": "CA"
+    },
+    {
+      "id": "saint-john-nb-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Saint John",
+      "region": "New Brunswick",
+      "country": "CA"
+    },
+    {
+      "id": "salem-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Salem",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "salina-ks-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Salina",
+      "region": "Kansas",
+      "country": "US"
+    },
+    {
+      "id": "san-francisco-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "sanaa-ye",
+      "type": "place",
+      "kind": "real",
+      "name": "Sanaa",
+      "country": "YE"
+    },
+    {
+      "id": "santa-ana-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Santa Ana",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "santa-marta-co",
+      "type": "place",
+      "kind": "real",
+      "name": "Santa Marta",
+      "region": "Magdalena",
+      "country": "CO"
+    },
+    {
+      "id": "seoul-kr",
+      "type": "place",
+      "kind": "real",
+      "name": "Seoul",
+      "region": "Seoul",
+      "country": "KR"
+    },
+    {
+      "id": "shreveport-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Shreveport",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "southaven-ms-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Southaven",
+      "region": "Mississippi",
+      "country": "US"
+    },
+    {
+      "id": "st-charles-mo-us",
+      "type": "place",
+      "kind": "real",
+      "name": "St. Charles",
+      "region": "Missouri",
+      "country": "US"
+    },
+    {
+      "id": "st-joseph-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "St. Joseph",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "stockholm-se",
+      "type": "place",
+      "kind": "real",
+      "name": "Stockholm",
+      "region": "Stockholm County",
+      "country": "SE"
+    },
+    {
+      "id": "stuttgart-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Stuttgart",
+      "region": "Baden-Wurttemberg",
+      "country": "DE"
+    },
+    {
+      "id": "suita-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Suita",
+      "region": "Osaka",
+      "country": "JP"
+    },
+    {
+      "id": "sydney-ns-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Sydney",
+      "region": "Nova Scotia",
+      "country": "CA"
+    },
+    {
+      "id": "tallahassee-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tallahassee",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "tuscaloosa-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tuscaloosa",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "vail-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Vail",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "vitoria-gasteiz-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Vitoria-Gasteiz",
+      "region": "Basque Country",
+      "country": "ES"
+    },
+    {
+      "id": "widnes-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Widnes",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "zurich-ch",
+      "type": "place",
+      "kind": "real",
+      "name": "Zurich",
+      "region": "Zurich",
+      "country": "CH"
+    },
+    {
+      "id": "aberdeen-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Aberdeen",
+      "region": "Scotland",
+      "country": "GB"
+    },
+    {
+      "id": "akron-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Akron",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "amherst-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Amherst",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "ashwaubenon-wi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Ashwaubenon",
+      "region": "Wisconsin",
+      "country": "US"
+    },
+    {
+      "id": "bangkok-th",
+      "type": "place",
+      "kind": "real",
+      "name": "Bangkok",
+      "region": "Bangkok",
+      "country": "TH"
+    },
+    {
+      "id": "billings-mt-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Billings",
+      "region": "Montana",
+      "country": "US"
+    },
+    {
+      "id": "bonn-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Bonn",
+      "region": "North Rhine-Westphalia",
+      "country": "DE"
+    },
+    {
+      "id": "brandon-mb-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Brandon",
+      "region": "Manitoba",
+      "country": "CA"
+    },
+    {
+      "id": "carbondale-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Carbondale",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "charleroi-be",
+      "type": "place",
+      "kind": "real",
+      "name": "Charleroi",
+      "region": "Wallonia",
+      "country": "BE"
+    },
+    {
+      "id": "cologne-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Cologne",
+      "region": "North Rhine-Westphalia",
+      "country": "DE"
+    },
+    {
+      "id": "coventry-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Coventry",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "darwin-nt-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Darwin",
+      "region": "Northern Territory",
+      "country": "AU"
+    },
+    {
+      "id": "davenport-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Davenport",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "dothan-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Dothan",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "evansville-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Evansville",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "fairborn-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fairborn",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "fairfax-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fairfax",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "flint-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Flint",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "florence-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Florence",
+      "region": "Tuscany",
+      "country": "IT"
+    },
+    {
+      "id": "gloucester-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Gloucester",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "hanover-nh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hanover",
+      "region": "New Hampshire",
+      "country": "US"
+    },
+    {
+      "id": "hattiesburg-ms-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hattiesburg",
+      "region": "Mississippi",
+      "country": "US"
+    },
+    {
+      "id": "hoffman-estates-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hoffman Estates",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "hot-springs-ar-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hot Springs",
+      "region": "Arkansas",
+      "country": "US"
+    },
+    {
+      "id": "jacksonville-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Jacksonville",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "joliet-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Joliet",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "katy-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Katy",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "kelowna-bc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Kelowna",
+      "region": "British Columbia",
+      "country": "CA"
+    },
+    {
+      "id": "kuala-lumpur-my",
+      "type": "place",
+      "kind": "real",
+      "name": "Kuala Lumpur",
+      "region": "Kuala Lumpur",
+      "country": "MY"
+    },
+    {
+      "id": "kyoto-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Kyoto",
+      "region": "Kyoto",
+      "country": "JP"
+    },
+    {
+      "id": "lahti-fi",
+      "type": "place",
+      "kind": "real",
+      "name": "Lahti",
+      "region": "Paijat-Hame",
+      "country": "FI"
+    },
+    {
+      "id": "macon-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Macon",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "malaga-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Málaga",
+      "region": "Andalusia",
+      "country": "ES"
+    },
+    {
+      "id": "mariupol-ua",
+      "type": "place",
+      "kind": "real",
+      "name": "Mariupol",
+      "region": "Donetsk Oblast",
+      "country": "UA"
+    },
+    {
+      "id": "moncton-nb-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Moncton",
+      "region": "New Brunswick",
+      "country": "CA"
+    },
+    {
+      "id": "morioka-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Morioka",
+      "region": "Iwate",
+      "country": "JP"
+    },
+    {
+      "id": "mount-pleasant-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Mount Pleasant",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "nagoya-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Nagoya",
+      "region": "Aichi",
+      "country": "JP"
+    },
+    {
+      "id": "northford-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Northford",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "nottingham-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Nottingham",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "oxford-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Oxford",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "pelham-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pelham",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "princeton-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Princeton",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "pylaia-gr",
+      "type": "place",
+      "kind": "real",
+      "name": "Pylaia",
+      "region": "Central Macedonia",
+      "country": "GR"
+    },
+    {
+      "id": "pyongyang-kp",
+      "type": "place",
+      "kind": "real",
+      "name": "Pyongyang",
+      "region": "Pyongyang",
+      "country": "KP"
+    },
+    {
+      "id": "ramat-gan-il",
+      "type": "place",
+      "kind": "real",
+      "name": "Ramat Gan",
+      "region": "Tel Aviv District",
+      "country": "IL"
+    },
+    {
+      "id": "rapid-city-sd-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Rapid City",
+      "region": "South Dakota",
+      "country": "US"
+    },
+    {
+      "id": "reading-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Reading",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "redmond-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Redmond",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "richfield-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Richfield",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "singapore-sg",
+      "type": "place",
+      "kind": "real",
+      "name": "Singapore",
+      "country": "SG"
+    },
+    {
+      "id": "skjern-dk",
+      "type": "place",
+      "kind": "real",
+      "name": "Skjern",
+      "region": "Central Denmark Region",
+      "country": "DK"
+    },
+    {
+      "id": "solihull-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Solihull",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "south-bend-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "South Bend",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "swansea-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Swansea",
+      "region": "Wales",
+      "country": "GB"
+    },
+    {
+      "id": "towson-md-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Towson",
+      "region": "Maryland",
+      "country": "US"
+    },
+    {
+      "id": "victoria-bc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Victoria",
+      "region": "British Columbia",
+      "country": "CA"
+    },
+    {
+      "id": "vientiane-la",
+      "type": "place",
+      "kind": "real",
+      "name": "Vientiane",
+      "region": "Vientiane Prefecture",
+      "country": "LA"
+    },
+    {
+      "id": "wantagh-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wantagh",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "wichita-ks-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wichita",
+      "region": "Kansas",
+      "country": "US"
+    },
+    {
+      "id": "alice-springs-nt-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Alice Springs",
+      "region": "Northern Territory",
+      "country": "AU"
+    },
+    {
+      "id": "athens-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Athens",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "birmingham-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Birmingham",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "burnaby-bc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Burnaby",
+      "region": "British Columbia",
+      "country": "CA"
+    },
+    {
+      "id": "cheongju-kr",
+      "type": "place",
+      "kind": "real",
+      "name": "Cheongju",
+      "region": "North Chungcheong",
+      "country": "KR"
+    },
+    {
+      "id": "fornebu-no",
+      "type": "place",
+      "kind": "real",
+      "name": "Fornebu",
+      "country": "NO"
+    },
+    {
+      "id": "george-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "George",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "great-falls-mt-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Great Falls",
+      "region": "Montana",
+      "country": "US"
+    },
+    {
+      "id": "hadley-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hadley",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "homburg-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Homburg",
+      "region": "Saarland",
+      "country": "DE"
+    },
+    {
+      "id": "kolkata-in",
+      "type": "place",
+      "kind": "real",
+      "name": "Kolkata",
+      "region": "West Bengal",
+      "country": "IN"
+    },
+    {
+      "id": "las-cruces-nm-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Las Cruces",
+      "region": "New Mexico",
+      "country": "US"
+    },
+    {
+      "id": "lubbock-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lubbock",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "manchester-nh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Manchester",
+      "region": "New Hampshire",
+      "country": "US"
+    },
+    {
+      "id": "maplewood-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Maplewood",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "marseille-fr",
+      "type": "place",
+      "kind": "real",
+      "name": "Marseille",
+      "region": "Provence-Alpes-Cote d'Azur",
+      "country": "FR"
+    },
+    {
+      "id": "monaco-mc",
+      "type": "place",
+      "kind": "real",
+      "name": "Monaco",
+      "country": "MC"
+    },
+    {
+      "id": "nassau-bs",
+      "type": "place",
+      "kind": "real",
+      "name": "Nassau",
+      "country": "BS"
+    },
+    {
+      "id": "nea-filadelfeia-gr",
+      "type": "place",
+      "kind": "real",
+      "name": "Nea Filadelfeia",
+      "region": "Attica",
+      "country": "GR"
+    },
+    {
+      "id": "newcastle-nsw-au",
+      "type": "place",
+      "kind": "real",
+      "name": "Newcastle",
+      "region": "New South Wales",
+      "country": "AU"
+    },
+    {
+      "id": "oxford-ms-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Oxford",
+      "region": "Mississippi",
+      "country": "US"
+    },
+    {
+      "id": "saint-denis-fr",
+      "type": "place",
+      "kind": "real",
+      "name": "Saint-Denis",
+      "region": "Ile-de-France",
+      "country": "FR"
+    },
+    {
+      "id": "saitama-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Saitama",
+      "region": "Saitama",
+      "country": "JP"
+    },
+    {
+      "id": "san-marcos-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "San Marcos",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "stoke-on-trent-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Stoke-on-Trent",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "talladega-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Talladega",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "teaneck-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Teaneck",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "tel-aviv-il",
+      "type": "place",
+      "kind": "real",
+      "name": "Tel Aviv",
+      "region": "Tel Aviv District",
+      "country": "IL"
+    },
+    {
+      "id": "tosu-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Tosu",
+      "region": "Saga",
+      "country": "JP"
+    },
+    {
+      "id": "turin-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Turin",
+      "region": "Piedmont",
+      "country": "IT"
+    },
+    {
+      "id": "twickenham-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Twickenham",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "utica-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Utica",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "valenciennes-fr",
+      "type": "place",
+      "kind": "real",
+      "name": "Valenciennes",
+      "region": "Hauts-de-France",
+      "country": "FR"
+    },
+    {
+      "id": "waterford-ie",
+      "type": "place",
+      "kind": "real",
+      "name": "Waterford",
+      "region": "Munster",
+      "country": "IE"
+    },
+    {
+      "id": "waterloo-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Waterloo",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "west-plains-mo-us",
+      "type": "place",
+      "kind": "real",
+      "name": "West Plains",
+      "region": "Missouri",
+      "country": "US"
+    },
+    {
+      "id": "west-springfield-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "West Springfield",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "wheeling-wv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wheeling",
+      "region": "West Virginia",
+      "country": "US"
+    },
+    {
+      "id": "winston-salem-nc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Winston-Salem",
+      "region": "North Carolina",
+      "country": "US"
+    },
+    {
+      "id": "xanthi-gr",
+      "type": "place",
+      "kind": "real",
+      "name": "Xanthi",
+      "region": "East Macedonia and Thrace",
+      "country": "GR"
+    },
+    {
+      "id": "ypsilanti-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Ypsilanti",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "donetsk-ua",
+      "type": "place",
+      "kind": "real",
+      "name": "Donetsk",
+      "region": "Donetsk Oblast",
+      "country": "UA"
+    },
+    {
+      "id": "fredericton-nb-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Fredericton",
+      "region": "New Brunswick",
+      "country": "CA"
+    },
+    {
+      "id": "muncie-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Muncie",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "oita-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Oita",
+      "region": "Oita",
+      "country": "JP"
+    },
+    {
+      "id": "tendo-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Tendo",
+      "region": "Yamagata",
+      "country": "JP"
+    },
+    {
+      "id": "jonesboro-ar-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Jonesboro",
+      "region": "Arkansas",
+      "country": "US"
+    },
+    {
+      "id": "las-palmas-de-gran-canaria-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Las Palmas de Gran Canaria",
+      "region": "Canary Islands",
+      "country": "ES"
+    },
+    {
+      "id": "evora-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Évora",
+      "region": "Alentejo",
+      "country": "PT"
+    },
+    {
+      "id": "buenos-aires-ar",
+      "type": "place",
+      "kind": "real",
+      "name": "Buenos Aires",
+      "country": "AR"
+    },
+    {
+      "id": "lisbon-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Lisbon",
+      "country": "PT"
+    },
+    {
+      "id": "albacete-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Albacete",
+      "region": "Castilla-La Mancha",
+      "country": "ES"
+    },
+    {
+      "id": "montevideo-uy",
+      "type": "place",
+      "kind": "real",
+      "name": "Montevideo",
+      "country": "UY"
+    },
+    {
+      "id": "ferrol-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Ferrol",
+      "region": "Galicia",
+      "country": "ES"
+    },
+    {
+      "id": "vigo-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Vigo",
+      "region": "Galicia",
+      "country": "ES"
+    },
+    {
+      "id": "asuncion-py",
+      "type": "place",
+      "kind": "real",
+      "name": "Asunción",
+      "country": "PY"
+    },
+    {
+      "id": "valladolid-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Valladolid",
+      "region": "Castilla y León",
+      "country": "ES"
+    },
+    {
+      "id": "guatemala-city-gt",
+      "type": "place",
+      "kind": "real",
+      "name": "Guatemala City",
+      "country": "GT"
+    },
+    {
+      "id": "murcia-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Murcia",
+      "region": "Region of Murcia",
+      "country": "ES"
+    },
+    {
+      "id": "bogota-co",
+      "type": "place",
+      "kind": "real",
+      "name": "Bogotá",
+      "country": "CO"
+    },
+    {
+      "id": "granada-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Granada",
+      "region": "Andalusia",
+      "country": "ES"
+    },
+    {
+      "id": "bilbao-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Bilbao",
+      "region": "Basque Country",
+      "country": "ES"
+    },
+    {
+      "id": "pamplona-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Pamplona",
+      "region": "Navarre",
+      "country": "ES"
+    },
+    {
+      "id": "a-coruna-es",
+      "type": "place",
+      "kind": "real",
+      "name": "A Coruña",
+      "region": "Galicia",
+      "country": "ES"
+    },
+    {
+      "id": "santiago-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Santiago",
+      "country": "CL"
+    },
+    {
+      "id": "vina-del-mar-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Viña del Mar",
+      "region": "Valparaíso",
+      "country": "CL"
+    },
+    {
+      "id": "porto-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Porto",
+      "country": "PT"
+    },
+    {
+      "id": "aveiro-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Aveiro",
+      "country": "PT"
+    },
+    {
+      "id": "beja-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Beja",
+      "country": "PT"
+    },
+    {
+      "id": "setubal-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Setúbal",
+      "country": "PT"
+    },
+    {
+      "id": "san-juan-pr",
+      "type": "place",
+      "kind": "real",
+      "name": "San Juan",
+      "country": "PR"
+    },
+    {
+      "id": "beijing-cn",
+      "type": "place",
+      "kind": "real",
+      "name": "Beijing",
+      "country": "CN"
+    },
+    {
+      "id": "queretaro-qro-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Santiago de Querétaro",
+      "region": "Querétaro",
+      "country": "MX"
+    },
+    {
+      "id": "tijuana-bc-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Tijuana",
+      "region": "Baja California",
+      "country": "MX"
+    },
+    {
+      "id": "temuco-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Temuco",
+      "country": "CL"
+    },
+    {
+      "id": "salamanca-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Salamanca",
+      "region": "Castilla y León",
+      "country": "ES"
+    },
+    {
+      "id": "soria-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Soria",
+      "region": "Castilla y León",
+      "country": "ES"
+    },
+    {
+      "id": "cornella-de-llobregat-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Cornellà de Llobregat",
+      "region": "Catalonia",
+      "country": "ES"
+    },
+    {
+      "id": "golden-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Golden",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "napoli-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Napoli",
+      "region": "Campania",
+      "country": "IT"
+    },
+    {
+      "id": "lansing-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lansing",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "tulcea-ro",
+      "type": "place",
+      "kind": "real",
+      "name": "Tulcea",
+      "region": "Tulcea",
+      "country": "RO"
+    },
+    {
+      "id": "kent-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Kent",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "hollywood-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hollywood",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "galveston-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Galveston",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "port-bolivar-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Port Bolivar",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "waco-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Waco",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "lake-charles-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lake Charles",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "texarkana-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Texarkana",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "leon-gto-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "León",
+      "region": "Guanajuato",
+      "country": "MX"
+    },
+    {
+      "id": "aguascalientes-ags-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Aguascalientes",
+      "region": "Aguascalientes",
+      "country": "MX"
+    },
+    {
+      "id": "cancun-qroo-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Cancún",
+      "region": "Quintana Roo",
+      "country": "MX"
+    },
+    {
+      "id": "vienna-at",
+      "type": "place",
+      "kind": "real",
+      "name": "Vienna",
+      "region": "Vienna",
+      "country": "AT"
+    },
+    {
+      "id": "monroe-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Monroe",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "alexandria-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Alexandria",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "manor-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Manor",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "oxford-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Oxford",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "chilliwack-bc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Chilliwack",
+      "region": "British Columbia",
+      "country": "CA"
+    },
+    {
+      "id": "chaves-pt",
+      "type": "place",
+      "kind": "real",
+      "name": "Chaves",
+      "country": "PT"
+    },
+    {
+      "id": "stockton-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Stockton",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "coquimbo-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Coquimbo",
+      "region": "Coquimbo",
+      "country": "CL"
+    },
+    {
+      "id": "valparaiso-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Valparaiso",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "sherman-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Sherman",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "sao-paulo-sp-br",
+      "type": "place",
+      "kind": "real",
+      "name": "São Paulo",
+      "region": "São Paulo",
+      "country": "BR"
+    },
+    {
+      "id": "talcahuano-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Talcahuano",
+      "region": "Biobío",
+      "country": "CL"
+    },
+    {
+      "id": "puerto-montt-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Puerto Montt",
+      "region": "Los Lagos",
+      "country": "CL"
+    },
+    {
+      "id": "jackson-ms-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Jackson",
+      "region": "Mississippi",
+      "country": "US"
+    },
+    {
+      "id": "battle-creek-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Battle Creek",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "valdivia-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Valdivia",
+      "region": "Los Ríos",
+      "country": "CL"
+    },
+    {
+      "id": "los-angeles-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Los Ángeles",
+      "region": "Biobío",
+      "country": "CL"
+    },
+    {
+      "id": "west-orange-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "West Orange",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "charlottesville-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Charlottesville",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "quito-ec",
+      "type": "place",
+      "kind": "real",
+      "name": "Quito",
+      "region": "Pichincha",
+      "country": "EC"
+    },
+    {
+      "id": "nanjing-cn",
+      "type": "place",
+      "kind": "real",
+      "name": "Nanjing",
+      "region": "Jiangsu",
+      "country": "CN"
+    },
+    {
+      "id": "kissimmee-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Kissimmee",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "wichita-falls-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wichita Falls",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "broomfield-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Broomfield",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "highland-heights-ky-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Highland Heights",
+      "region": "Kentucky",
+      "country": "US"
+    },
+    {
+      "id": "clarksville-tn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Clarksville",
+      "region": "Tennessee",
+      "country": "US"
+    },
+    {
+      "id": "glasgow-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Glasgow",
+      "region": "Scotland",
+      "country": "GB"
+    },
+    {
+      "id": "paradise-nv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Paradise",
+      "region": "Nevada",
+      "country": "US"
+    },
+    {
+      "id": "miami-beach-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Miami Beach",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "staten-island-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Staten Island",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "mount-pocono-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Mount Pocono",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "biloxi-ms-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Biloxi",
+      "region": "Mississippi",
+      "country": "US"
+    },
+    {
+      "id": "la-serena-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "La Serena",
+      "region": "Coquimbo",
+      "country": "CL"
+    },
+    {
+      "id": "mannheim-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Mannheim",
+      "region": "Baden-Württemberg",
+      "country": "DE"
+    },
+    {
+      "id": "frankfurt-am-main-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Frankfurt am Main",
+      "region": "Hesse",
+      "country": "DE"
+    },
+    {
+      "id": "assago-it",
+      "type": "place",
+      "kind": "real",
+      "name": "Assago",
+      "region": "Lombardy",
+      "country": "IT"
+    },
+    {
+      "id": "prague-cz",
+      "type": "place",
+      "kind": "real",
+      "name": "Prague",
+      "region": "Prague",
+      "country": "CZ"
+    },
+    {
+      "id": "chichen-itza-mx",
+      "type": "place",
+      "kind": "real",
+      "name": "Chichén Itzá",
+      "region": "Yucatán",
+      "country": "MX"
+    },
+    {
+      "id": "bismarck-nd-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bismarck",
+      "region": "North Dakota",
+      "country": "US"
+    },
+    {
+      "id": "santa-monica-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Santa Monica",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "blackburn-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Blackburn",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "victoria-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Victoria",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "los-andes-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Los Andes",
+      "region": "Valparaíso",
+      "country": "CL"
+    },
+    {
+      "id": "mostazal-cl",
+      "type": "place",
+      "kind": "real",
+      "name": "Mostazal",
+      "region": "O'Higgins",
+      "country": "CL"
+    },
+    {
+      "id": "sandy-ut-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Sandy",
+      "region": "Utah",
+      "country": "US"
+    },
+    {
+      "id": "jeddah-sa",
+      "type": "place",
+      "kind": "real",
+      "name": "Jeddah",
+      "region": "Makkah",
+      "country": "SA"
+    },
+    {
+      "id": "pine-bluff-ar-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pine Bluff",
+      "region": "Arkansas",
+      "country": "US"
+    },
+    {
+      "id": "eugene-or-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Eugene",
+      "region": "Oregon",
+      "country": "US"
+    },
+    {
+      "id": "augusta-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Augusta",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "houma-la-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Houma",
+      "region": "Louisiana",
+      "country": "US"
+    },
+    {
+      "id": "kingston-jm",
+      "type": "place",
+      "kind": "real",
+      "name": "Kingston",
+      "region": "Kingston",
+      "country": "JM"
+    },
+    {
+      "id": "basel-ch",
+      "type": "place",
+      "kind": "real",
+      "name": "Basel",
+      "region": "Basel-Stadt",
+      "country": "CH"
+    },
+    {
+      "id": "gelsenkirchen-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Gelsenkirchen",
+      "region": "North Rhine-Westphalia",
+      "country": "DE"
+    },
+    {
+      "id": "pikeville-ky-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pikeville",
+      "region": "Kentucky",
+      "country": "US"
+    },
+    {
+      "id": "youngstown-oh-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Youngstown",
+      "region": "Ohio",
+      "country": "US"
+    },
+    {
+      "id": "seville-es",
+      "type": "place",
+      "kind": "real",
+      "name": "Seville",
+      "region": "Andalusia",
+      "country": "ES"
+    },
+    {
+      "id": "cedar-park-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Cedar Park",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "rio-rancho-nm-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Rio Rancho",
+      "region": "New Mexico",
+      "country": "US"
+    },
+    {
+      "id": "trelawny-jm",
+      "type": "place",
+      "kind": "real",
+      "name": "Trelawny",
+      "region": "Trelawny",
+      "country": "JM"
+    },
+    {
+      "id": "laval-qc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Laval",
+      "region": "Quebec",
+      "country": "CA"
+    },
+    {
+      "id": "munich-de",
+      "type": "place",
+      "kind": "real",
+      "name": "Munich",
+      "region": "Bavaria",
+      "country": "DE"
+    },
+    {
+      "id": "goteborg-se",
+      "type": "place",
+      "kind": "real",
+      "name": "Göteborg",
+      "region": "Västra Götaland County",
+      "country": "SE"
+    },
+    {
+      "id": "edinburgh-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Edinburgh",
+      "region": "Scotland",
+      "country": "GB"
+    },
+    {
+      "id": "middlesbrough-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Middlesbrough",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "gainesville-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Gainesville",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "anchorage-ak-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Anchorage",
+      "region": "Alaska",
+      "country": "US"
+    },
+    {
+      "id": "laredo-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Laredo",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "okinawa-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Okinawa",
+      "region": "Okinawa",
+      "country": "JP"
+    },
+    {
+      "id": "yellowknife-nt-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Yellowknife",
+      "region": "Northwest Territories",
+      "country": "CA"
+    },
+    {
+      "id": "mbabane-sz",
+      "type": "place",
+      "kind": "real",
+      "name": "Mbabane",
+      "region": "Hhohho",
+      "country": "SZ"
+    },
+    {
+      "id": "danbury-ct-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Danbury",
+      "region": "Connecticut",
+      "country": "US"
+    },
+    {
+      "id": "huntington-beach-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Huntington Beach",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "buena-park-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Buena Park",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "orange-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Orange",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "jersey-city-nj-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Jersey City",
+      "region": "New Jersey",
+      "country": "US"
+    },
+    {
+      "id": "berkeley-ca-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Berkeley",
+      "region": "California",
+      "country": "US"
+    },
+    {
+      "id": "alamosa-co-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Alamosa",
+      "region": "Colorado",
+      "country": "US"
+    },
+    {
+      "id": "kalamazoo-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Kalamazoo",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "rochester-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Rochester",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "baie-comeau-qc-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Baie-Comeau",
+      "region": "Quebec",
+      "country": "CA"
+    },
+    {
+      "id": "arbroath-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Arbroath",
+      "region": "Scotland",
+      "country": "GB"
+    },
+    {
+      "id": "oxford-gb",
+      "type": "place",
+      "kind": "real",
+      "name": "Oxford",
+      "region": "England",
+      "country": "GB"
+    },
+    {
+      "id": "lakeland-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Lakeland",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "austin-mn-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Austin",
+      "region": "Minnesota",
+      "country": "US"
+    },
+    {
+      "id": "salem-or-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Salem",
+      "region": "Oregon",
+      "country": "US"
+    },
+    {
+      "id": "normal-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Normal",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "fort-lauderdale-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Fort Lauderdale",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "wayne-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Wayne",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "charlottetown-pe-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Charlottetown",
+      "region": "Prince Edward Island",
+      "country": "CA"
+    },
+    {
+      "id": "pensacola-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pensacola",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "hammond-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Hammond",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "sioux-city-ia-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Sioux City",
+      "region": "Iowa",
+      "country": "US"
+    },
+    {
+      "id": "myrtle-beach-sc-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Myrtle Beach",
+      "region": "South Carolina",
+      "country": "US"
+    },
+    {
+      "id": "williamsburg-va-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Williamsburg",
+      "region": "Virginia",
+      "country": "US"
+    },
+    {
+      "id": "cambridge-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Cambridge",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "plymouth-ma-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Plymouth",
+      "region": "Massachusetts",
+      "country": "US"
+    },
+    {
+      "id": "south-lyon-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "South Lyon",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "farmington-hills-mi-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Farmington Hills",
+      "region": "Michigan",
+      "country": "US"
+    },
+    {
+      "id": "beppu-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Beppu",
+      "region": "Oita",
+      "country": "JP"
+    },
+    {
+      "id": "harrison-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Harrison",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "west-lafayette-in-us",
+      "type": "place",
+      "kind": "real",
+      "name": "West Lafayette",
+      "region": "Indiana",
+      "country": "US"
+    },
+    {
+      "id": "bethlehem-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Bethlehem",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "de-land-fl-us",
+      "type": "place",
+      "kind": "real",
+      "name": "De Land",
+      "region": "Florida",
+      "country": "US"
+    },
+    {
+      "id": "st-johns-nl-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "St. John's",
+      "region": "Newfoundland",
+      "country": "CA"
+    },
+    {
+      "id": "albany-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Albany",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "manila-ph",
+      "type": "place",
+      "kind": "real",
+      "name": "Manila",
+      "region": "Metro Manila",
+      "country": "PH"
+    },
+    {
+      "id": "lodz-pl",
+      "type": "place",
+      "kind": "real",
+      "name": "Łódź",
+      "region": "Łódź",
+      "country": "PL"
+    },
+    {
+      "id": "banda-aceh-id",
+      "type": "place",
+      "kind": "real",
+      "name": "Banda Aceh",
+      "region": "Aceh",
+      "country": "ID"
+    },
+    {
+      "id": "white-plains-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "White Plains",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "brantford-on-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Brantford",
+      "region": "Ontario",
+      "country": "CA"
+    },
+    {
+      "id": "new-rochelle-ny-us",
+      "type": "place",
+      "kind": "real",
+      "name": "New Rochelle",
+      "region": "New York",
+      "country": "US"
+    },
+    {
+      "id": "carson-city-nv-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Carson City",
+      "region": "Nevada",
+      "country": "US"
+    },
+    {
+      "id": "monaca-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Monaca",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "tyler-tx-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Tyler",
+      "region": "Texas",
+      "country": "US"
+    },
+    {
+      "id": "red-deer-ab-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Red Deer",
+      "region": "Alberta",
+      "country": "CA"
+    },
+    {
+      "id": "pullman-wa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Pullman",
+      "region": "Washington",
+      "country": "US"
+    },
+    {
+      "id": "auburn-al-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Auburn",
+      "region": "Alabama",
+      "country": "US"
+    },
+    {
+      "id": "gainesville-ga-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Gainesville",
+      "region": "Georgia",
+      "country": "US"
+    },
+    {
+      "id": "geneva-ch",
+      "type": "place",
+      "kind": "real",
+      "name": "Geneva",
+      "region": "Geneva",
+      "country": "CH"
+    },
+    {
+      "id": "king-of-prussia-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "King of Prussia",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "kobe-jp",
+      "type": "place",
+      "kind": "real",
+      "name": "Kobe",
+      "region": "Hyogo",
+      "country": "JP"
+    },
+    {
+      "id": "plymouth-meeting-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Plymouth Meeting",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "scranton-pa-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Scranton",
+      "region": "Pennsylvania",
+      "country": "US"
+    },
+    {
+      "id": "arlington-heights-il-us",
+      "type": "place",
+      "kind": "real",
+      "name": "Arlington Heights",
+      "region": "Illinois",
+      "country": "US"
+    },
+    {
+      "id": "corner-brook-nl-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Corner Brook",
+      "region": "Newfoundland and Labrador",
+      "country": "CA"
+    },
+    {
+      "id": "wolfville-ns-ca",
+      "type": "place",
+      "kind": "real",
+      "name": "Wolfville",
+      "region": "Nova Scotia",
+      "country": "CA"
+    }
+  ]
+}

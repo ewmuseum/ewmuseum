@@ -1,0 +1,184 @@
+[
+ {
+  "id": "mnm-vwwe",
+  "type": "unit",
+  "name": "MNM",
+  "tenures": [
+   {
+    "promotion": "vwwe",
+    "grade": "primary-source",
+    "role": "tag team: the World Tag Team Champions of D-Generation X",
+    "source": "promotions/vwwe/archive/wrestlemania-23-2007-page-16-of-35.html",
+    "note": "Read from the pages of WrestleMania 23 that survive.",
+    "entrance_music": {
+     "verbatim": "Metalingus by Alterbridge",
+     "title": "Metalingus",
+     "artist": "Alterbridge"
+    }
+   }
+  ],
+  "caption": "The World Tag Team Champions going into WrestleMania 23, announced as M, N, M by the American Dream himself.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Michael Shane",
+    "character_id": "michael-shane-vwwe"
+   },
+   {
+    "name": "Johnny Nitro",
+    "character_id": "johnny-nitro-vwwe"
+   }
+  ],
+  "unit_kind": "tag-team",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "mnm-league-of-champions-2007"
+    ],
+    "note": "This wing's own character of the name. Every other promotion's character of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "los-conquistadors-vwwe",
+  "type": "unit",
+  "name": "Los Conquistadors",
+  "tenures": [
+   {
+    "promotion": "vwwe",
+    "grade": "primary-source",
+    "role": "tag team: the new World Tag Team Champions",
+    "source": "promotions/vwwe/archive/wrestlemania-23-2007-page-16-of-35.html; promotions/vwwe/archive/wrestlemania-23-2007-page-35-of-35.html",
+    "note": "Read from the pages of WrestleMania 23 that survive."
+   }
+  ],
+  "caption": "The pair who leave WrestleMania 23 holding the World Tag Team Championships after the tables, ladders and chairs match.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Rey Mysterio",
+    "character_id": "rey-mysterio-vwwe"
+   },
+   {
+    "name": "Juan Sanchez",
+    "character_id": "juan-sanchez-vwwe"
+   }
+  ],
+  "unit_kind": "tag-team",
+  "identity": []
+ },
+ {
+  "id": "adult-viewing-vwwe",
+  "type": "unit",
+  "name": "Adult Viewing",
+  "tenures": [
+   {
+    "promotion": "vwwe",
+    "grade": "primary-source",
+    "role": "tag team: the third team in the tag title match",
+    "source": "promotions/vwwe/archive/wrestlemania-23-2007-page-16-of-35.html; promotions/vwwe/archive/wrestlemania-23-2007-page-35-of-35.html",
+    "note": "Read from the pages of WrestleMania 23 that survive."
+   }
+  ],
+  "caption": "The third team in the tables, ladders and chairs match at WrestleMania 23, both of them put through a stack of four tables.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true,
+  "unit_kind": "tag-team",
+  "identity": []
+ },
+ {
+  "id": "new-hart-foundation-vwwe",
+  "type": "unit",
+  "name": "The New Hart Foundation",
+  "aka": [
+   "Hart Trilogy",
+   "New Foundation"
+  ],
+  "tenures": [
+   {
+    "promotion": "vwwe",
+    "grade": "primary-source",
+    "role": "stable: the Hart family trio who debut on this broadcast",
+    "source": "promotions/vwwe/archive/wrere-it-all-begins-again-2009-page-08-of-31.html; promotions/vwwe/archive/wrere-it-all-begins-again-2009-page-22-of-31.html",
+    "note": "Read from the pages of this broadcast that survive.",
+    "entrance_music": {
+     "verbatim": "Hitman",
+     "first_page": "/promotions/vwwe/archive/wrere-it-all-begins-again-2009-page-08-of-31.html"
+    }
+   }
+  ],
+  "caption": "Three Hart family wrestlers who debut on this broadcast, interrupt Shawn Michaels to Bret Hart's old theme and are drawn into a six-man tag the same night.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "David Hart Smith",
+    "character_id": "david-hart-smith-vwwe"
+   },
+   {
+    "name": "TJ Wilson",
+    "character_id": "tj-wilson-vwwe"
+   },
+   {
+    "name": "Natalya Neidhart",
+    "character_id": "natalya-neidhart-vwwe"
+   }
+  ],
+  "unit_kind": "stable",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-new-hart-foundation-league-of-champions-2007"
+    ],
+    "note": "This wing's own character of the name. Every other promotion's character of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "id": "thunder-and-lightning-gpwa",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Thunder & Lightning",
+  "members": [
+   {
+    "name": "Thunder",
+    "character_id": "thunder-icbinr"
+   },
+   {
+    "name": "Lightning",
+    "character_id": "lightning-icbinr"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gpwa",
+    "first_seen": "1998-05-24",
+    "last_seen": "1998-07-26",
+    "source": "/promotions/gpwa/archive/gpwa-small-package-1998-06-28.html; /promotions/gpwa/archive/gpwa-slim-pickens-pre-show-1998-07-26.html; /promotions/gpwa/archive/gpwa-on-the-road-1998-05-24-3.html; /promotions/gpwa/archive/gpwa-slim-pickens-1998-07-27-3.html",
+    "entrance_music": {
+     "verbatim": "Thunderstruck by AC/DC",
+     "title": "Thunderstruck",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "caption": "Tag champions who cut a promo before Small Package and arrived late to the Sportatorium for the Slim Pickens pre-show.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "thunder-and-lightning",
+     "thunder-and-lightning-upw"
+    ],
+    "note": "Shares only its name with a record of another wing; no site address, operator or page of the post ties it to this one, so none is joined to it."
+   }
+  ]
+ }
+]

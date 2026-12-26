@@ -1,0 +1,49 @@
+[
+ {
+  "id": "cannibus-posse-iwp-1999",
+  "type": "unit",
+  "name": "Cannibus Posse",
+  "unit_kind": "tag-team",
+  "membership_unknown": false,
+  "tenures": [
+   {
+    "promotion": "iwp-1999",
+    "first_seen": "1999-06-11",
+    "last_seen": "1999-06-11",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/iwp-1999/archive/iwp-wednesday-night-battle-grounds-main-event-1999-06-11.html",
+    "grade": "primary-source",
+    "entrance_music": {
+     "verbatim": "\"Dr. Greenthumb\" by Cypress Hill",
+     "title": "Dr. Greenthumb",
+     "artist": "Cypress Hill"
+    }
+   }
+  ],
+  "caption": "Two marijuana-themed high-flyers making their first tag team appearance, led to the ring by a valet to a Cypress Hill song, who win with the 4:20 Splash through a table and are then welcomed into a stable by the world champion.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Chris Cannibus",
+    "character_id": "chris-cannibus-iwp-1999"
+   },
+   {
+    "name": "Bud Leaf",
+    "character_id": "bud-leaf-iwp-1999"
+   }
+  ]
+ }
+]

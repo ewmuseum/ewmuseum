@@ -1,0 +1,382 @@
+[
+ {
+  "id": "house-of-style-hwl",
+  "type": "unit",
+  "name": "House of Style",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/congratulations-to-the-real-champions.html; promotions/hwl/archive/hwl-8-3-card-part-1.html; promotions/hwl/archive/hwl-8-3-card-part-2.html; promotions/hwl/archive/in-your-pc-8-page-4.html; promotions/hwl/archive/in-your-pc-8-page-5.html; promotions/hwl/archive/in-your-pc-8-panel-1.html",
+    "note": "Former three-time World Tag Champions."
+   }
+  ],
+  "caption": "Former three-time World Tag Champions.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Armani",
+    "character_id": "armani-hwl"
+   },
+   {
+    "name": "Valentino",
+    "character_id": "valentino-hwl"
+   }
+  ]
+ },
+ {
+  "id": "public-rudeness-hwl",
+  "type": "unit",
+  "name": "Public Rudeness",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/congratulations-to-the-real-champions.html; promotions/hwl/archive/in-your-pc-8-page-2.html; promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-page-4.html",
+    "note": "A team billed on its bad hygiene, Aroma Man and Disgusting Dan."
+   }
+  ],
+  "caption": "A team billed on its bad hygiene, Aroma Man and Disgusting Dan.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Aroma Man"
+   },
+   {
+    "name": "Disgusting Dan"
+   }
+  ]
+ },
+ {
+  "id": "coffee-cake-hwl",
+  "type": "unit",
+  "name": "Coffee Cake",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/congratulations-to-the-real-champions.html; promotions/hwl/archive/hwl-8-3-card-part-1.html; promotions/hwl/archive/hwl-8-3-card-part-2.html; promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-page-4.html; promotions/hwl/archive/in-your-pc-8-page-5.html",
+    "note": "A twice world champion team, Juan \"Coffee Man\" Valdez and Bluto \"the Baker\" Greasecake."
+   }
+  ],
+  "caption": "A twice world champion team, Juan \"Coffee Man\" Valdez and Bluto \"the Baker\" Greasecake.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Bluto the Baker Greasecake",
+    "character_id": "bluto-the-baker-greasecake-hwl"
+   },
+   {
+    "name": "Juan \"Coffee Man\" Valdez"
+   }
+  ]
+ },
+ {
+  "id": "siberian-express-hwl",
+  "type": "unit",
+  "name": "Siberian Express",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/hwl-8-3-card-part-2.html; promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-page-4.html; promotions/hwl/archive/in-your-pc-8-page-5.html",
+    "note": "A newcomer Russian team managed by Alexandr Gudenov."
+   }
+  ],
+  "caption": "A newcomer Russian team managed by Alexandr Gudenov.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Ivan Drago",
+    "character_id": "ivan-drago-hwl"
+   },
+   {
+    "name": "Russian Bear Andrei Bolotov",
+    "character_id": "russian-bear-andrei-bolotov-hwl"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "siberian-express-iewf-lwc",
+     "siberian-express-scra"
+    ],
+    "note": "Exact-name collision with records elsewhere; no document of this fed ties any of them to it. Kept distinct under the no-merge default, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "canadian-storm-front-hwl",
+  "type": "unit",
+  "name": "Canadian Storm Front",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/in-your-pc-8-page-2.html; promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-page-4.html",
+    "note": "The World Tag Team Champions, Tornado Taylor and Kennedy."
+   }
+  ],
+  "caption": "The World Tag Team Champions, Tornado Taylor and Kennedy.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Tornado Taylor"
+   },
+   {
+    "name": "Kennedy"
+   }
+  ]
+ },
+ {
+  "id": "material-girls-hwl",
+  "type": "unit",
+  "name": "Material Girls",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "stable",
+    "source": "promotions/hwl/archive/in-your-pc-8-page-2.html; promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-panel-1.html",
+    "note": "Ashley Roberts's stable of women wrestlers."
+   }
+  ],
+  "caption": "Ashley Roberts's stable of women wrestlers.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Ashley Roberts",
+    "character_id": "ashley-roberts-hwl"
+   },
+   {
+    "name": "All American Girl Cynthia Turner",
+    "character_id": "all-american-girl-cynthia-turner-hwl"
+   },
+   {
+    "name": "Rosie Sunrise"
+   },
+   {
+    "name": "Heartthrob Brittany Anderson"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "material-girls-esw-2003"
+    ],
+    "note": "Exact-name collision with records elsewhere; no document of this fed ties any of them to it. Kept distinct under the no-merge default, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "no-term-hwl",
+  "type": "unit",
+  "name": "No Term",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-page-4.html; promotions/hwl/archive/in-your-pc-8-panel-1.html",
+    "note": "The Life brothers, managed by Ravishing Rebecca."
+   }
+  ],
+  "caption": "The Life brothers, managed by Ravishing Rebecca.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Universal Life",
+    "character_id": "universal-life-hwl"
+   },
+   {
+    "name": "Whole Life",
+    "character_id": "whole-life-necw"
+   }
+  ]
+ },
+ {
+  "id": "prime-beneficiaries-hwl",
+  "type": "unit",
+  "name": "Prime Beneficiaries",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/hwl-8-3-card-part-1.html; promotions/hwl/archive/in-your-pc-8-page-4.html",
+    "note": "A former TV Tag Team Champion pairing, reunited on this card."
+   }
+  ],
+  "caption": "A former TV Tag Team Champion pairing, reunited on this card.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Whole Life",
+    "character_id": "whole-life-necw"
+   },
+   {
+    "name": "Log",
+    "character_id": "log-necw"
+   }
+  ]
+ },
+ {
+  "id": "whirling-scottish-devils-hwl",
+  "type": "unit",
+  "name": "Whirling Scottish Devils",
+  "tenures": [
+   {
+    "promotion": "hwl",
+    "first_seen": "1997-03-02",
+    "last_seen": "1997-03-02",
+    "grade": "primary-source",
+    "role": "tag team",
+    "source": "promotions/hwl/archive/in-your-pc-8-page-3.html; promotions/hwl/archive/in-your-pc-8-page-5.html",
+    "note": "A new team of brothers, Willie and Fergus MacTavish."
+   }
+  ],
+  "caption": "A new team of brothers, Willie and Fergus MacTavish.",
+  "caption_asof": {
+   "written": "2026-11-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Willie MacTavish"
+   },
+   {
+    "name": "Fergus MacTavish"
+   }
+  ]
+ }
+]

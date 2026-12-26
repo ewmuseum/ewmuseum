@@ -1,0 +1,53 @@
+[
+ {
+  "id": "jack-stone-gwa-rspwf",
+  "type": "character",
+  "name": "\"The Revolution\" Jack Stone",
+  "aka": [
+   "Jack Stone"
+  ],
+  "notes": "Known from one post to rec.sport.pro-wrestling.fantasy (13 June 1998), served at /promotions/rspwf/archive/the-revolution-jack-stone-sample-rp-feedback-would-be-liked-n-stuff-1998-06-13.html: 'The Revolution' Jack Stone, the first GWA World Heavyweight Champion, towels off in his locker room and warns Justin Miller before International Incident.",
+  "caption": "The first Global Wrestling Association World Heavyweight Champion, fresh off Iron Man, June 1998.",
+  "caption_asof": {
+   "written": "2026-10-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 0,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jack-stone-cow",
+     "jack-stone-icw-jun1998",
+     "jack-stone-lvpwa-1999"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on (read whole) gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "gwa-dustylove-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-06-12",
+    "last_seen": "1998-06-19",
+    "grade": "primary-source",
+    "source": "/promotions/gwa-dustylove-1998/shows/gwa-iron-man-1998-06-12-part-3.html; /promotions/gwa-dustylove-1998/archive/gwa-update-roster-cards-champions-1998-08-23.html",
+    "entrance_music": {
+     "verbatim": "\"Four Horsemen\" by Metallica",
+     "title": "Four Horsemen",
+     "artist": "Metallica"
+    }
+   }
+  ]
+ }
+]

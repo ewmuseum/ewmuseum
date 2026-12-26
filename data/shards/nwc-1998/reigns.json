@@ -1,0 +1,139 @@
+[
+ {
+  "days": null,
+  "event": "nwc-1998-a-new-era-1998-01-19",
+  "holder": [
+   {
+    "id": "soul-shadow-rspwf"
+   }
+  ],
+  "id": "nwc-1998-world-r003",
+  "label": "Soul Shadow",
+  "note": "The alliance's own first World Heavyweight Champion, the last man standing in a final ring of three battle-royal winners. The held record's other reign on this title begins later: Mr. Sinister is already champion at the earliest attestation after this night (14 April 1999) and no document in the held record says when or how the title passed between the two. The reign ids are keys, not an order.",
+  "title": "nwc-1998-world",
+  "won": {
+   "date": "1998-01-19",
+   "precision": "exact",
+   "source": "The alliance's own first interpromotional pay-per-view, 19 January 1998: the final ring of its three qualifying battle royals."
+  },
+  "end_how": "still-champion-at-record-end"
+ },
+ {
+  "id": "nwc-1998-world-r002",
+  "title": "nwc-1998-world",
+  "label": "\"Excellence in Ebony\" Avalon Britton",
+  "holder": [
+   {
+    "id": "avalon-britton-lsw"
+   }
+  ],
+  "won": {
+   "date": "1999-04-14",
+   "precision": "exact",
+   "source": "The promotion's own Face Off at High Noon 2 supercard."
+  },
+  "event": "lsw-face-off-at-high-noon-2-1999-04-14",
+  "days": null,
+  "end_how": "still-champion-at-record-end",
+  "note": "Left the arena with his allies immediately after winning, without waiting for the formal announcement."
+ },
+ {
+  "days": null,
+  "event": "nwc-1998-a-new-era-1998-01-19",
+  "holder": [
+   {
+    "id": "trace-davis-nwc-1998"
+   },
+   {
+    "id": "kyle-warner-nwc-1998"
+   }
+  ],
+  "id": "nwc-1998-world-tag-team-r001",
+  "label": "The Long Riders",
+  "note": "The alliance's own first World Tag Team Champions, crowned in a one-night four-team tournament at its first interpromotional pay-per-view. A later document of the held record, the fourth part of the Battle in Seattle write-up, has Redd Pike and Aztex Blaze holding the titles from CoboSlam V on 10 May 1998, so this reign had ended by that date.",
+  "title": "nwc-1998-world-tag-team",
+  "won": {
+   "date": "1998-01-19",
+   "precision": "exact",
+   "source": "The alliance's own first interpromotional pay-per-view: the final of its first World Tag Team Championship tournament, won by pinfall."
+  },
+  "end_how": "lost-in-match",
+  "lost": {
+   "date": "1998-05-10",
+   "precision": "circa",
+   "source": "The fourth part of this alliance's own Battle in Seattle write-up has another team holding the titles since CoboSlam V on 10 May 1998, so this reign had ended by that date; no document in the held record says how."
+  }
+ },
+ {
+  "id": "nwc-1998-world-r001",
+  "title": "nwc-1998-world",
+  "label": "Mr. Sinister",
+  "holder": [
+   {
+    "id": "mr-sinister-nwc-1998"
+   }
+  ],
+  "won": {
+   "date": "unknown",
+   "precision": "unknown",
+   "source": "Already champion entering the earliest attestation in the held record (14 April 1999); no document in the held record records when or how he won it."
+  },
+  "lost": {
+   "date": "1999-04-14",
+   "precision": "exact",
+   "source": "The promotion's own Face Off at High Noon 2 supercard: Avalon Britton pinned him with a fast count from a referee revealed to be aligned with Britton's own allies, after a second referee's own clean three-count was broken up by outside interference."
+  },
+  "event": "lsw-face-off-at-high-noon-2-1999-04-14",
+  "days": null,
+  "end_how": "lost-in-match"
+ },
+ {
+  "id": "nwc-1998-world-tag-team-r002",
+  "title": "nwc-1998-world-tag-team",
+  "label": "Redd Pike & Aztex Blaze",
+  "holder": [
+   {
+    "id": "redd-pike-nwc-1998"
+   },
+   {
+    "id": "aztex-blaze-nwc-1998"
+   }
+  ],
+  "won": {
+   "date": "1998-05-10",
+   "precision": "exact",
+   "source": "This card's own commentary: the champions have held the titles since CoboSlam V on 10 May 1998."
+  },
+  "lost": {
+   "date": "1998-07-02",
+   "precision": "exact",
+   "source": "The fourth part of this alliance's own Battle in Seattle write-up: pinned at 18:48 after the Ace in the Hole."
+  },
+  "event": "nwc-1998-battle-in-seattle-1998-07-02",
+  "days": null,
+  "end_how": "lost-in-match",
+  "note": "Called the longest-reigning World Tag Team Champions to that date by the broadcast's own words, and beaten in Seattle after one of them was opened up on a chair held up at ringside."
+ },
+ {
+  "id": "nwc-1998-world-tag-team-r003",
+  "title": "nwc-1998-world-tag-team",
+  "label": "The Long Riders",
+  "holder": [
+   {
+    "id": "wyatt-hayes-nwc-1998"
+   },
+   {
+    "id": "trace-davis-nwc-1998"
+   }
+  ],
+  "won": {
+   "date": "1998-07-02",
+   "precision": "exact",
+   "source": "The fourth part of this alliance's own Battle in Seattle write-up: the Ace in the Hole and the pinfall at 18:48."
+  },
+  "event": "nwc-1998-battle-in-seattle-1998-07-02",
+  "days": null,
+  "end_how": "still-champion-at-record-end",
+  "note": "The team's second reign on this title, taken after a staged reunion with the man they had put out of the team and a chair held up at ringside by one of them."
+ }
+]

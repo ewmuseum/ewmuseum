@@ -1,0 +1,248 @@
+[
+ {
+  "id": "the-dominators-ncwa",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Dominators",
+  "members": [
+   {
+    "name": "McBride",
+    "character_id": "mcbride-ncwa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwa",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-15",
+    "last_seen": "1998-07-15",
+    "grade": "primary-source",
+    "source": "/promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-1.html"
+   }
+  ],
+  "caption": "The Dominators, a tag team billed from Chicago, Illinois at a combined 655 pounds, beaten by the House of Pain on the Livewire of 15 July 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai"
+  },
+  "notes": "Introduced first in the night's opening tag match; McBride takes the Knightmare and Adam Alexander's splash for the fall. The team's second man is announced only as half of the combined weight and is never named, so he has no row.",
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-dominators-twl-1998",
+     "the-dominators-uswf-collins-1998"
+    ],
+    "note": "Exact-name collision with records elsewhere; no document of this fed ties any of them to it. Kept distinct under the no-merge default, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "the-house-of-pain-ncwa",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The House of Pain",
+  "members": [
+   {
+    "name": "Adam Alexander",
+    "character_id": "adam-alexander-ncwa"
+   },
+   {
+    "name": "The American Dream",
+    "character_id": "the-american-dream-ncwa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwa",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-15",
+    "last_seen": "1998-07-15",
+    "grade": "primary-source",
+    "source": "/promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-1.html",
+    "entrance_music": {
+     "verbatim": "Midnight"
+    }
+   }
+  ],
+  "caption": "The House of Pain, Adam Alexander and the American Dream, billed from the Big Apple, who beat the Dominators on the Livewire of 15 July 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai"
+  },
+  "notes": "Billed by the ring announcer as the team of Adam Alexander and the American Dream from New York; they win with the Knightmare and a splash from the top, and Dream later runs in on Roland Stern's match."
+ },
+ {
+  "id": "sabotage-ncwa",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Sabotage",
+  "members": [
+   {
+    "name": "Rico Suave",
+    "character_id": "rico-suave-ncwa"
+   },
+   {
+    "name": "Coyote",
+    "character_id": "coyote-ncwa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwa",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-15",
+    "last_seen": "1998-07-15",
+    "grade": "primary-source",
+    "source": "/promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-1.html; /promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-2.html",
+    "entrance_music": {
+     "verbatim": "\"Sabotage\" by the Beastie Boys",
+     "title": "Sabotage",
+     "artist": "the Beastie Boys"
+    }
+   }
+  ],
+  "caption": "Sabotage, Rico Suave and the masked Coyote at a combined 510 pounds, who lose to the Hell Razors on 15 July 1998 and then attack the six-man grudge match with chairs.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai"
+  },
+  "notes": "Billed as the team of Rico Suave and the man only known as Coyote; Bishop pins Coyote after the Extreme Horsemen Alliance distract them, and the pair come back with chairs on the six-man match and on the EHA, which part 2's announcers call an EHA and Sabotage feud that is far from over.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sabotage-action-2002",
+     "sabotage-rwf-reapers-1997",
+     "sabotage"
+    ],
+    "note": "Exact-name collision with records elsewhere; no document of this fed ties any of them to it. Kept distinct under the no-merge default, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "the-hell-razors-ncwa",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Hell Razors",
+  "members": [
+   {
+    "name": "Seth Bishop",
+    "character_id": "seth-bishop-ncwa"
+   },
+   {
+    "name": "Brandon Knight",
+    "character_id": "brandon-knight-ncwa"
+   },
+   {
+    "name": "Alicia Sinn",
+    "character_id": "alicia-sinn-ncwa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwa",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-15",
+    "last_seen": "1998-07-15",
+    "grade": "primary-source",
+    "source": "/promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-1.html"
+   }
+  ],
+  "caption": "The Hell Razors, Seth Bishop and Brandon Knight at a combined 555 pounds, led to the ring by Alicia Sinn, who beat Sabotage on the Livewire of 15 July 1998.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai"
+  },
+  "notes": "Billed as the team known as the Hell Razors, led to the ring by Alicia Sinn, who walks between them through the pyrotechnics; Bishop pins Coyote after an over the shoulder stomach breaker. Sinn is listed as a member because the page bills her as part of the team's entrance, not as a wrestler in the match."
+ },
+ {
+  "id": "the-tubthumpers-ncwa",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Tubthumpers",
+  "members": [
+   {
+    "name": "Q-ball",
+    "character_id": "q-ball-ncwa"
+   },
+   {
+    "name": "8ball",
+    "character_id": "8ball-ncwa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwa",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-15",
+    "last_seen": "1998-07-15",
+    "grade": "primary-source",
+    "source": "/promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-1.html"
+   }
+  ],
+  "caption": "The Tubthumpers, Q-ball and 8ball, who team with Draven Corvin against the Extreme Horsemen Alliance on the Livewire of 15 July 1998 and are given the win by disqualification.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai"
+  },
+  "notes": "Billed as the team of the Tubthumpers and Draven Corvin at a combined 750 pounds; Q-ball takes most of the beating and 8ball comes in on the tag, and the trio win when Sabotage run in with chairs.",
+  "aka": [
+   "Tubthumpers"
+  ]
+ },
+ {
+  "id": "the-extreme-horsemen-alliance-ncwa",
+  "type": "unit",
+  "unit_kind": "trio",
+  "name": "The Extreme Horsemen Alliance",
+  "members": [
+   {
+    "name": "Tony Rome",
+    "character_id": "tony-rome-ncwa"
+   },
+   {
+    "name": "Derek Craven",
+    "character_id": "derek-craven-ncwa"
+   },
+   {
+    "name": "Brody Bryant",
+    "character_id": "brody-bryant-ncwa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ncwa",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-15",
+    "last_seen": "1998-07-15",
+    "grade": "primary-source",
+    "source": "/promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-1.html; /promotions/ncwa/archive/ncwa-wednesday-night-livewire-1998-07-15-part-2.html"
+   }
+  ],
+  "caption": "The Extreme Horsemen Alliance, called the EHA, Tony Rome with Derek Craven and Outlaw Brody Bryant, beaten by disqualification in the six-man grudge match of 15 July 1998 and then laid out by Sabotage.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai"
+  },
+  "notes": "Billed as joined together like brothers: Tony Rome, Derek Craven and Outlaw Brody Bryant. The EHA distract Sabotage in the earlier tag match, lose the six-man by disqualification when Sabotage run in, and take the chair attack that part 2 calls the most brutal in NCWA history.",
+  "aka": [
+   "EHA"
+  ]
+ }
+]

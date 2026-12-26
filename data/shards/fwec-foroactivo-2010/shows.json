@@ -1,0 +1,356 @@
+[
+ {
+  "id": "fwec-foroactivo-2010-ppv-king-of-wrestling-2011-01-24",
+  "type": "show",
+  "name": "PPV King of Wrestling",
+  "promotion": "fwec-foroactivo-2010",
+  "page": "/promotions/fwec-foroactivo-2010/archive/ppv-king-of-wrestling-post-2563-2011-01-24.html",
+  "collection": "0353",
+  "date": {
+   "date": "2011-01-24",
+   "precision": "exact",
+   "source": "the post date"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/fwec-foroactivo-2010/archive/ppv-king-of-wrestling-post-2563-2011-01-24.html",
+    "note": "The written results of a pay-per-view, match by match: title matches for the Intercontinental, TNA, Retro, Divas, TNA World Heavyweight and FWEC championships, a Hell in a Cell match and an ECW extreme rules match won by CM Punk."
+   }
+  ],
+  "notes": "The written results of the pay-per-view King of Wrestling, match by match (post 2563, 24 January 2011). Entered with their winners: Austin Aries beat Sheamus for the Intercontinental title (450 Splash); Jeff Hardy beat Mr. Anderson for the TNA World Heavyweight title (Twist of Hate), after which Hulk Hogan took the belt; The Undertaker beat Chris Jericho in the Hell in a Cell match for the World Heavyweight title, with Kane's chokeslam on Jericho; and CM Punk won the ECW Elimination Chamber match for the FWEC title. Not entered as match rows because a named entrant has no record on the wing: AJ Styles beat Trent Acid and Amazing Red (TNA TV title); The Rock beat Stone Cold (WWF Retro title); Jeff Jarrett beat Sting with Matt Morgan's interference (WCW Retro title; Sting and Matt Morgan have records, Jeff Jarrett has none); and Tara won the six-woman Divas title match over Daffney, Madison Rayne, Natalya, Melina and Velvet Sky. Goldberg, the sixth man in the chamber, was out with Kane before Orton, who went out to Triple H.",
+  "appearances": [
+   {
+    "who": "austin-aries-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "sheamus-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "jeff-hardy-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "mr-anderson-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "the-undertaker-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "chris-jericho-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "randy-orton-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "triple-h-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "shawn-michaels-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "kane-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "cm-punk-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "the-rock-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "sting-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "matt-morgan-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "tara-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "velvet-sky-fwec-foroactivo-2010",
+    "kind": "angle"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "austin-aries-fwec-foroactivo-2010"
+     ],
+     [
+      "sheamus-fwec-foroactivo-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "FWEC Intercontinental Championship",
+    "note": "Austin Aries won with a Superkick and his 450 Splash."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "mr-anderson-fwec-foroactivo-2010"
+     ],
+     [
+      "jeff-hardy-fwec-foroactivo-2010"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "stipulation": "FWEC TNA World Heavyweight Championship",
+    "note": "Jeff Hardy won with the Twist of Hate after escaping Mr. Anderson's Mic Check; Hulk Hogan then took the title."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "the-undertaker-fwec-foroactivo-2010"
+     ],
+     [
+      "chris-jericho-fwec-foroactivo-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "finish": "Tombstone Piledriver",
+    "stipulation": "FWEC World Heavyweight Championship, Hell in a Cell match",
+    "note": "Kane appeared in the cell and chokeslammed Jericho; The Undertaker then won with the Tombstone Piledriver."
+   },
+   {
+    "order": 4,
+    "participants": [
+     "randy-orton-fwec-foroactivo-2010",
+     "triple-h-fwec-foroactivo-2010",
+     "shawn-michaels-fwec-foroactivo-2010",
+     "kane-fwec-foroactivo-2010",
+     "cm-punk-fwec-foroactivo-2010"
+    ],
+    "winner": "cm-punk-fwec-foroactivo-2010",
+    "stipulation": "FWEC Championship, ECW Elimination Chamber match (six men; Goldberg unrecorded)",
+    "eliminations": [
+     {
+      "who": "kane-fwec-foroactivo-2010"
+     },
+     {
+      "who": "randy-orton-fwec-foroactivo-2010",
+      "by": "triple-h-fwec-foroactivo-2010"
+     },
+     {
+      "who": "shawn-michaels-fwec-foroactivo-2010",
+      "by": "triple-h-fwec-foroactivo-2010"
+     },
+     {
+      "who": "triple-h-fwec-foroactivo-2010",
+      "by": "cm-punk-fwec-foroactivo-2010"
+     }
+    ],
+    "note": "CM Punk won with a GTS on Triple H. Goldberg was also out before Orton went out, with no eliminator stated."
+   }
+  ]
+ },
+ {
+  "id": "fwec-foroactivo-2010-monday-night-raw-show-1-2011-01-25",
+  "type": "show",
+  "name": "Monday Night RAW Show 1",
+  "promotion": "fwec-foroactivo-2010",
+  "page": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html",
+  "collection": "0353",
+  "date": {
+   "date": "2011-01-25",
+   "precision": "exact",
+   "source": "the post date"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html",
+    "note": "The card of the first Monday Night Raw from Washington, a tournament for the Divas and WWE titles: Eve Torres against Lita, Wade Barrett against Jeff Hardy, Ted DiBiase against The Rock, a three-way and Edge against Randy Orton; the writer asks for promos and card matches."
+   }
+  ],
+  "venue": "Verizon Center",
+  "city": "Washington, D.C.",
+  "notes": "The card of the first Monday Night RAW, broadcast live from the Verizon Center, Washington, D.C. (post 2645, 25 January 2011). Vince McMahon has put the Divas and WWE titles into a tournament; the post prints the card and asks for promos and card matches, with no results. Michael Cole and Jerry Lawler open the show. Maxine, who is billed against Velvet Sky, has no record on the wing, so she has no appearance row. The card is entered as billed appearances only.",
+  "appearances": [
+   {
+    "who": "eve-torres-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "lita-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "wade-barrett-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "jeff-hardy-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "ted-dibiase-jr-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "the-rock-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "velvet-sky-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "alberto-del-rio-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "john-morrison-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "chris-jericho-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "edge-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "randy-orton-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/monday-night-raw-show-1-post-2645-2011-01-25.html"
+   },
+   {
+    "who": "michael-cole-fwec-foroactivo-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "jerry-lawler-fwec-foroactivo-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "venue_id": "mci-center"
+ },
+ {
+  "id": "fwec-foroactivo-2010-raw-1-el-paso-texas-2011-01-29",
+  "type": "show",
+  "name": "RAW 1 / El Paso Texas",
+  "promotion": "fwec-foroactivo-2010",
+  "page": "/promotions/fwec-foroactivo-2010/archive/raw-1-el-paso-texas-post-2703-2011-01-29.html",
+  "collection": "0353",
+  "date": {
+   "date": "2011-01-29",
+   "precision": "exact",
+   "source": "the post date"
+  },
+  "evidence": [
+   {
+    "source": "/promotions/fwec-foroactivo-2010/archive/raw-1-el-paso-texas-post-2703-2011-01-29.html",
+    "note": "The written account of the first Monday Night Raw in El Paso: Chris Jericho and Randy Orton in backstage interviews, Kevin Nash beats Kane, Jeff Hardy beats Shawn Michaels with Mr. Anderson interfering, Angelina Love beats Tara, and Austin Aries meets Sheamus for the Intercontinental title."
+   }
+  ],
+  "city": "El Paso Texas",
+  "notes": "The written account of the first Monday Night RAW, from El Paso Texas (post 2703, 29 January 2011). Entered with their winners: Jeff Hardy beat Shawn Michaels (Twist of Hate; Mr. Anderson attacked Hardy and Michaels hit Anderson with Sweet Chin Music afterwards). Kevin Nash beat Kane with a Jackknife Powerbomb and Angelina Love beat Tara, but neither Nash nor Angelina Love has a record on the wing, so those two are not match rows. Chris Jericho and Randy Orton are interviewed backstage by Josh Matthews, Hardy and The Undertaker meet backstage, and Sheamus promises to take the Intercontinental title; the post ends on the announced Austin Aries against Sheamus match with no result printed.",
+  "appearances": [
+   {
+    "who": "jeff-hardy-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "shawn-michaels-fwec-foroactivo-2010",
+    "kind": "match"
+   },
+   {
+    "who": "kane-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "tara-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "mr-anderson-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "chris-jericho-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "randy-orton-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "the-undertaker-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "sheamus-fwec-foroactivo-2010",
+    "kind": "angle"
+   },
+   {
+    "who": "austin-aries-fwec-foroactivo-2010",
+    "kind": "billed",
+    "source": "/promotions/fwec-foroactivo-2010/archive/raw-1-el-paso-texas-post-2703-2011-01-29.html"
+   },
+   {
+    "who": "michael-cole-fwec-foroactivo-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "jerry-lawler-fwec-foroactivo-2010",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "josh-matthews-fwec-foroactivo-2010",
+    "kind": "angle",
+    "capacity": "interviewer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "jeff-hardy-fwec-foroactivo-2010"
+     ],
+     [
+      "shawn-michaels-fwec-foroactivo-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "note": "Jeff Hardy won with the Twist of Hate; Mr. Anderson attacked Hardy and Michaels answered with Sweet Chin Music."
+   }
+  ]
+ }
+]

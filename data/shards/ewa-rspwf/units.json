@@ -1,0 +1,488 @@
+[
+ {
+  "id": "lethal-leaders-ewa-rspwf",
+  "type": "unit",
+  "name": "Lethal Leaders",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Heatstroke"
+   },
+   {
+    "name": "Cancer"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-1.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-2.html",
+    "note": "Part 1 lists the match; Part 2 brings them out against the Destruction Crew and names them the winners, Heatstroke and Cancer."
+   }
+  ],
+  "caption": "A tag team of Heatstroke and Cancer, billed as undefeated in the EWA, who beat the much bigger Destruction Crew on Extreme Realization II, 30 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "lethal-leaders-iwf-wow-1997",
+     "lethal-leaders-rspwf"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this team to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "destruction-crew-ewa-rspwf",
+  "type": "unit",
+  "name": "The Destruction Crew",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Suicide",
+    "character_id": "suicide-ewa-rspwf"
+   },
+   {
+    "name": "Darklon",
+    "character_id": "darklon-ewa-rspwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "first_seen": "1996-06-12",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-1.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-2.html; /promotions/ewa-rspwf/archive/ewa-wednesday-war-21-1996-06-12.html; /promotions/ewa-rspwf/archive/ewa-update-1996-06-14.html; /promotions/ewa-rspwf/archive/ewa-full-rankings-1996-07-10.html",
+    "note": "Part 2 introduces them with Christie to Metallica's \"Sad but True\"; the update of 14 June 1996 and the rankings of 10 July 1996 list them, and Wednesday War 21 of 12 June 1996 names them."
+   }
+  ],
+  "caption": "The tag team of Suicide and Darklon from Hell's Kitchen, New York, 876 pounds combined, who come out with Christie. They appear in the EWA rankings of 1996 and lose to the Lethal Leaders on 30 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 5,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "destruction-crew-cswa",
+     "destruction-crew-lcw-legends-2005"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this team to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "extremely-elite-ewa-rspwf",
+  "type": "unit",
+  "name": "Extremely Elite",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "John \"Showtime\" Maher"
+   },
+   {
+    "name": "Brad \"Destiny\" Thomas"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-1.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-3.html",
+    "note": "Part 1 lists the GFWA World Tag Team Title match; Part 3 introduces the pair as Extremely Elite and has them lose to Kauffman and Anderson."
+   }
+  ],
+  "caption": "The tag team of John \"Showtime\" Maher and Brad \"Destiny\" Thomas, GFWA tag champions coming into Extreme Realization II, who lose the titles there to Dan Kauffman and Craig Anderson.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "crossfire-ewa-rspwf",
+  "type": "unit",
+  "name": "Crossfire",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-1.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-6.html",
+    "note": "Part 1 lists the tag team title match; Part 6 brings both members of Crossfire to the ring without naming them."
+   }
+  ],
+  "caption": "A tag team that challenges Bigger Than Hollywood for the EWA World Tag Team Titles on 30 June 1997. The card never names its two members.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "bigger-than-hollywood-ewa-rspwf",
+  "type": "unit",
+  "name": "Bigger Than Hollywood",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-1.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-6.html",
+    "note": "Part 1 lists the title match with them as champions; Part 6 introduces them as the champions and has them hit Crossfire with the belts."
+   }
+  ],
+  "caption": "The EWA World Tag Team Champions going into Extreme Realization II, where they defend against Crossfire. The card never names its members.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "bigger-than-hollywood-pcw-grapplearium-1996"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this team to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "world-russling-federation-ewa-rspwf",
+  "type": "unit",
+  "name": "The World Russling Federation",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jim Russ",
+    "character_id": "jim-russ-mlwo-1998"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-06-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-1.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-4.html; /promotions/ewa-rspwf/archive/ewa-extreme-realization-ii-1997-06-30-part-5.html",
+    "note": "Part 1's taped segment opens on the chant; Part 4 says the World Russling Federation will soon own the EWA; Part 5 bills Jim Russ as its founder."
+   }
+  ],
+  "caption": "Jim Russ's group, announced by the call \"We are the nation ... of the World Russling Federation\"; Russ is billed as its founder and promises it will soon own the EWA.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "good-knights-ewa-rspwf",
+  "type": "unit",
+  "name": "Good Knights",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed in the schedule against the Cripplers; the commentators predict the Knights will pound them. The post never names its members."
+   }
+  ],
+  "caption": "A tag team billed to defend the EWA/FASW Tag Team Titles against the Cripplers in the fourth match of the first day's schedule of the Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "good-knights-mlwo-1998"
+    ],
+    "note": "A unit of this wing: another wing's character or unit of the same name stays its own record; no document held ties any of them to this one, so whether they are one team is not settled."
+   }
+  ]
+ },
+ {
+  "id": "cripplers-ewa-rspwf",
+  "type": "unit",
+  "name": "Cripplers",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed in the schedule against the Good Knights. The post never names its members."
+   }
+  ],
+  "caption": "A tag team billed against the Good Knights for the EWA/FASW Tag Team Titles in the fourth match of the first day's schedule of the Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "devils-disciples-ewa-rspwf",
+  "type": "unit",
+  "name": "Devil's Disciples",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed in the schedule beside EndGame in the EWA/FASW eight-man tag. The post never names its members."
+   }
+  ],
+  "caption": "A team billed with EndGame against Superiority Complex and the Neckbreakers in the eight-man tag match, fifth on the first day's schedule of the Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "devils-disciples-pcw-grapplearium-1996"
+    ],
+    "note": "A unit of this wing: another wing's character or unit of the same name stays its own record; no document held ties any of them to this one, so whether they are one team is not settled."
+   }
+  ]
+ },
+ {
+  "id": "endgame-ewa-rspwf",
+  "type": "unit",
+  "name": "EndGame",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed in the schedule beside the Devil's Disciples in the EWA/FASW eight-man tag. The post never names its members."
+   }
+  ],
+  "caption": "A team billed with the Devil's Disciples against Superiority Complex and the Neckbreakers in the eight-man tag match, fifth on the first day's schedule of the Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "superiority-complex-ewa-rspwf",
+  "type": "unit",
+  "name": "Superiority Complex",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed in the schedule beside the Neckbreakers in the EWA/FASW eight-man tag. The post never names its members."
+   }
+  ],
+  "caption": "A team billed with the Neckbreakers against the Devil's Disciples and EndGame in the eight-man tag match, fifth on the first day's schedule of the Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "superiority-complex-osw-online"
+    ],
+    "note": "A unit of this wing: another wing's character or unit of the same name stays its own record; no document held ties any of them to this one, so whether they are one team is not settled."
+   }
+  ]
+ },
+ {
+  "id": "neckbreakers-ewa-rspwf",
+  "type": "unit",
+  "name": "Neckbreakers",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed in the schedule beside Superiority Complex in the EWA/FASW eight-man tag. The post never names its members."
+   }
+  ],
+  "caption": "A team billed with Superiority Complex against the Devil's Disciples and EndGame in the eight-man tag match, fifth on the first day's schedule of the Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "id": "virtuosity-gyeah",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Virtuosity",
+  "caption": "A newcomer tag team of two brothers, who beat a veteran team in 5:20 on the Tuesday TNT of 12 January 1999 with a spiked piledriver.",
+  "members": [
+   {
+    "name": "Steven Moran",
+    "character_id": "steven-moran-gyeah"
+   },
+   {
+    "name": "James Moran",
+    "character_id": "james-moran-gyeah"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "gyeah",
+    "first_seen": "1999-01-12",
+    "last_seen": "1999-01-12",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/gyeah/archive/gyeah-tuesday-tnt-1999-01-12.html"
+   }
+  ]
+ },
+ {
+  "id": "nc-17-gyeah",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "NC-17",
+  "caption": "A veteran tag team that drew no reaction from the crowd and lost to newcomers in 5:20 on the Tuesday TNT of 12 January 1999.",
+  "members": [
+   {
+    "name": "Money G",
+    "character_id": "money-g-gyeah"
+   },
+   {
+    "name": "Kilo G",
+    "character_id": "kilo-g-gyeah"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "gyeah",
+    "first_seen": "1999-01-12",
+    "last_seen": "1999-01-12",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/gyeah/archive/gyeah-tuesday-tnt-1999-01-12.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "nc-17-cswa",
+     "nc-17-cwc-2008",
+     "nc-17-esw-2003",
+     "nc-17-nlwf-2009",
+     "nc-17-osw",
+     "nc-17-usw-iwf-1997"
+    ],
+    "note": "Shares a label with records in other wings; each was read by its wing, years and page, and nothing on these pages ties this one to any of them, so it is filed apart under the collision doctrine (identity links only, never a name join)."
+   }
+  ]
+ }
+]

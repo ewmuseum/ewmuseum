@@ -1,0 +1,65 @@
+[
+ {
+  "id": "big-show-nwa-oct-2009",
+  "type": "character",
+  "name": "Big Show",
+  "tenures": [
+   {
+    "promotion": "nwa-oct-2009",
+    "first_seen": "2009-10-31",
+    "last_seen": "2009-11-06",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler: the NWA World Heavyweight champion of the promos",
+    "source": "promotions/nwa-oct-2009/rp/el-zorro-comenta-post-603-2009-10-31.html; promotions/nwa-oct-2009/rp/quien-esta-loco-post-613-2009-11-06.html; promotions/nwa-oct-2009/rp/quien-esta-loco-post-614-2009-11-06.html; promotions/nwa-oct-2009/rp/quien-esta-loco-post-615-2009-11-06.html; promotions/nwa-oct-2009/rp/quien-esta-loco-post-616-2009-11-06.html; promotions/nwa-oct-2009/rp/quien-esta-loco-post-617-2009-11-06.html; promotions/nwa-oct-2009/rp/quien-esta-loco-post-618-2009-11-06.html",
+    "note": "Is called out by El Zorro for missing the Arena Mexico show, is the World Heavyweight champion the Intercontinental champion faces in a main event, and speaks in his own debut promo; a challenger and he trade insults."
+   }
+  ],
+  "caption": "El campeón mundial Peso Pesado de NWA en estos discursos: El Zorro lo reta por no presentarse en la Arena México, el campeón Intercontinental lo enfrenta en un evento estelar y él mismo se presenta como el mejor luchador del mundo.",
+  "caption_en": "The NWA World Heavyweight champion of these promos: El Zorro calls him out for missing the Arena Mexico show, the Intercontinental champion faces him in a main event, and he introduces himself as the best wrestler in the world.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-10-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 7,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "portrays": {
+   "figure": "paul-wight-real",
+   "grade": "primary-source",
+   "note": "The pages stage this character under the real performer's own name in the board's first shows, per the per-promotion portrayal rule."
+  },
+  "portrayal_of": "paul-wight-real",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "big-show-ccwf-fantasy-2009",
+     "big-show-cws-2009",
+     "big-show-faw",
+     "big-show-fob",
+     "big-show-icwc",
+     "big-show-nlf-2009",
+     "big-show-pro-wrestling-simulation-2012",
+     "big-show-pwa-2011",
+     "big-show-pwe-inc",
+     "big-show-tna-total-nonstop-action-2008",
+     "big-show-total-wrestling-action-2009",
+     "big-show-uwow",
+     "big-show-xwf-uwow",
+     "the-big-show-iwf-independent-2001"
+    ],
+    "note": "A per-promotion portrayal: this wing's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ }
+]

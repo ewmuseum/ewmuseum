@@ -1,0 +1,100 @@
+[
+ {
+  "id": "animal-instinct-vow",
+  "type": "unit",
+  "name": "Animal Instinct",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Matthew Robinson",
+    "character_id": "matthew-robinson-vow"
+   },
+   {
+    "name": "Winter Pine",
+    "character_id": "winter-pine-vow"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "vow",
+    "first_seen": "2016-08-19",
+    "last_seen": "2016-08-19",
+    "source": "The results of this pay-per-view, 19 August 2016.",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "\"Awake and Alive\" by Skillet",
+     "title": "Awake and Alive",
+     "artist": "Skillet"
+    }
+   }
+  ],
+  "caption": "A tag team of two Orphanage members, billed at a combined 403 pounds, who worked their first pay-per-view match together at Heatstroke 2016 and lost it to a small package.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "animal-instinct-ewc",
+     "animal-instinct-rspwf"
+    ],
+    "note": "Records of the same billing are held in other wings. Their rows were listed, not read page by page, so nothing ties this character to any of them: the records stay apart under the no-merge default and the question is not settled."
+   }
+  ]
+ },
+ {
+  "id": "practical-magic-vow",
+  "type": "unit",
+  "name": "Practical Magic",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Zahara Matisse",
+    "character_id": "zahara-matisse-vow"
+   },
+   {
+    "name": "Constance Chapin",
+    "character_id": "constance-chapin-vow"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "vow",
+    "first_seen": "2016-08-19",
+    "last_seen": "2016-08-19",
+    "source": "The results of this pay-per-view, 19 August 2016.",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A team of a magician and the reigning Xcel Champion, named by the ring announcer on the night, who beat Animal Instinct in their first match together at Heatstroke 2016.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

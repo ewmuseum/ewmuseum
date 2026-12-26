@@ -1,0 +1,137 @@
+[
+ {
+  "id": "generation-me-pro-wrestling-simulation-2012",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Generation Me",
+  "members": [
+   "max-buck-pro-wrestling-simulation-2012",
+   "jeremy-buck-pro-wrestling-simulation-2012"
+  ],
+  "tenures": [
+   {
+    "promotion": "pro-wrestling-simulation-2012",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": null,
+    "last_seen": "2013-01-10",
+    "grade": "primary-source",
+    "source": "promotions/pro-wrestling-simulation-2012/rp/written-in-the-stars-max-buck-promo-post-26830-2013-01-10.html",
+    "note": "The fed's own tag team champions, won in a ladder match against Gangrel and Rey Mysterio (post 26830 line 27, where Hermie Sadler welcomes 'GENERATION ME!' as 'los actuales campeones en parejas'). Both brothers answer for the team through the whole interview -- the missing ring protection, the week they missed on medical advice with Jeremy not cleared to wrestle, the talk that they are bad champions, their feud with The Shield -- and say their goal is to be the longest-reigning tag champions in PWS history and to defend the belts any time (lines 32 to 72). The earliest page served here is 10 January 2013; the team holds the belts before it, so its first date is left open until the earlier pages are read."
+   }
+  ],
+  "caption": "Los campeones en parejas de la empresa, los hermanos Buck, que ganaron los cinturones en un ladder match y se proponen ser los campeones mas largos de la historia de PWS.",
+  "caption_en": "The fed's tag team champions, the Buck brothers, who won the belts in a ladder match and mean to be the longest-reigning champions in PWS history.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-21",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "the-shield-pro-wrestling-simulation-2012",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Shield",
+  "members": [
+   "dean-ambrose-pro-wrestling-simulation-2012",
+   "seth-rollins-pro-wrestling-simulation-2012"
+  ],
+  "tenures": [
+   {
+    "promotion": "pro-wrestling-simulation-2012",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": null,
+    "last_seen": "2013-01-11",
+    "grade": "primary-source",
+    "source": "promotions/pro-wrestling-simulation-2012/rp/written-in-the-stars-max-buck-promo-post-26830-2013-01-10.html; promotions/pro-wrestling-simulation-2012/rp/mi-promo-para-el-royal-rumble-post-26932-2013-01-11.html",
+    "note": "Named as a tag team of two by the Hotseat and by Generation Me themselves: Hermie Sadler raises the trouble between the champions and 'Dean Ambrose y Seth Rollins' (post 26830 line 57), Jeremy Buck calls The Shield the best tag team in PWS today (line 58) and Max Buck answers that 'The Shield es Dean Ambrose y ese otro imbecil', that Ambrose is its real talent, and that they are the one team that can stand up to Generation Me (lines 59 to 70). Alex Shelley names them among the teams the Motor City Machine Guns are coming for (post 26932 line 30). its first date is left open: the team is already established on the earliest served page."
+   }
+  ],
+  "caption": "El equipo de Dean Ambrose y Seth Rollins, al que los propios campeones en parejas reconocen como su unico rival de altura.",
+  "caption_en": "Dean Ambrose and Seth Rollins's team, which the tag team champions themselves grant is their only real rival.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-21",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Name collision only: a same-named entity in another wing (the-shield-ywa-2010); no shared operator, chronology or storyline evidence in this wing's documents (coordinator, auto-acknowledged from the registry check).",
+    "with": [
+     "the-shield-ywa-2010"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "motor-city-machine-guns-pro-wrestling-simulation-2012",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Motor City Machine Guns",
+  "members": [
+   "alex-shelley-pro-wrestling-simulation-2012",
+   "chris-sabin-pro-wrestling-simulation-2012"
+  ],
+  "tenures": [
+   {
+    "promotion": "pro-wrestling-simulation-2012",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "2013-01-11",
+    "last_seen": "2013-01-11",
+    "grade": "primary-source",
+    "source": "promotions/pro-wrestling-simulation-2012/rp/mi-promo-para-el-royal-rumble-post-26931-2013-01-11.html; promotions/pro-wrestling-simulation-2012/rp/mi-promo-para-el-royal-rumble-post-26932-2013-01-11.html",
+    "note": "Alex Shelley and Chris Sabin name themselves in the fed's own ring and pre-show two days before their debut: backstage they agree to help each other once both are in the Rumble -- 'MCMG forever... Somos un equipo. No hay un yo en equipo' (post 26931 lines 36 to 38) -- and Shelley tells Atlanta 'soy la mitad del flamante tag team... Motorcity Machine Guns!', that they have one night in the company, and that the Guns are coming for the tag championship whoever holds it and whoever wins the number one contender match (post 26932 lines 28 and 30). The page spells the team both Motor City and Motorcity and abbreviates it MCMG."
+   }
+  ],
+  "caption": "El equipo de Alex Shelley y Chris Sabin, que se presenta en Atlanta la noche del Royal Rumble y anuncia que va por los campeonatos en parejas.",
+  "caption_en": "Alex Shelley and Chris Sabin's team, which introduces itself in Atlanta on Royal Rumble night and announces it is coming for the tag team titles.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-21",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 2,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Name collision only: a same-named entity in another wing (motor-city-machine-guns-fpwb-mandasse-na-tna-2009); no shared operator, chronology or storyline evidence in this wing's documents (coordinator, auto-acknowledged from the registry check).",
+    "with": [
+     "motor-city-machine-guns-fpwb-mandasse-na-tna-2009"
+    ]
+   }
+  ]
+ }
+]

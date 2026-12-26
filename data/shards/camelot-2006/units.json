@@ -1,0 +1,238 @@
+[
+ {
+  "id": "the-domination-camelot-2006",
+  "type": "unit",
+  "name": "The Domination",
+  "aka": [
+   "Domination",
+   "la dom"
+  ],
+  "tenures": [
+   {
+    "promotion": "camelot-2006",
+    "first_seen": "2011-03-19",
+    "last_seen": "2011-05-03",
+    "grade": "primary-source",
+    "role": "stable led by Jeff Hardy; Aleilfolle left it and Christian joined",
+    "source": "promotions/camelot-2006/rp/jeff-da-jbl-2011-03-19.html; promotions/camelot-2006/rp/hogan-nel-bs-2011-03-29.html; promotions/camelot-2006/rp/denis-va-a-mangiare-2011-04-01.html; promotions/camelot-2006/rp/rissa-nel-backstage-2011-04-07.html; promotions/camelot-2006/rp/aleilfolle-nel-backstage-2011-04-15.html; promotions/camelot-2006/rp/aleilfolle-ed-il-suo-mistero-2011-04-24.html; promotions/camelot-2006/rp/aleilfolle-nel-backstage-2011-05-03.html",
+    "note": "On Reptile, one of Camelot's brands (its roster on FreeFederation). Jeff Hardy is the leader and Denis Crayn 'un altro membro della dom' (29 March 2011); Ale il Folle, 'un componente della Domination' on 19 March, has left by 29 March and the tag titles were lost because of him (1 April); on 15 April Jeff wants him back; a voice from a cone of shadow announces the Ministry of Domination (24 April); 'Cristian si è unito alla Domination' (3 May)."
+   }
+  ],
+  "caption": "«La stable più dominante di FreeFederation» guidata da Jeff Hardy: ha due cinture, perde i titoli di coppia per colpa di Ale il Folle, che l'ha lasciata, si prepara al primo scontro con il Nexus nello show di domenica 3 aprile 2011 e il 3 maggio accoglie Cristian.",
+  "caption_en": "'The most dominant stable in FreeFederation', led by Jeff Hardy: it holds two belts, lost the tag titles because of Ale il Folle, who left it, prepared for its first clash with the Nexus at the show of Sunday 3 April 2011 and took in Cristian on 3 May.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "domination-iiwf",
+     "domination-newf",
+     "domination-rspwf",
+     "domination-scw-entity-a",
+     "the-domination-sxw-2000"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own unit, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jeff Hardy",
+    "character_id": "jeff-hardy-camelot-2006"
+   },
+   {
+    "name": "Denis Crayn",
+    "character_id": "denis-crayn-camelot-2006"
+   },
+   {
+    "name": "Aleilfolle",
+    "character_id": "aleilfolle-camelot-2006"
+   },
+   {
+    "name": "Christian",
+    "character_id": "christian-camelot-2006"
+   }
+  ]
+ },
+ {
+  "id": "nexus-camelot-2006",
+  "type": "unit",
+  "name": "Nexus",
+  "aka": [
+   "The New Nexus",
+   "New Nexus"
+  ],
+  "tenures": [
+   {
+    "promotion": "camelot-2006",
+    "first_seen": "2011-03-08",
+    "last_seen": "2011-04-15",
+    "grade": "primary-source",
+    "role": "stable founded to stop the Domination; CM Punk is called its leader",
+    "source": "promotions/camelot-2006/rp/punk-nel-back-2011-03-08.html; promotions/camelot-2006/rp/denis-va-a-mangiare-2011-04-01.html; promotions/camelot-2006/rp/aleilfolle-nel-backstage-2011-04-15.html",
+    "note": "On Reptile, one of Camelot's brands (its roster on FreeFederation). CM Punk is 'The Leader Of The New Nexus' (8 March 2011); on 1 April the card holds the first clash between the Domination and the Nexus, Shaunessy and Ale il Folle against Crayn and a partner; on 15 April Ale offers Jeff Hardy a place in the Nexus, saying Shaunessy and Wade Barrett have gone and he is alone."
+   }
+  ],
+  "caption": "Il Nexus, «nuova alleanza creata per fermare la stable più forte»: l'8 marzo 2011 CM Punk è «The Leader Of The New Nexus»; a inizio aprile Shaunessy e Ale il Folle lo rappresentano nel primo scontro con la Domination e il 15 aprile Ale propone a Jeff Hardy di entrare nel Nexus.",
+  "caption_en": "The Nexus, 'a new alliance created to stop the strongest stable': on 8 March 2011 CM Punk is 'The Leader Of The New Nexus'; in early April Shaunessy and Ale il Folle stand for it in the first clash with the Domination, and on 15 April Ale offers Jeff Hardy to join the Nexus.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "CM Punk",
+    "character_id": "cm-punk-reptile-2009"
+   },
+   {
+    "name": "Aleilfolle",
+    "character_id": "aleilfolle-camelot-2006"
+   },
+   {
+    "name": "Shaunessy"
+   }
+  ]
+ },
+ {
+  "id": "chimera-camelot-2006",
+  "type": "unit",
+  "name": "Chimera",
+  "aka": [
+   "Chimera",
+   "i Chimera"
+  ],
+  "tenures": [
+   {
+    "promotion": "camelot-2006",
+    "first_seen": "2011-07-11",
+    "last_seen": "2011-07-20",
+    "grade": "primary-source",
+    "role": "stable of The Black Fog: a trio of wrestlers",
+    "source": "promotions/camelot-2006/rp/che-l-invasione-abbia-inizio-2011-07-11-1439.html; promotions/camelot-2006/rp/che-l-invasione-abbia-inizio-2011-07-12.html; promotions/camelot-2006/rp/joker-vs-terminator-l-inizio-della-follia-2011-07-12.html; promotions/camelot-2006/rp/che-l-invasione-abbia-inizio-2011-07-13.html; promotions/camelot-2006/rp/la-veglia-funerbre-tbf-rest-in-peace-2011-07-20-1211.html; promotions/camelot-2006/rp/la-veglia-funerbre-tbf-rest-in-peace-2011-07-20-1342.html",
+    "note": "On Reptile, one of Camelot's brands (its roster on FreeFederation). Thorn, 11 July 2011: 'L'unica cosa che avete di buono a TBF è Chimera... Una stable che racchiude i wrestlers più potenti del roster'; Terminator, 12 July: 'dopo tutto avete solo Chimera'; Joker, 12 July: 'la minaccia Chimera è sempre dietro l'angolo'; Thorn, 13 July: 'Chimera da sola non ce la farà a sotterrarci'; Joker, 20 July: 'La fine della nebbia è nata quando hanno incoronato re: Jeff Draven'; Benoit, 20 July: 'La stable composta da un trio di wrestler'. The pages name Draven, Nightmare and Kazami together, and Benoit's post ties Nightmare and Kazami to the stable; no page prints a roster list."
+   }
+  ],
+  "caption": "Chimera, «la stable composta da un trio di wrestler» di The Black Fog, che ha fatto impazzire il GM fino a fargli vendere la quota: l'11 luglio 2011 per Kevin Thorn è l'unica cosa buona di TBF, il 20 Joker la dice nata con Jeff Draven incoronato re e promette che la fine di TBF sarà l'inizio della fine dei Chimera.",
+  "caption_en": "Chimera, 'the stable made of a trio of wrestlers' of The Black Fog, which drove the GM mad until he sold his share: on 11 July 2011 Kevin Thorn called it the only good thing at TBF, and on 20 July Joker said it was born when Jeff Draven was crowned king and promised that the death of TBF would be the beginning of the end for the Chimera.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chimera-wia",
+     "chimera-wiw-ng",
+     "chris-anstex-faw"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own unit, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jeff Draven",
+    "character_id": "jeff-draven-camelot-2006"
+   },
+   {
+    "name": "Nightmare",
+    "character_id": "nightmare-camelot-2006"
+   },
+   {
+    "name": "Kazami",
+    "character_id": "kazami-camelot-2006"
+   }
+  ]
+ },
+ {
+  "id": "brothers-of-destruction-camelot-2006",
+  "type": "unit",
+  "name": "Brothers of Destruction",
+  "aka": [
+   "i fratelli della distruzione",
+   "i due Brothers of Destruction"
+  ],
+  "tenures": [
+   {
+    "promotion": "camelot-2006",
+    "first_seen": "2011-06-27",
+    "last_seen": "2011-07-13",
+    "grade": "primary-source",
+    "role": "the half-brothers Kane and Terminator, who run Reptile",
+    "source": "promotions/camelot-2006/rp/una-telefonata-misteriosa-2011-06-27.html; promotions/camelot-2006/rp/che-l-invasione-abbia-inizio-2011-07-13.html",
+    "note": "On Reptile, one of Camelot's brands (its roster on FreeFederation). 27 June 2011: 'il potere è in mano ai fratelli della distruzione. Kane e Terminator dominano il Roster con le loro idee, con la loro malvagità, con i loro titoli'; 13 July: 'Tra i quattro non scorre buon sangue, nemmeno tra i due Brothers of Destruction, che da un po' stanno litigando'; on 12 July Terminator and Joker are in a feud and Kane and Thorn too ('Kane vs Thorn e Terminator vs Joker')."
+   }
+  ],
+  "caption": "I «Brothers of Destruction» di Reptile, Kane e il GM Terminator, fratellastri: dopo The End (27 giugno 2011) «dominano il Roster» con i loro titoli, ma il 13 luglio Kevin Thorn nota che fra i quattro di Reptile non scorre buon sangue, «nemmeno tra i due Brothers of Destruction, che da un po' stanno litigando».",
+  "caption_en": "Reptile's 'Brothers of Destruction', Kane and the GM Terminator, half-brothers: after The End (27 June 2011) they 'dominate the Roster' with their titles, but on 13 July Kevin Thorn notes that there is no good blood among the four of Reptile, 'not even between the two Brothers of Destruction, who have been quarrelling for a while'.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-brothers-of-destruction-ebwf-2001"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own unit, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Kane",
+    "character_id": "kane-reptile-2009"
+   },
+   {
+    "name": "Terminator",
+    "character_id": "terminator-camelot-2006"
+   }
+  ]
+ }
+]

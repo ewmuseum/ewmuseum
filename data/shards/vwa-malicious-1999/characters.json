@@ -1,0 +1,339 @@
+[
+ {
+  "id": "rex-parkman-vwa-malicious-1999",
+  "type": "character",
+  "name": "Rex Parkman",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "The Heavyweight champion who walks out in an Armani suit to country-flavoured guitars, flails at Tommy Stylz for the early minutes, is lured to Jessica's side of the apron and is powerbombed and pinned, losing the Heavyweight title.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "tommy-stylz-vwa-malicious-1999",
+  "type": "character",
+  "name": "Tommy Stylz",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source",
+    "entrance_music": {
+     "verbatim": "The Man Right Chea"
+    }
+   }
+  ],
+  "caption": "The challenger who comes out with Jessica to The Man Right Chea, wins the Heavyweight title from Rex Parkman with a powerbomb and is chaired at the bell by a man from the crowd.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "tommy-stylz-cnwl-1998"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on, read whole, gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against. One of the held entities carries a later tenure in another fed beside a companion of the same name; that is four years on, and the earlier record's own page credits the promo under that name to a different man, so it stays a lead."
+   }
+  ]
+ },
+ {
+  "id": "jessica-vwa-malicious-1999",
+  "type": "character",
+  "name": "Jessica",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "other"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "Tommy Stylz's companion at ringside, who steps onto the apron to draw Rex Parkman away and is pulled out of the ring when the attacker with the chair comes in.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jessica-apwi",
+     "jessica-gcw-vindication-2016",
+     "jessica-grw",
+     "jessica-pcw",
+     "jessica-pro-wrestling-simulation-2012",
+     "jessica-sft-strike-towers-1998",
+     "jessica-sledge-ewa",
+     "jessica-tcw-bucknell-1996",
+     "jessica-uwf",
+     "jessica-vestieri-nlwf-2009",
+     "jessica-wiw-ng",
+     "jessica-wwa",
+     "mhw-machri-jessica"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on, read whole, gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "mr-kash-vwa-malicious-1999",
+  "type": "character",
+  "name": "Mr. Kash",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "other"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "The man with a fistful of cash who clears Jessica off the apron and tries to lure Tommy Stylz and Rex Parkman toward it during the Heavyweight title match.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "chris-williams-vwa-malicious-1999",
+  "type": "character",
+  "name": "Chris Williams",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "authority-figure"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html; /promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part1.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "The official who preaches that nobody is above Corporal Punishment and walks out with a microphone to answer Chris Masters after the title match.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chris-williams-atlantic-pacific-wrestling-association-1998",
+     "chris-williams-gwf",
+     "chris-williams-naaw",
+     "chris-williams-pcw",
+     "chris-williams-uswf-1998",
+     "chris-williams-world-e-wrestling-federation-1998",
+     "chris-williams-wwwa-1999"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on, read whole, gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "chris-masters-vwa-malicious-1999",
+  "type": "character",
+  "name": "Chris Masters",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "Introduced by voice-over as The Omen, who comes through the crowd with a steel chair to break up Tommy Stylz's win, claims the VWA will be his and chases the official out of the ring.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chris-masters-afk-2020",
+     "chris-masters-ccwf-fantasy-2009",
+     "chris-masters-ebwf-2001",
+     "chris-masters-extreme-fed-2006",
+     "chris-masters-league-of-champions-2007",
+     "chris-masters-making-history-raw-fpw-bookings-2009",
+     "chris-masters-raw-is-war-fpw-bookings-2009",
+     "chris-masters-raw-novo-caminho-fpw-bookings-2009",
+     "chris-masters-solid-gold-wrestling-1999",
+     "chris-masters-tna-total-nonstop-action-2008",
+     "chris-masters-uwlzone-2009",
+     "chris-masters-venw-2007",
+     "chris-masters-wcc-chile-2010",
+     "chris-masters-wcw-nitro-2001",
+     "chris-masters-wrestlingstruggels-2008"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on, read whole, gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against. The held records under this exact name are all staged portrayals of the real performer, dated 2001 and later and carrying the real man's own signature move or title record; this page is a 1999 card that predates his wrestling career, calls the man The Omen and gives a steel-chair ambush and a claim on the VWA, so it is ruled an original here and a different case from those portrayals."
+   }
+  ]
+ },
+ {
+  "id": "james-archibull-vwa-malicious-1999",
+  "type": "character",
+  "name": "James Archibull",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "referee"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "The referee of the Heavyweight title match, who counts the pin and hands the title to Tommy Stylz.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "spence-vwa-malicious-1999",
+  "type": "character",
+  "name": "Spence",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "commentator"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "One half of the booth team on the Heavyweight title match and the post-match attack, calling Tommy Stylz the new champion.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "palmer-vwa-malicious-1999",
+  "type": "character",
+  "name": "Palmer",
+  "tenures": [
+   {
+    "promotion": "vwa-malicious-1999",
+    "first_seen": "1999-12-25",
+    "last_seen": "1999-12-25",
+    "roles": [
+     "commentator"
+    ],
+    "source": "/promotions/vwa-malicious-1999/archive/vwa-malicious-its-malicious-baby-1999-12-25-part2.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "The other half of the booth team, who jokes about Jessica and about Rex Parkman's antics and says he was tired of them.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "palmer-shootfire-pro-1999"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on, read whole, gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ }
+]

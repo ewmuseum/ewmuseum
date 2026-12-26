@@ -1,0 +1,251 @@
+[
+ {
+  "id": "nicwf-1997-corporation",
+  "type": "unit",
+  "name": "The Corporation",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Scott Fuller",
+    "character_id": "scott-fuller-nicwf-1997"
+   },
+   {
+    "name": "Jim Sanderson",
+    "character_id": "jim-sanderson-nicwf-1997"
+   },
+   {
+    "name": "Angel of Death",
+    "character_id": "angel-of-death-nicwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "nicwf-1997",
+    "first_seen": "1997-06-06",
+    "last_seen": "1997-06-06",
+    "entrance_music": {
+     "verbatim": "\"Come out and Play\" by the Offspring",
+     "title": "Come out and Play",
+     "artist": "the Offspring"
+    },
+    "source": "promotions/nicwf-1997/archive/nicwf-friday-night-extreme-1997-06-06.html"
+   }
+  ],
+  "caption": "Stable that interrupted Friday Night Extreme twice on 6 June 1997 and was booked against the Nation of Domination in a Texas death match.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "not settled: same-named records elsewhere in the registry; nothing in this wing's own documents settles whether they are one entity, so none is merged.",
+    "with": [
+     "the-corporation-abf-primetime-2002",
+     "the-corporation-cswa",
+     "the-corporation-gawa-1999",
+     "the-corporation-necw",
+     "the-corporation-pwc-fwrestling-2011",
+     "the-corporation-wcwf-world-class-2000",
+     "the-corporation-xwf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nicwf-1997-nation-of-domination",
+  "type": "unit",
+  "name": "The Nation of Domination",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Farooq",
+    "character_id": "farooq-nicwf-1997"
+   },
+   {
+    "name": "Nick Danger",
+    "character_id": "nick-danger-vwa-1998"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "nicwf-1997",
+    "first_seen": "1997-06-06",
+    "last_seen": "1997-06-06",
+    "source": "promotions/nicwf-1997/archive/nicwf-friday-night-extreme-1997-06-06.html"
+   }
+  ],
+  "caption": "Stable whose members interfered in the main event of Friday Night Extreme on 6 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "not settled: same-named records elsewhere in the registry; nothing in this wing's own documents settles whether they are one entity, so none is merged.",
+    "with": [
+     "the-nation-of-domination-ewa-email"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nicwf-1997-rowdy-bunch",
+  "type": "unit",
+  "name": "The Rowdy Bunch",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jeff Watson",
+    "character_id": "jeff-watson-nicwf-1997"
+   },
+   {
+    "name": "Ted Taylor",
+    "character_id": "ted-taylor-nicwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "nicwf-1997",
+    "first_seen": "1997-06-06",
+    "last_seen": "1997-06-06",
+    "hometown": "Blue Ridge Mountains",
+    "source": "promotions/nicwf-1997/archive/nicwf-friday-night-extreme-1997-06-06.html"
+   }
+  ],
+  "caption": "Tag team beaten by the Killer Klowns in a Texas death match on Friday Night Extreme, 6 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "nicwf-1997-killer-klowns",
+  "type": "unit",
+  "name": "The Killer Klowns",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Ash",
+    "character_id": "ash-nicwf-1997"
+   },
+   {
+    "name": "Pong",
+    "character_id": "pong-nicwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "nicwf-1997",
+    "first_seen": "1997-06-06",
+    "last_seen": "1997-06-06",
+    "hometown": "Springfield, Virginia",
+    "manager": "Juliet",
+    "source": "promotions/nicwf-1997/archive/nicwf-friday-night-extreme-1997-06-06.html"
+   }
+  ],
+  "caption": "Tag team that won a Texas death match over the Rowdy Bunch on Friday Night Extreme, 6 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "not settled: same-named records elsewhere in the registry; nothing in this wing's own documents settles whether they are one entity, so none is merged.",
+    "with": [
+     "the-killer-klowns-wewf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nicwf-1997-powers-of-destruction",
+  "type": "unit",
+  "name": "The Powers of Destruction",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Pain",
+    "character_id": "pain-nicwf-1997"
+   },
+   {
+    "name": "Agony",
+    "character_id": "agony-nicwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "nicwf-1997",
+    "first_seen": "1997-06-06",
+    "last_seen": "1997-06-06",
+    "manager": "Gina B. Fine",
+    "source": "promotions/nicwf-1997/archive/nicwf-friday-night-extreme-1997-06-06.html"
+   }
+  ],
+  "caption": "Tag team that won the world tag team titles in the main event of Friday Night Extreme, 6 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "not settled: same-named records elsewhere in the registry; nothing in this wing's own documents settles whether they are one entity, so none is merged.",
+    "with": [
+     "powers-of-destruction-ehwa-entity-a",
+     "the-order-of-destruction-vfwf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nicwf-1997-powerhouse",
+  "type": "unit",
+  "name": "Powerhouse",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Chris Benoit",
+    "character_id": "chris-benoit-nicwf-1997"
+   },
+   {
+    "name": "Mad Maxx",
+    "character_id": "mad-maxx-nicwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "nicwf-1997",
+    "first_seen": "1997-06-06",
+    "last_seen": "1997-06-06",
+    "manager": "Alexis",
+    "source": "promotions/nicwf-1997/archive/nicwf-friday-night-extreme-1997-06-06.html"
+   }
+  ],
+  "caption": "Tag team that lost the world tag team titles in the main event of Friday Night Extreme, 6 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "not settled: same-named records elsewhere in the registry; nothing in this wing's own documents settles whether they are one entity, so none is merged.",
+    "with": [
+     "powerhouse-eiw-1999",
+     "powerhouse-fwo-1998",
+     "powerhouse-mlwo-1998",
+     "powerhouse-uwf-arena-1998",
+     "powerhouse-wccw"
+    ]
+   }
+  ]
+ }
+]

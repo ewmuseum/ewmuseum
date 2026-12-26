@@ -1,0 +1,615 @@
+[
+ {
+  "id": "matt-mcclain-wewa-1999",
+  "type": "character",
+  "name": "Matt McClain",
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/matt-mcclain-profile-2006.html",
+    "note": "'Crippler' Matt McClain, a heel billed from Houston, Texas: first in the Top 10 Gold Wrestlers and Roleplayer of the Month for March 2006 on the front page of April 2006, which books him against Darrel Besolve two out of three falls on the Fantasy Show of 2 April 2006; his roster profile gives his entrance and moves.",
+    "hometown": "Houston, Texas",
+    "height": "6feet 1 inches",
+    "weight": "230lbs",
+    "entrance_music": {
+     "verbatim": "Special remix of Linkin Park’s One Step Closer"
+    }
+   },
+   {
+    "promotion": "wfwa-2002",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "billing",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "/promotions/wfwa-2002/archive/summer-games-7-day-2-2006.html",
+    "note": "Billed for the BACW regional match on the second night as the Crippler; the page carries that match as an audio file and gives no result."
+   }
+  ],
+  "caption": "'Crippler' Matt McClain, a heel from Houston billed as the Submission Specialist: the WeWA's top Gold wrestler and Roleplayer of the Month in March 2006, coming out to a remix of Linkin Park's 'One Step Closer'.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "la-sombra-wewa-1999",
+  "type": "character",
+  "name": "La Sombra",
+  "aka": [
+   "Julio"
+  ],
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/la-muerte-profile-2006.html; promotions/wewa-1999/archive/la-sombra-profile-2006.html",
+    "note": "'The Man With Out Fear', a third-generation luchador billed from Mexico City (his profile's in-story name is Julio Rodriego De Hoyas): World TV Champion on the front page of April 2006, which says Julio returns to the Hall of Fame if he beats Todd Knight for the TV title; manager of La Muerte on La Muerte's profile. A free-agent post carries a sheet and role play for La Sombra, naming WEWA, his Man With Out Fear moniker and Julio Rodriego De Hoyas: the sheet gives his moniker 'The Man With Out Fear', the in-story name Julio Rodriego De Hoyas and a previous federation WEWA, the three things this record's own tenure holds.",
+    "hometown": "Mexico City, Mexico",
+    "height": "6'0\"",
+    "weight": "219 pounds",
+    "entrance_music": {
+     "verbatim": "“Bailamos De La Muerte” By Molotov / “Open” By Chevelle"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Heavy” Collective Soul",
+      "first_page": "/promotions/wewa-1999/archive/la-sombra-free-agent-bio-2005-07-05.html",
+      "title": "Heavy",
+      "artist": "Collective Soul"
+     }
+    ]
+   }
+  ],
+  "caption": "La Sombra, 'The Man With Out Fear', a third-generation luchador from Mexico City and the WeWA's World TV Champion in April 2006, twice beaten for the World title by Cavenaugh and manager of his old tag partner La Muerte.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 2
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "julio-all-elite-wrestling-rol-2021",
+     "la-sombra-gcw-gcwonline-2001"
+    ],
+    "note": "A character of this wing's own pages. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one (a lead where the period fits)."
+   }
+  ]
+ },
+ {
+  "id": "la-muerte-wewa-1999",
+  "type": "character",
+  "name": "La Muerte",
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/la-muerte-profile-2006.html; promotions/wewa-1999/archive/la-sombra-profile-2006.html",
+    "note": "'The Mexican Madman', a masked hardcore brawler billed at seven foot four from the Balearic Islands, managed by La Sombra, his tag partner of their days in Mexico; La Sombra's profile tells of the loss of his friend (in story, Miguel Root).",
+    "hometown": "Balearic Islands, Spain",
+    "height": "Seven foot 4",
+    "weight": "415",
+    "entrance_music": {
+     "verbatim": "\"No Falling\" Mudvayne",
+     "title": "No Falling",
+     "artist": "Mudvayne"
+    }
+   }
+  ],
+  "caption": "'The Mexican Madman' La Muerte, a seven-foot-four masked brawler in a steel mask, brought into the WeWA by his manager and old tag partner La Sombra.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "lee-riel-wewa-1999",
+  "type": "character",
+  "name": "Lee Riel",
+  "aka": [
+   "Absolute Lee Riel"
+  ],
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/lee-riel-profile-2006.html",
+    "note": "'Absolute' Lee Riel, billed from Toronto, back after two years away: World Heavyweight Champion on the front page of April 2006, which books him to defend against Ric Righteous on the Fantasy Show of 2 April 2006; his profile gives his party-host entrance with Homeless Bob and Madison.",
+    "hometown": "Toronto, Ontario: Canada",
+    "height": "6'5\" (195.6 centimetres)",
+    "weight": "264 pounds (119 kilograms)",
+    "entrance_music": {
+     "verbatim": "\"Walk\" by Pantera",
+     "title": "Walk",
+     "artist": "Pantera"
+    }
+   },
+   {
+    "promotion": "wfwa-2002",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "/promotions/wfwa-2002/archive/summer-games-7-day-1-2006.html",
+    "note": "Worked the first round for the BACW team on a bad leg and broke up two near-falls."
+   }
+  ],
+  "caption": "'Absolute' Lee Riel of Toronto, the WeWA's World Heavyweight Champion in April 2006 after two years away, who came to the ring to Pantera's 'Walk' as the host of his own party.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "mike-johnson-wewa-1999",
+  "type": "character",
+  "name": "Mike Johnson",
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/mike-johnson-profile-2006.html",
+    "note": "A hardcore brawler billed from Minneapolis: his profile says he joined the BACW/WeWA fed in 1999, won its World title, left in 2002 and returned at Mr. Batee's invitation, with Julie Simms as valet and Harvey Firestone as agent; quoted on the front page of April 2006.",
+    "hometown": "Minneapolis, Minnesota",
+    "height": "6 feet 3 inches",
+    "weight": "245 pounds",
+    "entrance_music": {
+     "verbatim": "One Day at a time- Tupac and Eminem"
+    }
+   }
+  ],
+  "caption": "Mike Johnson, a hardcore brawler from Minneapolis who joined the BACW/WeWA fed in 1999, won its World title, left in 2002 and came back at Mr. Batee's invitation in 2006.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "mike-johnson-gamma-sapporo-2001",
+     "mike-johnson-kawf",
+     "mike-johnson-nwl",
+     "mike-johnson-rccw-1998",
+     "mike-johnson-sxw-2000"
+    ],
+    "note": "A character of this wing's own pages. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one (a lead where the period fits)."
+   }
+  ]
+ },
+ {
+  "id": "orge-lambart-wewa-1999",
+  "type": "character",
+  "name": "Orge Lambart",
+  "aka": [
+   "The Beast Master"
+  ],
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/orge-lambart-profile-2006.html",
+    "note": "'The Beast Master', billed from Philadelphia, who comes out with S'ven Swanson and follows the goddess Shiva; fourth in the Top 10 Gold Wrestlers on the front page of April 2006.",
+    "hometown": "Philadelphia, PA",
+    "height": "6'3",
+    "weight": "285 lbs",
+    "entrance_music": {
+     "verbatim": "Closer by Nine Inch Nails",
+     "title": "Closer",
+     "artist": "Nine Inch Nails"
+    }
+   }
+  ],
+  "caption": "'The Beast Master' Orge Lambart of Philadelphia, a cheating powerhouse who came out with S'ven Swanson to Nine Inch Nails' 'Closer' and took the goddess Shiva for his saviour.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "orge-lambart-fwlnet",
+     "orge-lambart-iwa-icon"
+    ],
+    "note": "A character of this wing's own pages. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one (a lead where the period fits)."
+   }
+  ]
+ },
+ {
+  "id": "sam-natas-wewa-1999",
+  "type": "character",
+  "name": "Sam Natas",
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/sam-natas-profile-2006.html",
+    "note": "'The Evil One', a hardcore wrestler billed from Hell, Arkansas: XXXtreme Champion and iPower Leader for January to March 2006 on the front page of April 2006; his profile calls him the longest-running BACW Tag Champion and the first XXXtreme Champion.",
+    "hometown": "Hell Arkansas",
+    "height": "6’ 0”",
+    "weight": "250-260",
+    "entrance_music": {
+     "verbatim": "Let’s Go To War by The MurderDolls"
+    }
+   },
+   {
+    "promotion": "wfwa-2002",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "/promotions/wfwa-2002/archive/summer-games-7-day-1-2006.html",
+    "note": "Carried his sledge and his newly won eWrestling.org title out with the BACW team in the first round, and was speared and pinned."
+   }
+  ],
+  "caption": "Sam Natas, 'The Evil One' from Hell, Arkansas, a hardcore wrestler who held the WeWA's XXXtreme title in 2006 and called himself its first champion.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "the-spectre-wewa-1999",
+  "type": "character",
+  "name": "The Spectre",
+  "aka": [
+   "Spectre"
+  ],
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/the-spectre-profile-2006.html",
+    "note": "A heel billed from the deepest corners of your mind, the master of mind games: eighth in the Top 10 Gold Wrestlers on the front page of April 2006. His profile tells his earlier runs as its own claim: the IWA from 1996 to its close in 1997, several stints in the UTA and a run in the VWA.",
+    "hometown": "Deepest Corners of Your Mind",
+    "height": "6'8\"",
+    "weight": "299 pounds",
+    "entrance_music": {
+     "verbatim": "\"Memphisto\" by Depeche Mode",
+     "title": "Memphisto",
+     "artist": "Depeche Mode"
+    }
+   },
+   {
+    "promotion": "wfwa-2002",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "/promotions/wfwa-2002/archive/summer-games-7-day-1-2006.html",
+    "note": "Brought his pet hyena to the ring with the BACW team in the first round and chokeslammed the smallest man on the other side."
+   }
+  ],
+  "caption": "The Spectre, a heel from 'the deepest corners of your mind' and a master of mind games, who brought a career he dated to 1996 in other feds to the WeWA's roster of 2006.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "spectre-ne",
+     "spectre-pcw",
+     "spectre-pwa-pioneer",
+     "spectre-rspwf",
+     "suicide-ne",
+     "the-spectre",
+     "the-spectre-wsw-2004"
+    ],
+    "note": "A character of this wing's own pages. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one (a lead where the period fits)."
+   }
+  ]
+ },
+ {
+  "id": "todd-knight-wewa-1999",
+  "type": "character",
+  "name": "Todd Knight",
+  "aka": [
+   "The Knightmare"
+  ],
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/todd-knight-profile-2006.html",
+    "note": "'The Knightmare', a high-flying hardcore wrestler billed from Austin, Texas: the front page of April 2006 books La Sombra to challenge him for the TV title on 2 April 2006; his profile calls him the first BACW Cruiserweight Champion, a four-time BACW Tag Champion and a former NeWA World Cruiserweight Champion.",
+    "hometown": "Austin, Texas",
+    "height": "5'10\"",
+    "weight": "215 to 225",
+    "entrance_music": {
+     "verbatim": "Natural Born Killa's (Old School BACW theme)"
+    }
+   },
+   {
+    "promotion": "wfwa-2002",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "billing",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "/promotions/wfwa-2002/archive/summer-games-7-day-2-2006.html",
+    "note": "Billed for the BACW regional match on the second night; the page carries that match as an audio file and gives no result."
+   }
+  ],
+  "caption": "'The Knightmare' Todd Knight of Austin, a high-flying hardcore wrestler and the first BACW Cruiserweight Champion, who still came out to the old BACW theme in 2006.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "derek-parks-wewa-1999",
+  "type": "character",
+  "name": "Derek Parks",
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/derek-parks-profile-2006.html",
+    "note": "Derek 'cheapshot' Parks, a brawler billed from Kokomo, Indiana: Heavyweight Champion on the front page of April 2006; his profile says he signed with the WeWA in August 2004.",
+    "hometown": "Kokomo,IN",
+    "height": "6’4",
+    "weight": "240 lbs",
+    "entrance_music": {
+     "verbatim": "Symphony of Destruction by Megadeth",
+     "title": "Symphony of Destruction",
+     "artist": "Megadeth"
+    }
+   }
+  ],
+  "caption": "Derek 'cheapshot' Parks of Kokomo, Indiana, a brawler who signed with the WeWA in 2004 and held its Heavyweight title in April 2006.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "mr-batee-wewa-1999",
+  "type": "character",
+  "name": "Mr. Batee",
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "authority-figure"
+    ],
+    "role": "the WeWA's owner on screen",
+    "source": "promotions/wewa-1999/archive/front-page-2006-04.html; promotions/wewa-1999/archive/la-sombra-profile-2006.html; promotions/wewa-1999/archive/mike-johnson-profile-2006.html",
+    "note": "The fed's owner on screen and the name its front page's copyright line gives beside eWrestling.Org: the front page of April 2006 has him return from suspension to address the fans and employees; La Sombra's profile says Julio does not take orders from him kindly; Mike Johnson's says he returned at his invitation."
+   }
+  ],
+  "caption": "Mr. Batee, the owner of eWrestling.Org and the WeWA on screen and off, who came back from a suspension in April 2006 and invited Mike Johnson back to the fed.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "mr-batee"
+    ],
+    "note": "A character of this wing's own pages. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one (a lead where the period fits)."
+   }
+  ]
+ },
+ {
+  "id": "cavenaugh-wewa-1999",
+  "type": "character",
+  "name": "Cavenaugh",
+  "aka": [
+   "The History Maker"
+  ],
+  "tenures": [
+   {
+    "promotion": "wewa-1999",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "source": "promotions/wewa-1999/archive/la-sombra-profile-2006.html; promotions/wewa-1999/archive/lee-riel-profile-2006.html",
+    "note": "'The History Maker' (Mike, on La Sombra's profile), a World Heavyweight Champion La Sombra twice failed to beat; Lee Riel's profile carries an entrance written for Cavenaugh, to 'Dream On'.",
+    "entrance_music": {
+     "verbatim": "\"Dream On\"",
+     "title": "Dream On"
+    }
+   }
+  ],
+  "caption": "Cavenaugh, 'the History Maker', a WeWA World Heavyweight Champion who beat La Sombra twice and came to the ring to 'Dream On'.",
+  "caption_asof": {
+   "written": "2026-10-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   }
+  },
+  "identity": []
+ }
+]

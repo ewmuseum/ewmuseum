@@ -1,0 +1,87 @@
+[
+ {
+  "id": "legion-of-gods-vossman-wrestling-2003",
+  "type": "unit",
+  "name": "Legion of Gods",
+  "unit_kind": "tag-team",
+  "caption": "A heel-marked tag team of bAISERS and pain GRILLÉ on VossMan Wrestling's roster of October 2003, billed with three other teams in the Syndicate Titles Battle Royale of its upcoming card.",
+  "tenures": [
+   {
+    "promotion": "vossman-wrestling-2003",
+    "first_seen": "2003-10",
+    "last_seen": "2003-10",
+    "roles": [
+     "other"
+    ],
+    "role": "tag team",
+    "grade": "primary-source",
+    "alignment": "Heel",
+    "source": "promotions/vossman-wrestling-2003/archive/superstars-and-win-loss-record-2003-10.html; promotions/vossman-wrestling-2003/archive/upcoming-card-2003-10.html",
+    "note": "Listed among VossMan Wrestling's tag teams of October 2003, bAISERS and pain GRILLÉ, marked heel; billed with Action! League, Sierra Boys and S.H.C in the Syndicate Titles Battle Royale of its upcoming card."
+   }
+  ],
+  "members": [
+   {
+    "name": "bAISERS"
+   },
+   {
+    "name": "pain GRILLÉ",
+    "character_id": "pain-grille-sbw-2003"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-10-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "sierra-boys-vossman-wrestling-2003",
+  "type": "unit",
+  "name": "Sierra Boys",
+  "unit_kind": "tag-team",
+  "caption": "A neutral-marked tag team of \"Damned\" Dominic Sierra and Julio \"the Gentlemen\" Sierra on VossMan Wrestling's roster of October 2003, billed with three other teams in the Syndicate Titles Battle Royale of its upcoming card.",
+  "tenures": [
+   {
+    "promotion": "vossman-wrestling-2003",
+    "first_seen": "2003-10",
+    "last_seen": "2003-10",
+    "roles": [
+     "other"
+    ],
+    "role": "tag team",
+    "grade": "primary-source",
+    "alignment": "Neutral",
+    "source": "promotions/vossman-wrestling-2003/archive/superstars-and-win-loss-record-2003-10.html; promotions/vossman-wrestling-2003/archive/upcoming-card-2003-10.html",
+    "note": "Listed among VossMan Wrestling's tag teams of October 2003, \"Damned\" Dominic Sierra and Julio \"the Gentlemen\" Sierra, marked neutral; billed with Action! League, Legion of Gods and S.H.C in the Syndicate Titles Battle Royale of its upcoming card."
+   }
+  ],
+  "members": [
+   {
+    "name": "\"Damned\" Dominic Sierra"
+   },
+   {
+    "name": "Julio \"the Gentlemen\" Sierra"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-10-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

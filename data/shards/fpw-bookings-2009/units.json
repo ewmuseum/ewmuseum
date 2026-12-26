@@ -1,0 +1,1164 @@
+[
+ {
+  "id": "dx-fpwb-wwe-hdclob-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "DX",
+  "members": [
+   {
+    "name": "Triple H",
+    "character_id": "triple-h-wwe-hdclob-fpw-bookings-2009"
+   },
+   {
+    "name": "Shawn Michaels",
+    "character_id": "shawn-michaels-wwe-hdclob-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-07-08",
+    "last_seen": "2009-07-10",
+    "source": "/promotions/fpw-bookings-2009/archive/world-wrestling-entertainment-2009-07-08.html; /promotions/fpw-bookings-2009/archive/world-wrestling-entertainment-pagina-2-2009-07-08.html"
+   }
+  ],
+  "caption": "A dupla que o booking de hdclob chama DX (D-Generation X), Triple H e Shawn Michaels, encenada sob os nomes dos próprios lutadores: perdeu para a New Evolution na RAW e venceu Great Khali num handicap de open challenge.",
+  "caption_en": "The pair this booking calls DX (D-Generation X), Triple H and Shawn Michaels, staged under the performers' own names: beaten by New Evolution on RAW and winners over Great Khali in an open-challenge handicap match.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "degeneration-x-ewa-email",
+     "dx-chwe",
+     "dx-triple-a-wrestling-1998"
+    ],
+    "note": "A per-promotion portrayal: this booking's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "hart-dinasty-fpwb-raw-smackdown-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Hart Dinasty",
+  "members": [
+   {
+    "name": "David Hart Smith",
+    "character_id": "david-hart-smith-raw-smackdown-fpw-bookings-2009"
+   },
+   {
+    "name": "Tyson Kidd",
+    "character_id": "tyson-kidd-raw-smackdown-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-08-19",
+    "last_seen": "2009-08-27",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-raw-smackdown-2009-pagina-10-2009-08-27.html; /promotions/fpw-bookings-2009/archive/wwe-raw-smackdown-2009-pagina-9-2009-08-16.html"
+   }
+  ],
+  "caption": "A dupla a que este booking chama Hart Dinasty, DH Smith e Tyson Kidd (acompanhados de Natalya Neidhart), encenada sob os nomes dos próprios lutadores: estreou-se na RAW num dark match, derrotando Jamie Noble e Festus com um Sharpshooter de DH sobre Noble.",
+  "caption_en": "The pair this booking calls Hart Dinasty, DH Smith and Tyson Kidd (accompanied by Natalya Neidhart), staged under the performers' own names: they debuted on RAW in a dark match, beating Jamie Noble and Festus when DH put Noble in a Sharpshooter.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2
+   }
+  }
+ },
+ {
+  "id": "british-invasion-fpwb-mandasse-na-tna-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "British Invasion",
+  "members": [
+   {
+    "name": "Doug Williams",
+    "character_id": "doug-williams-mandasse-na-tna-fpw-bookings-2009"
+   },
+   {
+    "name": "Brutus Magnus",
+    "character_id": "brutus-magnus-mandasse-na-tna-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-08-30",
+    "last_seen": "2009-08-30",
+    "source": "/promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-2009-08-30.html; /promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-pagina-2-2009-08-30.html"
+   }
+  ],
+  "caption": "No booking 'Se eu mandasse na TNA...', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla British Invasion, Doug Williams e Brutus Magnus, billed em 2 páginas servidas do tópico.",
+  "caption_en": "In the booking 'Se eu mandasse na TNA...', one of the threads of the FPW forum's booking section in 2009: the tag team British Invasion, Doug Williams and Brutus Magnus, billed on 2 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "british-invasion-wcf-2000"
+    ],
+    "note": "A per-promotion portrayal: this booking's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "motor-city-machine-guns-fpwb-mandasse-na-tna-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Motor City Machine Guns",
+  "members": [
+   {
+    "name": "Alex Shelley",
+    "character_id": "alex-shelley-mandasse-na-tna-fpw-bookings-2009"
+   },
+   {
+    "name": "Chris Sabin",
+    "character_id": "chris-sabin-mandasse-na-tna-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-08-30",
+    "last_seen": "2009-09-08",
+    "source": "/promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-2009-08-30.html; /promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-pagina-2-2009-08-30.html"
+   }
+  ],
+  "caption": "No booking 'Se eu mandasse na TNA...', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla Motor City Machine Guns, Alex Shelley e Chris Sabin, billed em 2 páginas servidas do tópico.",
+  "caption_en": "In the booking 'Se eu mandasse na TNA...', one of the threads of the FPW forum's booking section in 2009: the tag team Motor City Machine Guns, Alex Shelley and Chris Sabin, billed on 2 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches."
+ },
+ {
+  "id": "the-beautiful-people-fpwb-mandasse-na-tna-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Beautiful People",
+  "members": [
+   {
+    "name": "Angelina Love",
+    "character_id": "angelina-love-mandasse-na-tna-fpw-bookings-2009"
+   },
+   {
+    "name": "Velvet Sky",
+    "character_id": "velvet-sky-mandasse-na-tna-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-08-30",
+    "last_seen": "2009-10-01",
+    "source": "/promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-2009-08-30.html; /promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-pagina-2-2009-08-30.html; /promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-pagina-4-2009-09-30.html"
+   }
+  ],
+  "caption": "No booking 'Se eu mandasse na TNA...', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla The Beautiful People, Angelina Love e Velvet Sky, billed em 3 páginas servidas do tópico.",
+  "caption_en": "In the booking 'Se eu mandasse na TNA...', one of the threads of the FPW forum's booking section in 2009: the tag team The Beautiful People, Angelina Love and Velvet Sky, billed on 3 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-beautiful-people-cpw-iwf-1997",
+     "the-beautiful-people-tna-total-nonstop-action-2008",
+     "the-beautiful-people-uwlzone-2009"
+    ],
+    "note": "A per-promotion portrayal: this booking's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "d-generation-x-fpwb-raw-novo-caminho-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "D-Generation X",
+  "members": [
+   {
+    "name": "Triple H",
+    "character_id": "triple-h-raw-novo-caminho-fpw-bookings-2009"
+   },
+   {
+    "name": "Shawn Michaels",
+    "character_id": "shawn-michaels-raw-novo-caminho-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-09-06",
+    "last_seen": "2009-09-08",
+    "source": "/promotions/fpw-bookings-2009/archive/raw-um-novo-caminho-pagina-2-2009-09-05.html; /promotions/fpw-bookings-2009/archive/raw-um-novo-caminho-pagina-3-2009-09-07.html"
+   }
+  ],
+  "caption": "No booking 'RAW: Um novo caminho', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla D-Generation X, Triple H e Shawn Michaels, billed em 2 páginas servidas do tópico.",
+  "caption_en": "In the booking 'RAW: Um novo caminho', one of the threads of the FPW forum's booking section in 2009: the tag team D-Generation X, Triple H and Shawn Michaels, billed on 2 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "d-generation-x-ebwf-2001",
+     "d-generation-x-extreme-fed-2006",
+     "d-generation-x-lucha-libre-the-game-2008",
+     "d-generation-x-pwr-fed-2008",
+     "degeneration-x-ewa-email"
+    ],
+    "note": "A per-promotion portrayal: this booking's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: d-generation-x-fpwb-raw-is-war-2009."
+   }
+  ]
+ },
+ {
+  "id": "legacy-fpwb-raw-novo-caminho-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Legacy",
+  "members": [
+   {
+    "name": "Cody Rhodes",
+    "character_id": "cody-rhodes-raw-novo-caminho-fpw-bookings-2009"
+   },
+   {
+    "name": "Ted DiBiase",
+    "character_id": "ted-dibiase-raw-novo-caminho-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-09-06",
+    "last_seen": "2009-09-08",
+    "source": "/promotions/fpw-bookings-2009/archive/raw-um-novo-caminho-pagina-2-2009-09-05.html; /promotions/fpw-bookings-2009/archive/raw-um-novo-caminho-pagina-3-2009-09-07.html"
+   }
+  ],
+  "caption": "No booking 'RAW: Um novo caminho', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla Legacy, Cody Rhodes e Ted DiBiase, billed em 2 páginas servidas do tópico.",
+  "caption_en": "In the booking 'RAW: Um novo caminho', one of the threads of the FPW forum's booking section in 2009: the tag team Legacy, Cody Rhodes and Ted DiBiase, billed on 2 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legacy-ccw",
+     "legacy-experts-2007",
+     "legacy-low",
+     "legacy-pwr-fed-2008",
+     "legacy-rspwf",
+     "legacy-rspwf2",
+     "legacy-total-wrestling-action-2009",
+     "legacy-xbwl"
+    ],
+    "note": "A per-promotion portrayal: this booking's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "jerishow-fpwb-time-has-come-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "JeriShow",
+  "members": [
+   {
+    "name": "Chris Jericho",
+    "character_id": "chris-jericho-time-has-come-fpw-bookings-2009"
+   },
+   {
+    "name": "Big Show",
+    "character_id": "big-show-time-has-come-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-13",
+    "last_seen": "2009-12-13",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-the-time-has-come-pagina-2-2009-12-12.html"
+   }
+  ],
+  "caption": "No booking 'WWE: The Time Has Come', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla JeriShow, Chris Jericho e Big Show, billed em 1 páginas servidas do tópico.",
+  "caption_en": "In the booking 'WWE: The Time Has Come', one of the threads of the FPW forum's booking section in 2009: the tag team JeriShow, Chris Jericho and Big Show, billed on 1 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches."
+ },
+ {
+  "id": "d-generation-x-fpwb-raw-is-war-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "D-Generation X",
+  "members": [
+   {
+    "name": "Triple H",
+    "character_id": "triple-h-raw-is-war-fpw-bookings-2009"
+   },
+   {
+    "name": "Shawn Michaels",
+    "character_id": "shawn-michaels-raw-is-war-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-10-25",
+    "last_seen": "2009-11-06",
+    "source": "/promotions/fpw-bookings-2009/archive/raw-is-war-2009-10-06.html"
+   }
+  ],
+  "caption": "No booking 'Raw is War', que é um dos tópicos da secção de bookings do fórum FPW em 2009: a dupla D-Generation X, Triple H e Shawn Michaels, billed em 1 páginas servidas do tópico.",
+  "caption_en": "In the booking 'Raw is War', one of the threads of the FPW forum's booking section in 2009: the tag team D-Generation X, Triple H and Shawn Michaels, billed on 1 served pages of the thread.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "notes": "This booking's own staging of the real tag team of this name; external-figures.json holds no row for a tag team, so no portrayal_of is written. The members are entered individually in the matches.",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "d-generation-x-ebwf-2001",
+     "d-generation-x-extreme-fed-2006",
+     "d-generation-x-fpwb-raw-novo-caminho-2009",
+     "d-generation-x-lucha-libre-the-game-2008",
+     "d-generation-x-pwr-fed-2008",
+     "degeneration-x-ewa-email"
+    ],
+    "note": "A per-promotion portrayal: this booking's own staging of the real person of this name. Every other promotion's staging of the same name is its own portrayal, and portrayals are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "legacy-fpwb-monday-night-raw-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Legacy",
+  "members": [
+   {
+    "name": "Randy Orton",
+    "character_id": "randy-orton-monday-night-raw-fpw-bookings-2009"
+   },
+   {
+    "name": "Cody Rhodes",
+    "character_id": "cody-rhodes-monday-night-raw-fpw-bookings-2009"
+   },
+   {
+    "name": "Ted DiBiase",
+    "character_id": "ted-dibiase-monday-night-raw-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-06-15",
+    "last_seen": "2009-06-15",
+    "source": "/promotions/fpw-bookings-2009/archive/monday-night-raw-pagina-2-2009-06-15.html"
+   }
+  ],
+  "caption": "No booking 'Monday Night Raw', um dos tópicos da secção de bookings do fórum FPW em 2009, os Legacy são a equipa ou stable formada por Randy Orton, Cody Rhodes e Ted DiBiase, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking 'Monday Night Raw', one of the threads of the FPW forum's booking section in 2009, Legacy is the team or stable of Randy Orton, Cody Rhodes and Ted DiBiase, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legacy-rspwf",
+     "legacy-rspwf2",
+     "legacy-ccw",
+     "legacy-fpwb-raw-novo-caminho-2009",
+     "legacy-low",
+     "legacy-pwr-fed-2008",
+     "legacy-experts-2007",
+     "legacy-total-wrestling-action-2009",
+     "legacy-xbwl"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: legacy-fpwb-back-on-fire-2009, legacy-fpwb-last-day-2009, legacy-fpwb-raw-is-war-2009, legacy-fpwb-unleash-the-fury-2009."
+   }
+  ]
+ },
+ {
+  "id": "motor-city-machine-guns-fpwb-nwo-takeover-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Motor City Machine Guns",
+  "members": [
+   {
+    "name": "Alex Shelley",
+    "character_id": "alex-shelley-nwo-takeover-fpw-bookings-2009"
+   },
+   {
+    "name": "Chris Sabin",
+    "character_id": "chris-sabin-nwo-takeover-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-08-20",
+    "last_seen": "2009-08-20",
+    "source": "/promotions/fpw-bookings-2009/archive/tna-nwo-takeover-2009-08-20.html"
+   }
+  ],
+  "caption": "No booking 'TNA: nWo Takeover', um dos tópicos da secção de bookings do fórum FPW em 2009, os Motor City Machine Guns são a equipa ou stable formada por Alex Shelley e Chris Sabin, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking 'TNA: nWo Takeover', one of the threads of the FPW forum's booking section in 2009, Motor City Machine Guns is the team or stable of Alex Shelley and Chris Sabin, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "motor-city-machine-guns-fpwb-mandasse-na-tna-2009",
+     "motor-city-machine-guns-pro-wrestling-simulation-2012"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "motor-city-machine-guns-fpwb-no-russo-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Motor City Machine Guns",
+  "members": [
+   {
+    "name": "Alex Shelley",
+    "character_id": "alex-shelley-no-russo-fpw-bookings-2009"
+   },
+   {
+    "name": "Chris Sabin",
+    "character_id": "chris-sabin-no-russo-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-05",
+    "last_seen": "2009-12-05",
+    "source": "/promotions/fpw-bookings-2009/archive/tna-no-russo-what-now-2009-12-05.html"
+   }
+  ],
+  "caption": "No booking 'TNA: No Russo! What Now?', um dos tópicos da secção de bookings do fórum FPW em 2009, os Motor City Machine Guns são a equipa ou stable formada por Alex Shelley e Chris Sabin, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking 'TNA: No Russo! What Now?', one of the threads of the FPW forum's booking section in 2009, Motor City Machine Guns is the team or stable of Alex Shelley and Chris Sabin, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "motor-city-machine-guns-fpwb-mandasse-na-tna-2009",
+     "motor-city-machine-guns-pro-wrestling-simulation-2012"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "legacy-fpwb-unleash-the-fury-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Legacy",
+  "members": [
+   {
+    "name": "Randy Orton",
+    "character_id": "randy-orton-unleash-the-fury-fpw-bookings-2009"
+   },
+   {
+    "name": "Cody Rhodes",
+    "character_id": "cody-rhodes-unleash-the-fury-fpw-bookings-2009"
+   },
+   {
+    "name": "Ted DiBiase",
+    "character_id": "ted-dibiase-jr-unleash-the-fury-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-06-28",
+    "last_seen": "2009-06-28",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-raw-unleash-the-fury-2009-06-28.html"
+   }
+  ],
+  "caption": "No booking 'WWE Raw - Unleash the Fury', um dos tópicos da secção de bookings do fórum FPW em 2009, os Legacy são a equipa ou stable formada por Randy Orton, Cody Rhodes e Ted DiBiase, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking 'WWE Raw - Unleash the Fury', one of the threads of the FPW forum's booking section in 2009, Legacy is the team or stable of Randy Orton, Cody Rhodes and Ted DiBiase, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legacy-rspwf",
+     "legacy-rspwf2",
+     "legacy-ccw",
+     "legacy-fpwb-raw-novo-caminho-2009",
+     "legacy-low",
+     "legacy-pwr-fed-2008",
+     "legacy-experts-2007",
+     "legacy-total-wrestling-action-2009",
+     "legacy-xbwl",
+     "legacy-fpwb-monday-night-raw-2009"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "legacy-fpwb-raw-is-war-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Legacy",
+  "members": [
+   {
+    "name": "Randy Orton",
+    "character_id": "randy-orton-raw-is-war-fpw-bookings-2009"
+   },
+   {
+    "name": "Cody Rhodes",
+    "character_id": "cody-rhodes-raw-is-war-fpw-bookings-2009"
+   },
+   {
+    "name": "Ted DiBiase",
+    "character_id": "ted-dibiase-raw-is-war-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-10-06",
+    "last_seen": "2009-10-06",
+    "source": "/promotions/fpw-bookings-2009/archive/raw-is-war-2009-10-06.html"
+   }
+  ],
+  "caption": "No booking 'Raw is War', um dos tópicos da secção de bookings do fórum FPW em 2009, os Legacy são a equipa ou stable formada por Randy Orton, Cody Rhodes e Ted DiBiase, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking 'Raw is War', one of the threads of the FPW forum's booking section in 2009, Legacy is the team or stable of Randy Orton, Cody Rhodes and Ted DiBiase, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legacy-rspwf",
+     "legacy-rspwf2",
+     "legacy-ccw",
+     "legacy-fpwb-raw-novo-caminho-2009",
+     "legacy-low",
+     "legacy-pwr-fed-2008",
+     "legacy-experts-2007",
+     "legacy-total-wrestling-action-2009",
+     "legacy-xbwl",
+     "legacy-fpwb-monday-night-raw-2009"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "legacy-fpwb-last-day-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Legacy",
+  "members": [
+   {
+    "name": "Randy Orton",
+    "character_id": "randy-orton-last-day-fpw-bookings-2009"
+   },
+   {
+    "name": "Cody Rhodes",
+    "character_id": "cody-rhodes-last-day-fpw-bookings-2009"
+   },
+   {
+    "name": "Ted DiBiase",
+    "character_id": "ted-dibiase-last-day-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-17",
+    "last_seen": "2009-12-17",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-if-today-was-your-last-day-pagina-2-2009-12-17.html"
+   }
+  ],
+  "caption": "No booking '[ WWE ] - If Today Was Your Last Day?', um dos tópicos da secção de bookings do fórum FPW em 2009, os Legacy são a equipa ou stable formada por Randy Orton, Cody Rhodes e Ted DiBiase, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking '[ WWE ] - If Today Was Your Last Day?', one of the threads of the FPW forum's booking section in 2009, Legacy is the team or stable of Randy Orton, Cody Rhodes and Ted DiBiase, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legacy-rspwf",
+     "legacy-rspwf2",
+     "legacy-ccw",
+     "legacy-fpwb-raw-novo-caminho-2009",
+     "legacy-low",
+     "legacy-pwr-fed-2008",
+     "legacy-experts-2007",
+     "legacy-total-wrestling-action-2009",
+     "legacy-xbwl",
+     "legacy-fpwb-monday-night-raw-2009"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "the-offenders-fpwb-fpwa-2009",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Offenders",
+  "members": [
+   {
+    "name": "Carlos Guerreiro",
+    "character_id": "carlos-guerreiro-fpwa-fpw-bookings-2009"
+   },
+   {
+    "name": "Aníbal Matos",
+    "character_id": "anibal-matos-fpwa-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-06-20",
+    "last_seen": "2009-06-20",
+    "source": "/promotions/fpw-bookings-2009/archive/fpwa-2009-06-20.html"
+   }
+  ],
+  "caption": "No booking 'FPWA', um dos tópicos da secção de bookings do fórum FPW em 2009, os The Offenders são a equipa ou stable formada por Carlos Guerreiro e Aníbal Matos, como as páginas que se servem dele o dão.",
+  "caption_en": "In the booking 'FPWA', one of the threads of the FPW forum's booking section in 2009, The Offenders is the team or stable of Carlos Guerreiro and Aníbal Matos, as the pages served here have it.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  }
+ },
+ {
+  "id": "team-3d-fpwb-mandasse-na-tna-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Team 3D",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-09-30",
+    "last_seen": "2009-09-30",
+    "source": "/promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-pagina-4-2009-09-30.html"
+   }
+  ],
+  "caption": "No booking 'Se eu mandasse na TNA...', um dos tópicos da secção de bookings do fórum FPW em 2009, os Team 3D são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'Se eu mandasse na TNA...', one of the threads of the FPW forum's booking section in 2009, Team 3D is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "team-3d-tna-total-nonstop-action-2008",
+     "team-3d-uwow",
+     "brother-ray-xwf-uwow",
+     "brother-devon-xwf-uwow",
+     "runt-xwf-uwow",
+     "team-3d-xwf-uwow"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: team-3d-fpwb-no-russo-2009."
+   }
+  ]
+ },
+ {
+  "id": "dx-fpwb-legendary-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "DX",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-14",
+    "last_seen": "2009-12-14",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-legendary-pagina-2-2009-12-13.html"
+   }
+  ],
+  "caption": "No booking 'WWE: LEGENDARY~!', um dos tópicos da secção de bookings do fórum FPW em 2009, os DX são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'WWE: LEGENDARY~!', one of the threads of the FPW forum's booking section in 2009, DX is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dx-chwe",
+     "degeneration-x-ewa-email",
+     "dx-fpwb-wwe-hdclob-2009",
+     "d-generation-x-resefed-2015",
+     "dx-triple-a-wrestling-1998"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: dx-fpwb-time-has-come-2009."
+   }
+  ]
+ },
+ {
+  "id": "jerishow-fpwb-legendary-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "JeriShow",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-14",
+    "last_seen": "2009-12-14",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-legendary-pagina-2-2009-12-13.html"
+   }
+  ],
+  "caption": "No booking 'WWE: LEGENDARY~!', um dos tópicos da secção de bookings do fórum FPW em 2009, os JeriShow são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'WWE: LEGENDARY~!', one of the threads of the FPW forum's booking section in 2009, JeriShow is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jerishow-fpwb-time-has-come-2009"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "legacy-fpwb-back-on-fire-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Legacy",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-04-17",
+    "last_seen": "2009-04-17",
+    "source": "/promotions/fpw-bookings-2009/archive/raw-back-on-fire-pagina-23-2009-04-17.html"
+   }
+  ],
+  "caption": "No booking 'RAW: Back On Fire', um dos tópicos da secção de bookings do fórum FPW em 2009, os Legacy são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'RAW: Back On Fire', one of the threads of the FPW forum's booking section in 2009, Legacy is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "legacy-rspwf",
+     "legacy-rspwf2",
+     "legacy-ccw",
+     "legacy-fpwb-raw-novo-caminho-2009",
+     "legacy-low",
+     "legacy-pwr-fed-2008",
+     "legacy-experts-2007",
+     "legacy-total-wrestling-action-2009",
+     "legacy-xbwl",
+     "legacy-fpwb-monday-night-raw-2009"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ },
+ {
+  "id": "new-skin-royalty-fpwb-back-on-fire-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "New Skin Royalty",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-04-17",
+    "last_seen": "2009-04-17",
+    "source": "/promotions/fpw-bookings-2009/archive/raw-back-on-fire-pagina-23-2009-04-17.html"
+   }
+  ],
+  "caption": "No booking 'RAW: Back On Fire', um dos tópicos da secção de bookings do fórum FPW em 2009, os New Skin Royalty são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'RAW: Back On Fire', one of the threads of the FPW forum's booking section in 2009, New Skin Royalty is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "beer-money-fpwb-mandasse-na-tna-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Beer Money",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-09-30",
+    "last_seen": "2009-09-30",
+    "source": "/promotions/fpw-bookings-2009/archive/se-eu-mandasse-na-tna-pagina-4-2009-09-30.html"
+   }
+  ],
+  "caption": "No booking 'Se eu mandasse na TNA...', um dos tópicos da secção de bookings do fórum FPW em 2009, os Beer Money são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'Se eu mandasse na TNA...', one of the threads of the FPW forum's booking section in 2009, Beer Money is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "team-3d-fpwb-no-russo-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Team 3D",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-05",
+    "last_seen": "2009-12-05",
+    "source": "/promotions/fpw-bookings-2009/archive/tna-no-russo-what-now-2009-12-05.html"
+   }
+  ],
+  "caption": "No booking 'TNA: No Russo! What Now?', um dos tópicos da secção de bookings do fórum FPW em 2009, os Team 3D são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'TNA: No Russo! What Now?', one of the threads of the FPW forum's booking section in 2009, Team 3D is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "team-3d-tna-total-nonstop-action-2008",
+     "team-3d-uwow",
+     "brother-ray-xwf-uwow",
+     "brother-devon-xwf-uwow",
+     "runt-xwf-uwow",
+     "team-3d-xwf-uwow"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: team-3d-fpwb-mandasse-na-tna-2009."
+   }
+  ]
+ },
+ {
+  "id": "dx-fpwb-time-has-come-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "DX",
+  "members": [
+   {
+    "name": "Triple H",
+    "character_id": "triple-h-time-has-come-fpw-bookings-2009"
+   },
+   {
+    "name": "Shawn Michaels",
+    "character_id": "shawn-michaels-time-has-come-fpw-bookings-2009"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-12-11",
+    "last_seen": "2009-12-11",
+    "source": "/promotions/fpw-bookings-2009/archive/wwe-the-time-has-come-2009-12-11.html"
+   }
+  ],
+  "caption": "No booking 'WWE: The Time Has Come', um dos tópicos da secção de bookings do fórum FPW em 2009, os DX são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'WWE: The Time Has Come', one of the threads of the FPW forum's booking section in 2009, DX is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dx-chwe",
+     "degeneration-x-ewa-email",
+     "dx-fpwb-wwe-hdclob-2009",
+     "d-generation-x-resefed-2015",
+     "dx-triple-a-wrestling-1998"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: dx-fpwb-legendary-2009."
+   }
+  ]
+ },
+ {
+  "id": "the-beautiful-people-fpwb-tna-rumo-ao-sucesso-2009",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "The Beautiful People",
+  "members": [],
+  "tenures": [
+   {
+    "promotion": "fpw-bookings-2009",
+    "grade": "primary-source",
+    "first_seen": "2009-08-22",
+    "last_seen": "2009-08-22",
+    "source": "/promotions/fpw-bookings-2009/archive/tna-rumo-ao-sucesso-pagina-6-2009-08-13.html"
+   }
+  ],
+  "caption": "No booking 'TNA... Rumo ao sucesso.', um dos tópicos da secção de bookings do fórum FPW em 2009, os The Beautiful People são a equipa ou stable que a página põe em combate, sem que a página nomeie os membros.",
+  "caption_en": "In the booking 'TNA... Rumo ao sucesso.', one of the threads of the FPW forum's booking section in 2009, The Beautiful People is the team or stable the page puts in a bout, with no member named on the page.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-11-22",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-beautiful-people-cpw-iwf-1997",
+     "the-beautiful-people-fpwb-mandasse-na-tna-2009",
+     "the-beautiful-people-tna-total-nonstop-action-2008",
+     "the-beautiful-people-uwlzone-2009"
+    ],
+    "note": "A per-promotion unit: this booking's own staging of a team or stable of this name. Every other promotion's or thread's unit of the same name is its own record; no document ties them to this one."
+   }
+  ]
+ }
+]

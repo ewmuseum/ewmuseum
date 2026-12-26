@@ -1,0 +1,44 @@
+[
+ {
+  "id": "pain-killers-ioa-1999",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Pain-Killers",
+  "members": [
+   {
+    "name": "Z-Pac",
+    "character_id": "z-pac-cwf-classic-1997"
+   },
+   {
+    "name": "Chris Reinhardt",
+    "character_id": "chris-reinhardt-cwf-classic-1997"
+   },
+   {
+    "name": "Vince Valentin",
+    "character_id": "vince-valentin-ioa-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ioa-1999",
+    "grade": "primary-source",
+    "first_seen": "2002-07-17",
+    "last_seen": "2003-09-01",
+    "source": "promotions/ioa-1999/archive/results-and-show-history-1999-2003.html; promotions/ioa-1999/archive/exhale-2002-07-17.html"
+   }
+  ],
+  "caption": "Z-Pac, Chris Reinhardt and Vince Valentin, who run down to help ViperJ beat Paul Blair for the Anarchy title at Exhale of 17 July 2002.",
+  "caption_asof": {
+   "written": "2026-11-06",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

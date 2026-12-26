@@ -1,0 +1,70 @@
+[
+ {
+  "id": "wtf-2010-raw-1-2011-02-05",
+  "type": "show",
+  "name": "Raw, primera cartelera",
+  "promotion": "wtf-2010",
+  "date": {
+   "date": "2011-02-05",
+   "precision": "exact",
+   "source": "The date line of the results post on the board; the post prints no date of the show itself."
+  },
+  "page": "/promotions/wtf-2010/archive/resultados-de-raw-1-cartelera-post-237-2011-02-05.html",
+  "collection": "0466",
+  "evidence": [
+   {
+    "source": "/promotions/wtf-2010/archive/resultados-de-raw-1-cartelera-post-237-2011-02-05.html",
+    "note": "The results post of the first Raw card, served whole."
+   }
+  ],
+  "notes": "The results of the first Raw card, posted by a member in the board's Resultados de Raw section as 'Resultados de Raw primera cartelera'. Four matches are told with their winners. Tyson Kidd beats Terry Funk in a Barbed Wire Match with a baseball kick and a wire-wrapped stick, and Funk is fired by the chairman. Jeff Hardy beats the Undertaker with a Twist of Fate and a Swanton bomb (the line under the paragraph names Terry Funk as the loser, a slip against the paragraph). Bret Hart beats CM Punk with the figure four in a special match against the general manager's choice, and CM Punk is rumored to have quit. Chris Jericho beats Edge in the main event with the Walls of Jericho and is leaving for SmackDown. The post prints no venue and no city.",
+  "appearances": [
+   {
+    "who": "tyson-kidd-wtf-2010",
+    "kind": "match"
+   },
+   {
+    "who": "terry-funk-wtf-2010",
+    "kind": "match"
+   },
+   {
+    "who": "chris-jericho-wtf-2010",
+    "kind": "match"
+   },
+   {
+    "who": "edge-wtf-2010",
+    "kind": "match"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "tyson-kidd-wtf-2010"
+     ],
+     [
+      "terry-funk-wtf-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Barbed Wire Match",
+    "note": "Kidd wins with a baseball kick and a wire-wrapped stick; Funk, hurt by his own failed shoulder tackle into the barbs, is fired by the chairman."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "chris-jericho-wtf-2010"
+     ],
+     [
+      "edge-wtf-2010"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "submission",
+    "note": "Jericho opens with a super kick and wins with the Walls of Jericho, which makes Edge submit; the post adds that Jericho is leaving Raw for SmackDown."
+   }
+  ]
+ }
+]

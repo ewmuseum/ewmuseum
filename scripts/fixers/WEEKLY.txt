@@ -1,0 +1,50 @@
+# WEEKLY.txt — the steps the WEEKLY FULL RUN keeps and a CYCLE run skips (hook c756, lane
+# GATETIER1, 2026-11-17; GAVELS 2026-11-17 TWO GATE TIERS). One name per line; blank lines and
+# '#' comments ignored. scripts/ops/tier-mode.sh is the only reader: scripts/ops/preflight.sh
+# skips a fixer named here (and its step-3 validator), and scripts/gate.sh runs check:cycle
+# instead of check while validate-provenance-notes.mjs is named here.
+#
+# A STEP IS LISTED HERE ONLY IF skipping it for a week leaves nothing a reader would see as wrong
+# beyond stale cross-links, counts or ordering — and never if its failure could publish privacy,
+# ledger, takedown, withheld, care or memorial harm, and never if the site would fail to build or
+# a served page would break. ANYTHING NOT LISTED HERE RUNS EVERY CYCLE: a new fixer, or one whose
+# tier is unclear, is per-cycle by default (the ruling's own rule). A step that costs under two
+# seconds is also left per-cycle whatever its tier: moving it saves nothing and only adds a way to
+# be wrong. Each line's reason and its measured cost are in the workshop's
+# scratch dir, in gate-tiers.tsv.
+
+# presentation of the served source pages' own links and styles: no link target, claim, marker or
+# count changes (46 s).
+fix-served-source-links-styles.py
+
+# fills a tenure's OPTIONAL entrance_music title/artist from its already-served verbatim; the
+# validator requires only the verbatim (34 s).
+fix-entrance-music-parse.py
+
+# internal links written with ".html" still resolve — validate.mjs resolves both forms — and each
+# costs one 308 of crawl budget, which is a week-scale cost and not a broken page (20 s).
+html-href-extensionless.py
+
+# paragraph gaps inside served documents under pre-wrap: markup tidy, not one word changes (18 s).
+fix-document-br-prewrap.py
+
+# the "added" / "last updated" dates printed on a wing: a stale date is a stale count, and no
+# validator reads data/promotion-dates.json (12 s).
+stamp-promotion-dates.py
+
+# a stray sentence period after a First L. span: cosmetic, the name is already reduced (5 s).
+fix-first-l-double-period.py
+
+# "&amp;mdash;" inside our own chrome title/h1: a visible but cosmetic double escape (3 s).
+fix-chrome-double-escape.py
+
+# maps a show's verbatim venue to a venues.json id where it is unambiguous; the verbatim venue and
+# city are served either way, and a show with no venue_id is not a validator error (3 s).
+fix-venue-ids.py
+
+# the provenance-note PROSE reader (shape and summary wording). It is a tidy check, it names
+# nothing privacy, withheld or memorial, and the gate's own check runs it again on the full run.
+# Named here, it is skipped in preflight step 3 AND makes the gate run check:cycle (validate.mjs
+# && registry-validate.mjs && validate-documents.mjs) instead of check. Its own fixer
+# (fix-provenance-summary-cap.py) stays per-cycle, so the cap is kept whatever the tier.
+validate-provenance-notes.mjs

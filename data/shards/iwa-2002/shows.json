@@ -1,0 +1,73 @@
+[
+ {
+  "id": "iwa-2002-iwa-reunion-2019-01",
+  "type": "show",
+  "name": "IWA Reunion 2019",
+  "promotion": "iwa-2002",
+  "page": "/promotions/iwa-2002/archive/iwa-reunion-2019-01.html",
+  "collection": "0522",
+  "date": {
+   "date": "2019-01",
+   "precision": "month",
+   "source": "the EIWF Network's own list of its 2019 shows (the 2019 Shows page), which files 'IWA Reunion show' under January; the script prints no date of its own, and a character on it speaks of the Final Stand pay-per-view and of Christmas and New Year as just past"
+  },
+  "venue": "Hammerstein Ballroom",
+  "city": "Manhattan Centre",
+  "evidence": [
+   {
+    "source": "/promotions/iwa-2002/archive/iwa-reunion-2019-01.html",
+    "note": "The EIWF Network archive's own script page for the IWA Reunion, served in full."
+   }
+  ],
+  "notes": "The IWA's one-off reunion show, called by Jim Hicks and Jerry the Bull before a crowd of 3500. Zandig beats Monoxide, Goldberg beats Tank, Kurt Angle beats Snake by TKO and Jeff Jarrett beats Triple H (matches one to four, with no record here); the Good Guys, Davie J and Eddie D, lose to Scott Douglass and Justin Sane, and Douglass wins a no disqualification, no count out triple threat over Triple H and the Undertaker. The EIWF Prez and Revolution watch from the crowd, Ellis Black interrupts in the ring, and the show ends with the IWA World title belt in Douglass's hands.",
+  "appearances": [
+   {
+    "who": "davie-j-eiwf-1999",
+    "kind": "match"
+   },
+   {
+    "who": "eddie-d-eiwf-1999",
+    "kind": "match"
+   },
+   {
+    "who": "scott-douglass-eiwf-1999",
+    "kind": "match"
+   },
+   {
+    "who": "justin-sane-eiwf-1999",
+    "kind": "match"
+   }
+  ],
+  "matches": [
+   {
+    "order": 5,
+    "sides": [
+     [
+      "davie-j-eiwf-1999",
+      "eddie-d-eiwf-1999"
+     ],
+     [
+      "scott-douglass-eiwf-1999",
+      "justin-sane-eiwf-1999"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "stipulation": "Tag Team Match",
+    "note": "Billed as: the Good Guys against Scott Douglass and Justin Sane, the winning side to pick the man who goes on to the main event. Eddie D slaps Davie J and then embraces him; Sane and Davie J both superkick, Eddie D takes both kicks, and Douglass, who falls across him, pins Eddie D."
+   },
+   {
+    "order": 6,
+    "participants": [
+     "scott-douglass-eiwf-1999"
+    ],
+    "winner": "scott-douglass-eiwf-1999",
+    "method": "pinfall",
+    "finish": "the Pittsburgh Plunge",
+    "stipulation": "Triple Threat Match",
+    "note": "Billed as: a triple threat, first pinfall or submission wins, no disqualification or count out. Also in the match, with no record here: Triple H, the Undertaker. Davie J and Eddie D run in against Triple H and the Undertaker, and afterwards Eddie D passes Douglass the IWA World title belt."
+   }
+  ],
+  "venue_id": "hammerstein-ballroom"
+ }
+]

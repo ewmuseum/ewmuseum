@@ -1,0 +1,423 @@
+[
+ {
+  "id": "pain-and-suffering-pccw",
+  "type": "unit",
+  "name": "Pain & Suffering",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "sabre-pccw"
+   },
+   {
+    "character_id": "sledge-hammer-pccw"
+   }
+  ],
+  "caption": "A Danger Zone Alliance tag team who dethrone New Jack and John Kronus for the PCCW World Tag Team Championship at CaliQuake '97 and retain it at Jersey Jams.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "notes": "Billed as part of the wider Danger Zone Alliance stable, not separately minted this pass.",
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "justice-pccw",
+  "type": "unit",
+  "name": "JUSTICE",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "aerial-marauder-pccw"
+   },
+   {
+    "character_id": "law-pccw"
+   },
+   {
+    "character_id": "order-pccw"
+   },
+   {
+    "character_id": "the-machine-pccw"
+   }
+  ],
+  "caption": "A heel stable led by the Aerial Marauder whose 'Law & Order' pairing and the Machine hold the PCCW World Six-Man Tag Team Championship throughout the surviving record.",
+  "caption_asof": {
+   "written": "2026-09-06",
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "The same billing exists in other wings; this entity was minted from its own federation's 1997 documents with no receipt joining it to those — held distinct under the no-auto-merge-and-no-silent-distinctness rule; reopenable on a shared-handler or cross-fed receipt.",
+    "with": [
+     "justice-ewa-extreme",
+     "justice-rcw-royal",
+     "justice-wicew"
+    ]
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "fwo-pccw",
+  "type": "unit",
+  "name": "fWo (Face World Order)",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "paul-dog-pccw"
+   }
+  ],
+  "caption": "An nWo-parody stable whose segments are framed as paid advertisements; its confirmed member Paul-Dog wins the PCCW World Television Championship from Ajax Shiva on 7 December 1997 with the Aerial Marauder's interference.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "notes": "An unnamed wider group appears at ringside to support Paul-Dog after his title win; only Paul-Dog is named on-air as a Face World Order member in the served corpus, so no other individual is minted to this unit.",
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "danger-zone-alliance-pccw",
+  "type": "unit",
+  "name": "Danger Zone Alliance",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "johnny-razorblade-mlwo-1998"
+   },
+   {
+    "character_id": "michael-jeffries-mlwo-1998"
+   },
+   {
+    "character_id": "andrew-saunders-mlwo-1998"
+   },
+   {
+    "character_id": "tsunami-pccw"
+   },
+   {
+    "character_id": "max-force-pccw"
+   },
+   {
+    "character_id": "sabre-pccw"
+   },
+   {
+    "character_id": "sledge-hammer-pccw"
+   }
+  ],
+  "caption": "The stable that returns to PCCW on 25 January 1998: Johnny Razorblade, ER and Chameleon sign contract extensions with a 28 percent raise, and Max Force, Tsunami and Pain and Suffering wrestle under its banner.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "er-pccw",
+  "type": "unit",
+  "name": "ER",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "michael-jeffries-mlwo-1998"
+   },
+   {
+    "character_id": "andrew-saunders-mlwo-1998"
+   }
+  ],
+  "caption": "Michael Jeffries and Andrew Saunders, the doctors of the Danger Zone Alliance, who win the 25 January 1998 four-corners tag with a Flatliner, powerbomb and legdrop and earn a title shot.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "elite-force-pccw",
+  "type": "unit",
+  "name": "Elite Force",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "dave-holliday-pccw"
+   },
+   {
+    "character_id": "mark-malone-pccw"
+   },
+   {
+    "character_id": "andrew-beck-pccw"
+   }
+  ],
+  "caption": "Dave Holliday's stable with Mark Malone and Andrew Beck, the former six-man champions, whose Malone and Beck break up the Danger Zone Alliance's attack on Rob Hoffmann on 25 January 1998.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "steele-machine-pccw",
+  "type": "unit",
+  "name": "Steele Machine",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "derrick-steele-mlwo-1998"
+   },
+   {
+    "character_id": "devon-steele-pccw"
+   }
+  ],
+  "caption": "Derrick and Devon Steele, former World Tag Team Champions managed by Lady Ruby, who brag from a spa on 25 January 1998 and brawl through the four-corners tag.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "perfection-pccw",
+  "type": "unit",
+  "name": "Perfection",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "dustin-fong-pccw"
+   },
+   {
+    "character_id": "greg-ellis-pccw"
+   }
+  ],
+  "caption": "Dustin Fong and Greg Ellis, mocked by the Steele Machine on 25 January 1998 for their closeness with Sherman Lake; Ellis takes the pin in the four-corners tag.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "perfection-cswa",
+     "perfection-iwf",
+     "perfection-pcw-pure-class-2003",
+     "thomas-steele-ricochet-pro-wrestling-2001",
+     "perfection-awi"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this one to any of them, so the records stay apart. The AWI's Perfection of 1995 to 1997 (perfection-awi) is another team, Jilliam Bole and Kim \"Tiger\" Lee, where this PCCW team of 1998 is Dustin Fong and Greg Ellis; nothing ties the two, so they stay apart."
+   }
+  ]
+ },
+ {
+  "id": "los-gringos-locos-pccw",
+  "type": "unit",
+  "name": "Los Gringos Locos",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "sean-southward-pccw"
+   },
+   {
+    "character_id": "mike-sweetser-mlwo-1998"
+   }
+  ],
+  "caption": "Sean Southward and Mike Sweetser, who with Konnan hold the World Six-Man titles and snatch the Machine's six-man belt from the timekeeper's table on 25 January 1998.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "los-gringos-locos-dpw"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "lucha-liberals-pccw",
+  "type": "unit",
+  "name": "The Lucha Liberals",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "la-hogan-pccw"
+   },
+   {
+    "character_id": "ultimo-warrior-pccw"
+   }
+  ],
+  "caption": "La Hogan and the Ultimo Warrior, the parody tag team found tearing down the old Las Vegas ring on 1 February 1998 and wiped out by Law and Order's Swift Justice in their return match a week later.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ]
+ },
+ {
+  "id": "the-family-pccw",
+  "type": "unit",
+  "name": "The Family",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "the-father-pccw"
+   },
+   {
+    "character_id": "big-mack-pccw"
+   },
+   {
+    "character_id": "ryan-mccarr-pccw"
+   }
+  ],
+  "caption": "The Father's group with Big Mack and \"Sellout\" Ryan McCarr, the three men he promises on 8 February 1998 will be left holding all of PCCW's gold when the federation collapses in hellfire.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "pccw"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-family-acewf-2000",
+     "the-family-high-impact-productions-1997",
+     "the-family-iiwf",
+     "the-family-owa-online",
+     "the-family-pwa-pioneer",
+     "the-family-xuw"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ }
+]

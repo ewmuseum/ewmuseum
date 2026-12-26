@@ -1,0 +1,48 @@
+[
+ {
+  "id": "the-insiders-dave-2002",
+  "type": "unit",
+  "name": "The Insiders",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "dave-2002",
+    "first_seen": "2002-01-23",
+    "last_seen": "2002-03-18",
+    "grade": "primary-source",
+    "source": "/promotions/rspwf/archive/sample-rp-2002-01-23.html; /promotions/dave-2002/archive/dave-daves-a-smeg-2002-03-18.html",
+    "note": "Named on the sample roleplay of 23 January 2002 (Carl Heggs is 'a member of The Insiders') and, on 18 March 2002, as the stable of The Black Mamba and The Paralyzer, who arrive together by limousine and fight side by side in the main event, where The Paralyzer is called The Black Mamba's fellow insider."
+   }
+  ],
+  "caption": "The stable of The Black Mamba and The Paralyzer, backing each other through DAVE's first pay-per-view main event.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai"
+  },
+  "members": [
+   {
+    "name": "The Black Mamba",
+    "character_id": "the-black-mamba-dave-rspwf"
+   },
+   {
+    "name": "The Paralyzer",
+    "character_id": "the-paralyzer-dave-2002"
+   },
+   {
+    "name": "Carl Heggs"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-insiders-ewa-email",
+     "the-insiders-lcw-1997",
+     "the-insiders-bcw-newa"
+    ],
+    "note": "Three units elsewhere carry the same name; no served document of this wing names any of their fed, members or years, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: the-insiders-my-world-order-1997."
+   }
+  ]
+ }
+]

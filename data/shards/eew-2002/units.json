@@ -1,0 +1,97 @@
+[
+ {
+  "id": "wicked-clownz-eew-2002",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Wicked Clownz",
+  "aka": [
+   "The Wacked Clownz"
+  ],
+  "members": [
+   {
+    "name": "Psycho Clown",
+    "character_id": "psycho-clown-eew-2002"
+   },
+   {
+    "name": "Mental Clown",
+    "character_id": "mental-clown-eew-2002"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "eew-2002",
+    "grade": "primary-source",
+    "first_seen": "2002-10-27",
+    "last_seen": "2002-11-12",
+    "source": "promotions/eew-2002/archive/eew-revenge-2002-10-27.html; promotions/eew-2002/archive/tuesday-night-tradition-2002-11-12.html",
+    "entrance_music": {
+     "verbatim": "Assassins by The Insane Clown Posse",
+     "title": "Assassins",
+     "artist": "The Insane Clown Posse"
+    }
+   }
+  ],
+  "caption": "The Wicked Clownz, Psycho Clown and Mental Clown, the EEW tag champions who came out to 'Assassins' by the Insane Clown Posse, kept the titles in a tables match against Kyle Helms and Kronic Chris Stevens at Revenge and beat the Brood on Tuesday Night Tradition.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": []
+ },
+ {
+  "id": "the-brood-eew-2002",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Brood",
+  "members": [
+   {
+    "name": "Chris Stone",
+    "character_id": "chris-stone-eew-2002"
+   },
+   {
+    "name": "Dread Stone",
+    "character_id": "dread-stone-eew-2002"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "eew-2002",
+    "grade": "primary-source",
+    "first_seen": "2002-10-27",
+    "last_seen": "2002-11-12",
+    "source": "promotions/eew-2002/archive/eew-revenge-2002-10-27.html; promotions/eew-2002/archive/tuesday-night-tradition-2002-11-12.html"
+   }
+  ],
+  "caption": "The Brood, the brothers Chris Stone and Dread Stone from Salem, Massachusetts, whom Chris Stone represented in the extreme title match at Revenge and who lost a tag match to the Wicked Clownz on Tuesday Night Tradition.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-brood-wewa-alliance-2010"
+    ],
+    "note": "A tag team of EEW's own shows. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one (holdings LEADS SAME-NAME MINTS)."
+   }
+  ]
+ }
+]

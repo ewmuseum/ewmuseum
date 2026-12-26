@@ -1,0 +1,684 @@
+[
+ {
+  "id": "hooked-on-destruction-wca",
+  "type": "unit",
+  "name": "Hooked on Destruction",
+  "unit_kind": "tag-team",
+  "caption": "'Psycho' Vicki V and Christy Cooper, who carried the WCA World Tag Team Championship into 1997 and retained it twice in January.",
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "\"Psycho\" Vicki V",
+    "character_id": "psycho-vicki-v-wca"
+   },
+   {
+    "name": "Christy Cooper",
+    "character_id": "christy-cooper-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "first_seen": "1996",
+    "last_seen": "1997",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "World Tag Team Champions into January 1997",
+    "source": "promotions/wca/archive/wca-monday-knights-1-6-1997-01-08.html"
+   }
+  ]
+ },
+ {
+  "id": "bounty-hunters-wca",
+  "type": "unit",
+  "name": "the Bounty Hunters",
+  "unit_kind": "tag-team",
+  "caption": "Won the WCA World Tag Team Championship in a four-team mini-tournament, 21 April 1997, after the previous champions no-showed and vacated the belts.",
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Red"
+   },
+   {
+    "name": "Black"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "first_seen": "1997",
+    "last_seen": "1997",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "World Tag Team Champions from 21 April",
+    "source": "promotions/wca/archive/wca-thursday-knights-3-27-1997-03-28.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "The same billing exists in other wings; this entity was minted from its own federation's 1997 documents with no receipt joining it to those — held distinct under the no-auto-merge-and-no-silent-distinctness rule; reopenable on a shared-handler or cross-fed receipt.",
+    "with": [
+     "the-bounty-hunters-usew"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dolls-wca",
+  "type": "unit",
+  "name": "The Dolls",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Debbie Angel",
+    "character_id": "debbie-angel-wca"
+   },
+   {
+    "name": "Vicky Armstrong",
+    "character_id": "vicky-armstrong-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-28",
+    "last_seen": "1998-06-11",
+    "source": "/promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-rampage-4-4-1998-04-04.html; /promotions/wca/archive/wca-theatre-of-war-4-16-1998-04-16.html; /promotions/wca/archive/wca-monday-knights-4-27-1998-04-27-part-1.html; /promotions/wca/archive/wca-theatre-of-war-6-11-1998-06-11.html",
+    "note": "On the cards of March to June 1998: 28 March 1998 beat Thunder and Lightning; 4 April 1998 lost to Beauty and the Beast; 16 April 1998 lost to Hardcore; 27 April 1998 beat Hired Help."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 28 March 1998 beat Thunder and Lightning; 4 April 1998 lost to Beauty and the Beast; 16 April 1998 lost to Hardcore; 27 April 1998 beat Hired Help.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 5,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "thunder-and-lightning-wca",
+  "type": "unit",
+  "name": "Thunder and Lightning",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Haley \"Comet\" Hanson",
+    "character_id": "haley-hanson-wca"
+   },
+   {
+    "name": "Big Norma Hudson",
+    "character_id": "big-norma-hudson-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-28",
+    "last_seen": "1998-06-15",
+    "source": "/promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-rampage-4-18-1998-04-18.html; /promotions/wca/archive/wca-monday-knights-6-8-1998-06-08.html; /promotions/wca/archive/wca-theatre-of-war-6-11-1998-06-11.html; /promotions/wca/archive/wca-monday-knights-6-15-1998-06-15.html",
+    "note": "On the cards of March to June 1998: 28 March 1998 lost to The Dolls; 18 April 1998 lost to Janet Strong and Samantha Strong; 8 June 1998 beat The Stevens Sisters."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 28 March 1998 lost to The Dolls; 18 April 1998 lost to Janet Strong and Samantha Strong; 8 June 1998 beat The Stevens Sisters.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 5,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "thunder-and-lightning-wwef-2000"
+    ],
+    "note": "The records listed here carry the same name in other promotions; each was read against its own fed and years, none shares this team's members or dates, and no document ties any of them to it."
+   }
+  ]
+ },
+ {
+  "id": "hired-help-wca",
+  "type": "unit",
+  "name": "Hired Help",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Samantha Jones",
+    "character_id": "samantha-jones-wca"
+   },
+   {
+    "name": "Jane Gordon",
+    "character_id": "jane-gordon-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-28",
+    "last_seen": "1998-04-27",
+    "source": "/promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-monday-knights-4-27-1998-04-27-part-1.html",
+    "note": "On the cards of March to June 1998: 30 March 1998 lost to Beauty and the Beast; 27 April 1998 lost to The Dolls."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 30 March 1998 lost to Beauty and the Beast; 27 April 1998 lost to The Dolls.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "beauty-and-the-beast-wca",
+  "type": "unit",
+  "name": "Beauty and the Beast",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"The Flawless One\" Sydney Sheppard",
+    "character_id": "sydney-sheppard-wca"
+   },
+   {
+    "name": "\"Heat Wave\" Heather Hetfield",
+    "character_id": "heather-hetfield-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-30",
+    "last_seen": "1998-06-15",
+    "source": "/promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-rampage-4-4-1998-04-04.html; /promotions/wca/archive/wca-rampage-4-25-1998-04-25.html; /promotions/wca/archive/wca-monday-knights-6-15-1998-06-15.html",
+    "note": "On the cards of March to June 1998: 30 March 1998 beat Hired Help; 4 April 1998 beat The Dolls; 25 April 1998 beat The Blond Bombshells."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 30 March 1998 beat Hired Help; 4 April 1998 beat The Dolls; 25 April 1998 beat The Blond Bombshells.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "blond-bombshells-wca",
+  "type": "unit",
+  "name": "The Blond Bombshells",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jenny \"the Country Girl\" Roberts",
+    "character_id": "jenny-roberts-wca"
+   },
+   {
+    "name": "Angie \"the Amazon\" Johnson",
+    "character_id": "angie-johnson-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-30",
+    "last_seen": "1998-06-15",
+    "source": "/promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-rampage-4-4-1998-04-04.html; /promotions/wca/archive/wca-rampage-4-25-1998-04-25.html; /promotions/wca/archive/wca-monday-knights-4-27-1998-04-27-part-1.html; /promotions/wca/archive/wca-monday-knights-6-8-1998-06-08.html; /promotions/wca/archive/wca-theatre-of-war-6-11-1998-06-11.html; /promotions/wca/archive/wca-monday-knights-6-15-1998-06-15.html",
+    "note": "On the cards of March to June 1998: 30 March 1998 beat Hardcore; 25 April 1998 lost to Beauty and the Beast; 27 April 1998 beat Innocent Blood."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 30 March 1998 beat Hardcore; 25 April 1998 lost to Beauty and the Beast; 27 April 1998 beat Innocent Blood.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 7,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "hardcore-wca",
+  "type": "unit",
+  "name": "Hardcore",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Nasty Girl\" Amber Jane",
+    "character_id": "amber-jane-wca"
+   },
+   {
+    "name": "\"Dominatress\" Kathy Lynn",
+    "character_id": "dominatress-kathy-lynn-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-26",
+    "last_seen": "1998-04-16",
+    "source": "/promotions/wca/archive/wca-theatre-of-war-3-26-1998-03-26.html; /promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-theatre-of-war-4-16-1998-04-16.html",
+    "note": "On the cards of March to June 1998: 26 March 1998 lost to The Psycho Crushers; 30 March 1998 lost to The Blond Bombshells; 16 April 1998 beat The Dolls."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 26 March 1998 lost to The Psycho Crushers; 30 March 1998 lost to The Blond Bombshells; 16 April 1998 beat The Dolls.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hardcore",
+     "hardcore-dpw-1996",
+     "hardcore-rspwf",
+     "insanity-swl-1997b",
+     "hardcore-tcw-bucknell-1996"
+    ],
+    "note": "The records listed here carry the same name in other promotions; each was read against its own fed and years, none shares this team's members or dates, and no document ties any of them to it. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: hardcore-mwf-2000, hardcore-nefw, hardcore-sft-strike-towers-1998."
+   }
+  ]
+ },
+ {
+  "id": "psycho-crushers-wca",
+  "type": "unit",
+  "name": "The Psycho Crushers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Mary Williams",
+    "character_id": "mary-williams-wca"
+   },
+   {
+    "name": "Monique",
+    "character_id": "monique-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-26",
+    "last_seen": "1998-04-04",
+    "source": "/promotions/wca/archive/wca-theatre-of-war-3-26-1998-03-26.html; /promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-rampage-4-4-1998-04-04.html",
+    "note": "On the cards of March to June 1998: 26 March 1998 beat Hardcore; 4 April 1998 lost to The Stevens Sisters."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 26 March 1998 beat Hardcore; 4 April 1998 lost to The Stevens Sisters.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "innocent-blood-wca",
+  "type": "unit",
+  "name": "Innocent Blood",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Red",
+    "character_id": "red-wca"
+   },
+   {
+    "name": "Blood",
+    "character_id": "blood-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-26",
+    "last_seen": "1998-04-27",
+    "source": "/promotions/wca/archive/wca-theatre-of-war-3-26-1998-03-26.html; /promotions/wca/archive/wca-monday-knights-4-27-1998-04-27-part-1.html",
+    "note": "On the cards of March to June 1998: 26 March 1998 lost to The Stevens Sisters; 27 April 1998 lost to The Blond Bombshells."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 26 March 1998 lost to The Stevens Sisters; 27 April 1998 lost to The Blond Bombshells.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "stevens-sisters-wca",
+  "type": "unit",
+  "name": "The Stevens Sisters",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Mistress of Death\" Krista Stevens",
+    "character_id": "mistress-of-death-wca"
+   },
+   {
+    "name": "Shannon Stevens",
+    "character_id": "shannon-stevens-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-26",
+    "last_seen": "1998-06-15",
+    "source": "/promotions/wca/archive/wca-theatre-of-war-3-26-1998-03-26.html; /promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-rampage-4-4-1998-04-04.html; /promotions/wca/archive/wca-theatre-of-war-4-16-1998-04-16.html; /promotions/wca/archive/wca-rampage-4-18-1998-04-18.html; /promotions/wca/archive/wca-rampage-4-25-1998-04-25.html; /promotions/wca/archive/wca-monday-knights-6-8-1998-06-08.html; /promotions/wca/archive/wca-theatre-of-war-6-11-1998-06-11.html; /promotions/wca/archive/wca-monday-knights-6-15-1998-06-15.html",
+    "note": "On the cards of March to June 1998: 26 March 1998 beat Innocent Blood; 4 April 1998 beat The Psycho Crushers; 8 June 1998 lost to Thunder and Lightning."
+   }
+  ],
+  "caption": "On the cards of March to June 1998: 26 March 1998 beat Innocent Blood; 4 April 1998 beat The Psycho Crushers; 8 June 1998 lost to Thunder and Lightning.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 10,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "top-catfighters-alliance-wca",
+  "type": "unit",
+  "name": "The Top Catfighters' Alliance",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Lovely Liz Strohlheim",
+    "character_id": "lovely-liz-strohlheim-eswp-1996"
+   },
+   {
+    "name": "Sweet Sue",
+    "character_id": "sweet-sue-eswp-1996"
+   },
+   {
+    "name": "Karen \"Bugs\" Huffman",
+    "character_id": "karen-bugs-huffman-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-28",
+    "last_seen": "1998-06-15",
+    "source": "/promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-monday-knights-3-30-1998-03-30.html; /promotions/wca/archive/wca-monday-knights-4-13-1998-04-13.html; /promotions/wca/archive/wca-rampage-4-25-1998-04-25.html; /promotions/wca/archive/wca-monday-knights-6-8-1998-06-08.html; /promotions/wca/archive/wca-theatre-of-war-6-11-1998-06-11.html; /promotions/wca/archive/wca-monday-knights-6-15-1998-06-15.html",
+    "note": "On the cards of 28 March 1998, 30 March 1998, 13 April 1998, 25 April 1998, 8 June 1998."
+   }
+  ],
+  "caption": "On the cards of 28 March 1998, 30 March 1998, 13 April 1998, 25 April 1998, 8 June 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 7,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "dollhouse-wca",
+  "type": "unit",
+  "name": "The Dollhouse",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Luscious Lisa",
+    "character_id": "luscious-lisa-wca"
+   },
+   {
+    "name": "Ginger Thompson",
+    "character_id": "ginger-thompson-wca"
+   },
+   {
+    "name": "Debbie Angel",
+    "character_id": "debbie-angel-wca"
+   },
+   {
+    "name": "Vicky Armstrong",
+    "character_id": "vicky-armstrong-wca"
+   },
+   {
+    "name": "Precious",
+    "character_id": "precious-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-28",
+    "last_seen": "1998-06-11",
+    "source": "/promotions/wca/archive/wca-rampage-3-28-1998-03-28.html; /promotions/wca/archive/wca-theatre-of-war-4-16-1998-04-16.html; /promotions/wca/archive/wca-monday-knights-6-8-1998-06-08.html; /promotions/wca/archive/wca-theatre-of-war-6-11-1998-06-11.html",
+    "note": "On the cards of 28 March 1998, 16 April 1998, 8 June 1998, 11 June 1998."
+   }
+  ],
+  "caption": "On the cards of 28 March 1998, 16 April 1998, 8 June 1998, 11 June 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "henchmen-of-hades-wca",
+  "type": "unit",
+  "name": "The Henchmen of Hades",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Mary Williams",
+    "character_id": "mary-williams-wca"
+   },
+   {
+    "name": "Monique",
+    "character_id": "monique-wca"
+   },
+   {
+    "name": "Blood",
+    "character_id": "blood-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1998-03-26",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/wca/archive/wca-theatre-of-war-3-26-1998-03-26.html; /promotions/wca/archive/wca-rampage-4-4-1998-04-04.html; /promotions/wca/archive/wca-rampage-4-18-1998-04-18.html",
+    "note": "On the cards of 26 March 1998, 4 April 1998, 18 April 1998."
+   }
+  ],
+  "caption": "On the cards of 26 March 1998, 4 April 1998, 18 April 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "east-west-connection-wca",
+  "type": "unit",
+  "name": "East-West Connection",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Superstar\" Stephanie Grant",
+    "character_id": "stephanie-grant-wca"
+   },
+   {
+    "name": "Mai \"Spirit Warrior\" Sakazaki",
+    "character_id": "mai-sakazaki-eswp-1996"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1996-03-23",
+    "last_seen": "1996-03-23",
+    "source": "/promotions/wca/archive/wca-rampage-3-23-1996-03-23.html",
+    "note": "On 23 March 1996 lost to Delicious Dolls."
+   }
+  ],
+  "caption": "On 23 March 1996 lost to Delicious Dolls.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "delicious-dolls-wca",
+  "type": "unit",
+  "name": "Delicious Dolls",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Double D\" Debbie Diamond",
+    "character_id": "debbie-diamond-wca"
+   },
+   {
+    "name": "Donna Star",
+    "character_id": "donna-star-wca"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wca",
+    "grade": "primary-source",
+    "first_seen": "1996-03-23",
+    "last_seen": "1996-03-23",
+    "source": "/promotions/wca/archive/wca-rampage-3-23-1996-03-23.html",
+    "note": "On 23 March 1996 beat the East-West Connection."
+   }
+  ],
+  "caption": "On 23 March 1996 beat the East-West Connection.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

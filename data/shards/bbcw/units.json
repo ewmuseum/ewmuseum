@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "the-tourniquet-bbcw",
+  "type": "unit",
+  "name": "The Tourniquet",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Genesis",
+    "character_id": "genesis-bbcw"
+   },
+   {
+    "name": "Havoc",
+    "character_id": "havoc-bbcw"
+   },
+   {
+    "name": "Exodus",
+    "character_id": "exodus-bbcw"
+   },
+   {
+    "name": "Vigilante",
+    "character_id": "vigilante-bbcw"
+   },
+   {
+    "name": "Leviathan",
+    "character_id": "leviathan-bbcw"
+   },
+   {
+    "name": "Chaos",
+    "character_id": "chaos-bbcw"
+   },
+   {
+    "name": "Pandemonium",
+    "character_id": "pandemonium-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-kliq-kollision-97-free-for-all.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "A stable with Genesis as its spokeswoman and Havoc, Exodus, Vigilante, Leviathan and Malice among its members; it comes out to Marilyn Manson on 18 February 1998 and fights the war of attrition that night.",
+    "entrance_music": {
+     "verbatim": "\"Long Hard Road Out of Hell\" by Marilyn Manson",
+     "title": "Long Hard Road Out of Hell",
+     "artist": "Marilyn Manson"
+    }
+   }
+  ],
+  "caption": "A stable with Genesis as its spokeswoman and Havoc, Exodus, Vigilante, Leviathan and Malice among its members; it comes out to Marilyn Manson on 18 February 1998 and fights the war of attrition that night.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "malice-bbcw",
+  "type": "unit",
+  "name": "Malice",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Chaos",
+    "character_id": "chaos-bbcw"
+   },
+   {
+    "name": "Pandemonium",
+    "character_id": "pandemonium-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-01",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/trick-or-treat-to-a-beatdown-pt-2.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "The tag team of Chaos and Pandemonium, managed by Genesis, who hold the World Tag Team titles and keep them against the Wasteland Warriors with Total Elimination on 18 February 1998."
+   }
+  ],
+  "caption": "The tag team of Chaos and Pandemonium, managed by Genesis, who hold the World Tag Team titles and keep them against the Wasteland Warriors with Total Elimination on 18 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-malice",
+     "malice-ewwf-alliance-1999",
+     "malice-fwa-association",
+     "malice-glwa-2004",
+     "malice-ilpw-1999",
+     "malice-inwi",
+     "malice-revolt-pro-combat-2017",
+     "malice-sccw-2005",
+     "malice-sin-city-wrestling-2007",
+     "malice-wwfl"
+    ],
+    "note": "Same-named entities are on record elsewhere; no served document ties this one to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: malice-nmw, malice-united-independent-wrestling-council-2003."
+   }
+  ]
+ },
+ {
+  "id": "electrified-bbcw",
+  "type": "unit",
+  "name": "Electrified",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "SuperCharged",
+    "character_id": "supercharged-bbcw"
+   },
+   {
+    "name": "Powerline",
+    "character_id": "powerline-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-01-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "The tag team of SuperCharged and Powerline, who beat the 5th Element in 10:23 after the Fallen Wire on the 24 January 1998 Drive By."
+   }
+  ],
+  "caption": "The tag team of SuperCharged and Powerline, who beat the 5th Element in 10:23 after the Fallen Wire on the 24 January 1998 Drive By.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "cyberforce-bbcw",
+  "type": "unit",
+  "name": "Cyberforce",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Kid Comet",
+    "character_id": "kid-comet-bbcw"
+   },
+   {
+    "name": "Snowball",
+    "character_id": "snowball-bbcw"
+   },
+   {
+    "name": "Black Manta",
+    "character_id": "black-manta-bbcw"
+   },
+   {
+    "name": "Ice Cold Vincent"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "A stable of Kid Comet, Snowball, Black Manta and Ice Cold Vincent, which will not let Cris Taylor and Spoonmaster in automatically and invites Rico Suave to join in February 1998."
+   }
+  ],
+  "caption": "A stable of Kid Comet, Snowball, Black Manta and Ice Cold Vincent, which will not let Cris Taylor and Spoonmaster in automatically and invites Rico Suave to join in February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "simply-irresistable-bbcw",
+  "type": "unit",
+  "name": "Simply Irresistable",
+  "aka": [
+   "SI"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Sadistic Bowler",
+    "character_id": "sadistic-bowler-bbcw"
+   },
+   {
+    "name": "Rex Carter",
+    "character_id": "rex-carter-bbcw"
+   },
+   {
+    "name": "Nick Bammond",
+    "character_id": "nick-bammond-bbcw"
+   },
+   {
+    "name": "Cris Taylor",
+    "character_id": "cris-taylor-bbcw"
+   },
+   {
+    "name": "New Short Fuse"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-kliq-kollision-97-free-for-all.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "A stable with Sadistic Bowler and Rex Carter among its members, booked against the Tourniquet and the Bounty Hunter in the war of attrition of 18 February 1998, which it does not show up for."
+   }
+  ],
+  "caption": "A stable with Sadistic Bowler and Rex Carter among its members, booked against the Tourniquet and the Bounty Hunter in the war of attrition of 18 February 1998, which it does not show up for.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "si-4ww"
+    ],
+    "note": "Same-named entities are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "mad-dog-international-trust-bbcw",
+  "type": "unit",
+  "name": "Mad Dog International Trust",
+  "aka": [
+   "MDIT"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Stan the Man",
+    "character_id": "stan-the-man-bbcw"
+   },
+   {
+    "name": "ATD",
+    "character_id": "atd-bbcw"
+   },
+   {
+    "name": "Alexis Anderson",
+    "character_id": "alexis-anderson-bbcw"
+   },
+   {
+    "name": "Chris Cohen"
+   },
+   {
+    "name": "Vanessa"
+   },
+   {
+    "name": "Malissa"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "A stable with Stan the Man, ATD and Alexis Anderson, which wins the eight-man tag of 18 February 1998 by DQ over Cyberforce, Cris Taylor and Spoonmaster."
+   }
+  ],
+  "caption": "A stable with Stan the Man, ATD and Alexis Anderson, which wins the eight-man tag of 18 February 1998 by DQ over Cyberforce, Cris Taylor and Spoonmaster.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "lords-of-the-locks-bbcw",
+  "type": "unit",
+  "name": "Lords of the Locks",
+  "unit_kind": "other",
+  "members": [
+   {
+    "name": "Alexis Anderson",
+    "character_id": "alexis-anderson-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-18",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "The name Alexis Anderson wrestles under inside the Mad Dog International Trust in February 1998."
+   }
+  ],
+  "caption": "The name Alexis Anderson wrestles under inside the Mad Dog International Trust in February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-congregation-bbcw",
+  "type": "unit",
+  "name": "The Congregation",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Haven Sanctuary",
+    "character_id": "haven-sanctuary-bbcw"
+   },
+   {
+    "name": "Revelations",
+    "character_id": "revelations-bbcw"
+   },
+   {
+    "name": "Crow",
+    "character_id": "crow-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "Haven Sanctuary's group with Revelations and Crow, which tries to recruit the Wraith on 18 February 1998 and loses Crow to him by pin."
+   }
+  ],
+  "caption": "Haven Sanctuary's group with Revelations and Crow, which tries to recruit the Wraith on 18 February 1998 and loses Crow to him by pin.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-congregation-ufw-ultra-2000"
+    ],
+    "note": "Same-named entities are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "mo-thug-family-bbcw",
+  "type": "unit",
+  "name": "Mo' Thug Family",
+  "aka": [
+   "Mo' Thugs"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Devil's Child",
+    "character_id": "devils-child-bbcw"
+   },
+   {
+    "name": "Redeemer",
+    "character_id": "redeemer-bbcw"
+   },
+   {
+    "name": "Diablo",
+    "character_id": "diablo-bbcw"
+   },
+   {
+    "name": "Mangler",
+    "character_id": "mangler-bbcw"
+   },
+   {
+    "name": "Curse",
+    "character_id": "curse-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "A stable with the Wasteland Warriors, Diablo, Mangler and Curse, which names Bic's Company and Dynamite among its targets in February 1998."
+   }
+  ],
+  "caption": "A stable with the Wasteland Warriors, Diablo, Mangler and Curse, which names Bic's Company and Dynamite among its targets in February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "mo-thugs-wcotw"
+    ],
+    "note": "Same-named entities are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "wasteland-warriors-bbcw",
+  "type": "unit",
+  "name": "Wasteland Warriors",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Redeemer",
+    "character_id": "redeemer-bbcw"
+   },
+   {
+    "name": "Devil's Child",
+    "character_id": "devils-child-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "The tag team of Redeemer and Devil's Child, with Angela, who lose the World Tag Team Championship match to Malice on 18 February 1998 and are then attacked by Bic's Company."
+   }
+  ],
+  "caption": "The tag team of Redeemer and Devil's Child, with Angela, who lose the World Tag Team Championship match to Malice on 18 February 1998 and are then attacked by Bic's Company.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "bics-company-bbcw",
+  "type": "unit",
+  "name": "Bic's Company",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Bic",
+    "character_id": "bic-bbcw"
+   },
+   {
+    "name": "Shockwave",
+    "character_id": "shockwave-bbcw"
+   },
+   {
+    "name": "Slacker",
+    "character_id": "slacker-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "Bic's team of Shockwave and Slacker, which attacks the Wasteland Warriors after their title match on 18 February 1998."
+   }
+  ],
+  "caption": "Bic's team of Shockwave and Slacker, which attacks the Wasteland Warriors after their title match on 18 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-annihilators-bbcw",
+  "type": "unit",
+  "name": "The Annihilators",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "The US Tag Team title holders whom Mangler and Curse of the Mo' Thug Family want to beat in February 1998."
+   }
+  ],
+  "caption": "The US Tag Team title holders whom Mangler and Curse of the Mo' Thug Family want to beat in February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "annihilators-war-1995",
+     "the-annihilators-wwef-2000"
+    ],
+    "note": "Same-named entities are on record elsewhere; no served document ties this one to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "italian-wonders-bbcw",
+  "type": "unit",
+  "name": "The Italian Wonders",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Tony Monero",
+    "character_id": "tony-monero-bbcw"
+   },
+   {
+    "name": "Soldier of Fortune",
+    "character_id": "soldier-of-fortune-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-02-17",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "The tag team of Tony Monero and Soldier of Fortune, who win the first Lethal Lottery Tag Team Championship on 18 February 1998."
+   }
+  ],
+  "caption": "The tag team of Tony Monero and Soldier of Fortune, who win the first Lethal Lottery Tag Team Championship on 18 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "ifs-bbcw",
+  "type": "unit",
+  "name": "IFS",
+  "aka": [
+   "Italian Facist Stable"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Il Duce",
+    "character_id": "il-duce-bbcw"
+   },
+   {
+    "name": "Earthquake",
+    "character_id": "earthquake-bbcw"
+   },
+   {
+    "name": "Soldier of Fortune",
+    "character_id": "soldier-of-fortune-bbcw"
+   },
+   {
+    "name": "High Roller",
+    "character_id": "high-roller-bbcw"
+   },
+   {
+    "name": "Gino Ferarri"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-kliq-kollision-97-free-for-all.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "Il Duce's Italian stable with Earthquake and High Roller, which hosts Italian Fascist Television on The Word of 17 February 1998."
+   }
+  ],
+  "caption": "Il Duce's Italian stable with Earthquake and High Roller, which hosts Italian Fascist Television on The Word of 17 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "westside-ridahs-bbcw",
+  "type": "unit",
+  "name": "Westside Ridahs",
+  "unit_kind": "stable",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-01",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/trick-or-treat-to-a-beatdown-pt-2.html; /promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "A group that helps C-Murder save Carnage on 24 January 1998, and whom D Willis blames when something hits him on 18 February."
+   }
+  ],
+  "caption": "A group that helps C-Murder save Carnage on 24 January 1998, and whom D Willis blames when something hits him on 18 February.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-5th-element-bbcw",
+  "type": "unit",
+  "name": "The 5th Element",
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-01-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "The tag team beaten by Electrified in 10:23 after the Fallen Wire on 24 January 1998, which then challenges the Mad Dog International Trust."
+   }
+  ],
+  "caption": "The tag team beaten by Electrified in 10:23 after the Fallen Wire on 24 January 1998, which then challenges the Mad Dog International Trust.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "los-vatos-bbcw",
+  "type": "unit",
+  "name": "Los Vatos",
+  "unit_kind": "other",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-01",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/trick-or-treat-to-a-beatdown-pt-2.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "A group named on the wing's cards from late 1997 to 18 February 1998."
+   }
+  ],
+  "caption": "A group named on the wing's cards from late 1997 to 18 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "no-limit-souljhas-bbcw",
+  "type": "unit",
+  "name": "No Limit Souljhas",
+  "aka": [
+   "No Limit Souljahs",
+   "No Limit"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Tanaka",
+    "character_id": "tanaka-bbcw"
+   },
+   {
+    "name": "Carnage",
+    "character_id": "carnage-bbcw"
+   },
+   {
+    "name": "C-Murder",
+    "character_id": "c-murder-bbcw"
+   },
+   {
+    "name": "Nas"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-24",
+    "last_seen": "1998-01-24",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-kliq-kollision-97-free-for-all.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html",
+    "note": "A stable with Tanaka, Carnage and C-Murder; Tanaka is declared out of the BBCW on 24 January 1998, the night C-Murder saves Carnage."
+   }
+  ],
+  "caption": "A stable with Tanaka, Carnage and C-Murder; Tanaka is declared out of the BBCW on 24 January 1998, the night C-Murder saves Carnage.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "international-alliance-bbcw",
+  "type": "unit",
+  "name": "International Alliance",
+  "aka": [
+   "IA"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Santiago",
+    "character_id": "santiago-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1998-01-24",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-saturday-night-drive-by-1998-01-24.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-2.html",
+    "note": "A group with Santiago in it, named on the wing's cards from late 1997 to February 1998."
+   }
+  ],
+  "caption": "A group with Santiago in it, named on the wing's cards from late 1997 to February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "international-alliance-imperia-wrestling-franchise-2002"
+    ],
+    "note": "A unit of this wing: another wing's record of the same name is its own record; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "the-castaways-bbcw",
+  "type": "unit",
+  "name": "The Castaways",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Rat",
+    "character_id": "rat-bbcw"
+   },
+   {
+    "name": "Tiny",
+    "character_id": "tiny-bbcw"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-01",
+    "last_seen": "1998-02-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/bbcw-trick-or-treat-to-a-beatdown-pt3.html; /promotions/bbcw/archive/trick-or-treat-to-a-beatdown-pt-2.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-free-for-all.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-the-word-1998-02-17.html",
+    "note": "A team with Rat and Tiny, to which Rat invites Scorpian on The Word of 17 February 1998."
+   }
+  ],
+  "caption": "A team with Rat and Tiny, to which Rat invites Scorpian on The Word of 17 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "da-posse-bbcw",
+  "type": "unit",
+  "name": "Da Posse",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "D Willis",
+    "character_id": "d-willis-bbcw"
+   },
+   {
+    "name": "Zavier"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bbcw",
+    "first_seen": "1997-11-01",
+    "last_seen": "1998-02-18",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bbcw/archive/trick-or-treat-to-a-beatdown-pt-2.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-free-for-all.html; /promotions/bbcw/archive/bbcw-kliq-kollision-97-pt-2.html; /promotions/bbcw/archive/bbcw-whup-ass-wednesday-night-1998-02-18-part-1.html",
+    "note": "D Willis's team with Zavier, named from the Kliq Kollision battle royal of November 1997 to February 1998."
+   }
+  ],
+  "caption": "D Willis's team with Zavier, named from the Kliq Kollision battle royal of November 1997 to February 1998.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

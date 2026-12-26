@@ -1,0 +1,210 @@
+[
+ {
+  "id": "old-age-outlaws-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Old Age Outlaws",
+  "caption": "A veteran cowboy-gimmick tag team, wrestling with walkers and a motorized scooter, that lost the promotion's own tag title at its January 1999 pay-per-view.",
+  "caption_asof": {
+   "written": "2026-09-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "members": [
+   "jesse-james-mcw-mc-1999",
+   "billy-the-kid-mcw-mc-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1999-01-22",
+    "last_seen": "1999-01-22",
+    "source": "the promotion's own \"Rudolph Burgers 2: Kiss The Chef!\" pay-per-view, 22 January 1999"
+   }
+  ]
+ },
+ {
+  "id": "leng-and-moogoo-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Leng and MooGoo",
+  "caption": "Two members of a three-man stable who won the promotion's own tag title at its January 1999 pay-per-view.",
+  "caption_asof": {
+   "written": "2026-09-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "members": [
+   "leng-decapitator-mcw-mc-1999",
+   "moogoo-mangler-mcw-mc-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1999-01-22",
+    "last_seen": "1999-02-20",
+    "source": "the promotion's own \"Rudolph Burgers 2: Kiss The Chef!\" pay-per-view, 22 January 1999"
+   }
+  ]
+ },
+ {
+  "id": "unholy-three-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "The Unholy Three",
+  "caption": "A three-man stable that entered the ring together in hooded robes at the promotion's own January 1999 pay-per-view.",
+  "caption_asof": {
+   "written": "2026-09-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "members": [
+   "habeeb-torturer-mcw-mc-1999",
+   "leng-decapitator-mcw-mc-1999",
+   "moogoo-mangler-mcw-mc-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1999-01-22",
+    "last_seen": "1999-01-22",
+    "source": "the promotion's own \"Rudolph Burgers 2: Kiss The Chef!\" pay-per-view, 22 January 1999"
+   },
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1998-08",
+    "last_seen": "1998-08",
+    "grade": "primary-source",
+    "source": "/promotions/mcw-mentally-challenged-1999/archive/suck-fest-98-day-1-part-2-1998-08.html; /promotions/mcw-mentally-challenged-1999/archive/suck-fest-98-day-4-part-1-1998-08.html; /promotions/mcw-mentally-challenged-1999/archive/suck-fest-98-day-5-part-2-1998-08.html",
+    "entrance_music": {
+     "verbatim": "Aenema by Tool"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Name collision only: a same-named entity in another wing (the-unholy-three-wwa); no shared operator, chronology or storyline evidence in this wing's documents.",
+    "with": [
+     "the-unholy-three-wwa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "masked-men-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Masked Men",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/mcw-mentally-challenged-1999/archive/pipsa-friday-night-1998-04-18.html"
+   },
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1998-08",
+    "last_seen": "1998-08",
+    "grade": "primary-source",
+    "source": "/promotions/mcw-mentally-challenged-1999/archive/suck-fest-98-day-1-part-2-1998-08.html; /promotions/mcw-mentally-challenged-1999/archive/suck-fest-98-day-5-part-1-1998-08.html",
+    "entrance_music": {
+     "verbatim": "\"The Chain.\""
+    }
+   }
+  ],
+  "caption": "A masked tag team that won the opening match of the card over Totally Mismatched after a large stranger ran in and one of them covered.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "totally-mismatched-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Totally Mismatched",
+  "members": [
+   "mikey-marmsdale-mcw-mc-1999",
+   "the-gimp-mcw-mc-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/mcw-mentally-challenged-1999/archive/pipsa-friday-night-1998-04-18.html"
+   }
+  ],
+  "caption": "A tag team of Mikey Marmsdale and The Gimp that lost the opening match of the card to the Masked Men.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "army-of-the-undead-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "entourage",
+  "name": "The Army of the Undead and Possibly Brain Damaged",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/mcw-mentally-challenged-1999/archive/pipsa-friday-night-1998-04-18.html"
+   }
+  ],
+  "caption": "The entourage that came to the ring with Habeeb the Torturer and joined the closing brawl, beating Tony Anderson.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "milli-vanilli-2000-mcw-mc-1999",
+  "type": "unit",
+  "unit_kind": "trio",
+  "name": "Milli Vanilli 2000",
+  "members": [
+   "fab-mcw-mentally-challenged-1999",
+   "vanilla-ice-mcw-mentally-challenged-1999",
+   "tiffany-mcw-mentally-challenged-1999"
+  ],
+  "tenures": [
+   {
+    "promotion": "mcw-mentally-challenged-1999",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/mcw-mentally-challenged-1999/archive/pipsa-friday-night-1998-04-18.html"
+   }
+  ],
+  "caption": "A music-act trio unveiled in the cameo angle and billed as coming soon to a strip mall.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ }
+]

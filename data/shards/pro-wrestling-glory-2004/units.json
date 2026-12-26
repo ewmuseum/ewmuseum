@@ -1,0 +1,78 @@
+[
+ {
+  "id": "too-hood-pro-wrestling-glory-2004",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Too Hood",
+  "caption": "The tag team champions of the federation at the end of 2004, who lose the titles on New Year's Eve.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "members": [
+   {
+    "name": "Adrian Lauderdale",
+    "character_id": "adrian-lauderdale-pro-wrestling-glory-2004"
+   },
+   {
+    "name": "Mac Diaz",
+    "character_id": "mac-diaz-pro-wrestling-glory-2004"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "pro-wrestling-glory-2004",
+    "first_seen": "2004-12-31",
+    "last_seen": "2004-12-31",
+    "grade": "primary-source",
+    "source": "Results report page: /promotions/pro-wrestling-glory-2004/archive/new-year-rising-results-2004-12-31.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-original-ones-iwalliance-2007"
+    ],
+    "note": "carries the same or a similar name in another wing; no site address, operator or page of the post ties the two, so none is joined"
+   }
+  ]
+ },
+ {
+  "id": "iconoclasm-pro-wrestling-glory-2004",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "Iconoclasm",
+  "caption": "A crowd-favourite tag team that wins the federation's tag team titles on New Year's Eve.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "members": [
+   {
+    "name": "Chris Jameson",
+    "character_id": "chris-jameson-pro-wrestling-glory-2004"
+   },
+   {
+    "name": "Jason McNeill",
+    "character_id": "jason-mcneill-pro-wrestling-glory-2004"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "pro-wrestling-glory-2004",
+    "first_seen": "2004-12-31",
+    "last_seen": "2004-12-31",
+    "grade": "primary-source",
+    "source": "Results report page: /promotions/pro-wrestling-glory-2004/archive/new-year-rising-results-2004-12-31.html"
+   }
+  ]
+ }
+]

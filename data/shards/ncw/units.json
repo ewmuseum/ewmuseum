@@ -1,0 +1,690 @@
+[
+ {
+  "id": "bad-company-ncw",
+  "type": "unit",
+  "name": "Bad Company",
+  "unit_kind": "tag-team",
+  "members": [
+   "freddie-massey-ncw",
+   "dirk-venom-ncw"
+  ],
+  "tenures": [
+   {
+    "entrance_music": {
+     "verbatim": "\"Bad Company\""
+    },
+    "first_seen": "1997-04-08",
+    "last_seen": "1997-06-09",
+    "promotion": "ncw",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/ncw/archive/ncw-free-for-all-1997-06-09.html; /promotions/ncw/archive/ncw-mayhem-1997-04-08.html"
+   },
+   {
+    "entrance_music": {
+     "artist": "Bad Company",
+     "title": "Bad Company",
+     "verbatim": "\"Bad Company\" by Bad Company"
+    },
+    "first_seen": "1998-06-17",
+    "grade": "primary-source",
+    "last_seen": "1998-06-22",
+    "note": "Challengers for the Atlantic tag titles, beaten by the Trailer Park Assassins on Desert Swarm Night Two (Part 1, 17 June 1998); Freddie Massey also runs in against the Punishers (Part 5, 22 June 1998).",
+    "promotion": "aapw",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/aapw/archive/aapw-desert-swarm-night-two-1998-06-17-part-1.html; /promotions/aapw/archive/aapw-desert-swarm-night-two-1998-06-22-part-5.html"
+   },
+   {
+    "promotion": "wild-west-wrestling-1997",
+    "first_seen": "1997-07-04",
+    "last_seen": "1997-07-04",
+    "grade": "primary-source",
+    "note": "A guest team from NCW, its tag champions, at the Robert Welch Memorial Cup.",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "\"Bad Company\" by Bad Company"
+    },
+    "source": "/promotions/wild-west-wrestling-1997/archive/www-robert-welch-memorial-cup-1997-07-04-part-1.html"
+   }
+  ],
+  "caption": "Won NCW's own inaugural World Tag Team Championship at Free-for-All, then received the beaten Sinister Squad's own belts a second time over in an on-air sportsmanship angle.",
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0
+   }
+  }
+ },
+ {
+  "id": "sinister-squad-ncw",
+  "type": "unit",
+  "name": "the Sinister Squad",
+  "unit_kind": "tag-team",
+  "members": [
+   "victor-frost-ncw",
+   "karl-kruger-ncw"
+  ],
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1997-06-09",
+    "last_seen": "1997-06-09",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/ncw/archive/ncw-free-for-all-1997-06-09.html",
+    "entrance_music": {
+     "verbatim": "Beethoven's \"Ode to Joy\"",
+     "title": "Ode to Joy",
+     "artist": "Beethoven"
+    }
+   }
+  ],
+  "caption": "Lost the World Tag Team Championship Free-for-All to Bad Company, then handed their opponents the belts themselves in a show of sportsmanship.",
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0
+   }
+  }
+ },
+ {
+  "id": "excellence-incorporated-ncw",
+  "type": "unit",
+  "name": "eXcellence Incorporated",
+  "members": [
+   {
+    "name": "Larry Barnes",
+    "character_id": "larry-barnes-ncw"
+   },
+   {
+    "name": "ExTasy",
+    "character_id": "extasy-ncw"
+   }
+  ],
+  "membership_unknown": false,
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "roles": [
+     "other"
+    ],
+    "role": "stable",
+    "grade": "primary-source",
+    "first_seen": "1997-07-10",
+    "last_seen": "1997-07-10",
+    "source": "/promotions/ncw/archive/ncw-mayhem-1997-07-10.html",
+    "note": "eXcellence Incorporated, the group NCW's own Mayhem card of 10 July 1997 has work its way to the ringside area during Mya Special's match and break it up: Larry Barnes, \"the eXtremist\", breaks his hockey stick across Dan M. Special's head, and ExTasy catches Mya Special with a belly-to-belly on the concrete, which is how Amy Storm wins by countout. The card calls them a trio and names only those two, so the third member is unnamed on this page."
+   }
+  ],
+  "caption": "eXcellence Incorporated, the NCW stable whose ringside run-in decided Amy Storm's debut match on 10 July 1997; Larry Barnes and ExTasy are the two members the card names of the three it bills.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-stylistics-ncw",
+  "type": "unit",
+  "name": "The Stylistics",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Buck Powers",
+    "character_id": "buck-powers-ncw"
+   },
+   {
+    "name": "Lawrence Curtis",
+    "character_id": "lawrence-curtis-ncw"
+   }
+  ],
+  "caption": "Buck Powers and Lawrence Curtis, billed from Fifth Avenue in New York at 509 pounds, who come out in Carolina blue trunks to the cheers of Kenan Stadium and tie an Ironman challenge with Tengen and Dragon-San, 4 to 4, before losing in sudden death.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-25",
+    "last_seen": "1995-08-25",
+    "grade": "primary-source",
+    "source": "NCW pages: /promotions/ncw/archive/ncw-blue-heaven-open-night-two-1995-08-25.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "stylistics-aapw"
+    ],
+    "note": "Shares a label with a team in another wing; nothing on these pages ties them, so it is filed apart (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "fatal-attraction-ncw",
+  "type": "unit",
+  "name": "Fatal Attraction",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Pretty Boyd",
+    "character_id": "pretty-boyd-ncw"
+   },
+   {
+    "name": "Mr. Sexy",
+    "character_id": "mr-sexy-ncw"
+   }
+  ],
+  "caption": "Pretty Boyd and Mr. Sexy, managed by Black Panther Paul Paris, who come to the ring to Crystal Waters and start a brawl with Street Level before their match, which ends with the referee signalling a no contest.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-25",
+    "last_seen": "1996-01-30",
+    "grade": "primary-source",
+    "source": "NCW pages: /promotions/ncw/archive/ncw-blue-heaven-open-night-two-1995-08-25.html; /promotions/ncw/archive/ncw-madness-1995-11-11.html; NCW First Fight, 30 January 1996, at the New Orleans Superdome; /promotions/ncw/archive/ncw-warzone-1996-01-23-pt1.html; /promotions/ncw/archive/ncw-warzone-1996-01-23-pt2.html; /promotions/ncw/archive/ncw-first-fight-96-is-here-1996-02-10.html; /promotions/ncw/archive/ncw-fatal-attraction-has-left-ncw-1996-03-18.html",
+    "entrance_music": {
+     "verbatim": "\"100% Pure Love\" by Crystal Waters",
+     "title": "100% Pure Love",
+     "artist": "Crystal Waters"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Brokenhearted\" by Brandy",
+      "first_page": "/promotions/ncw/archive/ncw-madness-1995-11-11.html",
+      "title": "Brokenhearted",
+      "artist": "Brandy"
+     }
+    ]
+   },
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-30",
+    "last_seen": "1995-10-20",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-1-1995-09-22.html; /promotions/ncwf/archive/ncwf-dog-days-95-part-3-1995-08-30.html; /promotions/ncwf/archive/ncwf-friday-night-1995-09-22.html; /promotions/ncwf/archive/ncwf-invasion-1995-09-26.html; /promotions/ncwf/archive/ncwf-invasion-1995-10-10.html; /promotions/ncwf/archive/ncwf-friday-night-1995-10-20.html",
+    "entrance_music": {
+     "verbatim": "100% Pure Love by Crystal Waters"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "fatal-attraction-fwo-1998",
+     "fatal-attraction-wild-west-wrestling-1997"
+    ],
+    "note": "Shares a label with a team in another wing; nothing on these pages ties them, so it is filed apart (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "the-trent-brothers-ncw",
+  "type": "unit",
+  "name": "The Trent Brothers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Original Gangsta\" Gary Trent",
+    "character_id": "gary-trent-ncw"
+   },
+   {
+    "name": "Mike Trent",
+    "character_id": "mike-trent-ncw"
+   }
+  ],
+  "caption": "Gary and Mike Trent of Street Level, in LA Raiders gear, who beat the Overgiver and Vernon Stancil in a tag juniors match at the Blue Heaven Open with a German suplex.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-25",
+    "last_seen": "1995-08-25",
+    "grade": "primary-source",
+    "source": "NCW pages: /promotions/ncw/archive/ncw-blue-heaven-open-night-two-1995-08-25.html"
+   }
+  ]
+ },
+ {
+  "id": "damage-incorporated-ncw",
+  "type": "unit",
+  "name": "Damage Incorporated",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Alex Porteaux",
+    "character_id": "alex-porteaux-ncw"
+   },
+   {
+    "name": "Eddy Ramos",
+    "character_id": "eddy-ramos-ncw"
+   }
+  ],
+  "caption": "The Ace Alex Porteaux and Maddog Eddy Ramos, with Jeandra, who win the End of the Road Texas Death match with Jayson Stancil against the Arsenal.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-25",
+    "last_seen": "1996-01-30",
+    "grade": "primary-source",
+    "source": "NCW pages: /promotions/ncw/archive/ncw-blue-heaven-open-night-two-1995-08-25.html; /promotions/ncw/archive/ncw-warzone-1995-11-17.html; NCW First Fight, 30 January 1996, at the New Orleans Superdome; /promotions/ncw/archive/ncw-madness-1995-12-01.html; /promotions/ncw/archive/ncw-uncensored-1996-01-17.html; /promotions/ncw/archive/ncw-warzone-1996-01-23-pt1.html; /promotions/ncw/archive/ncw-warzone-1996-01-23-pt2.html; /promotions/ncw/archive/ncw-first-fight-96-is-here-1996-02-10.html; /promotions/ncw/archive/ncw-fatal-attraction-has-left-ncw-1996-03-18.html",
+    "entrance_music": {
+     "verbatim": "\"Just Another Victim\" by Helmet and House of Pain",
+     "title": "Just Another Victim",
+     "artist": "Helmet and House of Pain"
+    }
+   },
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-10-06",
+    "last_seen": "1995-10-20",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-friday-night-1995-10-06.html; /promotions/ncwf/archive/ncwf-friday-night-1995-10-20.html",
+    "entrance_music": {
+     "verbatim": "Just Another Victim by Helmet & House of Pain"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "damage-incorporated-agw",
+     "damage-incorporated-icw-tacoma-1995",
+     "damage-incorporated-wlw-worldleague-2003"
+    ],
+    "note": "Shares a label with a team in another wing; nothing on these pages ties them, so it is filed apart (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "the-arsenal-ncw",
+  "type": "unit",
+  "name": "The Arsenal",
+  "unit_kind": "trio",
+  "members": [
+   {
+    "name": "Dethlok",
+    "character_id": "dethlok-ncw"
+   },
+   {
+    "name": "Blind Justice",
+    "character_id": "blind-justice-ncw"
+   },
+   {
+    "name": "Phantom Striker",
+    "character_id": "phantom-striker-ncw"
+   }
+  ],
+  "caption": "Dethlok the Assassin, Blind Justice and Phantom Striker, managed by the Boss, who land on the football field by helicopter and lose the six-man Texas Death match to Damage Incorporated and Jayson Stancil.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-25",
+    "last_seen": "1995-08-25",
+    "grade": "primary-source",
+    "source": "NCW pages: /promotions/ncw/archive/ncw-blue-heaven-open-night-two-1995-08-25.html",
+    "entrance_music": {
+     "verbatim": "The theme from level one of Terminal Velocity"
+    }
+   },
+   {
+    "promotion": "ncwf",
+    "first_seen": "1995-08-30",
+    "last_seen": "1995-10-20",
+    "grade": "primary-source",
+    "source": "/promotions/ncwf/archive/ncwf-dog-days-95-part-1-1995-09-22.html; /promotions/ncwf/archive/ncwf-dog-days-95-part-2-1995-09-22.html; /promotions/ncwf/archive/ncwf-dog-days-95-part-3-1995-08-30.html; /promotions/ncwf/archive/ncwf-friday-night-1995-10-06.html; /promotions/ncwf/archive/ncwf-friday-night-1995-10-20.html",
+    "entrance_music": {
+     "verbatim": "Captive Honour by Megadeth"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-arsenal-aapw",
+     "the-arsenal-icbinr",
+     "the-arsenal-wiwf-1995"
+    ],
+    "note": "Shares a label with a team in another wing; nothing on these pages ties them, so it is filed apart (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "vatos-locos-ncw",
+  "type": "unit",
+  "name": "Vatos Locos",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Spanish Fly\" Angelo Vega",
+    "character_id": "angelo-vega-ncw"
+   },
+   {
+    "name": "Izcleta",
+    "character_id": "izcleta-ncw"
+   }
+  ],
+  "caption": "Angelo Vega and Izcleta, with manager Tequila Morales, who go to a double countout with Mist and the Golem in Lorient, France.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1997-08-06",
+    "last_seen": "1997-08-06",
+    "grade": "primary-source",
+    "source": "NCW pages: /promotions/ncw/archive/ncw-mayhem-1997-08-06.html",
+    "entrance_music": {
+     "verbatim": "\"I Like to Move It\"",
+     "title": "I Like to Move It"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "vatos-locos-wild-west-wrestling-1997"
+    ],
+    "note": "Shares a label with a team in another wing; nothing on these pages ties them, so it is filed apart (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "sudden-impact-ncw",
+  "type": "unit",
+  "name": "Sudden Impact",
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-06",
+    "last_seen": "1995-08-06",
+    "grade": "primary-source",
+    "source": "/promotions/ncw/archive/ncw-blue-heaven-open-preview-show-1995-08-06.html",
+    "note": "Billed as the NCW World Tag Team Champions on the preview broadcast for the Open; Scott Taylor and Steve Ramsey promise to keep the belts."
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Scott Taylor",
+    "character_id": "scott-taylor-ncw"
+   },
+   {
+    "name": "Steve Ramsey",
+    "character_id": "steve-ramsey-ncw"
+   }
+  ],
+  "caption": "The NCW World Tag Team Champions, billed to meet the Player's Club at the Blue Heaven Open and cutting a promo from an empty arena.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "sudden-impact-pwa-pioneer",
+     "sudden-impact-wild-west-wrestling-1997"
+    ],
+    "note": "Same label held by another wing's unit; read by wing and years. Kept distinct under the no-merge default, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "the-players-club-ncw",
+  "type": "unit",
+  "name": "The Player's Club",
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-06",
+    "last_seen": "1995-08-06",
+    "grade": "primary-source",
+    "source": "/promotions/ncw/archive/ncw-blue-heaven-open-preview-show-1995-08-06.html",
+    "note": "Danny Dynamite and Michael Reyna cut a locker-room promo and are billed against Sudden Impact for the NCW World Tag Team titles."
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Desirable Danny Dynamite",
+    "character_id": "danny-dynamite-ncw"
+   },
+   {
+    "name": "Michael Reyna",
+    "character_id": "michael-reyna-ncw"
+   }
+  ],
+  "caption": "Two thirds of the RSPCW 6-Man Tag Team Champions, billed to challenge Sudden Impact for the NCW tag belts at the Open.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "players-club-aapw",
+     "the-players-club"
+    ],
+    "note": "Same label held by another wing's unit; read by wing and years. Kept distinct under the no-merge default, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "the-mcgill-brothers-ncw",
+  "type": "unit",
+  "name": "The McGill Brothers",
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-06",
+    "last_seen": "1995-08-06",
+    "grade": "primary-source",
+    "source": "/promotions/ncw/archive/ncw-blue-heaven-open-preview-show-1995-08-06.html",
+    "note": "Billed as one of two up-and-coming teams in the sixth-match slot of Night One; the panel has not seen them in action."
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Danny Boy McGill",
+    "character_id": "danny-boy-mcgill-ncw"
+   },
+   {
+    "name": "Patrick McGill",
+    "character_id": "patrick-mcgill-ncw"
+   }
+  ],
+  "caption": "Up-and-coming tag team billed against the touring Japanese team on Night One.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-ghetto-boyz-ncw",
+  "type": "unit",
+  "name": "The Ghetto Boyz",
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-06",
+    "last_seen": "1995-08-06",
+    "grade": "primary-source",
+    "source": "/promotions/ncw/archive/ncw-blue-heaven-open-preview-show-1995-08-06.html",
+    "note": "Billed in the Night One three-way dance and the Night Two rematch with Fatal Attraction; the unit's members are the two carried on the wing's own Night One page."
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Curtis Fredrick",
+    "character_id": "curtis-fredrick-ncw"
+   },
+   {
+    "name": "Big Daddy Vicelord",
+    "character_id": "big-daddy-vicelord-ncw"
+   }
+  ],
+  "caption": "A rough-and-tough tag team of the sister federation, billed in the three-way dance on Night One and against Fatal Attraction on Night Two.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "ghetto-boyz-agw",
+     "ghetto-boyz-hcw-hardcore-1997",
+     "ghetto-boyz-lavalle-cup",
+     "ghetto-boyz-war-1995"
+    ],
+    "note": "Read by wing and years: the 1995 WAR unit carries the same two wrestlers and is likely the same team; kept distinct pending a verdict, open to a merge on evidence."
+   }
+  ]
+ },
+ {
+  "id": "murder-incorporated-ncw",
+  "type": "unit",
+  "name": "Murder, Inc.",
+  "tenures": [
+   {
+    "promotion": "ncw",
+    "first_seen": "1995-08-06",
+    "last_seen": "1995-08-06",
+    "grade": "primary-source",
+    "source": "/promotions/ncw/archive/ncw-blue-heaven-open-preview-show-1995-08-06.html",
+    "note": "Appear on the preview set with their manager, promise to beat the Stylistics, and are billed to enter the Mayhem Match."
+   }
+  ],
+  "unit_kind": "trio",
+  "members": [
+   {
+    "name": "\"Dashing\" Derek Lankford",
+    "character_id": "derek-lankford-rspwf-1995"
+   },
+   {
+    "name": "The Stalker",
+    "character_id": "the-stalker-ncw"
+   },
+   {
+    "name": "The Steamer",
+    "character_id": "the-steamer-ncw"
+   }
+  ],
+  "caption": "The brash newcomers Dashing Derek Lankford, the Stalker and the Steamer with their manager B.R. Richard, who cut promos in Chapel Hill and are billed against the Stylistics.",
+  "caption_asof": {
+   "written": "2026-12-01",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "murder-inc-ccw",
+     "murder-incorporated-ncwf",
+     "murder-incorporated-wild-west-wrestling-1997",
+     "murder-incorporated-wiwf-1995"
+    ],
+    "note": "Read by wing and years: the 1995 NCWF stable carries the same four names a month later and is likely the same stable; kept distinct pending a verdict, open to a merge on evidence."
+   }
+  ]
+ }
+]

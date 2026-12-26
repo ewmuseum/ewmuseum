@@ -1,0 +1,43 @@
+[
+ {
+  "id": "ruff-ryders-ricochet-pro-wrestling-2001",
+  "type": "unit",
+  "name": "Ruff Ryders",
+  "unit_kind": "tag-team",
+  "caption": "The tag team of Shawn Kelley and Chris Deppe, cousins who came over from Project: Rising Phoenix in September 2008, both fell to Jason Reed in the Collision 2009 gauntlet, and won the main event of Crossfire of 8 October 2009.",
+  "tenures": [
+   {
+    "promotion": "ricochet-pro-wrestling-2001",
+    "first_seen": "2008-09-15",
+    "last_seen": "2009-10-08",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/ricochet-pro-wrestling-2001/archive/news-2008-06-10-to-2008-09-15.html; promotions/ricochet-pro-wrestling-2001/archive/collision-2009.html; promotions/ricochet-pro-wrestling-2001/archive/crossfire-2009-07-08.html; promotions/ricochet-pro-wrestling-2001/archive/crossfire-2009-10-08.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Shawn Kelley",
+    "character_id": "shawn-kelley-ricochet-pro-wrestling-2001"
+   },
+   {
+    "name": "Chris Deppe",
+    "character_id": "chris-deppe-ricochet-pro-wrestling-2001"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "ruff-ryders-eaw-fwrestling",
+     "ruff-ryders-pwf"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own character, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ }
+]

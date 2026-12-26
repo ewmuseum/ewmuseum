@@ -1,0 +1,44 @@
+[
+ {
+  "id": "nego-nawa-1998",
+  "type": "unit",
+  "name": "NEGO",
+  "caption": "A stable billed at Terror in the Ring, whose two named members took the World Television Title between them that night.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "nawa-1998",
+    "first_seen": "1998-03-03",
+    "last_seen": "1998-03-03",
+    "grade": "primary-source",
+    "roles": [
+     "other"
+    ],
+    "source": "/promotions/nawa-1998/archive/nawa-terror-in-the-ring-part-2-1998-03-03.html; /promotions/nawa-1998/archive/nawa-terror-in-the-ring-part-4-1998-03-03.html",
+    "note": "Billed by the ring announcer as the stable Crimson Carnage represents. The broadcast names Crossbones and Crimson Carnage as its members and calls it back on top after the World Television Title changed hands."
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "crimson-carnage-nawa-1998",
+    "name": "Crimson Carnage"
+   },
+   {
+    "character_id": "crossbones-nawa-1998",
+    "name": "Crossbones"
+   }
+  ]
+ }
+]

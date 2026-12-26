@@ -1,0 +1,113 @@
+[
+ {
+  "id": "the-hitmen-apwa-1999",
+  "type": "unit",
+  "name": "The Hitmen",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Remy Lebay",
+    "character_id": "remy-lebay-apwa-1999"
+   },
+   {
+    "name": "Logan Monet",
+    "character_id": "logan-monet-apwa-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "apwa-1999",
+    "grade": "primary-source",
+    "first_seen": "1999-03-07",
+    "last_seen": "1999-03-22",
+    "source": "/promotions/apwa-1999/archive/apwa-1999-sunday-night-slammasters-1999-03-07.html; /promotions/rspwf/archive/apwa-sundaynight-matches-please-critique-1999-03-22.html",
+    "note": "At a combined 574 pounds, enter to STP with Lady Cane on 7 March 1999 and beat Rob Anderson and Joey Johnson with a double DDT; lose to Robert Payne and C in 29:01 on 22 March.",
+    "entrance_music": {
+     "verbatim": "\"Sex Type Thing\" by STP",
+     "title": "Sex Type Thing",
+     "artist": "STP"
+    }
+   }
+  ],
+  "caption": "Remy Lebay and Logan Monet, a Doomsday Mafia tag team managed by Lady Cane, who win their APWA debut over Rob Anderson and Joey Johnson on 7 March 1999 and lose to Robert Payne and C on 22 March.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "hitmen-wiw-1997",
+     "the-hitmen-naw",
+     "the-hitmen-wcw-nitro-2001"
+    ],
+    "note": "Same-named characters are on record elsewhere; no served document ties this one to any of them, so the records stay apart. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: the-hitmen-eswa."
+   }
+  ]
+ },
+ {
+  "id": "the-doomsday-mafia-apwa-1999",
+  "type": "unit",
+  "name": "The Doomsday Mafia",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Egotistical\" Bryan Copone",
+    "character_id": "bryan-copone-apwa-rspwf"
+   },
+   {
+    "name": "Lady Cane",
+    "character_id": "lady-cane-apwa-1999"
+   },
+   {
+    "name": "Storm McKnight",
+    "character_id": "storm-mcknight-apwa-1999"
+   },
+   {
+    "name": "Remy Lebay",
+    "character_id": "remy-lebay-apwa-1999"
+   },
+   {
+    "name": "Logan Monet",
+    "character_id": "logan-monet-apwa-1999"
+   },
+   {
+    "name": "Hunter Waltman",
+    "character_id": "hunter-waltman-apwa-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "apwa-1999",
+    "grade": "primary-source",
+    "first_seen": "1999-03-07",
+    "last_seen": "1999-03-22",
+    "source": "/promotions/apwa-1999/archive/apwa-1999-sunday-night-slammasters-1999-03-07.html; /promotions/rspwf/archive/apwa-sundaynight-matches-please-critique-1999-03-22.html",
+    "note": "Wins four matches at its debut of 7 March 1999 (Storm McKnight, the Hitmen, Bryan Copone, Hunter Waltman), and on 22 March arrives by limousine, with Copone vowing to take the Television Title."
+   }
+  ],
+  "caption": "The stable that debuts in Dallas on 7 March 1999 and goes unbeaten that night: Bryan Copone, Storm McKnight, the Hitmen and Hunter Waltman, all led by their manager Lady Cane.",
+  "caption_asof": {
+   "written": "2026-11-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

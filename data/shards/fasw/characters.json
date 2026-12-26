@@ -1,0 +1,133 @@
+[
+ {
+  "id": "hellshock-fasw",
+  "type": "character",
+  "name": "Hellshock",
+  "caption": "The FASW's own World Champion, billed at the top of the fed's Feb 1996 recruitment ad and defending the title against Gunnar \"The Grizzly\" Gaines at Superstar Summit.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "fasw",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-02-04",
+    "last_seen": "1996-04-06",
+    "source": "/promotions/fasw/archive/fasw-recruitment-1996-02-04.html"
+   },
+   {
+    "promotion": "rwa-rabid-1997",
+    "first_seen": "1997-06-30",
+    "last_seen": "1997-08-24",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/rwa-rabid-1997/archive/rwa-rabid-1997-the-beginning-1997-06-30-part-2.html; /promotions/rwa-rabid-1997/archive/rwa-rabid-1997-rabid-sunday-1997-07-06-part-3.html; /promotions/rwa-rabid-1997/archive/rwa-rabid-1997-rabid-sunday-1997-08-17-part-2.html; /promotions/rwa-rabid-1997/archive/rwa-rabid-1997-update-1997-08-21.html",
+    "note": "Wrestles the first card and again on 6 July, and is billed against Trey Porter for 24 August.",
+    "entrance_music": {
+     "verbatim": "\"Jump In The Fire\" by Metallica",
+     "title": "Jump In The Fire",
+     "artist": "Metallica"
+    }
+   }
+  ]
+ },
+ {
+  "id": "gunnar-gaines-fasw",
+  "type": "character",
+  "name": "Gunnar \"The Grizzly\" Gaines",
+  "caption": "Challenges Hellshock for the FASW World Title at Superstar Summit, though the outcome does not survive.",
+  "caption_asof": {
+   "written": "2026-09-06",
+   "author": "ai"
+  },
+  "tenures": [
+   {
+    "promotion": "fasw",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-02-04",
+    "last_seen": "1996-04-06",
+    "source": "/promotions/fasw/archive/fasw-recruitment-1996-02-04.html"
+   },
+   {
+    "promotion": "pcw-grapplearium-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1997-03",
+    "last_seen": "1997-04-11",
+    "source": "a rival federation's own March 1997 interview and the promotion's own 11 April 1997 broadcast"
+   }
+  ]
+ },
+ {
+  "id": "psychrobat-fasw",
+  "type": "character",
+  "name": "Psychrobat",
+  "caption": "Becomes the first-ever Unified TV Champion at Superstar Summit, defeating the EWA's Super Scott and putting the FASW up two matches to none in the closing interfed series.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "fasw",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-06",
+    "last_seen": "1996-04-09",
+    "source": "/promotions/fasw/archive/fasw-superstar-summit-tv-title-1996-04-09.html"
+   },
+   {
+    "promotion": "ewa-rspwf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-07",
+    "last_seen": "1996-04-07",
+    "grade": "primary-source",
+    "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html",
+    "note": "Billed from the Circus of Fear with Ringmaster, as a former EWA World Heavyweight Champion and a former EWA North American Champion, defending the FASW Television Championship against the EWA Television Champion in the unification match."
+   },
+   {
+    "promotion": "icon-2003",
+    "first_seen": "2003-06-24",
+    "last_seen": "2003-09-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/icon-2003/archive/icon-2003-straight-from-hell-episode-zero-2003-06-24.html; /promotions/icon-2003/archive/icon-2003-straight-from-hell-2-2003-07-15.html; /promotions/icon-2003/archive/icon-2003-straight-from-hell-6-2003-08.html",
+    "note": "The masked acrobat in a dark blue bodysuit with gold and silver stripes, billed a former circus acrobat in India, a former EWA World Champion and the first man to win that federation's triple crown. He debuts at the end of the pilot by sliding down a rope ladder into a spotlight, flattening both main-event men and announcing himself without a word. On the second card his manager speaks for him, he enters the Gold Rush sixteenth, throws out Rudy Ensasserol and Zodiac, and goes over the top together with Dark Bishop.",
+    "entrance_music": {
+     "verbatim": "\"PSYCHO CIRCUS\" by KISS",
+     "title": "Psycho Circus",
+     "artist": "KISS"
+    }
+   }
+  ]
+ }
+]

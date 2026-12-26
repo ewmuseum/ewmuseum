@@ -1,0 +1,2219 @@
+[
+ {
+  "id": "4ww-stormfront-2003-07-13",
+  "type": "show",
+  "name": "StormFront, 13 July 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-07-13",
+   "precision": "exact",
+   "source": "The fed's own Archives of Shows page lists a StormFront for \"July, 13th, 2003\"; its own Tempest card of 17 July calls it \"last Sunday at StormFront\"."
+  },
+  "collected": false,
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/archives-of-shows-2003-07.html",
+    "note": "The fed's own show index lists the date with an empty match list."
+   },
+   {
+    "source": "/promotions/4ww/archive/tempest-2003-07-17.html",
+    "note": "Tempest opens on a video package recapping the whole card — the North Wind gauntlet fall by fall, a tables match, and the post-match attack that ends it — and on Jay Phoenix's own interview as the new champion."
+   },
+   {
+    "source": "/promotions/4ww/archive/soundbites-2003.html",
+    "note": "The fed's own Soundbite page dates a Jay Phoenix quote to Sunday, 13 July 2003."
+   }
+  ],
+  "notes": "4 Winds Wrestling's own first show. The recap package on the following Tempest names the falls: Shocker pinned Fagen Gilchrist; Syxx Figures eliminated Ben Jericho and Vinn Eversor; Patti Anderson pinned Shocker and then Syxx Figures; Jay Phoenix pinned Patti Anderson, Johnny Beckett, Nick Raynes and finally Jaime with the Firestorm to become the first North Wind Champion. Pajaro de Presa beat Psymon in a tables match and Patti Anderson pinned Bad Boi on the same card."
+ },
+ {
+  "id": "4ww-tempest-2003-07-17",
+  "type": "show",
+  "name": "Tempest, 17 July 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-07-17",
+   "precision": "exact",
+   "source": "The card's own headline, \"4 Winds Wrestlng presents: Tempest, July 17th, 2003\", and its own closing copyright line, \"© July 17th, 2003\". SOURCES DISAGREE: the fed's own Archives of Shows page dates the same card 18 July 2003. Both readings are recorded."
+  },
+  "page": "/promotions/4ww/archive/tempest-2003-07-17.html",
+  "collection": "0036",
+  "venue": "the 4 Winds Arena",
+  "city": "Phoenix, AZ",
+  "notes": "The first and only Tempest 4 Winds Wrestling ran before dropping the midweek show; the name came back later as a championship. The card opens on Eliza Murphy's interview with Jay Phoenix as the fed's first North Wind Champion.",
+  "appearances": [
+   {
+    "who": "psymon",
+    "kind": "match"
+   },
+   {
+    "who": "ben-jericho-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "syxx-figures-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-summers-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jaime-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "shocker-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "pajaro-de-presa-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "el-lobo-de-la-muerta-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jay-phoenix",
+    "kind": "angle",
+    "subtype": "reveal"
+   },
+   {
+    "who": "eliza-murphy-4ww",
+    "kind": "angle",
+    "capacity": "interviewer"
+   },
+   {
+    "who": "jumbo-maclooney-4ww",
+    "kind": "angle",
+    "capacity": "interviewer"
+   },
+   {
+    "who": "uriko-yakama-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "nick-van-nakia-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-krug-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "kerrie-douglas-pww-worldwide",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "psymon"
+     ],
+     [
+      "ben-jericho-4ww"
+     ]
+    ],
+    "winner_side": 0
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "syxx-figures-4ww"
+     ],
+     [
+      "sean-summers-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "Won by pinfall with Nick van Nakia at ringside."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "jaime-4ww"
+     ],
+     [
+      "shocker-4ww"
+     ]
+    ],
+    "winner_side": 0
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "pajaro-de-presa-4ww"
+     ],
+     [
+      "el-lobo-de-la-muerta-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "No DQ",
+    "note": "Fought with a ladder and a table; won with a hurricanrana off the top of the ladder."
+   }
+  ],
+  "venue_id": "4-winds-arena-4ww"
+ },
+ {
+  "id": "4ww-stormfront-2003-07-20",
+  "type": "show",
+  "name": "StormFront, 20 July 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-07-20",
+   "precision": "exact",
+   "source": "The fed's own card preview, posted 16 July 2003 for \"StormFront, July 20th, 2003\"."
+  },
+  "collected": false,
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/card-previews-2003-07-16-to-08-04.html",
+    "note": "The fed's own advance card: a triple threat, two South Wind mini tournaments, a Hell Hole match, a non-title Coal Miner's Glove match billed \"Jay Phoenix vs. Opponent to be named on Tempest!\", and a ladder match main event to determine the South Wind Title."
+   },
+   {
+    "source": "/promotions/4ww/archive/archives-of-shows-2003-07.html",
+    "note": "The fed's own show index lists the date with an empty match list."
+   },
+   {
+    "source": "/promotions/4ww/archive/tempest-2003-07-17.html",
+    "note": "Tempest signs off on the match: \"South Wind Champion to be named! Jay Phoenix is going to get a coal miner's glove to that not so pretty face!\""
+   },
+   {
+    "source": "/promotions/4ww/archive/soundbites-2003.html",
+    "note": "The fed's own Soundbite page quotes Pajaro de Presa \"to Patti Anderson on StormFront 7/20/03\"."
+   }
+  ],
+  "notes": "Patti Anderson won the ladder match to become the first South Wind Champion. The card's Coal Miner's Glove match is the one 4WW's own next card preview settles: it lists Psymon as coming off \"his victory over the North Wind Champion last week\"."
+ },
+ {
+  "id": "4ww-stormfront-2003-07-27",
+  "type": "show",
+  "name": "StormFront, 27 July 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-07-27",
+   "precision": "exact",
+   "source": "The fed's own card preview, posted 21 July 2003 for \"StormFront: July 27th, 2003\"."
+  },
+  "collected": false,
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/card-previews-2003-07-16-to-08-04.html",
+    "note": "The fed's own advance card, live from the 4 Winds Arena, Phoenix, AZ, with a card change written into it: \"Due to Mr. Phoenix's injuries sustained in last weeks match, the doctors have not cleared him to wrestle. Therefore, Mr. Childress has decided that Psymon will come off his victory over the North Wind Champion last week...\""
+   },
+   {
+    "source": "/promotions/4ww/archive/archives-of-shows-2003-07.html",
+    "note": "The fed's own show index lists the date with an empty match list."
+   }
+  ]
+ },
+ {
+  "id": "4ww-stormfront-2003-08-03",
+  "type": "show",
+  "name": "StormFront, 3 August 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-08-03",
+   "precision": "exact",
+   "source": "The card's own headline, \"4 Winds Wrestling Presents: StormFront August 3rd, 2003\", and the fed's own card preview posted 28 July 2003 for the same date."
+  },
+  "page": "/promotions/4ww/archive/stormfront-2003-08-03.html",
+  "collection": "0036",
+  "venue": "the 4 Winds Arena",
+  "city": "Phoenix, AZ",
+  "notes": "The night Jay Phoenix lost the North Wind Championship. The fed's own Federation News rated the card the following morning and reported 4WW's own StormFront top of the Revolution Wrestling Network's first ratings board.",
+  "appearances": [
+   {
+    "who": "fagen-gilchrist-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "the-issue-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "impulse-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jaime-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-summers-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "pajaro-de-presa-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "psymon",
+    "kind": "match"
+   },
+   {
+    "who": "patti-anderson-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "el-lobo-de-la-muerta-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jay-phoenix",
+    "kind": "match"
+   },
+   {
+    "who": "syxx-figures-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-the-irish-bastard-mcclancy",
+    "kind": "angle",
+    "subtype": "betrayal"
+   },
+   {
+    "who": "uncle-benny-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "nick-van-nakia-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "tommy-yung-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "billy-smith-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "chastity-spence-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-krug-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "kerrie-douglas-pww-worldwide",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "fagen-gilchrist-4ww"
+     ],
+     [
+      "the-issue-4ww"
+     ],
+     [
+      "impulse-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "Triple Threat Rules",
+    "note": "Impulse laid his own opponents out and left the ring rather than take the fall; the referee counted for The Issue."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "jaime-4ww"
+     ],
+     [
+      "sean-summers-4ww"
+     ]
+    ],
+    "note": "The served text does not resolve the finish."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "pajaro-de-presa-4ww"
+     ],
+     [
+      "psymon"
+     ]
+    ],
+    "note": "A South Wind contendership match; the served text does not resolve the finish."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "patti-anderson-4ww"
+     ],
+     [
+      "el-lobo-de-la-muerta-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "South Wind Championship",
+    "note": "Won on a disqualification after Sean Summers came in with a chair; the title did not change hands."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "jay-phoenix"
+     ],
+     [
+      "syxx-figures-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "North Wind Championship",
+    "note": "Impulse pulled Syxx Figures out of a leglock and slid him a coal miner's glove; Syxx struck Jay Phoenix in the face with it and pinned him. Afterwards Syxx and Impulse held Phoenix up, put the belt in his face, and dropped him on it with a Playboy Mansion Gory Special Piledriver before Jaime ran out."
+   }
+  ],
+  "venue_id": "4-winds-arena-4ww"
+ },
+ {
+  "id": "4ww-stormfront-2003-08-10",
+  "type": "show",
+  "name": "StormFront, 10 August 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-08-10",
+   "precision": "exact",
+   "source": "The fed's own card preview, posted 4 August 2003 for \"StormFront, Aug 10th, 2003\"."
+  },
+  "collected": false,
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/card-previews-2003-07-16-to-08-04.html",
+    "note": "The fed's own advance card: The Issue vs. James Slade, a hardcore rules match, a chair match, a grudge tag match, and a South Wind triple threat main event."
+   },
+   {
+    "source": "/promotions/4ww/archive/federation-news-2003-07-29-to-08-04.html",
+    "note": "The fed's own newsdesk of 4 August 2003: \"Update: Card Preview for the 10th is posted now!\""
+   }
+  ]
+ },
+ {
+  "id": "4ww-stormfront-2003-09-07",
+  "type": "show",
+  "name": "StormFront, 7 September 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-09-07",
+   "precision": "exact",
+   "source": "The card's own closing line, \"© September 7th, 2003 by the 4WW and AOGames.net\"."
+  },
+  "page": "/promotions/4ww/archive/stormfront-2003-09-07.html",
+  "collection": "0036",
+  "venue": "the 4 Winds Arena",
+  "city": "Phoenix, AZ",
+  "notes": "Jay Phoenix's own return. He came out of the crowd in the main event, kicked a chair into Syxx Figures' knee, and was revealed on camera — \"JAY PHOENIX!!!! Jay Phoenix is back in the 4WW and he is making his presence felt right away.\" The show ends on Phoenix sitting in the ring watching Jaime leave with the belt.",
+  "appearances": [
+   {
+    "who": "si-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "the-issue-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "patti-anderson-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-summers-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "chris-west-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "psymon",
+    "kind": "match"
+   },
+   {
+    "who": "syxx-figures-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jaime-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jay-phoenix",
+    "kind": "angle",
+    "subtype": "reveal"
+   },
+   {
+    "who": "ritoru-joufu-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "sean-the-irish-bastard-mcclancy",
+    "kind": "angle"
+   },
+   {
+    "who": "annie-leanan",
+    "kind": "angle"
+   },
+   {
+    "who": "jason-bird-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "chastity-spence-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-krug-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "kerrie-douglas-pww-worldwide",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "si-4ww"
+     ],
+     [
+      "the-issue-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "Won by submission."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "patti-anderson-4ww"
+     ],
+     [
+      "sean-summers-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "Won on a disqualification after Summers used a chair."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "chris-west-4ww"
+     ],
+     [
+      "psymon"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "South Wind Championship",
+    "note": "Won on a disqualification when the referee was struck; the title did not change hands and Chris West stayed champion."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "syxx-figures-4ww"
+     ],
+     [
+      "jaime-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "North Wind Championship",
+    "note": "Jay Phoenix, disguised at ringside, kicked a chair into Syxx Figures' knee and was revealed; Jaime took the fall and the title."
+   }
+  ],
+  "venue_id": "4-winds-arena-4ww"
+ },
+ {
+  "id": "4ww-stormfront-2003-09-14",
+  "type": "show",
+  "name": "StormFront, 14 September 2003",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-09-14",
+   "precision": "exact",
+   "source": "The card's own headline, \"The 4WW presents StormFront: September 14th, 2003\"."
+  },
+  "page": "/promotions/4ww/archive/stormfront-2003-09-14.html",
+  "collection": "0036",
+  "venue": "the 4 Winds Arena",
+  "city": "Phoenix, AZ",
+  "notes": "Todd Dream's own 4WW debut, as the mystery partner Syxx Figures promised Ritoru Joufu. The main event was built on Joufu having broken the neck of Johnny Blaze, whom the fed's own commentary calls \"the dear friend to Jay Phoenix\"; Dream came out to a friendly welcome from Phoenix, shook on something, then suplexed him into the guardrail and stripped off a T-shirt to reveal an Ego Trip shirt underneath.",
+  "appearances": [
+   {
+    "who": "psymon",
+    "kind": "match"
+   },
+   {
+    "who": "sean-summers-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "mike-marvelous-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "fate-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-the-irish-bastard-mcclancy",
+    "kind": "match"
+   },
+   {
+    "who": "the-issue-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "kid-dragon-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "chris-west-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "el-lobo-de-la-muerta-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jay-phoenix",
+    "kind": "match"
+   },
+   {
+    "who": "jaime-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "ritoru-joufu-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "todd-dream-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "syxx-figures-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "william-bastafar-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "jason-bird-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "tommy-yung-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "chastity-spence-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "billy-smith-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "kerrie-douglas-pww-worldwide",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-krug-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "psymon"
+     ],
+     [
+      "sean-summers-4ww"
+     ]
+    ],
+    "stipulation": "Weapons Match",
+    "note": "A ten-minute time limit; the served text does not resolve the finish."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "mike-marvelous-4ww"
+     ],
+     [
+      "fate-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "Won with the Marvelous Effect."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "sean-the-irish-bastard-mcclancy"
+     ],
+     [
+      "the-issue-4ww",
+      "kid-dragon-4ww"
+     ]
+    ],
+    "stipulation": "Handicap Match",
+    "note": "The served text does not resolve the finish."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "chris-west-4ww"
+     ],
+     [
+      "el-lobo-de-la-muerta-4ww"
+     ]
+    ],
+    "stipulation": "Extreme Rules; South Wind Championship",
+    "note": "The served text does not resolve the finish."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "jay-phoenix",
+      "jaime-4ww"
+     ],
+     [
+      "ritoru-joufu-4ww",
+      "todd-dream-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "note": "Ritoru Joufu blinded Jay Phoenix with red mist on the floor; Todd Dream pinned Jaime with the Dreamscape DDT in his own first 4WW match."
+   }
+  ],
+  "venue_id": "4-winds-arena-4ww"
+ },
+ {
+  "id": "4ww-maelstrom-1-2003-10-05",
+  "type": "show",
+  "name": "Maelstrom I: Critical Mass",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-10-05",
+   "precision": "exact",
+   "source": "The fed's own card announcement page: \"Maelstrom I: Critical Mass October 5th, 2003 live from Las Vegas, NV\"; PTC's own news post of 30 August 2003 announces the same date."
+  },
+  "page": "/promotions/4ww/archive/maelstrom-1-2003-10-05.html",
+  "collection": "0036",
+  "venue": "the Orleans Casino",
+  "city": "Las Vegas, NV",
+  "notes": "4 Winds Wrestling's own first pay-per-view. Jay Phoenix was booked into the North Wind Title picture and written out of the card in-fiction before the bell — the commentary says only that he and another man made the pre-booking muster and had not been seen since, and that Las Vegas Metro were out looking. Furiously Addictive Wrestling's own Apocalypse watched from a skybox at the invitation of 4WW's own co-owners.",
+  "appearances": [
+   {
+    "who": "lazarus-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "fate-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "fnord-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "el-lobo-de-la-muerta-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "emerald-dragon-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "garrett-kett-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "moses-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "the-issue-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "patti-anderson-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "rose-astral-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "annie-leanan",
+    "kind": "match"
+   },
+   {
+    "who": "mike-marvelous-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-summers-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "psymon",
+    "kind": "match"
+   },
+   {
+    "who": "chris-west-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jaime-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "todd-dream-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "apocalypse-faw",
+    "kind": "angle"
+   },
+   {
+    "who": "nephilim",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "fey-mcclancy-childress-4ww",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "eliza-murphy-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "jumbo-maclooney-4ww",
+    "kind": "angle",
+    "capacity": "interviewer"
+   },
+   {
+    "who": "uncle-benny-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "sean-the-irish-bastard-mcclancy",
+    "kind": "angle"
+   },
+   {
+    "who": "tommy-yung-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "billy-smith-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "chastity-spence-4ww",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-krug-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "kerrie-douglas-pww-worldwide",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "lazarus-4ww"
+     ],
+     [
+      "fate-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Contender's Match"
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "fnord-4ww"
+     ],
+     [
+      "el-lobo-de-la-muerta-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Scaffold Match"
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "emerald-dragon-4ww"
+     ],
+     [
+      "garrett-kett-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Contender's Match",
+    "note": "Won by submission."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "moses-4ww"
+     ],
+     [
+      "the-issue-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Contender's Match",
+    "note": "Won with the 11th Commandment after outside interference the referee did not see."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "patti-anderson-4ww"
+     ],
+     [
+      "rose-astral-4ww"
+     ],
+     [
+      "annie-leanan"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Ladies Triple Threat"
+   },
+   {
+    "order": 6,
+    "sides": [
+     [
+      "mike-marvelous-4ww"
+     ],
+     [
+      "sean-summers-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Championship",
+    "note": "Eliza Murphy grabbed Summers' legs at ringside; Marvelous fell on top of him."
+   },
+   {
+    "order": 7,
+    "sides": [
+     [
+      "emerald-dragon-4ww"
+     ],
+     [
+      "lazarus-4ww"
+     ],
+     [
+      "moses-4ww"
+     ]
+    ],
+    "stipulation": "South Wind Contenders Match, Triple Threat Rules",
+    "note": "The served text does not resolve the finish; Moses goes on to the title match."
+   },
+   {
+    "order": 8,
+    "sides": [
+     [
+      "mike-marvelous-4ww"
+     ],
+     [
+      "moses-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Championship",
+    "note": "Won with the Marvelous Effect."
+   },
+   {
+    "order": 9,
+    "sides": [
+     [
+      "psymon"
+     ],
+     [
+      "chris-west-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Japanese Death Match",
+    "note": "The referee called for a medic on the three-count. 4WW's own roster card for Chris West records this as the fed's own Match of 2003."
+   },
+   {
+    "order": 10,
+    "sides": [
+     [
+      "jaime-4ww"
+     ],
+     [
+      "todd-dream-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "North Wind Championship",
+    "note": "Sean Summers and Mike Marvelous interfered repeatedly; Dream pinned Jaime with a second Dreamscape DDT. Summers then raised Dream's and Marvelous' hands together — the group that became Featured Attraction."
+   }
+  ]
+ },
+ {
+  "id": "4ww-maelstrom-2-2003-12",
+  "type": "show",
+  "name": "Maelstrom II: Eruption",
+  "promotion": "4ww",
+  "date": {
+   "date": "2003-12",
+   "precision": "month",
+   "source": "The card's own closing line, \"4 Winds Wrestling, AOGames, December 2003\". The source file's own embedded word-processor properties date its last save 21 December 2003; the fed itself never printed a day."
+  },
+  "page": "/promotions/4ww/archive/maelstrom-2-eruption.html",
+  "collection": "0036",
+  "notes": "The night 4 Winds Wrestling crowned its East Wind Tag Team Champions and Featured Attraction lost what its own commentary calls the Childress Charter to the KnightMare Brigade. Jay Phoenix does not appear.",
+  "appearances": [
+   {
+    "who": "billy-dork-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "scott-thomas-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "rebel-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "two-little-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "se7en-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "emerald-dragon-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "aiden-delacroix-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "scott-white-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "lee-satima-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "fnord-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "psymon",
+    "kind": "match"
+   },
+   {
+    "who": "chris-west-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jerms-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jade-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "mike-marvelous-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "blackjack-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "draven-lox-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "patti-anderson-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "lady-luck-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jaime-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "darek-deangelo-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "todd-dream-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "chris-baker-4ww",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "nephilim",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "fey-mcclancy-childress-4ww",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-krug-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "participants": [
+     "billy-dork-4ww",
+     "scott-thomas-4ww",
+     "rebel-4ww",
+     "two-little-4ww",
+     "se7en-4ww",
+     "emerald-dragon-4ww",
+     "aiden-delacroix-4ww",
+     "scott-white-4ww",
+     "lee-satima-4ww"
+    ],
+    "winner": "aiden-delacroix-4ww",
+    "stipulation": "Gauntlet Match",
+    "eliminations": [
+     {
+      "who": "scott-thomas-4ww",
+      "by": "billy-dork-4ww"
+     },
+     {
+      "who": "billy-dork-4ww",
+      "by": "rebel-4ww"
+     },
+     {
+      "who": "two-little-4ww",
+      "by": "rebel-4ww"
+     },
+     {
+      "who": "rebel-4ww",
+      "by": "se7en-4ww"
+     },
+     {
+      "who": "emerald-dragon-4ww",
+      "by": "se7en-4ww"
+     },
+     {
+      "who": "se7en-4ww",
+      "by": "aiden-delacroix-4ww",
+      "note": "By submission."
+     },
+     {
+      "who": "scott-white-4ww",
+      "by": "aiden-delacroix-4ww"
+     },
+     {
+      "who": "lee-satima-4ww",
+      "by": "aiden-delacroix-4ww"
+     }
+    ],
+    "note": "The winner advanced to that night's main event."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "fnord-4ww"
+     ],
+     [
+      "psymon"
+     ],
+     [
+      "chris-west-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Triple Threat Extreme Iron Man Challenge",
+    "note": "Won with three falls; the winner earned a West Wind Title match later in the night in a gimmick of his own choosing."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "jerms-4ww"
+     ],
+     [
+      "jade-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "South Wind Championship"
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "mike-marvelous-4ww"
+     ],
+     [
+      "blackjack-4ww"
+     ]
+    ],
+    "note": "The served text does not resolve the finish."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "draven-lox-4ww"
+     ],
+     [
+      "fnord-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "West Wind Championship"
+   },
+   {
+    "order": 6,
+    "sides": [
+     [
+      "patti-anderson-4ww"
+     ],
+     [
+      "lady-luck-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "The served text names Patti Anderson the winner; her opponent is not resolvable from the announcement alone."
+   },
+   {
+    "order": 7,
+    "sides": [
+     [
+      "blackjack-4ww",
+      "jaime-4ww"
+     ],
+     [
+      "draven-lox-4ww",
+      "darek-deangelo-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "East Wind Tag Team Championship tournament final",
+    "note": "Crowned the inaugural East Wind Tag Team Champions."
+   }
+  ]
+ },
+ {
+  "id": "4ww-maelstrom-3-2004-03",
+  "type": "show",
+  "name": "Maelstrom III: Legacy",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-03",
+   "precision": "month",
+   "source": "The card's own closing line, \"© March, 2004 by 4 Winds Wrestling and TaleSmith Productions\". The fed itself never printed a day."
+  },
+  "page": "/promotions/4ww/archive/maelstrom-3-legacy-2004-03.html",
+  "collection": "0036",
+  "notes": "The inaugural 4 Winds Championship tournament, and Jay Phoenix's own last appearance in the surviving record — as special guest referee for the North Wind Title main event, counting the fall that made Patti Anderson champion and then being clubbed in the back of the head with the 4 Winds trophy belt as the credits rolled.",
+  "appearances": [
+   {
+    "who": "bullet-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "kyo-kushinaga-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "chris-wrestling-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "dan-logan-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "mike-marvelous-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "lee-satima-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "la-envidia-mata-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "tyler-houston-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "sean-summers-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jerms-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "eddie-b-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "fnord-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "shoxx-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "josh-starwind-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "apocalypse-faw",
+    "kind": "match"
+   },
+   {
+    "who": "coricidon-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "dee-brown-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "featured-attraction-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "perfect-pleasure-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "blake-wolfson-xuw",
+    "kind": "match"
+   },
+   {
+    "who": "american-youth-josh-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "todd-dream-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "patti-anderson-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "jay-phoenix",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "nephilim",
+    "kind": "angle",
+    "capacity": "authority"
+   },
+   {
+    "who": "lorena-lovecraft-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "eliza-murphy-4ww",
+    "kind": "angle"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-candler-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "bullet-4ww"
+     ],
+     [
+      "kyo-kushinaga-4ww"
+     ],
+     [
+      "chris-wrestling-4ww"
+     ],
+     [
+      "dan-logan-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Contender's Match, Fatal Four Way"
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "mike-marvelous-4ww"
+     ],
+     [
+      "lee-satima-4ww"
+     ],
+     [
+      "la-envidia-mata-4ww"
+     ],
+     [
+      "tyler-houston-4ww"
+     ]
+    ],
+    "stipulation": "4 Winds Championship Tournament, Fatal Four Way",
+    "note": "The served text does not resolve the finish."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "sean-summers-4ww"
+     ],
+     [
+      "chris-wrestling-4ww"
+     ]
+    ],
+    "stipulation": "Tempest Championship",
+    "note": "The served text does not resolve the finish."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "jerms-4ww"
+     ],
+     [
+      "eddie-b-4ww"
+     ],
+     [
+      "fnord-4ww"
+     ],
+     [
+      "shoxx-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "4 Winds Championship Tournament, Fatal Four Way"
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "bullet-4ww"
+     ],
+     [
+      "josh-starwind-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "South Wind Championship"
+   },
+   {
+    "order": 6,
+    "sides": [
+     [
+      "apocalypse-faw"
+     ],
+     [
+      "sean-summers-4ww"
+     ],
+     [
+      "coricidon-4ww"
+     ],
+     [
+      "dee-brown-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "4 Winds Championship Tournament, Fatal Four Way"
+   },
+   {
+    "order": 7,
+    "sides": [
+     [
+      "featured-attraction-4ww"
+     ],
+     [
+      "perfect-pleasure-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "East Wind Tag Team Championship"
+   },
+   {
+    "order": 8,
+    "sides": [
+     [
+      "blake-wolfson-xuw"
+     ],
+     [
+      "american-youth-josh-4ww"
+     ]
+    ],
+    "stipulation": "Interpromotional exhibition",
+    "note": "An exhibition between XUW's own Blake Wolfson and GW's own Josh; the served text does not resolve the finish."
+   },
+   {
+    "order": 9,
+    "sides": [
+     [
+      "fnord-4ww"
+     ],
+     [
+      "kyo-kushinaga-4ww"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "West Wind Championship",
+    "note": "The title did not change hands."
+   },
+   {
+    "order": 10,
+    "sides": [
+     [
+      "jerms-4ww"
+     ],
+     [
+      "apocalypse-faw"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "4 Winds Championship, tournament final",
+    "note": "Crowned the first ever 4 Winds Champion."
+   },
+   {
+    "order": 11,
+    "sides": [
+     [
+      "todd-dream-4ww"
+     ],
+     [
+      "patti-anderson-4ww"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "North Wind Championship",
+    "note": "Jay Phoenix worked the match as special guest referee and counted the fall. Todd Dream and Jerms confronted him afterwards; Jerms struck him in the back of the head with the 4 Winds trophy belt and both men stomped him as the show went off the air."
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/maelstrom-3-legacy-2004-03-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue": "Grand Olympic Arena",
+  "city": "Los Angeles, CA"
+ },
+ {
+  "id": "4ww-stormfront-2004-06-08",
+  "type": "show",
+  "name": "StormFront, 8 June 2004",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-06-08",
+   "precision": "exact",
+   "source": "The datelines on the three surviving segments, each headed \"Date: 6-8-04 / Show: StormFront\"."
+  },
+  "page": "/promotions/4ww/archive/stormfront-2004-06-08-show-opening.html",
+  "collection": "0036",
+  "notes": "Only three pieces of this card survive, each served as its own document: the show opening, a fatal four-way for the South Wind number-one contendership, and a second match report. The rest of the card is not held.",
+  "appearances": [
+   {
+    "who": "james-slade-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "kris-kanton-4ww",
+    "kind": "match"
+   },
+   {
+    "who": "joe-morales-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "mary-anne-candler-4ww",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "tania-brown-4ww",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "james-slade-4ww"
+     ],
+     [
+      "kris-kanton-4ww"
+     ]
+    ],
+    "stipulation": "South Wind number-one contendership, Fatal Four Way",
+    "note": "The surviving fragment names two of the four entrants and does not resolve the finish."
+   }
+  ]
+ },
+ {
+  "id": "4ww-stormfront-2004-01-28-preview",
+  "type": "show",
+  "name": "StormFront, 28 January 2004 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-01-28",
+   "precision": "exact",
+   "source": "The card's own headline, \"StormFront, January 28th, 2004\", in a post dated 22 January 2004 (PTC forum post 26249)."
+  },
+  "venue": "Mandalay Bay Events Center",
+  "city": "Las Vegas, NV",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card for its return to Las Vegas, billed as the return to eWrestling of Josh Starwind. Fantasy, Adrian and Josh Starwind meet in a three-way opener; James Slade meets Sean Summers; Tyler Blaze meets The Rebel; Fnord, Dark Angel and Draven Lox take on Porn, Inc (Billy Dork, Chris West and Bullet) in a six man challenge; BlackJack meets Lee Satima in a South Wind Title contender's match; Jaime meets Se7en; Featured Attraction (Marvelous and Jerms) meet two opponents to be named in an East Wind Title contender's match; and Jade defends the South Wind Title against Coricidon.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4wws-stormfront/2546/1",
+    "identifier": "PTC forum, E-Wrestling, post 26249",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2004-01-28-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "mandalay-bay-events-center"
+ },
+ {
+  "id": "4ww-stormfront-2004-02-a-preview",
+  "type": "show",
+  "name": "StormFront, early February 2004 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-02",
+   "precision": "month",
+   "source": "The card names no show date; the post is dated 1 February 2004 (PTC forum post 28810) and looks ahead to a South Wind Title contender's match and an East Wind Title match \"next week\"."
+  },
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card, left unfinished by its writer, who notes that the last two match descriptions \"can be done later\". Tyler Blaze meets Lacuna Debis for the South Wind Title contendership; Too Bad (Vlad and Chad) meet The Legacy (Scott White and Scott Thomas); Coricidon defends the South Wind Title in a triple threat against James Slade and Josh Starwind; West Wind Champion Fnord meets PTC Extreme Champion Mike Marvelous in a non-title extreme challenge; Dark Angel meets Jerms with the stipulation for the next East Wind Title match at stake; Patti Anderson meets Jaime; and Todd Dream meets Chris West.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4wws-stormfront/2825/1",
+    "identifier": "PTC forum, E-Wrestling, post 28810",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2004-02-a-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ]
+ },
+ {
+  "id": "4ww-stormfront-2004-02-b-preview",
+  "type": "show",
+  "name": "StormFront, February 2004, Cox Arena (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-02",
+   "precision": "month",
+   "source": "The card names no show date; the post is dated 13 February 2004 (PTC forum post 31484) and its thread runs to 18 February 2004."
+  },
+  "venue": "Cox Arena",
+  "city": "San Diego, CA",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card from San Diego. Tremor, a former GIWF wrestler and original KnightMare Brigade member, makes his in-ring return against Chad Harrington; James Slade meets Fantasy; Se7en meets Josh Starwind for a South Wind Title contendership; South Wind Champion Tyler Blaze defends against Bullet; Patti Anderson meets Coricidon in a dog collar match; and Todd Dream defends the North Wind Title against Aidan DeLaCroix with no interference and a decision required. A special announcement about Maelstrom III and the 4 Winds Championship tourney is listed but not given.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/storm-front-predictions-featuring-a/3114/1",
+    "identifier": "PTC forum, E-Wrestling, post 31484",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2004-02-b-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "cox-arena-san-diego"
+ },
+ {
+  "id": "4ww-stormfront-2004-08-17-preview",
+  "type": "show",
+  "name": "StormFront, 17 August 2004 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-08-17",
+   "precision": "exact",
+   "source": "The card's own headline, \"StormFront August 17th, 2004\", in a post dated 12 August 2004 (PTC forum post 87212)."
+  },
+  "venue": "Okinawa Prefectural Hall of Martial Arts (Okinawa Prefectural Budokkan Hall)",
+  "city": "Okinawa, Japan",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card from Okinawa: Brag Chapman, James Slade, Lord Byron and Cap'n Kenny Cutthroat meet for a Tempest Title shot; Lucious Lady Luck meets Kyle Silvermoon; Robb Hardy, with Mike Biddle as his second, meets 4 Winds Champion Jerms in a submissions match; Chris Sanchez defends the Tempest Title against Jeremy Page in a last-minute ladder match; Kris Kanton meets Blaise McClancy for a South Wind Title contendership; and Kyo Kushinaga meets ICE in the main event, the Childress pick against the Commissioner's pick to challenge North Wind Champion Patti Anderson.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/stormfront-august-17th-2004/8620/1",
+    "identifier": "PTC forum, E-Wrestling, post 87212",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2004-08-17-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "okinawa-prefectural-budokan"
+ },
+ {
+  "id": "4ww-maelstrom-5-2004-09-14-preview",
+  "type": "show",
+  "name": "Maelstrom V: Winds of War, 14 September 2004 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-09-14",
+   "precision": "exact",
+   "source": "The card's own heading, \"Live on September 14, 2004 / From the Tokyo Dome\", in a post dated 4 September 2004 (PTC forum post 94260)."
+  },
+  "venue": "Tokyo Dome",
+  "city": "Tokyo, Japan",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card for the fifth Maelstrom, subtitled Arashi V: Kaze no Ekil. A Triple Round Robin Nightmare Gauntlet opens (James Slade, Caitlin Fairchild, Luke Chadbourne, \"SuperStar\" Eddie B. and possibly others) for a shot at any title; Tempest Champion Lucious Lady Luck defends in a ladder match against Brag Chapman; Fnord meets Cap'n Kenny Cutthroat in a triple cell match to free their valets; Future Shock (Blaise McClancy and Ukyo Kushinaga) defend the East Wind Titles in a tables match against the Ozz Brothers (Zane and Landen); a battle dome qualifier for the West Wind Title (Robb Hardy, Chris Sanchez, ICE, Lee Satima, Chris West); Mike Biddle, the former Mike Marvelous, meets Jerms for the North Wind Title contendership; Blaise McClancy defends the South Wind Title against Kris Kanton under pure wrestling rules; Bullet and \"The Dark Horse\" Syckle meet the battle dome winner in a Japanese death match for the West Wind Title; and Patti Anderson defends the North Wind Title in an Ironman match against Kyo Kushinaga and Darek DeAngelo.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-ms5-winds-of-war-prediction-thread/9244/1",
+    "identifier": "PTC forum, E-Wrestling, post 94260",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/maelstrom-5-2004-09-14-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "tokyo-dome"
+ },
+ {
+  "id": "4ww-stormfront-2004-11-27-preview",
+  "type": "show",
+  "name": "StormFront, 27 November 2004 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-11-27",
+   "precision": "exact",
+   "source": "The card's own heading, \"4WW Stormfront 11/27/04 (from Columbus, Ohio)\", in a post dated 21 November 2004 (PTC forum post 118980)."
+  },
+  "city": "Columbus, OH",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "A card posted by a member who had not seen the fed's own copy. Luchasoccer meet Masked Mayhem in a No DQ return challenge; \"Shooter\" Josh Cameron meets Rustin Slade for a Tempest Title shot; Triple L defends the Tempest Title against Paul Williams; Caitlin Fairchild, Bullet, Zane Ozz, Slayer, Lucifer Preist and a mystery submission meet in an elimination chamber for the West Wind Title; Ike Angel meets Kris Kanton; Kyo Kushinaga and Wesley Williams meet DOA (Reaper and Lotus) in a team-work match; and FutureShock defend the East Wind Titles in a ladder match against the Infidels and Zane Ozz with Triple L.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-stormfront-11-27-04/11300/1",
+    "identifier": "PTC forum, E-Wrestling, post 118980",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2004-11-27-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ]
+ },
+ {
+  "id": "4ww-maelstrom-6-2004-12-22-preview",
+  "type": "show",
+  "name": "Maelstrom VI: New York Nightmare, 22 December 2004 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2004-12-22",
+   "precision": "exact",
+   "source": "The card's own heading, \"Madison Square Garden, New York, New York. December 22nd, 2004\", in a post dated 10 December 2004 (PTC forum post 122993)."
+  },
+  "venue": "Madison Square Garden",
+  "city": "New York, NY",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The official card for the sixth Maelstrom and the second 4 Winds Tourney. Tempest Champion Paul Williams meets Melinda \"Dis Cordia\" Anderson; Syckle, Paul Williams, Slayer and Blaise McClancy meet in the tourney's north bracket; South Wind Champion Caitlin Fairchild meets Luscious Lady Luck in a match whose gimmick the 4WW forum votes on; YTO Rob Givens, Alex O'Neil, Zane Ozz and \"Dream Maker\" Eddie B meet in the south bracket; and the Infidels (Lucifer Preist and Claudio Turbine) defend the East Wind Titles against Tokyo Blue (Syckle and Black Orchid).",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-presents-maelstorm-vi-new-york-nightmare/11655/1",
+    "identifier": "PTC forum, E-Wrestling, post 122993",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/maelstrom-6-2004-12-22-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "madison-square-garden"
+ },
+ {
+  "id": "4ww-stormfront-2005-01-29-preview",
+  "type": "show",
+  "name": "StormFront, 29 January 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-01-29",
+   "precision": "exact",
+   "source": "The card's own heading, \"Olympiahalle, Munich, Germany, Jan 29th\", which prints the year as 2004; the post is dated 23 January 2005 (PTC forum post 131451) and the card follows Maelstrom VI (December 2004)."
+  },
+  "venue": "Olympiahalle",
+  "city": "Munich, Germany",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The last stop of the 4WW's German leg of its European tour, with Commissioner Todd Dream and his new wife Luscious Lady Luck in charge. Blaise McClancy faces a punishment gauntlet; Lucha Soccer meet Simon King and Alex O'Neil; Tempest Champion Shawn Singleton defends against Divas Unleashed's Bloo; Paul Williams meets Lucifer Priest and Kyo Kushinaga meets Claudio Turbine in East Wind Title contender singles matches; YTO Rob Givens meets Slayer; and Luscious Lady Luck defends the South Wind Title against Ukyo Kushinaga in an Atlantic City Street Fight.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/prediction-fun-with-4ww-stormfront/12446/1",
+    "identifier": "PTC forum, E-Wrestling, post 131451",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-01-29-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "olympiahalle-munich"
+ },
+ {
+  "id": "4ww-stormfront-2005-02-preview",
+  "type": "show",
+  "name": "StormFront, February 2005, Marseille (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-02",
+   "precision": "month",
+   "source": "The card names no show date; the post is dated 9 February 2005 (PTC forum post 134592) and the venue is the Stade Velodrome, Marseille."
+  },
+  "venue": "Stade Velodrome",
+  "city": "Marseille, France",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "A card posted by a member who adds his own pick under each match. The East Wind Titles are fought in a two-ring scramble gauntlet among the Infidels, Kyo Kushinaga and Paul Williams, Lucha Soccer, BodyCount, Wesley Williams and a partner, and Dark Ages (Darek DeAngelo and Kristian Kross); Zane Ozz defends the West Wind Title against Rustin Slade in a lumberjack coal miner's glove match; Draven Lox, Kris Kanton, YTO Rob Givens and Syckle meet in a Highlight Match decided by the crowd; Bloo meets Luscious Lady Luck in a French lingerie match; Shawn Singleton defends the Tempest Title against Doug Starr; and Calegro Vincenzo Maccilli Jr. meets MC \"White\" Mike in a debut.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-stormfront/12696/1",
+    "identifier": "PTC forum, E-Wrestling, post 134592",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-02-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "stade-velodrome"
+ },
+ {
+  "id": "4ww-stormfront-2005-04-preview",
+  "type": "show",
+  "name": "StormFront, Edinburgh, spring 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-04",
+   "precision": "month",
+   "source": "The card names no show date; the post is dated 26 April 2005 (PTC forum post 147029), a week before the card for the Glasgow show of 9 May 2005."
+  },
+  "venue": "Royal Highland Centre",
+  "city": "Edinburgh, Scotland",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "A card from the All The King's Men tournament run-up. Rylinroth meets Jacob Knight; Mimic faces a mystery opponent in a falls count anywhere match; Sheik Nasty defends the Tempest Title against Sekhet; Luscious Lady Luck meets Steve Owens; TJ Anderson, Shawn Singleton, Paul Williams and Rustin Slade meet in a double-points tourney qualifier; Kyo Kushinaga meets West Wind Champion Draven Lox; and Syckle meets Blaise McClancy, with Ukyo Kushinaga as special guest referee, for a South Wind Title match and a place in the KnightMare Brigade.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-stormfront/13682/1",
+    "identifier": "PTC forum, E-Wrestling, post 147029",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-04-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "royal-highland-centre-edinburgh"
+ },
+ {
+  "id": "4ww-stormfront-2005-05-09-preview",
+  "type": "show",
+  "name": "StormFront, 9 May 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-05-09",
+   "precision": "exact",
+   "source": "The post's own closing line, \"Tune in on May 9th\", in a post dated 3 May 2005 (PTC forum post 148164)."
+  },
+  "city": "Glasgow, Scotland",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The card for the Glasgow StormFront, two events before Maelstrom VII. MC Mike meets Jacob Knight; Sekhet defends the Tempest Title against Mimic; Shiek Nasty and Steve Owens meet BodyCount with an East Wind Title shot at Maelstrom VII at stake; Ukyo Kushinaga meets YTO Rob Givens; Rustin Slade meets Paul Williams; West Wind Champion Draven Lox meets Rylinroth, who names the gimmick; and Triple L and Shawn Singleton meet Syckle and TJ Anderson.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-stormfront/13772/1",
+    "identifier": "PTC forum, E-Wrestling, post 148164",
+    "accession": "0160"
+   },
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-stormfront-results/13921/1",
+    "identifier": "PTC forum, E-Wrestling, post 149966",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-05-09-preview.html",
+    "note": "The card as posted to the PTC forum."
+   },
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-05-09-results-post.html",
+    "note": "The results as posted to the PTC forum."
+   }
+  ]
+ },
+ {
+  "id": "4ww-maelstrom-7-2005-preview",
+  "type": "show",
+  "name": "Maelstrom VII: All The King's Men, 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005",
+   "precision": "year",
+   "source": "The card names no date; the post is dated 29 May 2005 (PTC forum post 151722), and a post of 17 May 2005 (PTC forum post 149966) calls Maelstrom VII two weeks away."
+  },
+  "venue": "The London Arena",
+  "city": "London, England",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card for the seventh Maelstrom. TJ Anderson meets Mimic in an opening qualifier for the Eye of the Tempest match; East Wind Champions Kyo Kushinaga and Paul Williams defend in a tables, ladders and chairs match against BodyCount and FutureShock; South Wind Champion Syckle, Tempest Champion Sekhet, Shawn Singleton and a fourth entrant meet in the first title unification match; Rustin Slade meets Lincoln Frink in a Beautification Match; West Wind Champion Rylinroth meets Draven Lox in a scaffolding match; Luscious Lady Luck meets Patti Anderson-McClancy in an Indecent Proposal Match; and Kyo Kushinaga, 4 Winds Champion YTO Rob Givens and Syckle meet in an All the King's Men match for the vacant North Wind Title.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-presents-maelstrom-7-all-the-kings-men/14041/1",
+    "identifier": "PTC forum, E-Wrestling, post 151722",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/maelstrom-7-2005-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "london-arena"
+ },
+ {
+  "id": "4ww-stormfront-2005-08-01-preview",
+  "type": "show",
+  "name": "StormFront, 1 August 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-08-01",
+   "precision": "exact",
+   "source": "The card's own heading, \"for August 1st, 2005\", in a post dated 28 July 2005 (PTC forum post 160429)."
+  },
+  "venue": "The Colonial Center",
+  "city": "Columbia, SC",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "A South Wind Title scramble opens the card (Ray Owens, Scarab, Orchid, Blaise McClancy, Ukyo Kushinaga and more); YTO Rob Givens meets TJ Anderson; Sekhet and a mystery partner, Neon Genesis and LuchaSoccer meet in an East Wind contender scramble; Patti Anderson-McClancy meets Keiko Yoshimoto in a Kataki match; Kyo Kushinaga meets Kris Kanton; North Wind Champion Syckle meets Rustin Slade; and West Wind Champion Draven Lox defends against Shawn Singleton in a falls count anywhere Texas death match.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4ww-stoooorrmmmm-froooonnnnttt/14813/1",
+    "identifier": "PTC forum, E-Wrestling, post 160429",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-08-01-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "colonial-center"
+ },
+ {
+  "id": "4ww-stormfront-2005-08-23-preview",
+  "type": "show",
+  "name": "StormFront, 23 August 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-08-23",
+   "precision": "exact",
+   "source": "The post's own heading, \"StormFront 8/23/05\", dated 14 August 2005 (PTC forum post 162310)."
+  },
+  "venue": "Charleston Civic Center",
+  "city": "Charleston, WV",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "Neon Genesis, Hot Pink, Theater of Pain and LuchaSoccer meet in an opening fatal four-way tag match; Black Orchid meets Andi the Magnificent; Ray Owens, Scarab and Draven Lox meet in a triple threat; Martyr meets Rustin Slade; Sekhet and Min Takahashi meet Future Shock for the East Wind Titles; Patti Anderson-McClancy meets Hope Clarkson; and North Wind Champion Syckle puts his title against Kris Kanton's \"Legend\" name in the first Emergency Room Match.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/predictions-4ww-stormfront-8-23-05/15020/1",
+    "identifier": "PTC forum, E-Wrestling, post 162310",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-08-23-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "charleston-civic-center"
+ },
+ {
+  "id": "4ww-stormfront-2005-09-13-preview",
+  "type": "show",
+  "name": "StormFront, 13 September 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-09-13",
+   "precision": "exact",
+   "source": "The post's own opening line, \"Tuesday 13th September 2005\", in a post dated 7 September 2005 (PTC forum post 164745)."
+  },
+  "venue": "Stephen C. O'Connell Center",
+  "city": "Gainesville, FL",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's first show since the rebuild, written up with mock student interviews. Arch Angel meets Keiko Yoshimoto; Patti Anderson-McClancy and Black Orchid meet Neon Genesis in an East Wind Title tournament quarter final; Sekhet defends her unified title against Andi the Magnificent and Kris Kanton; Ray Owens meets Scarab; Martyr and Shawn Singleton meet Lucha Soccer in the other quarter final; and Kyo Kushinaga and Min Takahashi meet Draven Lox and Syckle in the main event.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/4wws-stormfront-13-9-05/15246/1",
+    "identifier": "PTC forum, E-Wrestling, post 164745",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-09-13-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "stephen-c-oconnell-center-gainesville"
+ },
+ {
+  "id": "4ww-west-v-fnord-i-quit-west-wind-title",
+  "type": "show",
+  "name": "StormFront: Chris West against Fnord, I Quit match for the West Wind Championship",
+  "promotion": "4ww",
+  "date": {
+   "date": "unknown",
+   "precision": "unknown",
+   "source": "The write-up (PTC forum post 64914) names StormFront ('Welcome back to StormFront') but prints no date or venue; Fnord is the West Wind Champion in it, a reign the fed's record has from Maelstrom II (December 2003) to Maelstrom III (March 2004)."
+  },
+  "no_appearances_reason": "A match write-up on the forum: appearances are not written from it.",
+  "notes": "An I Quit match for the West Wind Championship on StormFront as a writer set it down on the PTC forum: Chris West (a forklift with a dumpster of weapons) against champion Fnord (of Four Random Guys), fought through the arena, the parking lot and a restaurant kitchen; Chris West says I quit after Fnord's electrified wires, Fnord keeping the title, Dark Angel attacks West after the bell and Fnord's stablemates help West up.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/match-writing-showcase/6352/9",
+    "identifier": "PTC forum, E-Wrestling, post 64914",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/4ww-west-v-fnord-i-quit-match-west-wind-title.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ]
+ },
+ {
+  "id": "4ww-stormfront-2005-10-10-preview",
+  "type": "show",
+  "name": "StormFront, 10 October 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005-10-10",
+   "precision": "exact",
+   "source": "The thread's own title, \"Stormfront 10/10/05\", in a post dated 5 October 2005 (PTC forum post 167699)."
+  },
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The last StormFront before Maelstrom VIII. Archangel meets Ray Owens; Zane Ozz meets Scarab in a return match; Black Orchid and Patti Anderson meet Shawn Singleton and Martyr, and Sekhet and Min Takahashi meet Firey Passion, in the East Wind Title tournament semi finals; Chris West meets Kris Kanton in a hardcore return match; Kyo Kushinaga meets Fnord; and Draven Lox meets Rustin Slade in the first West Wind Shoot Out, with Singleton picking the special guest referee.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/predications-stormfront-10-10-05/15529/1",
+    "identifier": "PTC forum, E-Wrestling, post 167699",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/stormfront-2005-10-10-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ]
+ },
+ {
+  "id": "4ww-maelstrom-8-2005-preview",
+  "type": "show",
+  "name": "Maelstrom VIII: Down and Dirty, 2005 (preview)",
+  "promotion": "4ww",
+  "date": {
+   "date": "2005",
+   "precision": "year",
+   "source": "The card names no date; the post is dated 21 October 2005 (PTC forum post 169565) and a post of 5 October 2005 (PTC forum post 167699) calls the 10 October StormFront the last before Maelstrom VIII."
+  },
+  "venue": "The Georgia Dome",
+  "city": "Atlanta, GA",
+  "no_appearances_reason": "A preview announced in advance; the post states no result.",
+  "notes": "The 4WW's card for the eighth Maelstrom, live from the Georgia Dome. Joseph Morales meets Mary Anne Candler in an Evening Wear Match with Matt Cummings and Nathaniel Essex on commentary; Ray Owens meets Kory Matthews; eight men, Draven Lox, Chris West, Zane Ozz, Scarab, Archangel, Eddie B., TJ Anderson and Martyr, meet in the Revolver Match for the West Wind Title number-one contendership; Black Orchid and Patti Anderson-McClancy meet Sekhet and Min Takahashi for the vacant East Wind Titles; Patti Anderson-McClancy meets Sekhet for the South Wind Title under Pure Wrestling Rules with Todd Dream as special guest referee; Fnord meets Andi the Magnificent for the South Wind number-one contendership; Rustin Slade meets Shawn Singleton for the West Wind Title in a Ladder of Success Match; Luscious Lady Luck meets Keiko Yoshimoto; the winners of the Rising Star Challenge are to be revealed; and Kyo Kushinaga meets Syckle for the North Wind Title in a Buried Alive Match.",
+  "sources": [
+   {
+    "kind": "forum",
+    "url": "https://forum.ewmuseum.org/t/predications-maelstron-xiii-down-dirty/15673/1",
+    "identifier": "PTC forum, E-Wrestling, post 169565",
+    "accession": "0160"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/4ww/archive/maelstrom-8-2005-preview.html",
+    "note": "The card as posted to the PTC forum."
+   }
+  ],
+  "venue_id": "georgia-dome"
+ }
+]

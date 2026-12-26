@@ -1,0 +1,156 @@
+[
+ {
+  "id": "tdw-1999-the-eliminator-1999-07-06",
+  "type": "show",
+  "name": "The Eliminator",
+  "promotion": "tdw-1999",
+  "page": "/promotions/tdw-1999/archive/tdw-the-eliminator-1999-07-06.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-07-06",
+   "precision": "exact",
+   "source": "The posting date of the card's own post, 6 July 1999; the card names no other date."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/tdw-1999/archive/tdw-the-eliminator-1999-07-06.html",
+    "note": "The fed's own post of the card, served whole: round two and the final told in full, round one by its winners only."
+   }
+  ],
+  "city": "Cincinnati",
+  "notes": "The card of the fed's first pay-per-view, posted on 6 July 1999: an eight-wrestler single-elimination tournament for the new Universal Belt, which the owner announces as his gift. The commissioner rules out all interference and brings the owner's bodyguard to enforce it. Round one gives only the winners, John Taylor, Da Man, Wolfe and Blade; John Taylor beats Da Man and Wolfe beats Blade in round two, and Wolfe pins John Taylor in the final to become the Universal Champion. The owner speaks to a Cincinnati crowd before the final, and a Hardcore Title and a League belt are named but not contested.",
+  "appearances": [
+   {
+    "who": "rage-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "john-taylor-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "savage-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "da-man-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "wolfe-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "lunatic-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "blade-tdw-1999",
+    "kind": "match"
+   },
+   {
+    "who": "casey-jones-tdw-1999",
+    "kind": "match"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "rage-tdw-1999"
+     ],
+     [
+      "john-taylor-tdw-1999"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "note": "First round of the tournament. John Taylor defeats Rage by pinfall with The Ninja Rising Star as the time limit is almost up."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "savage-tdw-1999"
+     ],
+     [
+      "da-man-tdw-1999"
+     ]
+    ],
+    "winner_side": 1,
+    "note": "First round of the tournament, told by its winner only. Da Man wins a return match after having lost to Savage for the Hardcore Title."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "wolfe-tdw-1999"
+     ],
+     [
+      "lunatic-tdw-1999"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "First round of the tournament, told by its winner only. Wolfe wins easily; the writer thinks the match was rigged, with only one move, The Equalizer."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "blade-tdw-1999"
+     ],
+     [
+      "casey-jones-tdw-1999"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "First round of the tournament, told by its winner only. Blade wins a hard-fought match; the writer says Casey Jones will not win the tournament."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "john-taylor-tdw-1999"
+     ],
+     [
+      "da-man-tdw-1999"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "note": "Second round. John Taylor defeats Da Man by pinfall with The Ninja Rising Star, after a figure four lock, work on the knee and a moonsault from the middle rope."
+   },
+   {
+    "order": 6,
+    "sides": [
+     [
+      "blade-tdw-1999"
+     ],
+     [
+      "wolfe-tdw-1999"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "note": "Second round. Wolfe defeats Blade by pinfall, rolling Blade's Punisher over into a reverse cradle."
+   },
+   {
+    "order": 7,
+    "sides": [
+     [
+      "john-taylor-tdw-1999"
+     ],
+     [
+      "wolfe-tdw-1999"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "title": "universal-belt-tdw-1999",
+    "title_change": true,
+    "note": "Final of the tournament for the Universal Belt. Wolfe defeats John Taylor by pinfall after a full nelson and The Pleader, and is named the Universal Champion; the referee is distracted by someone in the crowd and has the bodyguard clear them out."
+   }
+  ]
+ }
+]

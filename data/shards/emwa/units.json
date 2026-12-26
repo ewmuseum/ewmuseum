@@ -1,0 +1,225 @@
+[
+ {
+  "id": "age-of-apocalypse-emwa",
+  "type": "unit",
+  "name": "Age of Apocalypse",
+  "unit_kind": "stable",
+  "aka": [
+   "AoA"
+  ],
+  "caption": "Iceman's stable of Hal Harrison, Scott Nash and Jack Diamond, all four on the Lords of the Ring VI card, who take the World Title there and the Tag Team Titles in Hiroshima: three of the EMWA's five belts, by Iceman's count.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "members": 4
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "emwa",
+    "first_seen": "1998-09-27",
+    "last_seen": "1998-10-10",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/emwa/archive/lords-of-the-ring-vi-part-1-1998-09-27.html; /promotions/emwa/archive/lords-of-the-ring-vi-part-3-1998-09-27.html; /promotions/emwa/archive/saturday-night-mayhem-part-3-1998-10-03.html; /promotions/emwa/archive/saturday-night-mayhem-part-1-1998-10-10.html; /promotions/emwa/archive/saturday-night-mayhem-part-2-1998-10-10.html; /promotions/emwa/archive/saturday-night-mayhem-part-3-1998-10-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Iceman",
+    "character_id": "iceman-emwa"
+   },
+   {
+    "name": "Hal Harrison",
+    "character_id": "hal-harrison-emwa"
+   },
+   {
+    "name": "Scott Nash",
+    "character_id": "scott-nash-emwa"
+   },
+   {
+    "name": "Jack Diamond",
+    "character_id": "jack-diamond-emwa"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "aoa-swa-seltor"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this EMWA group of 1998 to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "saturday-nightmares-emwa",
+  "type": "unit",
+  "name": "The Saturday Nightmares",
+  "unit_kind": "stable",
+  "caption": "Tag Team Champions Jon Shark and Nicky Rogers, with Kyle Hunnings, who promise it will hurt all night long and lose the belts to the Age of Apocalypse in Hiroshima.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "members": 3
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "emwa",
+    "first_seen": "1998-10-03",
+    "last_seen": "1998-10-10",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/emwa/archive/saturday-night-mayhem-part-1-1998-10-03.html; /promotions/emwa/archive/saturday-night-mayhem-part-3-1998-10-10.html",
+    "entrance_music": {
+     "verbatim": "\"Saturday Night's All Right for Fighting\"",
+     "title": "Saturday Night's All Right for Fighting"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Jon Shark",
+    "character_id": "jon-shark-emwa"
+   },
+   {
+    "name": "Nicky Rogers",
+    "character_id": "nicky-rogers-emwa"
+   },
+   {
+    "name": "Kyle Hunnings",
+    "character_id": "kyle-hunnings-emwa"
+   }
+  ]
+ },
+ {
+  "id": "dark-horsemen-emwa",
+  "type": "unit",
+  "name": "The Dark Horsemen",
+  "unit_kind": "stable",
+  "caption": "The Unforgiven's group with Kevin and Chris Harris, unveiled in Hiroshima as a brotherhood that is all for the fans, with an open invitation to Nicolas Vasgani.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "members": 3
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "emwa",
+    "first_seen": "1998-10-10",
+    "last_seen": "1998-10-10",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/emwa/archive/saturday-night-mayhem-part-2-1998-10-10.html; /promotions/emwa/archive/saturday-night-mayhem-part-3-1998-10-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "The Unforgiven",
+    "character_id": "the-unforgiven-emwa"
+   },
+   {
+    "name": "Kevin Harris",
+    "character_id": "kevin-harris-emwa"
+   },
+   {
+    "name": "Chris Harris",
+    "character_id": "chris-harris-emwa"
+   }
+  ]
+ },
+ {
+  "id": "harris-brothers-emwa",
+  "type": "unit",
+  "name": "The Harris Brothers",
+  "unit_kind": "tag-team",
+  "caption": "Kevin and Chris Harris, out of the broken-up Canadian Connection, who start the Little People in Yokohama, give it up within a week for the Dark Horsemen and lose to Dark and Dangerous by disqualification.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "members": 2
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "emwa",
+    "first_seen": "1998-10-03",
+    "last_seen": "1998-10-10",
+    "role": "tag team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/emwa/archive/saturday-night-mayhem-part-2-1998-10-03.html; /promotions/emwa/archive/saturday-night-mayhem-part-3-1998-10-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Kevin Harris",
+    "character_id": "kevin-harris-emwa"
+   },
+   {
+    "name": "Chris Harris",
+    "character_id": "chris-harris-emwa"
+   }
+  ]
+ },
+ {
+  "id": "little-people-emwa",
+  "type": "unit",
+  "name": "The Little People",
+  "unit_kind": "stable",
+  "caption": "The stable Kevin and Chris Harris announce in Yokohama for anyone left out of main events and house shows; a week later the Unforgiven says Kevin has decided against it.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "members": 2
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "emwa",
+    "first_seen": "1998-10-03",
+    "last_seen": "1998-10-10",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/emwa/archive/saturday-night-mayhem-part-2-1998-10-03.html; /promotions/emwa/archive/saturday-night-mayhem-part-2-1998-10-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Kevin Harris",
+    "character_id": "kevin-harris-emwa"
+   },
+   {
+    "name": "Chris Harris",
+    "character_id": "chris-harris-emwa"
+   }
+  ]
+ }
+]

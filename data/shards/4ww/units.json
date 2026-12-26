@@ -1,0 +1,559 @@
+[
+ {
+  "id": "featured-attraction-4ww",
+  "type": "unit",
+  "name": "Featured Attraction",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jerms",
+    "character_id": "jerms-4ww"
+   },
+   {
+    "name": "Mike Marvelous",
+    "character_id": "mike-marvelous-4ww"
+   },
+   {
+    "name": "Todd Dream",
+    "character_id": "todd-dream-4ww"
+   },
+   {
+    "name": "Sean Summers",
+    "character_id": "sean-summers-4ww"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2003-10",
+    "last_seen": "2004",
+    "role": "East Wind Tag Team Champions",
+    "source": "the fed's own Maelstrom I, Maelstrom II and Maelstrom III cards, and its own 2004 awards ballot, which bills the team \"Featured Attraction (Jerms & Mike Marvelous)\""
+   }
+  ],
+  "caption": "The group that formed at the end of Maelstrom I, when Sean Summers raised Todd Dream's and Mike Marvelous' hands over a beaten Jaime, and that held the East Wind Tag Team Championship into 2004 before losing the Childress charter that protected it.",
+  "caption_asof": {
+   "written": "2026-08-23",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "future-shock-4ww",
+  "type": "unit",
+  "name": "FutureShock",
+  "aka": [
+   "Future Shock"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Blaise McClancy",
+    "character_id": "blaise-mcclancy-4ww"
+   },
+   {
+    "name": "Ukyo Kushinaga",
+    "character_id": "ukyo-kushinaga-4ww"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2004",
+    "last_seen": "2005",
+    "role": "East Wind Tag Team Champions",
+    "source": "the fed's own Official 4WW Title History thread and its own 2004 awards ballot"
+   },
+   {
+    "promotion": "gcw-gcwonline-2001",
+    "first_seen": "2007-02-10",
+    "last_seen": "2007-02-10",
+    "roles": [
+     "wrestler"
+    ],
+    "finisher": "The Future Shock",
+    "entrance_music": {
+     "verbatim": "'Don't Stop' by Disturbed",
+     "title": "Don't Stop",
+     "artist": "Disturbed"
+    },
+    "grade": "primary-source",
+    "source": "Global Championship Wrestling's own backstage database (accession 0159) — its own biography card and its own appearance record: 1 match and 0 segment appearances over 1 of its cards",
+    "note": "Its whole period in this federation, from the federation's own record: 1 appearances over 1 shows, 2007-02-10 to 2007-02-10. 4 roleplay(s) of its own under this card."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Shares a name with future-shock-napw (NAPW). A generic archetype name the registry expects to recur. Filed as a separate 4WW entity per the no-auto-merge rule; the question is open in data/review-queue.json.",
+    "with": []
+   },
+   {
+    "assertion": "merged",
+    "grade": "primary-source",
+    "with": [],
+    "note": "Global Championship Wrestling's own biography card (accession 0159) is this record: the same character carried by its own hand into a fourth federation's record."
+   }
+  ],
+  "caption": "Blaise McClancy and Ukyo Kushinaga, who won a mini tournament at Maelstrom 4 for the vacated East Wind Tag Team Championships and were still one of only two teams left in the division when the fed polled its own members about scrapping the belts.",
+  "caption_asof": {
+   "written": "2026-08-23",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "ego-trip-4ww",
+  "type": "unit",
+  "name": "Ego Trip",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Ritoru Joufu",
+    "character_id": "ritoru-joufu-4ww"
+   },
+   {
+    "name": "Todd Dream",
+    "character_id": "todd-dream-4ww"
+   },
+   {
+    "name": "Syxx Figures",
+    "character_id": "syxx-figures-4ww"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2003-09",
+    "last_seen": "2003",
+    "source": "the fed's own StormFront of 14 September 2003"
+   }
+  ],
+  "caption": "The faction Ritoru Joufu rebuilt in the autumn of 2003, and which Todd Dream joined on camera by stripping off a T-shirt in the middle of a tag match to reveal its name underneath.",
+  "caption_asof": {
+   "written": "2026-08-23",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "knightmare-brigade-4ww",
+  "type": "unit",
+  "name": "The KnightMare Brigade",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Syxx Figures",
+    "character_id": "syxx-figures-4ww",
+    "eras": [
+     "4ww"
+    ]
+   },
+   {
+    "name": "Fey McClancy-Childress",
+    "character_id": "fey-mcclancy-childress-4ww",
+    "eras": [
+     "4ww"
+    ]
+   },
+   {
+    "name": "Impulse",
+    "character_id": "impulse-4ww",
+    "eras": [
+     "4ww"
+    ]
+   },
+   {
+    "name": "Fey",
+    "character_id": "fey-fomorian",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Tethra",
+    "character_id": "tethra",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Eriu",
+    "character_id": "eriu",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Sean 'The Irish Bastard' McClancy",
+    "character_id": "sean-the-irish-bastard-mcclancy",
+    "eras": [
+     "giwf",
+     "uwf"
+    ]
+   },
+   {
+    "name": "Ben Jericho",
+    "character_id": "ben-jericho",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Tremor",
+    "character_id": "tremor",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "The Prodigy",
+    "character_id": "the-prodigy",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Ronny Ramirez",
+    "character_id": "ronny-ramirez",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Rage",
+    "character_id": "rage-giwf",
+    "eras": [
+     "giwf"
+    ]
+   },
+   {
+    "name": "Thomas McClancy",
+    "character_id": "thomas-mcclancy",
+    "eras": [
+     "uwf"
+    ]
+   },
+   {
+    "name": "Patrick McClancy",
+    "character_id": "patrick-mcclancy",
+    "eras": [
+     "uwf"
+    ]
+   },
+   {
+    "name": "Corporal Punishment",
+    "character_id": "corporal-punishment",
+    "eras": [
+     "uwf"
+    ]
+   },
+   {
+    "name": "Ruff Ryder",
+    "character_id": "ruff-ryder",
+    "eras": [
+     "uwf"
+    ]
+   },
+   {
+    "name": "Seymour Almasy",
+    "character_id": "seymour-almasy",
+    "eras": [
+     "uwf"
+    ]
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2003-07",
+    "last_seen": "2005",
+    "source": "the fed's own show scripts; Fey names the stable on air at Tempest, 17 July 2003"
+   },
+   {
+    "promotion": "giwf",
+    "first_seen": "1999-10-31",
+    "last_seen": "2000",
+    "role": "stable — formed at Halloween Hell 1999 as Fey's stable, its base her brothers the Fomorians and Bres with Unforgiven Jackson; Tremor walked with it that November, Ronny Ramirez joined in 2000, and by Stable Wars II it counted Bres, the Fomorians, the Prodigy, Ramirez and Rage, re-forming on that night's card",
+    "source": "/promotions/giwf/archive/halloween-hell-99.html; /promotions/giwf/archive/global-1999-11-10.html; /promotions/giwf/archive/global-2000-03-08.html; /promotions/giwf/archive/suicide-2000-04-02.html; /promotions/giwf/archive/stable-wars-2-2000.html",
+    "grade": "primary-source"
+   },
+   {
+    "promotion": "uwf",
+    "first_seen": "2004-06-30",
+    "last_seen": "2004-09-01",
+    "role": "stable — returned at Stable Wars VI under the Irish Bastard McClancy with his twin brothers and Corporal Punishment, took in Ruff Ryder in July, and at Terror in Tokyo (15 August 2004) accepted Seymour Almasy into its fold",
+    "source": "/promotions/uwf/archive/stable-wars-6-2004.html; /promotions/uwf/rp/promo-521.html; /promotions/uwf/archive/sas-2004-07-11.html; /promotions/uwf/archive/terror-in-tokyo-2004.html; /promotions/uwf/archive/wnu-2004-09-01.html",
+    "grade": "primary-source"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "nightmare-napw"
+    ],
+    "note": "\"The KnightMare Brigade\" normalizes against NAPW's own \"The Nightmare\". A stable name against a wrestler's. Recorded so the mint guard's own decorated-aka check does not resurface it."
+   },
+   {
+    "assertion": "merged",
+    "grade": "primary-source",
+    "with": [],
+    "note": "One stable across federations, not three of one name. The GIWF's own Halloween Hell card (31 October 1999) stages its founding as Fey's stable, with her brothers the Fomorians and Bres. UWF's own Stable Wars VI commentary (30 June 2004) says the McClancys “were in the KnightMare Brigade in all but one federation it's been in” and plan a faction of it in the UWF; the stable's own UWF promo of 8 July 2004 calls it “now in two federations” at once and says it “'as been in now 5 federations”. In 4 Winds Wrestling it is Fey McClancy-Childress' stable, named on air at Tempest (17 July 2003), and the UWF's Stable Wars VI commentary calls Childress the McClancys' brother-in-law. Membership is recorded by era, as each federation's own cards name it."
+   }
+  ],
+  "caption": "A McClancy family stable across three federations: formed in the GIWF at Halloween Hell 1999 as Fey's stable around her brothers, the Fomorians and Bres, the reason 4 Winds Wrestling's first champion was jumped from behind on the night he won the belt, and back in the UWF in 2004 under Bres, now the Irish Bastard McClancy, where Seymour Almasy joined it at Terror in Tokyo.",
+  "caption_asof": {
+   "written": "2026-10-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 3,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 28,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "shadows-ascension-4ww",
+  "type": "unit",
+  "name": "Shadows Ascension",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Tarrant",
+    "character_id": "tarrant-4ww"
+   },
+   {
+    "name": "Patti Anderson",
+    "character_id": "patti-anderson-4ww"
+   },
+   {
+    "name": "Bullet",
+    "character_id": "bullet-4ww"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2004",
+    "last_seen": "2005",
+    "source": "the fed's own 2004 awards ballot"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-shadow-xuw"
+    ],
+    "note": "\"Shadows Ascension\" normalizes against XUW's own \"The Shadow\". A stable name against a wrestler's. Recorded so the mint guard's own decorated-aka check does not resurface it."
+   }
+  ],
+  "caption": "The stable Tarrant formed in 2004, in an angle the fed nominated for its own Angle of the Year alongside the two members its ballot names joining it.",
+  "caption_asof": {
+   "written": "2026-08-23",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "perfect-pleasure-4ww",
+  "type": "unit",
+  "name": "Perfect Pleasure",
+  "aka": [
+   "Perfect Pleaser"
+  ],
+  "unit_kind": "tag-team",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2003-12",
+    "last_seen": "2004",
+    "source": "the fed's own Maelstrom II and Maelstrom III cards"
+   }
+  ],
+  "caption": "The tag team Featured Attraction beat to keep the East Wind Tag Team Championship at Maelstrom III.",
+  "caption_asof": {
+   "written": "2026-08-23",
+   "author": "ai"
+  }
+ },
+ {
+  "id": "firey-passion-4ww",
+  "type": "unit",
+  "name": "Firey Passion",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Keiko Yoshimoto",
+    "character_id": "keiko-yoshimoto-4ww"
+   },
+   {
+    "name": "Hope Marie Clarkson",
+    "character_id": "hope-marie-clarkson-4ww"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2006",
+    "last_seen": "2006",
+    "role": "tag team — billed as a tag-title contender",
+    "source": "PTC forum, 4WW, thread \"[IC] Ask the Samurai-Rita\", 1 Mar 2006"
+   },
+   {
+    "promotion": "gcw-gcwonline-2001",
+    "first_seen": "2007-02-08",
+    "last_seen": "2007-04-05",
+    "roles": [
+     "wrestler"
+    ],
+    "finisher": "The Peral Harbor",
+    "entrance_music": {
+     "verbatim": "Firestorm by Criss Angel",
+     "title": "Firestorm",
+     "artist": "Criss Angel"
+    },
+    "grade": "primary-source",
+    "source": "Global Championship Wrestling's own backstage database (accession 0159) — its own biography card and its own appearance record: 2 match and 1 segment appearances over 3 of its cards",
+    "note": "Its whole period in this federation, from the federation's own record: 3 appearances over 3 shows, 2007-02-08 to 2007-04-05. 4 roleplay(s) of its own under this card."
+   }
+  ],
+  "caption": "Firey Passion, the 4 Winds Wrestling team of Keiko Yoshimoto and Hope Marie Clarkson, held the GCW Tag Team Championship from 14 January 2007 and appeared on 3 GCW cards from 8 February 2007 to 5 April 2007.",
+  "caption_asof": {
+   "written": "2026-09-30",
+   "evidence": {
+    "tenures": 2,
+    "appearances": 0,
+    "reigns": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 1
+   },
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "merged",
+    "grade": "primary-source",
+    "with": [],
+    "note": "Global Championship Wrestling's own biography card (accession 0159) is this record: the same character carried by its own hand into a fourth federation's record. Its Other Feds field on that card reads, verbatim: “4 Winds, Divas Unleashed”."
+   }
+  ]
+ },
+ {
+  "id": "grave-revolution-4ww",
+  "type": "unit",
+  "name": "Grave Revolution",
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2005-10-05",
+    "last_seen": "2005-10-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable — named on 2 served 4WW pages from the PTC forum",
+    "grade": "primary-source",
+    "source": "PTC forum, 2 served card pages of the 4WW, 2005-10-05 to 2005-10-21 (stormfront-2005-10-10-preview; maelstrom-8-2005-preview) — accession 0160"
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "kyo-kushinaga-4ww"
+   },
+   {
+    "character_id": "sekhet-4ww"
+   },
+   {
+    "character_id": "min-takahashi-4ww"
+   },
+   {
+    "character_id": "andi-the-magnificent-4ww"
+   },
+   {
+    "character_id": "scarab-4ww"
+   }
+  ],
+  "notes": "Minted from its billing on 2 served 4WW forum pages. The Maelstrom VIII card names Kyo Kushinaga, Sekhet, Min Takahashi, Andi the Magnificent and Scarab as the Grave Revolution; the 10 October StormFront card sets it (the GR) against the Knightmare Brigade.",
+  "caption": "The faction of Kyo Kushinaga, Sekhet, Min Takahashi, Andi the Magnificent and Scarab, billed in October 2005 against Syckle's Knightmare Brigade ahead of the Buried Alive match for the North Wind Title at Maelstrom VIII.",
+  "caption_asof": {
+   "author": "ai"
+  }
+ },
+ {
+  "id": "neon-genesis-4ww",
+  "type": "unit",
+  "name": "Neon Genesis",
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2005-10-05",
+    "last_seen": "2005-10-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team — named on 2 served 4WW pages from the PTC forum",
+    "grade": "primary-source",
+    "source": "PTC forum, 2 served card pages of the 4WW, 2005-10-05 to 2005-10-21 (stormfront-2005-10-10-preview; maelstrom-8-2005-preview) — accession 0160"
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [],
+  "membership_unknown": true,
+  "notes": "Minted from its billing on 2 served 4WW forum pages. Neither page names the team's members.",
+  "caption": "A tag team of the 4WW's 2005 East Wind Title tournament, beaten by Black Orchid and Patti Anderson in the quarter final by disqualification after Triple L attacked Black Orchid.",
+  "caption_asof": {
+   "author": "ai"
+  }
+ },
+ {
+  "id": "unstable-4ww",
+  "type": "unit",
+  "name": "Unstable",
+  "tenures": [
+   {
+    "promotion": "4ww",
+    "first_seen": "2005-10-05",
+    "last_seen": "2005-10-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "stable — named on 2 served 4WW pages from the PTC forum",
+    "grade": "primary-source",
+    "source": "PTC forum, 2 served card pages of the 4WW, 2005-10-05 to 2005-10-21 (stormfront-2005-10-10-preview; maelstrom-8-2005-preview) — accession 0160"
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "chris-west-4ww"
+   },
+   {
+    "character_id": "kris-kanton-4ww"
+   },
+   {
+    "character_id": "zane-ozz-4ww"
+   }
+  ],
+  "notes": "Minted from its billing on 2 served 4WW forum pages. The 10 October StormFront card says Chris West and Kris Kanton were once in a stable called UnStable; the Maelstrom VIII card says Zane Ozz and Chris West, back from the closed WoC, boast that Unstable is back.",
+  "caption": "The stable Chris West and Kris Kanton once shared, which West and Zane Ozz said was back when they returned to the 4WW from the closed WoC in 2005, before West and Kanton met in a hardcore match on the 10 October StormFront.",
+  "caption_asof": {
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "unstable-elw-east-league-2002"
+    ],
+    "note": "A unit of this wing: another wing's unit of the same name is its own record; no document ties the two together."
+   }
+  ]
+ }
+]

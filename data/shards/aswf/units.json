@@ -1,0 +1,171 @@
+[
+ {
+  "id": "the-golden-dommers-aswf",
+  "type": "unit",
+  "name": "The Golden Dommers",
+  "aka": [
+   "Golden Dommers"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Rockne",
+    "character_id": "rockne-aswf"
+   },
+   {
+    "name": "Gipper",
+    "character_id": "gipper-aswf"
+   }
+  ],
+  "caption": "A tag team billed from Notre Dame who challenged the Convicts on 30 June 1998.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "aswf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-06-30",
+    "last_seen": "1998-06-30",
+    "grade": "primary-source",
+    "source": "/promotions/aswf/archive/aswf-tuesday-terror-1998-07-01.html",
+    "note": "Ran to the ring to do push-ups and challenge the Convicts, with a two-week servitude on the line either way, and fought them to a double disqualification.",
+    "hometown": "Notre Dame",
+    "entrance_music": {
+     "verbatim": "The Notre Dame fight song",
+     "title": "The Notre Dame fight song"
+    }
+   }
+  ]
+ },
+ {
+  "id": "the-convicts-aswf",
+  "type": "unit",
+  "name": "The Convicts",
+  "aka": [
+   "Convicts"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Bane",
+    "character_id": "bane-aswf"
+   },
+   {
+    "name": "Tiny",
+    "character_id": "tiny-aswf"
+   }
+  ],
+  "caption": "A tag team billed as recently escaped from prison, 30 June 1998.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "aswf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-06-30",
+    "last_seen": "1998-06-30",
+    "grade": "primary-source",
+    "source": "/promotions/aswf/archive/aswf-tuesday-terror-1998-07-01.html",
+    "note": "Accepted the Golden Dommers' challenge, walked out slowly and mooned them, and fought them to a double disqualification through the crowd and backstage."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-convicts-wfw"
+    ],
+    "note": "Recorded distinct, not merged: the same billing stands on other holdings, and the card this row rests on gives nothing that ties them together, so the question is not settled."
+   }
+  ]
+ },
+ {
+  "id": "the-outcasts-aswf",
+  "type": "unit",
+  "name": "The Outcasts",
+  "aka": [
+   "Outcasts"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "The Cuban",
+    "character_id": "the-cuban-aswf"
+   },
+   {
+    "name": "Cool Cat Gonzalez",
+    "character_id": "cool-cat-gonzalez-aswf"
+   },
+   {
+    "name": "The Crow",
+    "character_id": "the-crow-aswf"
+   },
+   {
+    "name": "Rammstein",
+    "character_id": "rammstein-aswf"
+   }
+  ],
+  "caption": "The stable that broke up the main event of 30 June 1998 and left the Cuban without a win.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "aswf",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-06-30",
+    "last_seen": "1998-06-30",
+    "grade": "primary-source",
+    "source": "/promotions/aswf/archive/aswf-tuesday-terror-1998-07-01.html",
+    "note": "Put Big Dawg Johnson in a portable toilet, offered Jacknife a shirt and broke up the main event, where Rammstein's mace brought the disqualification."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-outcasts-iwo-online",
+     "the-outcasts-vxw"
+    ],
+    "note": "Recorded distinct, not merged: the same billing stands on other holdings, and the card this row rests on gives nothing that ties them together, so the question is not settled."
+   }
+  ]
+ }
+]

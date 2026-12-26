@@ -1,0 +1,65 @@
+[
+ {
+  "id": "the-scilians-aswf-rspwf-1995",
+  "name": "The Scilians",
+  "tenures": [
+   {
+    "promotion": "aswf-rspwf-1995",
+    "first_seen": "1995-11-14",
+    "source": "/promotions/aswf-rspwf-1995/archive/coming-tomorrow-1995-11-14.html"
+   }
+  ],
+  "caption": "A tag team billed in the second match of the federation's first card, against The Midnight Rockers.",
+  "caption_asof": {
+   "written": "2026-12-04",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  },
+  "type": "unit",
+  "membership_unknown": true
+ },
+ {
+  "id": "the-midnight-rockers-aswf-rspwf-1995",
+  "name": "The Midnight Rockers",
+  "tenures": [
+   {
+    "promotion": "aswf-rspwf-1995",
+    "first_seen": "1995-11-14",
+    "source": "/promotions/aswf-rspwf-1995/archive/coming-tomorrow-1995-11-14.html"
+   }
+  ],
+  "caption": "A tag team billed in the second match of the federation's first card, against The Scilians.",
+  "caption_asof": {
+   "written": "2026-12-04",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   },
+   "author": "ai"
+  },
+  "type": "unit",
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-midnight-rockers-wewa-alliance-2010",
+     "the-midnight-rockers-wiwf-1995"
+    ],
+    "note": "Records elsewhere carry this team name. Each of them was read as its own record; nothing in this federation's own words ties any of them to this team, and whether any is the same team is not settled, so the records stay apart."
+   }
+  ]
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "id": "the-machynes-of-wrestling-pwa-2011",
+  "type": "unit",
+  "name": "The Machynes of Wrestling",
+  "tenures": [
+   {
+    "promotion": "pwa-2011",
+    "first_seen": "2011-06-20",
+    "last_seen": "2011-08-12",
+    "grade": "primary-source",
+    "role": "tag team: PWA Tag Team Champions from 2 July to 12 August 2011",
+    "source": "promotions/pwa-2011/rp/victor-promo-segunda-cartelera-2011-06-20.html; promotions/pwa-2011/archive/segundo-show-de-pwa-2011-07-02.html; promotions/pwa-2011/archive/cuarto-show-de-pwa-2011-07-30.html; promotions/pwa-2011/archive/resultados-de-nigth-og-glory-2011-08-12.html",
+    "note": "Shaw Xtreme names himself and Icon The Machynes of Wrestling in a promo of 20 June and challenges Victor and CM Monster; the pair win the Tag Team Championships in the 2 July ladder match against them. They lose them to Victor and CM Monster at Night of Glory on 12 August."
+   }
+  ],
+  "caption": "Icon y Shaw Xtreme, que el 20 de junio de 2011 se llaman The Machynes of Wrestling y retan a Victor y CM Monster; ganan los títulos por parejas de PWA en el combate de escaleras del 2 de julio y los pierden ante ellos en Night of Glory el 12 de agosto.",
+  "caption_asof": {
+   "written": "2026-10-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Icon",
+    "character_id": "icon-pwa-2011"
+   },
+   {
+    "name": "Shaw Xtreme",
+    "character_id": "shaw-xtreme-pwa-2011"
+   }
+  ],
+  "caption_en": "Icon and Shaw Xtreme, who called themselves The Machynes of Wrestling on 20 June 2011, won the PWA Tag Team Championships in a ladder match against Victor and CM Monster on 2 July and lost them to the same pair on 12 August.",
+  "caption_en_author": "ai"
+ },
+ {
+  "id": "the-engine-pwa-2011",
+  "type": "unit",
+  "name": "The Engine",
+  "aka": [
+   "The Enghine"
+  ],
+  "tenures": [
+   {
+    "promotion": "pwa-2011",
+    "first_seen": "2011-09-21",
+    "last_seen": "2011-09-24",
+    "grade": "primary-source",
+    "role": "stable: Awesome Mizanin, Im a pEEP, John Hart and The Last Marvel",
+    "source": "promotions/pwa-2011/archive/resultados-de-pwa-gira-desde-brasil-2011-09-21.html; promotions/pwa-2011/archive/cartelera-de-pwa-desde-peru-2011-09-21.html; promotions/pwa-2011/rp/im-a-peep-promo-the-engine-el-stable-en-el-tercer-peep-show-2011-09-24.html; promotions/pwa-2011/rp/619-mysterio-promo-619mysterio-dice-adios-2011-09-24.html; promotions/pwa-2011/rp/john-hart-promo-the-john-hart-s-show-2011-09-24.html",
+    "note": "Appears on 21 September when Mizanin, The Last Marvel and 619 Mysterio beat down Shaw Xtreme and Peep, Hart and Marvel help Mizanin win the TV Championship; Hart calls Mizanin its boss; 619 Mysterio is welcomed on 24 September and quits the group the same day."
+   }
+  ],
+  "caption": "El grupo de Awesome Mizanin, Im a pEEP, John Hart y The Last Marvel, que ataca a Shaw Xtreme y consigue el campeonato de TV para Mizanin en septiembre de 2011; 619 Mysterio entra el 24 de septiembre y lo abandona ese mismo día.",
+  "caption_asof": {
+   "written": "2026-10-18",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 3,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "damon-somner-acw"
+    ],
+    "note": "Exact-name collision with unrelated records in other federations; no document ties any of them to this one. Kept distinct under the no-merge default."
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Awesome Mizanin",
+    "character_id": "awesome-mizanin-pwa-2011"
+   },
+   {
+    "name": "Im a pEEP",
+    "character_id": "im-a-peep-pwa-2011"
+   },
+   {
+    "name": "John Hart",
+    "character_id": "john-hart-pwa-2011"
+   },
+   {
+    "name": "The Last Marvel",
+    "character_id": "the-last-marvel-pwa-2011"
+   },
+   {
+    "name": "619 Mysterio",
+    "character_id": "619-mysterio-pwa-2011"
+   }
+  ],
+  "caption_en": "The stable of Awesome Mizanin, Im a pEEP, John Hart and The Last Marvel that attacked Shaw Xtreme and won Mizanin the TV Championship in September 2011, and which 619 Mysterio joined on 24 September and quit the same day.",
+  "caption_en_author": "ai"
+ },
+ {
+  "id": "team-hart-pwa-2011",
+  "type": "unit",
+  "name": "Team Hart",
+  "aka": [
+   "Team John Hart"
+  ],
+  "tenures": [
+   {
+    "promotion": "pwa-2011",
+    "first_seen": "2011-11-08",
+    "last_seen": "2011-11-30",
+    "grade": "primary-source",
+    "role": "stable: John Hart, Eviltaker and Hardy Punk, against The Engine",
+    "source": "promotions/pwa-2011/archive/resultados-de-pwa-desde-argentina-2011-11-08.html; promotions/pwa-2011/archive/cartelera-de-pwa-09-11-11-desde-colombia-2011-11-09.html; promotions/pwa-2011/rp/im-a-peep-promo-quinto-peep-show-con-hardypunk-2011-11-16.html; promotions/pwa-2011/rp/im-a-peep-promo-cartelera-de-pwa-09-11-11-desde-colombia-2011-11-16.html; promotions/pwa-2011/archive/resultados-de-pwa-desde-colombia-2011-11-18.html; promotions/pwa-2011/archive/cartelera-de-apocalipsis-desde-los-angeles-california-2011-11-21.html; promotions/pwa-2011/rp/im-a-peep-promo-cartelera-de-apocalipsis-desde-los-angeles-california-2011-11-27.html; promotions/pwa-2011/rp/hardy-punk-promo-cartelera-de-apocalipsis-desde-los-angeles-california-2011-11-30.html",
+    "note": "John Hart leaves The Engine after Peep's betrayal and, on 8 November, names Hardy Punk and Eviltaker with him in a Lethal Lockdown against Engine at Apocalipsis; billed as Team John Hart against Team Engine on the card of 21 November."
+   }
+  ],
+  "caption": "El equipo de John Hart, Eviltaker y Hardy Punk, formado en noviembre de 2011 contra The Engine para el Lethal Lockdown de Apocalipsis.",
+  "caption_en": "The team of John Hart, Eviltaker and Hardy Punk, formed in November 2011 against The Engine for the Lethal Lockdown at Apocalipsis.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-10-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 4,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "John Hart",
+    "character_id": "john-hart-pwa-2011"
+   },
+   {
+    "name": "Eviltaker",
+    "character_id": "eviltaker-pwa-2011"
+   },
+   {
+    "name": "Hardy Punk",
+    "character_id": "hardy-punk-pwa-2011"
+   }
+  ]
+ },
+ {
+  "id": "markensaurus-pwa-2011",
+  "type": "unit",
+  "name": "Markensaurus",
+  "members": [
+   {
+    "who": "willy-pwa-2011"
+   },
+   {
+    "who": "dark-javier-pwa-2011"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "pwa-2011",
+    "first_seen": "2012-05-24",
+    "last_seen": "2012-08-06",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "tag team: tag team champions from 6 August 2012",
+    "source": "promotions/pwa-2011/archive/resultados-de-unbreakable-2012-desde-north-carolina-2012-05-24.html; promotions/pwa-2011/archive/resultados-wrestlefest-i-2012-08-06.html",
+    "note": "Billed from Venezuela and Mexico with a combined weight of 600 pounds; loses the tag match at Unbreakable and wins the tag team titles from RateDX and TSPM at WrestleFest I."
+   }
+  ],
+  "caption": "La pareja bailarina formada por Willy y Dark Javier, anunciada desde Venezuela y México con 600 libras combinadas, que cae en la lucha por parejas de Unbreakable y gana los campeonatos en pareja a RateDX y TSPM en WrestleFest I.",
+  "caption_en": "The dancing tag team of Willy and Dark Javier, billed from Venezuela and Mexico at a combined 600 pounds, who lose the Unbreakable tag match and take the tag team titles from RateDX and TSPM at WrestleFest I.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  }
+ }
+]

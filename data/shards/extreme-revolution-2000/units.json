@@ -1,0 +1,91 @@
+[
+ {
+  "id": "new-pimp-nation-extreme-revolution-2000",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "New Pimp Nation",
+  "members": [
+   {
+    "name": "Keith Hampton",
+    "character_id": "keith-hampton-extreme-revolution-2000"
+   },
+   {
+    "name": "Sikamike",
+    "character_id": "euwc-sikamike"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "extreme-revolution-2000",
+    "grade": "primary-source",
+    "first_seen": "2002-11-17",
+    "last_seen": "2003-02-01",
+    "source": "promotions/extreme-revolution-2000/archive/title-history-2003-02.html; promotions/extreme-revolution-2000/archive/winner-takes-all-2002-11-17.html"
+   }
+  ],
+  "caption": "Keith Hampton and Sikamike, who took Extreme Revolution's tag team titles from Mr. PPV on WnE of 13 November 2002 and kept them at Winner Takes All.",
+  "caption_asof": {
+   "written": "2026-11-06",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "alliance-of-violence-extreme-revolution-2000",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Alliance of Violence",
+  "members": [
+   {
+    "name": "Mr. PPV",
+    "character_id": "mr-ppv-extreme-revolution-2000"
+   },
+   {
+    "name": "Sean Xtreme",
+    "character_id": "sean-xtreme-extreme-revolution-2000"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "extreme-revolution-2000",
+    "grade": "primary-source",
+    "first_seen": "2002-08-01",
+    "last_seen": "2003-02-01",
+    "source": "promotions/extreme-revolution-2000/archive/title-history-2003-02.html; promotions/extreme-revolution-2000/archive/best-of-the-best-2002-10-20.html; promotions/extreme-revolution-2000/archive/reload-2002-09-01.html; promotions/extreme-revolution-2000/archive/resurrexion-2002-08.html"
+   }
+  ],
+  "caption": "The faction of the old Extreme Revolution that Mr. PPV and Sean Xtreme re-formed in 2002, with its own world title until Pete ended it in March 2002.",
+  "caption_asof": {
+   "written": "2026-11-06",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "alliance-of-violence-acwa-atlantic-1999",
+     "euwc-alliance-of-violence",
+     "alliance-of-violence-stw-iwf-1997",
+     "aov-wcf-2000"
+    ],
+    "note": "Extreme Revolution's own faction of 2001 and 2002 (Mr. PPV, Sean Xtreme, The Barron and Tommy Rave in its title history). The same-name records are other feds' teams with none of its members: EUWC's (Pistol Pete and Jeff Hall), the ACWA's of 1999, STW's and WCF's AoV of 2007 to 2018 (Davey Boone and Adam Knite). The Pete whose win ended its title in March 2002 is not tied by any page to EUWC's Pistol Pete; revisit if one is."
+   }
+  ]
+ }
+]

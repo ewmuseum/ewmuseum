@@ -1,0 +1,276 @@
+fix-tenureless-records.py
+# ORDER.txt — the standing preflight fixers, in the order scripts/ops/preflight.sh runs them.
+# One name per line; blank lines and # comments ignored. Every fixer here is idempotent and
+# safe to run on a clean tree. Adding a standing fix = one line here (the Janitor 2026-09-12:
+# "if we fix something once it needs to persist").
+
+fix-lost-records.py
+fix-alias-twins.py
+fix-shard-assignment.py
+fix-allow-follows-tenure.py
+# A-Z CARD ANCHORS (hook c280, 2026-10-11; board card az-bucket-allow-drift, gates 376/394): an allow's characters/a-z/<page>.html
+# scope becomes characters/a-z/#<id>, the roster card itself, which the privacy gate finds wherever a re-split moves it.
+fix-az-allow-cards.py
+fix-reign-event-wire.py
+strip-audit-claims.py
+fix-empty-evidence.py
+fill-title-award-pages.py
+stamp-document-lang.py
+fix-provenance-notes-shape.py
+fix-end-how.py
+refile-unassigned.py
+preflight91-fixes.py
+fix-matches-shape.py
+fix-match-order-winner-side.py
+fix-empty-match-strings.py
+fix-stub-shows.py
+gate81-validate-fixes.py
+scrub-registry-privacy.py
+check-memorial-exemption.py
+preflight126-fixes.py
+widen-persona-allows.py
+fix-community-presence.py
+fix-orphan-reign-events.py
+fix-remove-sentinel.py
+fix-tenure-promotion.py
+fix-closed-vs-years.py
+fix-served-prose.py
+fix-provenance-notes.py
+fix-provenance-summary-cap.py
+fix-pn-source-kinds.py
+apply-documents-missing.py
+fix-documents-orphan-rows.py
+# RENAMED WINGS' SOURCE LINES (hook c408, 2026-10-18; the Janitor 2026-10-17 "Yes go ahead" on dropping "(Spanish forum, years)" from the
+# Spanish wings' names): a documents.json sources[].identifier that BEGINS with one of its wing's landed pre-rename decorated labels ("X (...)",
+# from every .APPLIED registry-corrections.json name row under WAVE_TREES) gets that label replaced by the live registry name; nothing else in
+# the row, the file or any page changes. After the documents appliers above, so it sees their rows; immediately BEFORE fix-provenance-block.py,
+# which draws each page's Source line from the row. Own indent; idempotent; no workshop beside the museum -> no-op.
+fix-source-identifier-names.py
+fix-provenance-block.py
+fix-footer-legacy-prose.py
+fix-document-date-precision.py
+fix-doc-class-v109.py
+fix-redaction-marker-escape.py
+fix-bare-redaction-markers.py
+fix-redaction-marker-canon.py
+# THE MARKER NAMES NOTHING (hook c208, 2026-10-09; the Janitor's D480 "(a) plain rename"): the eight wordings that each
+# named the kind of detail withheld become "[name withheld]" and "[detail withheld]". Runs AFTER the canon fixer, which
+# folds any non-canonical wording into the two, so between them nothing else survives a preflight.
+fix-redaction-marker-rename.py
+# THE FIRST MARKER LINKS TO THE RULE (hook c185, 2026-10-09; the Janitor's D466, finding C04): runs AFTER the canon fixer, so
+# the marker it wraps has already been normalised. The wrap sits outside the span, so every other marker pass still matches.
+fix-redaction-marker-link.py
+fix-chrome-double-escape.py
+# LEGACY HOST SCRIPTS (hook c200, 2026-10-09; the Janitor: "Eh kill those legacy script tags"): takes the script tags a free host (Freewebs: the /i.js loader and the
+# Google Urchin call, whole or cut off at the end of the body) and one forum software (XenForo's inert lightbox phrase table) injected into recovered period
+# documents out of promotions/ and memorials/ .html, so a later capture never brings them back. Exact byte signatures only, nothing else in a page changes, the
+# museum's own scripts are never matched. Page cleanup, with the redaction and chrome fixers; before gen-wing-index.py. Idempotent.
+fix-legacy-host-scripts.py
+# WING PLACARD SHAPE (hook c312, 2026-10-12; the Janitor: "why is the CWL's placard formatting broken, and how widespread is
+# this?"): 35 wings added 10-09..10-12 carried a MIXED placard -- a hand-written `<p class="meta">` with the header stamper's own
+# dt/dd rows inside it, so the browser closed the <p> at the first <dt>, the rows fell out of any list, `.placard dl.meta` never
+# applied and the two old `<span class="k">X</span> &nbsp; ...<br>` rows rendered as loose inline text. One `<dl class="meta">` of
+# dt/dd pairs, every row once and in the order it is already in; markers are never minted or moved; nothing else on the page is
+# touched. Here with the page-cleanup fixers and before gen-wing-index.py (which already BORN-writes the dl shape), so a wave
+# landing a hand-written placard is healed by the same preflight that lands it.
+fix-wing-placard-dl.py
+gen-wing-index.py
+fix-units-membership-unknown.py
+fix-orphan-entity-pages.py
+fix-promotion-sources-unknown.py
+fix-eliminations-shape.py
+fix-registry-enums.py
+fix-contact-lines.py
+fix-disclosure-counts.py
+fix-missing-shard-files.py
+fix-bestowals-retired.py
+fix-retired-rp-links.py
+fix-promotion-page-field.py
+stamp-promotion-dates.py
+fix-show-collected-flag.py
+fix-shard-duplicate-ids.py
+fix-champion-to-holder.py
+# 2026-10-08: also in preflight (was window-only, before merge-batch): a window's merge pass can leave a survivor's identity
+# naming its own folded-in ids (damien-stone-gxw-2001, preflight 331 red); this resolves them through aliases and drops self-links.
+fix-identity-unknown-ids.py
+fix-identity-shape.py
+fix-identity-grades.py
+# PORTRAYAL ROLE WORDS WITH NO FACET (hook c973, lane PORTRAY972, 2026-12-05; cycles 972 and 973 both stopped on it):
+# a shard record carrying portrayal_role and no portrayal_of gets portrayal_of = the figure its own `portrays` entry
+# already names (CURATION v78(d): the facet sits on the general external-figure link, it never replaces it). Once such
+# a row is APPLIED nothing else can reach it -- apply-shard-append.py skips an id on file and
+# apply-characters-corrections.py runs in the WINDOW, which a red preflight never gets to -- so the remedy has to be a
+# preflight fixer. Reads the figure-type list and the role block from scripts/registry-validate.mjs at run time and
+# fails open (writes nothing) if either moved; leaves for a curator's read any row whose portrays names no single
+# v78-governed figure, or whose id is not promotion-qualified. Idempotent, keeps each shard's own indent.
+fix-portrayal-role-needs-of.py
+fix-rp-unknown-date.py
+fix-sideless-matches.py
+fix-ungraded-authorship.py
+fix-title-event-shape.py
+apply-aliases-additions.py
+# ALIAS CORRECTIONS (hook c81, 2026-10-05): a wave's delta/data/aliases-corrections.json re-points an EXISTING aliases.json row
+# ({from, field: to, old, new, why}); lands only where the live field equals `old`, never deletes a row, refuses a chain, twin or
+# dangling target. After apply-aliases-additions, before fix-alias-chains.
+apply-aliases-corrections.py
+# ALIAS CHAINS (2026-10-03, lane GTT-PASS2-LANDPREP; D244 pass 2): an alias whose `to` a later merge retired
+# (munson-prime -> munson-ptc -> munson-prime-2003) is re-pointed through aliases.json and retired-ids.tsv "merged into"
+# rows to the live survivor. Only `to` values that do not resolve; own indent; idempotent; a cycle or a dead end is
+# refused loudly (row left, exit 3). After apply-aliases-additions so it sees every alias preflight adds.
+fix-alias-chains.py
+# RETIRED-ID REPOINT AFTER ALIASES (2026-09-29, preflight 216 red): repoint-retired ran only in window.sh B4, BEFORE this
+# preflight's apply-aliases-additions added wave-CARE-SEAN-0929's kenjiro-ito-team -> kenjiro-ito alias, so the fold's
+# four team-2005 show references (appearances + match sides) were never forwarded. It runs again here, after the alias
+# lands; references only, idempotent. Then the rp-catalog authors the same retirements leave dangling
+# (wave-PLACEHOLDERS-0929's mystery-opponent: re-credited in the uwf shard, not in data/rp-catalog.json).
+repoint-retired.py
+fix-catalog-authors.py
+fix-served-source-links-styles.py
+apply-relationships-append.py
+
+# J38b (2026-09-27): five shapes that waves had been filing for weeks with nothing reading them, and one applier that
+# was only ever reachable from a hand-copied per-cycle script. All six walk WAVE_TREES themselves and mark each file
+# they land, so they are no-ops on a clean tree. See the workshop's kit-j38b/README.md.
+apply-shard-enrich.py
+# 2026-10-08 (hook c141; preflight 348 red): an enrich file's identity_append can name an id a window's merge pass already retired
+# (wave-IDENTITY-LEADS-1008B: chris-titan-jolt-2001, problem-child-tww-2008, superstar-vince-jacobs-jolt-2001), and the one run of this
+# fixer above runs BEFORE this applier. Run it again here, with nothing after it that writes identity.
+fix-identity-unknown-ids.py
+apply-review-queue-append.py
+apply-affiliations-append.py
+apply-affiliations-corrections.py
+apply-frontier-leads-append.py
+# FRONTIER QUEUE YEAR (hook c146, 2026-10-08): queue_year / queue_year_basis on every frontier row — the row's EARLIEST
+# ATTESTED year and the field that produced it, the one key /frontier.html and the Wayback/Common Crawl queues both sort on
+# (the Janitor: "priority should be based on the earlier year we observed them"; the workshop's QUEUE-POLICY.md). Derived
+# from the workshop's tools/year_key.py so a census pass that adds rows, or dates an old one, never leaves the served order
+# stale; a clone with no workshop beside it is a no-op and the committed values stand. After the frontier appliers above, so
+# it reads the rows they just wrote.
+fix-frontier-queue-year.py
+# THE FILED ADDRESS CARRIES ITS SCHEME (lane FRONTFIX1, 2026-12-17; landing run 1017 stopped at 12:38 PST in its opening data
+# check on 184 hard registry-validate lines, every one a frontier row whose `url` was a bare host): a row whose url is plainly
+# an address and has no http(s):// scheme — exactly a host, or a host with a path — gets http://<value>, and a bare host the
+# trailing slash the lead route's own door writes when no address is offered. A value carrying residue (whitespace, a quote,
+# a bracket, a brace, a pipe, an HTML tag, a second address glued on), or that is not plainly a host, is LEFT ALONE and
+# counted, never guessed at: registry-validate's own comment names that as a separate fault class and the legible broken
+# value is the evidence. HERE, after the frontier appliers and the queue-year fixer above, so the same preflight that files
+# such a row repairs it before the data check reads it. Counts only, no host printed; own indent; idempotent.
+fix-frontier-url-scheme.py
+apply-epitaph-authorship-append.py
+
+# J40b (2026-09-27): corrects a FIELD of a review-queue row that is already in the file — the one surface the old
+# bare-word repoint fixer damaged that no applier could repair (wave-REPOINT-REPAIR-0927-RQ's 113 tokens). Walks
+# WAVE_TREES, marks each file it lands, old-value-matched, so it is a no-op on a clean tree.
+# See the workshop's kit-j40b/README.md.
+apply-review-queue-corrections.py
+
+# 2026-09-27 (coordinator, preflight 203 red): review-queue candidates must name live records; a row appended weeks after
+# its candidates were merged away (or naming a reign id) is repointed here, after the queue appliers above. Rows whose
+# candidates all resolve are never touched.
+fix-review-queue-candidates.py
+
+# FORUM-MACHINERY (2026-09-28): a top-level field of an rps row that is already in a shard — `served_url` above all, the
+# field that links a served roleplay page to the row it documents (wave-PTC-FORUM-SERVE-1's 22 rp pages). Old-value
+# matched, one shard write in the shard's own indent, a per-file .APPLIED marker, exit 1 on a stale `old`, so a
+# correction whose premise has moved is left for a ruling instead of being stamped away. Walks WAVE_TREES itself.
+apply-rps-corrections.py
+# FIGURE ALIASES (2026-09-28, preflight 207 red): a character's portrays.figure / portrayal_of naming an external figure
+# since folded forward in data/aliases.json (taz-real -> tazz-real, wave-FIGURES-DEDUP-0927) is repointed to the alias's
+# target when it resolves; references only, own indent, idempotent. Any wave built before a figure fold lands clean.
+fix-figure-aliases.py
+fix-ebwf-iron-man-link.py
+# REIGN LOST SHAPE (2026-09-28, preflight 208 red): a reign whose `lost` is an object with no `precision` (wave-SCCW-REIGNS landed
+# five still-champion-at-record-end rows as {"source": ...}) gets the settled {"date": "unknown", "precision": "unknown", ...}.
+fix-reign-lost-shape.py
+
+# LIVING PULSE FEED (hook c100, 2026-10-06; the Janitor's D408 "(b) a public feed on the ungated path"): carries the workshop's
+# living-preservation/upcoming.ics (living-pulse.py, weekly) to crawler/upcoming.ics, served ungated at /crawler/upcoming.ics.
+# Shape-guarded (UID, DTSTAMP, DTSTART date, SUMMARY "Fed — Show", URL, the one fixed DESCRIPTION; anything else is refused and
+# the served copy left as it is); past dates drop off; writes only when the bytes change.
+sync-living-pulse-feed.py
+
+# VENUE IDS (hook c336, 2026-10-14; board card keep-clean-standing; the Janitor 2026-10-14: machinery so we never need
+# another retroactive sweep): a show with a verbatim `venue` and no venue_id gets one where the printed string EQUALS
+# (case/punctuation-normalised, never fuzzy) exactly one data/venues.json name or aka, the printed city fits that
+# venue's place (or is absent), the building existed on the night wherever the registry records a date, a fictional or
+# unidentified row is scoped to the show's own wing, and the string is not on the workshop's desk/venues-1012/DISPOSITIONS.tsv
+# (the venues verifies' ledger; no ledger beside the museum -> nothing is mapped). Never touches a show that already
+# carries an id, and never changes the verbatim `venue`/`city`. PLAN.md section 2; registry-validate.mjs section 8g.
+fix-venue-ids.py
+
+# ENTRANCE MUSIC PARSE (hook c337, 2026-10-14; board card keep-clean-standing; the Janitor 2026-10-14: machinery so we
+# never need another retroactive sweep): a tenure entrance_music object with a `verbatim` and no title and/or artist is
+# filled from the museum's own conservative parser -- the desk build desk/entrance-music-1013/build in the workshop, IMPORTED
+# (no workshop beside the museum -> a no-op) -- and only where it resolves an unambiguous SINGLE song (D584's fixed
+# two-theme check; multi_theme/ambiguous_dash/unparseable/nonsong fill nothing). `corrected` only for D584's
+# expandable abbreviations. A filled subfield is never overwritten; `verbatim` never changes; care records gain
+# fields, never lose them. GAVELS D582/D584; docs/SCHEMA.md entrance_music.
+fix-entrance-music-parse.py
+
+# UNIT PAGE HREFS (hook c424, lane UNITPATH, 2026-10-20; the Janitor: "units listed as characters ... structurally prevent that from
+# happening in the future"). A unit's page is units/<id>.html; this rewrites an href attribute naming /characters/<unit-id> to /units/<unit-id>
+# in every page cross-reference.mjs does not write (wing pages, roleplays, news, archived documents, essays). References only, never prose.
+# After repoint-retired.py (which can land a retired id's link on a unit) and before the forwards.
+fix-unit-page-hrefs.py
+
+# THE SERVED ADDRESS (hook c465, lane BODYHREF, 2026-10-22; board card internal-links-html-308): the site answers
+# "/x.html" with a 308 to "/x", so an internal link written with ".html" spends one redirect of crawl budget every
+# time it is followed (Googlebot, 23 h to 10-21: 5,338 of ~13,400 requests). The page WRITERS emit the served form
+# (hook c435 the chrome, c465 every body writer); this carries the same move into the pages no generator rewrites and
+# keeps them there. References only: an href attribute's value inside an <a>/<link>/<area> tag, never a page's words.
+# After fix-unit-page-hrefs.py (so a unit link moves to /units/ before it loses its extension) and before the
+# forwards, whose own rules are already written in the extensionless form.
+html-href-extensionless.py
+
+# FIRST L. DOUBLED PERIOD (hook c579, 2026-11-03; lane FIRSTLDOT1's finding): the old First L. reducer left the page's own sentence period after its
+# reduced span, so a served page printed '<span class="name-shortened">Ben D.</span>.'. Removes that stray period (the span shape only; '...' and a
+# plain-text 'Firstname X..' are never touched). Standing, so a wave landing later is fixed too. Touches promotions/**/*.html only.
+fix-first-l-double-period.py
+
+# FORWARD THE MOVED PAGES (hook c389, 2026-10-17; the Janitor's D667: "forward old addresses from now on (we build the forward)"). Reads git's own
+# whole-tree record of what moved since the gate came down and rewrites the forwards block of _redirects; writes nothing else and no page. A withheld
+# name or a takedown rename is refused a forward (CURATION v123 {#no-forward-rename}), by import through the privacy lookup and by the retired-ids
+# record. Anywhere in this list would do - it touches no registry and no shard - and it is here so the two scrubs below stay last.
+forward-moved-pages.py
+
+# TENURE SOURCE SHAPE (lane SRCLIST1, 2026-12-20; landing run 1033's gate went red at 14:32 PST in its links step):
+# a tenure whose `source` is a LIST of strings becomes ONE citation string, the items in order, exact duplicates
+# dropped, joined by "; " -- the separator the museum's own sources already use (66,253 of the 76,588 served document
+# paths cited inside a live string source are joined to the prose before them by exactly that). The generator's tenure
+# box calls a string method on the value (cross-reference.mjs 9418 -> servedSourceText -> stripProcessSentencesSource
+# 10036 `s.replace`) and a list has no .replace; an empty list is TRUTHY in JS and reaches the same line. A list
+# holding anything but strings is LEFT and counted, never guessed at. HERE, after apply-shard-enrich.py above (hook
+# c135: it merges a wave row's whole tenures into a shard during this same preflight, so the shape can still arrive
+# after the fixers at the top of this list) and immediately before scrub-workshop-paths.py, whose own note says it is
+# last "so every fixer above has written its source fields first" -- it reads exactly the field this one normalises.
+# Shards only: build:data rebuilds the monoliths from them after this list (scripts/ops/preflight.sh line 135).
+# Own indent, written only when the bytes change, idempotent.
+fix-tenure-source-shape.py
+
+# PATH SCRUB (hook c111, 2026-10-07; the Janitor: the served registries must not expose the machine's local or workshop paths): takes each such path
+# out of the source shards and top-level registries (the path and its own separator; the description of the evidence stays), and logs what it removed in
+# the workshop (the workshop's path-scrub-ledger.tsv). LAST in this list, so every fixer above has written its source fields first; build:data runs after.
+scrub-workshop-paths.py
+
+# DOCUMENT <br> UNDER PRE-WRAP (hook c597, lane BRFIX2, 2026-11-06; card served-doc-br-prewrap): inside every .document div
+# of a promotions/ or memorials/ page, style.css's .document { white-space: pre-wrap } draws a <br> AND its newline. A
+# <br> + newline after a line over 90 characters that no blank line follows (on a newsgroup wing: any such line) becomes
+# a blank line, the same paragraph gap as now; every other run of <br> tags ending at a newline becomes that many
+# newlines. Markup only, idempotent.
+fix-document-br-prewrap.py
+
+# STRAY TOP-LEVEL (hook c738, lane CYCLEROOT1, 2026-11-17): moves an UNTRACKED, UNALLOWLISTED top-level path out of the museum
+# tree, into SCRATCH_ROOT/stray-toplevel/<stamp>/, and names it in a GAP line. Cycle 868's preflight went red at 15:12:58Z on a
+# stray "--noop" directory -- a lane had run its own pull script with the flag as the output root from inside the museum tree --
+# and the cycle then waited 1 h 23 m for someone to move it by hand. The check was right; the half that was missing is a standing
+# fixer for the one remedy such a stop always has. Reads scripts/deploy-allowlist.mjs itself, so the allowlist is never copied;
+# never touches a tracked or allowlisted path; os.rename only, no delete; does nothing at all if more than 8 segments offend.
+# Before the whitespace pass on purpose: fix-whitespace.py walks untracked files, and a stray tree is not ours to edit.
+fix-stray-toplevel.py
+
+# WHITESPACE (hook c160, 2026-10-08; the Janitor 2026-09-12: "If we fix something once it needs to persist"): strips trailing spaces and tabs, and a
+# blank line at the end of a file, from what THIS window changed (the lines a tracked file gained since HEAD; every line of an untracked file), so the
+# commit hook's `git diff --check` never halts a build on them. Skips every path .gitattributes exempts from the whitespace check (the served
+# promotions/*/archive and */rp documents, whose own bytes are the record; crawler/*.ics). LAST in this list, after scrub-workshop-paths.py and
+# every fixer above, because any of them can leave a trailing space behind. The gate's own sed still strips the touched .html after the regen.
+fix-whitespace.py

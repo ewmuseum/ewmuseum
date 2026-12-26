@@ -1,0 +1,680 @@
+[
+ {
+  "id": "cutting-edge-awi",
+  "type": "unit",
+  "name": "The Cutting Edge",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "“Bombin'” Bob Jones",
+    "character_id": "bombin-bob-jones-awi"
+   },
+   {
+    "name": "Terry “The Tactician” Jones",
+    "character_id": "terry-jones-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "source": "promotions/awi/archive/awi-mission-control-1995-08-13.html",
+    "note": "Fought the Super Titans to a time-limit draw on Mission Control."
+   }
+  ],
+  "caption": "St. Louis tag team who fought the Super Titans to a time-limit draw on Mission Control.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "An unrelated same-named unit is already on file for another wing (ICBINR). No shared operator, chronology or storyline evidence found. No-auto-merge default: distinct.",
+    "with": [
+     "the-cutting-edge-icbinr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "super-titans-awi",
+  "type": "unit",
+  "name": "The Super Titans",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Giant Titan",
+    "character_id": "giant-titan-awi"
+   },
+   {
+    "name": "Jumbo Titan",
+    "character_id": "jumbo-titan-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "source": "promotions/awi/archive/awi-mission-control-1995-08-13.html",
+    "note": "Managed by Matt D. Tall; fought the Cutting Edge to a time-limit draw on Mission Control."
+   }
+  ],
+  "caption": "Atlantic City tag team, managed by Matt D. Tall, who fought the Cutting Edge to a time-limit draw on Mission Control.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "megaton-awi",
+  "type": "unit",
+  "name": "Megaton",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Heavy Duty",
+    "character_id": "heavy-duty-awi"
+   },
+   {
+    "name": "Mass Master",
+    "character_id": "mass-master-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "source": "promotions/awi/archive/awi-explosion-1995-07-28.html; promotions/awi/archive/awi-mission-control-1995-08-13.html",
+    "note": "Managed by Vinnie “the Mouth”; the reigning AWI World Tag Team Champions, per both documents, having won the titles at the Union supercard."
+   }
+  ],
+  "caption": "The reigning AWI World Tag Team Champions, managed by Vinnie “the Mouth,” shown touring world disaster sites on Mission Control while on hiatus from the road.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "real-americans-awi",
+  "type": "unit",
+  "name": "The Real Americans",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Power",
+    "character_id": "power-awi"
+   },
+   {
+    "name": "Glory",
+    "character_id": "glory-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-07-18",
+    "last_seen": "1996-05-09",
+    "source": "/promotions/awi/archive/awi-union-1995-07-18.html; /promotions/awi/archive/awi-mission-control-1995-08-13.html; /promotions/awi/archive/awi-tuesday-night-titans-1995-09-19.html; /promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-explosion-1996-02-02.html; /promotions/awi/archive/awi-video-magazine-1996-05-09-pt-2.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "Power and Glory, billed from Washington in the District of Columbia: beat the Crusaders in the Battlezone cage on 18 July 1995 and attack the Honor Guard to stop their title match on 28 September 1995."
+   }
+  ],
+  "caption": "Power and Glory, billed from Washington in the District of Columbia: beat the Crusaders in the Battlezone cage on 18 July 1995 and attack the Honor Guard to stop their title match on 28 September 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "crusaders-awi",
+  "type": "unit",
+  "name": "The Crusaders",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Murray Fremantle",
+    "character_id": "murray-fremantle-awi"
+   },
+   {
+    "name": "\"Bullet\" Bobby Dean",
+    "character_id": "bobby-dean-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-07-18",
+    "last_seen": "1996-03-27",
+    "source": "/promotions/awi/archive/awi-union-1995-07-18.html; /promotions/awi/archive/awi-mission-control-1995-08-13.html; /promotions/awi/archive/awi-explosion-1996-02-02.html; /promotions/awi/archive/awi-video-magazine-1996-03-27-encore-plus.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "Murray Fremantle and \"Bullet\" Bobby Dean, beaten by the Real Americans in the Battlezone cage match at Philadelphia on 18 July 1995."
+   }
+  ],
+  "caption": "Murray Fremantle and \"Bullet\" Bobby Dean, beaten by the Real Americans in the Battlezone cage match at Philadelphia on 18 July 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-crusaders-pcw",
+     "the-crusaders-scw-southwestern-2019"
+    ],
+    "note": "PCW's Crusaders (2002) are \"The Crimson\" Thinh Alexander and \"Night Shard\" Robert Yarney, and SCW's (2020) are Bishop and Deacon; the AWI's Crusaders of 1995 are Murray Fremantle and \"Bullet\" Bobby Dean. Different members, so each team stays apart."
+   }
+  ]
+ },
+ {
+  "id": "perfection-awi",
+  "type": "unit",
+  "name": "Perfection",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jilliam Bole",
+    "character_id": "jilliam-bole-awi"
+   },
+   {
+    "name": "Kim \"Tiger\" Lee",
+    "character_id": "kim-tiger-lee-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-07-18",
+    "last_seen": "1997-08-14",
+    "source": "/promotions/awi/archive/awi-union-1995-07-18.html; /promotions/awi/archive/awi-mission-control-1995-08-13.html; /promotions/awi/archive/awi-tuesday-night-titans-1995-09-19.html; /promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-explosion-1996-05-18-pt-1.html; /promotions/awi/archive/awi-explosion-1996-05-19-pt-3.html; /promotions/awi/archive/awi-video-magazine-1996-06-02.html; /promotions/awi/archive/awi-explosion-1996-08-28.html; /promotions/awi/archive/awi-explosion-1996-09-21.html; /promotions/awi/archive/awi-explosion-1996-10-08.html; /promotions/awi/archive/awi-video-magazine-1996-10-31-pre-union-2.html; /promotions/awi/archive/awi-armageddon-97-pt-3-1997-08-14.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "Jilliam Bole and Kim \"Tiger\" Lee, managed by \"Mastermind\" Alliyah Johnston: beaten by the WarBirds on 18 July and 28 September 1995, and a double disqualification with Concrete Jungle on 19 September 1995."
+   }
+  ],
+  "caption": "Jilliam Bole and Kim \"Tiger\" Lee, managed by \"Mastermind\" Alliyah Johnston: beaten by the WarBirds on 18 July and 28 September 1995, and a double disqualification with Concrete Jungle on 19 September 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "perfection-cswa",
+     "perfection-iwf",
+     "perfection-pcw-pure-class-2003"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this team to any of them, so the records stay apart."
+   },
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "thomas-steele-ricochet-pro-wrestling-2001"
+    ],
+    "note": "Thomas Steele, billed Perfection, is a singles wrestler at Ricochet Pro Wrestling in 2008 and 2009; the AWI's Perfection of 1995 is the team of Jilliam Bole and Kim \"Tiger\" Lee, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "warbirds-awi",
+  "type": "unit",
+  "name": "The WarBirds",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "B-52",
+    "character_id": "b-52-awi"
+   },
+   {
+    "name": "The Falcon",
+    "character_id": "the-falcon-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-07-18",
+    "last_seen": "1996-10-31",
+    "source": "/promotions/awi/archive/awi-union-1995-07-18.html; /promotions/awi/archive/awi-mission-control-1995-08-13.html; /promotions/awi/archive/awi-tuesday-night-titans-1995-09-19.html; /promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-tuesday-night-thunder-1995-10-17.html; /promotions/awi/archive/awi-video-magazine-1996-03-27-encore-plus.html; /promotions/awi/archive/awi-video-magazine-1996-05-09-pt-2.html; /promotions/awi/archive/awi-explosion-1996-05-19-pt-3.html; /promotions/awi/archive/awi-video-magazine-1996-06-02.html; /promotions/awi/archive/awi-explosion-1996-06-04-pt-1.html; /promotions/awi/archive/awi-long-hot-summer-1996-08-12.html; /promotions/awi/archive/awi-explosion-1996-08-28.html; /promotions/awi/archive/awi-explosion-1996-09-21.html; /promotions/awi/archive/awi-explosion-1996-10-08.html; /promotions/awi/archive/awi-video-magazine-1996-10-31-pre-union-2.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "B-52 and the Falcon, from Albany, New York: beat Perfection on 18 July 1995 and again, two falls to one, on 28 September 1995, and challenge Megaton for the World Tag Team title on 17 October 1995."
+   }
+  ],
+  "caption": "B-52 and the Falcon, from Albany, New York: beat Perfection on 18 July 1995 and again, two falls to one, on 28 September 1995, and challenge Megaton for the World Tag Team title on 17 October 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "intensive-care-awi",
+  "type": "unit",
+  "name": "Intensive Care",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Mike \"Stretcher\" Kirwan",
+    "character_id": "mike-kirwan-awi"
+   },
+   {
+    "name": "Asylum",
+    "character_id": "asylum-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-07-18",
+    "last_seen": "1997-08-14",
+    "source": "/promotions/awi/archive/awi-union-1995-07-18.html; /promotions/awi/archive/awi-mission-control-1995-08-13.html; /promotions/awi/archive/awi-tuesday-night-titans-1995-09-19.html; /promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-tuesday-night-thunder-1995-10-17.html; /promotions/awi/archive/awi-explosion-1996-02-02.html; /promotions/awi/archive/awi-video-magazine-1996-03-27-encore-plus.html; /promotions/awi/archive/awi-explosion-1996-05-18-pt-1.html; /promotions/awi/archive/awi-video-magazine-1996-06-02.html; /promotions/awi/archive/awi-explosion-1996-06-04-pt-1.html; /promotions/awi/archive/awi-explosion-1996-06-04-pt-2.html; /promotions/awi/archive/awi-long-hot-summer-1996-08-12.html; /promotions/awi/archive/awi-explosion-1996-08-28.html; /promotions/awi/archive/awi-explosion-1996-09-21.html; /promotions/awi/archive/awi-explosion-1996-10-08.html; /promotions/awi/archive/awi-video-magazine-1996-10-31-pre-union-2.html; /promotions/awi/archive/awi-armageddon-97-pt-3-1997-08-14.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "Mike \"Stretcher\" Kirwan and Asylum of Philadelphia, managed by Dr. Robert Lupo for the Syndicate: North American Tag Team champions, who beat the Power Tools on 18 July and 17 October 1995."
+   }
+  ],
+  "caption": "Mike \"Stretcher\" Kirwan and Asylum of Philadelphia, managed by Dr. Robert Lupo for the Syndicate: North American Tag Team champions, who beat the Power Tools on 18 July and 17 October 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "intensive-care-rspwf"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this team to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "concrete-jungle-awi",
+  "type": "unit",
+  "name": "Concrete Jungle",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Steel City Warrior",
+    "character_id": "steel-city-warrior-awi"
+   },
+   {
+    "name": "\"Tiger\" Tony Singh",
+    "character_id": "tony-singh-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-08-13",
+    "last_seen": "1996-10-31",
+    "source": "/promotions/awi/archive/awi-mission-control-1995-08-13.html; /promotions/awi/archive/awi-tuesday-night-titans-1995-09-19.html; /promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-explosion-1996-05-18-pt-1.html; /promotions/awi/archive/awi-explosion-1996-05-19-pt-3.html; /promotions/awi/archive/awi-video-magazine-1996-10-31-pre-union-2.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "Steel City Warrior and \"Tiger\" Tony Singh: a double disqualification with Perfection on 19 September 1995, and a small package win over Damage, Inc. on 28 September 1995."
+   }
+  ],
+  "caption": "Steel City Warrior and \"Tiger\" Tony Singh: a double disqualification with Perfection on 19 September 1995, and a small package win over Damage, Inc. on 28 September 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "big-time-wrestling-awi",
+  "type": "unit",
+  "name": "Big Time Wrestling",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "“Big” Bill Mathers",
+    "character_id": "big-bill-mathers-awi"
+   },
+   {
+    "name": "\"Big Man\" Mike Farrell",
+    "character_id": "mike-farrell-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-09-28",
+    "last_seen": "1996-10-31",
+    "source": "/promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-video-magazine-1996-03-27-encore-plus.html; /promotions/awi/archive/awi-explosion-1996-05-18-pt-1.html; /promotions/awi/archive/awi-explosion-1996-06-04-pt-1.html; /promotions/awi/archive/awi-explosion-1996-08-28.html; /promotions/awi/archive/awi-explosion-1996-09-14.html; /promotions/awi/archive/awi-explosion-1996-09-21.html; /promotions/awi/archive/awi-explosion-1996-10-08.html; /promotions/awi/archive/awi-video-magazine-1996-10-31-pre-union-2.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html",
+    "note": "\"Big\" Bill Mathers and \"Big Man\" Mike Farrell, beaten by Megaton for the AWI World Tag Team title on 28 September 1995."
+   }
+  ],
+  "caption": "\"Big\" Bill Mathers and \"Big Man\" Mike Farrell, beaten by Megaton for the AWI World Tag Team title on 28 September 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "damage-inc-awi",
+  "type": "unit",
+  "name": "Damage, Inc.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Carnage",
+    "character_id": "carnage-awi"
+   },
+   {
+    "name": "Destruction",
+    "character_id": "destruction-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-09-08",
+    "last_seen": "1997-12-01",
+    "source": "/promotions/awi/archive/awi-ultimatum-1995-09-28.html; /promotions/awi/archive/awi-video-magazine-1996-03-27-encore-plus.html; /promotions/awi/archive/awi-video-magazine-1996-05-09-pt-2.html; /promotions/awi/archive/awi-explosion-1996-05-18-pt-1.html; /promotions/awi/archive/awi-explosion-1996-05-19-pt-3.html; /promotions/awi/archive/awi-video-magazine-1996-06-02.html; /promotions/awi/archive/awi-explosion-1996-06-04-pt-1.html; /promotions/awi/archive/awi-long-hot-summer-1996-08-12.html; /promotions/awi/archive/awi-video-magazine-1996-10-31-pre-union-2.html; /promotions/awi/archive/awi-knock-around-the-clock-1995-12.html; /promotions/awi/archive/awi-explosion-1996-02-09.html; /promotions/awi/archive/awi-tuesday-night-thunder-1996-02-13.html; /promotions/awi/archive/awi-union-ppv-part-1-repost-1997-12-01.html; /promotions/awi/archive/awi-explosion-1995-09-08.html",
+    "note": "Carnage and Destruction, billed from parts unknown, beaten by Concrete Jungle with a small package on 28 September 1995. Billed again at the Spring Stampede of 29 June 1997 and on the Union card, where the masked pair come out to \"Damage, Inc.\" by Metallica, beat Kieth Matthews and Pete Morales with the D.O.A. and take on Steel City Warrior and Tiger Singh.",
+    "entrance_music": {
+     "verbatim": "\"Damage, Inc.\" by Metallica",
+     "title": "Damage, Inc.",
+     "artist": "Metallica"
+    }
+   }
+  ],
+  "caption": "Carnage and Destruction, billed from parts unknown, beaten by Concrete Jungle with a small package on 28 September 1995.",
+  "caption_asof": {
+   "written": "2026-11-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "damage-inc-iwf1296",
+     "damage-incorporated-wwo"
+    ],
+    "note": "The IWF's Damage, Inc. are Crippler and Widowmaker (December 1996) and the WWO's are Kevin Sanders and Shawn Harris (2001); the AWI's Damage, Inc. of 1995 are Carnage and Destruction. Different members, so each team stays apart."
+   }
+  ]
+ },
+ {
+  "id": "honor-guard-awi",
+  "type": "unit",
+  "name": "The Honor Guard",
+  "aka": [
+   "Honor Guard"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Sam Richards",
+    "character_id": "sam-richards-awi"
+   },
+   {
+    "name": "Richard Greenspear",
+    "character_id": "richard-greenspear-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1995-11-19",
+    "last_seen": "1997-10-22",
+    "source": "/promotions/awi/archive/awi-explosion-report-1995-11-19.html; /promotions/awi/archive/awi-tuesday-night-thunder-1995-11-19.html; /promotions/awi/archive/awi-tuesday-night-thunder-1995-12-04.html; /promotions/awi/archive/awi-explosion-house-show-report-1995-12-08.html; /promotions/awi/archive/awi-tuesday-night-thunder-1996-02-13.html; /promotions/awi/archive/awi-explosion-1997-01-10-pt-2.html; /promotions/awi/archive/awi-tuesday-night-thunder-1997-01-14.html; /promotions/awi/archive/awi-warfare-house-show-1997-06-24.html; /promotions/awi/archive/awi-spring-stampede-1997-06-29.html; /promotions/awi/archive/awi-explosion-97-9-pt-3-1997-07-15.html; /promotions/awi/archive/awi-armageddon-97-2-pt-1-1997-07-23.html; /promotions/awi/archive/awi-armageddon-97-3-pt-1-1-1997-10-22.html",
+    "note": "Sam Richards and Richard Greenspear, a tag team that Robbie Stevens once managed. The Dallas house show of 24 June 1997 puts them in a time-limit draw with the Toxic Twins; on 23 July 1997 Tamara says they have just won the SWA tag titles, and by 22 October 1997 Robbie Stevens and Joey Hasegawa are matched against them."
+   }
+  ],
+  "caption": "Sam Richards and Richard Greenspear, the tag team that Robbie Stevens once managed and now fights, and which draws with the Toxic Twins in June 1997.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-honor-guard-iconic-pro-wrestling-2018",
+     "the-honor-guard-usew"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this record to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "dream-succubus-awi",
+  "type": "unit",
+  "name": "Dream Succubus",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Devil Maruyama",
+    "character_id": "devil-maruyama-awi"
+   },
+   {
+    "name": "Demoness Kimura"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1996-08-12",
+    "last_seen": "1997-06-29",
+    "source": "/promotions/awi/archive/awi-tuesday-night-thunder-1996-12-31-take-ii.html; /promotions/awi/archive/awi-explosion-1997-02-16-pt-2.html; /promotions/awi/archive/awi-explosion-1997-02-16-pt-3.html; /promotions/awi/archive/awi-spring-stampede-1997-06-29.html; /promotions/awi/archive/awi-tuesday-night-thunder-1996-12-31-take-ii-pt-1.html; /promotions/awi/archive/awi-long-hot-summer-1996-08-12.html",
+    "note": "Devil Maruyama and Demoness Kimura of Tokyo. The February 1997 cards have Angela Dante and Brenda Storm say Dream Succubus lost its place in the Women's Tag Team tournament, and at Spring Stampede, 1997, Maruyama beats Dacia Blackthorne in the Tokyo Street Fight with Kimura at her side.",
+    "entrance_music": {
+     "verbatim": "\"Devil Inside\" by INXS",
+     "title": "Devil Inside",
+     "artist": "INXS"
+    }
+   }
+  ],
+  "caption": "Devil Maruyama and Demoness Kimura, a Tokyo women's tag team that loses its tournament place in February 1997 and beats Dacia Blackthorne at Spring Stampede.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "toxic-twins-awi",
+  "type": "unit",
+  "name": "The Toxic Twins",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Perry Toxic",
+    "character_id": "perry-toxic-awi"
+   },
+   {
+    "name": "Tyler Toxic",
+    "character_id": "tyler-toxic-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1996-02-13",
+    "last_seen": "1997-10-22",
+    "source": "/promotions/awi/archive/awi-tuesday-night-thunder-1996-02-13.html; /promotions/awi/archive/awi-explosion-1997-01-10-pt-2.html; /promotions/awi/archive/awi-tuesday-night-thunder-1997-01-14.html; /promotions/awi/archive/awi-explosion-1997-02-16-pt-2.html; /promotions/awi/archive/awi-warfare-house-show-1997-06-24.html; /promotions/awi/archive/awi-spring-stampede-1997-06-29.html; /promotions/awi/archive/awi-armageddon-97-1-pt-1-1997-07-11.html; /promotions/awi/archive/awi-explosion-97-9-pt-3-1997-07-15.html; /promotions/awi/archive/awi-armageddon-97-2-pt-1-1997-07-23.html; /promotions/awi/archive/awi-armageddon-97-2-pt-2-1997-07-23.html; /promotions/awi/archive/awi-armageddon-97-3-pt-1-1-1997-10-22.html",
+    "note": "Perry Toxic and Tyler Toxic, managed by Tamara. On the 24 June 1997 Dallas house show they jump Megaton, then the Honor Guard, and go to a time-limit draw with them; the Armageddon billings call them the dangerous team of Tamara.",
+    "entrance_music": {
+     "verbatim": "\"Walk This Way\" by Aerosmith",
+     "title": "Walk This Way",
+     "artist": "Aerosmith"
+    }
+   }
+  ],
+  "caption": "Perry Toxic and Tyler Toxic, the tag team managed by Tamara, who go to a time-limit draw with the Honor Guard in Dallas on 24 June 1997.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "mississippi-mob-awi",
+  "type": "unit",
+  "name": "The Mississippi Mob",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Riverboat",
+    "character_id": "riverboat-awi"
+   },
+   {
+    "name": "The Mississippi Kid",
+    "character_id": "mississippi-kid-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1997-06-29",
+    "last_seen": "1997-10-22",
+    "source": "/promotions/awi/archive/awi-spring-stampede-1997-06-29.html; /promotions/awi/archive/awi-explosion-97-9-pt-3-1997-07-15.html; /promotions/awi/archive/awi-armageddon-97-2-pt-1-1997-07-23.html; /promotions/awi/archive/awi-armageddon-97-2-pt-2-1997-07-23.html; /promotions/awi/archive/awi-armageddon-97-3-pt-1-1-1997-10-22.html",
+    "note": "Newcomers to the AWI who contest the first tag team match on Armageddon against the Toxic Twins (referee Piotr Young) and field the Spring Stampede entrants Riverboat and the Mississippi Kid."
+   }
+  ],
+  "caption": "Riverboat and the Mississippi Kid, who dry their palms with talcum powder, take the Toxic Twins to the Torture Rack and a sunset flip on Armageddon and both enter the Spring Stampede.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "boot-hill-awi",
+  "type": "unit",
+  "name": "Boot Hill",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Glenn Turner",
+    "character_id": "glenn-turner-awi"
+   },
+   {
+    "name": "T. C. Jurgens",
+    "character_id": "tc-jurgens-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1997-01-10",
+    "last_seen": "1997-07-23",
+    "source": "/promotions/awi/archive/awi-explosion-1997-01-10-pt-2.html; /promotions/awi/archive/awi-tuesday-night-thunder-1997-01-14.html; /promotions/awi/archive/awi-explosion-1997-02-16-pt-2.html; /promotions/awi/archive/awi-spring-stampede-1997-06-29.html; /promotions/awi/archive/awi-explosion-97-9-pt-3-1997-07-15.html; /promotions/awi/archive/awi-armageddon-97-2-pt-2-1997-07-23.html",
+    "note": "Announced at the Spring Stampede as the two halves of Boot Hill, Glenn Turner and T. C. Jurgens, who are both eliminated in the battle royal."
+   }
+  ],
+  "caption": "Glenn Turner and T. C. Jurgens, the up-and-coming tag team announced as Boot Hill in the Spring Stampede.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "international-players-awi",
+  "type": "unit",
+  "name": "The International Players",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Carlos Mendoza",
+    "character_id": "carlos-mendoza-awi"
+   },
+   {
+    "name": "Chris Sim",
+    "character_id": "chris-sim-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1997-06-29",
+    "last_seen": "1997-10-22",
+    "source": "/promotions/awi/archive/awi-spring-stampede-1997-06-29.html; /promotions/awi/archive/awi-explosion-97-9-pt-3-1997-07-15.html; /promotions/awi/archive/awi-armageddon-97-3-pt-1-1-1997-10-22.html",
+    "note": "Announced at the Spring Stampede as the two halves of the International Players, Carlos Mendoza and Chris Sim, both in the battle royal."
+   }
+  ],
+  "caption": "El Scorpion Carlos Mendoza and the Canadian Sensation Chris Sim, the International Players, who enter the Spring Stampede.",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "robbies-angels-awi",
+  "type": "unit",
+  "name": "Robbie's Angels",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Tori Johannsen",
+    "character_id": "tori-johannsen-awi"
+   },
+   {
+    "name": "Jessica Perkins",
+    "character_id": "jessica-perkins-awi"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "awi",
+    "first_seen": "1997-02-16",
+    "last_seen": "1997-10-22",
+    "source": "/promotions/awi/archive/awi-explosion-1997-02-16-pt-3.html; /promotions/awi/archive/awi-armageddon-97-3-pt-1-1-1997-10-22.html",
+    "note": "Tori Johannsen and Jessica Perkins, led to the ring by Robbie Stevens, who attack Kelly Tucker and Spitfire Peters in a semi-final of the Women's Tag Team Tournament."
+   }
+  ],
+  "caption": "Tori Johannsen and Jessica Perkins, the tag team managed by Robbie Stevens, in the Women's Tag Team Tournament semi-final (16 February 1997).",
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ }
+]

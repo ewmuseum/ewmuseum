@@ -1,0 +1,94 @@
+[
+ {
+  "id": "fuse-rspwf",
+  "type": "character",
+  "name": "Fuse",
+  "notes": "Known from the RSPWF Top 200, the rec.sport.pro-wrestling.fantasy newsgroup's own year-end poll. Placings and the poll's own federation tags, verbatim — 1996: #43, tagged WWEW. Its 1996 WWEW run is dated from that federation's own show postings.",
+  "caption": "Ranked #43 in the RSPWF Top 200 for 1996.",
+  "caption_asof": {
+   "written": "2026-09-13",
+   "evidence": {
+    "tenures": 0,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 1,
+    "relationships": 0
+   },
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "fuse-aewa"
+    ],
+    "note": "The registry's own decorated-aka guard reads this name as a normalized substring match against fuse-aewa. Recorded distinct, not merged: the only record this entity has is a placing in the RSPWF Top 200, which gives a ring name and a federation tag and nothing else — no dates, no roster, no URL, so three of the collision doctrine's own four signals are simply absent and the no-merge default holds. Every held-promotion roster the ranked names were checked against came back with zero overlap. Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwew-1996",
+    "first_seen": "1996-09-18",
+    "last_seen": "1996-10",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwew-1996/archive/wwew-stable-war-96-pt2-1996-09-18.html; /promotions/wwew-1996/archive/wwew-world-combat-ii-pt5-1996-10.html; /promotions/wwew-1996/archive/wwew-world-combat-ii-pt7-1996-10.html",
+    "entrance_music": {
+     "verbatim": "\"Children\" by Robert Miles",
+     "title": "Children",
+     "artist": "Robert Miles"
+    }
+   }
+  ]
+ },
+ {
+  "id": "deathwatch-rspwf",
+  "type": "character",
+  "name": "Deathwatch",
+  "notes": "Known from the RSPWF Top 200, the rec.sport.pro-wrestling.fantasy newsgroup's own year-end poll. Placings and the poll's own federation tags, verbatim — 1996: #190, tagged WWEW. Its 1996 WWEW run is dated from that federation's own show postings.",
+  "caption": "Ranked #190 in the RSPWF Top 200 for 1996.",
+  "caption_asof": {
+   "written": "2026-09-13",
+   "evidence": {
+    "tenures": 0,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 1,
+    "relationships": 0
+   },
+   "author": "ai"
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "deathwatch-aewa"
+    ],
+    "note": "The registry's own decorated-aka guard reads this name as a normalized substring match against deathwatch-aewa. Recorded distinct, not merged: the only record this entity has is a placing in the RSPWF Top 200, which gives a ring name and a federation tag and nothing else — no dates, no roster, no URL, so three of the collision doctrine's own four signals are simply absent and the no-merge default holds. Every held-promotion roster the ranked names were checked against came back with zero overlap. Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "wwew-1996",
+    "first_seen": "1996-09-18",
+    "last_seen": "1996-10",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "/promotions/wwew-1996/archive/wwew-stable-war-96-pt2-1996-09-18.html; /promotions/wwew-1996/archive/wwew-world-combat-ii-pt3-1996-10.html",
+    "entrance_music": {
+     "verbatim": "\"Master of Puppets\" by Metallica",
+     "title": "Master of Puppets",
+     "artist": "Metallica"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "id": "perfect-mayhem-gcw-global-2002",
+  "type": "unit",
+  "name": "Perfect Mayhem",
+  "tenures": [
+   {
+    "promotion": "gcw-global-2002",
+    "first_seen": "2002-03-10",
+    "last_seen": "2002-04-04",
+    "grade": "primary-source",
+    "role": "tag team of Aaron Justice and Justin Mayhem",
+    "source": "promotions/gcw-global-2002/archive/unleashed-2002-03-10.html; promotions/gcw-global-2002/archive/world-of-pain-2002-03-12.html; promotions/gcw-global-2002/archive/sabotage-2002-04-04.html",
+    "note": "Named as Aaron Justice and Justin Mayhem's team (10 March 2002); 'may or may not be a team' (Sabotage, 4 April 2002)."
+   }
+  ],
+  "caption": "Perfect Mayhem, the GCW pairing of Aaron Justice and Justin Mayhem in 2002, whose future as a team Justice called undecided in a Sabotage interview of 4 April 2002.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Aaron Justice",
+    "character_id": "aaron-justice-gcw-global-2002"
+   },
+   {
+    "name": "Justin Mayhem",
+    "character_id": "justin-mayhem-gcw-global-2002"
+   }
+  ]
+ },
+ {
+  "id": "the-blackhearts-gcw-global-2002",
+  "type": "unit",
+  "name": "The Blackhearts",
+  "tenures": [
+   {
+    "promotion": "gcw-global-2002",
+    "first_seen": "2002-03-31",
+    "last_seen": "2002-04-04",
+    "grade": "primary-source",
+    "role": "stable",
+    "source": "promotions/gcw-global-2002/archive/meltdown-2002-03-31.html; promotions/gcw-global-2002/archive/sabotage-2002-04-04.html",
+    "note": "Shadow leaves and declares it dead (31 March 2002); named the one solid team by Aaron Justice (Sabotage, 4 April 2002)."
+   }
+  ],
+  "caption": "The Blackhearts, a GCW stable that Shadow declared 'officially dead' when he left it at Meltdown 3-31; Aaron Justice called them the one solid team in GCW on Sabotage of 4 April 2002.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-blackhearts-cpw-iwf-1997"
+    ],
+    "note": "A character of the GCW's own pages. Same-name records in other wings are their own characters until evidence joins them; no document held ties any of them to this one."
+   }
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Shadow",
+    "character_id": "shadow-gcw-global-2002"
+   }
+  ]
+ },
+ {
+  "id": "the-dow-gcw-global-2002",
+  "type": "unit",
+  "name": "The DOW",
+  "tenures": [
+   {
+    "promotion": "gcw-global-2002",
+    "first_seen": "2002-03-31",
+    "last_seen": "2002-04-04",
+    "grade": "primary-source",
+    "role": "stable",
+    "source": "promotions/gcw-global-2002/archive/meltdown-2002-03-31.html; promotions/gcw-global-2002/archive/sabotage-2002-04-04.html",
+    "note": "Attacks The Scholar on the ramp (31 March 2002); with Shockwave after the Sabotage main event (4 April 2002)."
+   }
+  ],
+  "caption": "The DOW, Shockwave's group in GCW, who attacked The Scholar on the ramp at Meltdown 3-31 and followed Shockwave to the ring after the Sabotage main event of 4 April 2002.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Shockwave",
+    "character_id": "shockwave-gcw-global-2002"
+   }
+  ]
+ }
+]

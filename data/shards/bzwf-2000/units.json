@@ -1,0 +1,108 @@
+[
+ {
+  "id": "ngd-bzwf-2000",
+  "type": "unit",
+  "name": "NgD",
+  "unit_kind": "stable",
+  "caption": "The BZWF stable of Rage, Sean Stacy, Barb Wire Brian and Dave Daniels, which on 16 February 2000 drove Ground Zero off Barb Wire Brian, ran in on Jagged Jeff Jackson's street fight and kept the World title through Rage.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Rage",
+    "character_id": "rage-bzwf-2000"
+   },
+   {
+    "name": "Sean Stacy",
+    "character_id": "sean-stacy-bzwf-2000"
+   },
+   {
+    "name": "Barb Wire Brian",
+    "character_id": "barb-wire-brian-bzwf-2000"
+   },
+   {
+    "name": "\"Deadly Game\" Dave Daniels",
+    "character_id": "dave-daniels-bzwf-2000"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bzwf-2000",
+    "first_seen": "2000-01-05",
+    "last_seen": "2000-02-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bzwf-2000/archive/bzwf-monday-x-2000-01-05.html; /promotions/bzwf-2000/archive/bzwf-thursday-x-plosion-9-jan-2000-2000-01-09.html; /promotions/bzwf-2000/archive/bzwf-wrath-of-wednesday-2000-01-15.html; /promotions/bzwf-2000/archive/bzwf-monday-battlezone-2000-01-29.html; /promotions/bzwf-2000/archive/bzwf-thursday-rampage-2000-01-29.html; /promotions/bzwf-2000/archive/bzwf-thursday-x-plosion-20-jan-2000-2000-01-29.html; /promotions/bzwf-2000/archive/bzwf-no-love-lost-2000-02-16.html",
+    "note": "On 16 February 2000 NgD come to Barb Wire Brian's rescue against Ground Zero; Rage, Stacy and BWB rush in when Jagged Jeff Jackson hurts their stablemate Dave Daniels; BWB and Rage come to ringside in the triple threat title match; Rage keeps the World title, and NgD come out to celebrate with him."
+   }
+  ]
+ },
+ {
+  "id": "the-cult-bzwf-2000",
+  "type": "unit",
+  "name": "The Cult",
+  "unit_kind": "stable",
+  "caption": "The BZWF stable of Copperhead and Anubis, split on 16 February 2000 when Copperhead turned on his Cult stablemate Anubis during the random tag match and the two brawled all the way around the ring.",
+  "caption_asof": {
+   "written": "2026-11-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Copperhead",
+    "character_id": "copperhead-bzwf-2000"
+   },
+   {
+    "name": "Anubis",
+    "character_id": "anubis-bzwf-2000"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "bzwf-2000",
+    "first_seen": "2000-01-05",
+    "last_seen": "2000-02-16",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/bzwf-2000/archive/bzwf-monday-x-2000-01-05.html; /promotions/bzwf-2000/archive/bzwf-thursday-x-plosion-9-jan-2000-2000-01-09.html; /promotions/bzwf-2000/archive/bzwf-wrath-of-wednesday-2000-01-15.html; /promotions/bzwf-2000/archive/bzwf-monday-battlezone-2000-01-29.html; /promotions/bzwf-2000/archive/bzwf-thursday-rampage-2000-01-29.html; /promotions/bzwf-2000/archive/bzwf-thursday-x-plosion-20-jan-2000-2000-01-29.html; /promotions/bzwf-2000/archive/bzwf-no-love-lost-2000-02-16.html",
+    "note": "On 16 February 2000 Copperhead turns on his Cult stablemate Anubis in the random tag match, whether planned or not, and the two brawl around the ring."
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-cult-agw",
+     "the-cult-iwo-online",
+     "the-cult-nacw-1999",
+     "the-cult-npwa",
+     "the-cult-osw"
+    ],
+    "note": "Same-named stables are on record elsewhere; no served card ties this BZWF stable to any of them, so the records stay apart."
+   }
+  ]
+ }
+]

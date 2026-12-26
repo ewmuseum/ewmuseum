@@ -1,0 +1,101 @@
+[
+ {
+  "id": "outlaws-tcw-bucknell-1996",
+  "type": "unit",
+  "name": "The Outlaws",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Downtown G",
+    "character_id": "downtown-g-tcw-bucknell-1996"
+   }
+  ],
+  "caption": "A Los Angeles stable whose billed member Downtown G won a first-round tournament match after the group threw his opponent over the top rope.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "tcw-bucknell-1996",
+    "roles": [
+     "other"
+    ],
+    "role": "stable",
+    "first_seen": "1997-11-29",
+    "last_seen": "1997-12-14",
+    "grade": "primary-source",
+    "source": "The broadcast's own second part, 'TCW: Saturday Night Fever (11/29/97)'.; /promotions/tcw-bucknell-1996/archive/tcw-sunday-night-fever-pt1-1997-12-14.html",
+    "entrance_music": {
+     "verbatim": "Method Man's \"Bring the Pain\"",
+     "title": "Bring the Pain",
+     "artist": "Method Man"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Shares a billed name with unrelated records elsewhere in the tree; no shared operator, roster, host or crossover document stands behind the match, so this record is distinct. It is not settled.",
+    "with": [
+     "the-outlaws-hiwf",
+     "the-outlaws-iwalliance-2007",
+     "the-outlaws-nefw",
+     "the-outlaws-raw-florida-2002",
+     "the-outlaws-rspwf",
+     "the-outlaws-uwf-mar96",
+     "the-outlaws-wcwf-world-class-2000",
+     "the-outlaws-wwo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "la-mafia-tcw-bucknell-1996",
+  "type": "unit",
+  "name": "The L.A. Mafia",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jimmy",
+    "character_id": "jimmy-tcw-bucknell-1996"
+   }
+  ],
+  "caption": "A group that came through the crowd during a first-round tournament match, one of its members shoving a wrestler off the top turnbuckle.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "tcw-bucknell-1996",
+    "roles": [
+     "other"
+    ],
+    "role": "stable",
+    "first_seen": "1997-11-29",
+    "last_seen": "1997-11-29",
+    "grade": "primary-source",
+    "source": "The broadcast's own second part, 'TCW: Saturday Night Fever (11/29/97)'."
+   }
+  ],
+  "notes": "The commentary calls the interfering group the Outlaws moments later in the same run-in; whether the two names are one group is not settled."
+ }
+]

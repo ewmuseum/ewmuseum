@@ -1,0 +1,32 @@
+page	why
+# Served documents whose line breaks are the DOCUMENT'S OWN, never reflowed (between-cycles hook c362,
+# 2026-10-15). Column 1 is the served page path, relative to the museum root. '#' lines and this header
+# are ignored; a missing file exempts nothing. Add one line per document whose breaks are authored.
+# Every row below: a bare <br> in the fed's own database record, which pcw-rps.py's to_text renders as a
+# line break and .document serves under white-space: pre-wrap. Measured, not guessed: each page's served
+# text is byte-identical to the writer's own converted text once the breaks are restored.
+promotions/fwo-fans-1998/rp/machina-gets-some-viewer-advice-part-two-1999-12-24.html	authored <br> line breaks, fWo roleplay 45308 (6 restored)
+promotions/fwo-fans-1998/rp/the-journey-part-one-2002-01-01.html	authored <br> line breaks, fWo roleplay 45444 (1 restored)
+promotions/fwo-fans-1998/rp/the-dark-side-of-the-moon-part-3-2002-02-12.html	authored <br> line breaks, fWo roleplay 45518 (3 restored)
+promotions/fwo-fans-1998/rp/the-dark-side-of-the-moon-part-5-2002-02-19.html	authored <br> line breaks, fWo roleplay 45522 (1 restored)
+promotions/fwo-fans-1998/rp/the-dark-side-of-the-moon-part-8-2002-02-24.html	authored <br> line breaks, fWo roleplay 45532 (3 restored)
+promotions/fwo-fans-1998/rp/pib-stage-one-denial-2002-05-12.html	authored <br> line breaks, fWo roleplay 45652 (1 restored)
+promotions/fwo-fans-1998/rp/eight-years-of-stuff-2003-01-18.html	authored <br> line breaks, fWo roleplay 46005 (7 restored)
+promotions/fwo-fans-1998/rp/a-beast-caged-2003-03-11.html	authored <br> line breaks, fWo roleplay 46132 (1 restored)
+promotions/fwo-fans-1998/rp/wish-you-were-here-part-1-of-5-2003-06-02.html	authored <br> line breaks, fWo roleplay 46347 (5 restored)
+promotions/fwo-fans-1998/rp/wish-you-were-here-part-2-of-5-2003-06-03.html	authored <br> line breaks, fWo roleplay 46352 (2 restored)
+promotions/fwo-fans-1998/rp/song-from-the-heavens-humming-from-hell-1-part-one-2003-11-05.html	authored <br> line breaks, fWo roleplay 46562 (3 restored)
+promotions/fwo-fans-1998/rp/the-dark-side-of-the-moon-part-9-2003-11-20.html	authored <br> line breaks, fWo roleplay 46603 (5 restored)
+promotions/fwo-fans-1998/rp/vic-creed-s-forever-in-an-instant-2003-12-28.html	authored <br> line breaks, fWo roleplay 46630 (2 restored)
+promotions/fwo-fans-1998/rp/it-s-crappy-and-it-s-catch-up-2005-03-25.html	authored <br> line breaks, fWo roleplay 46890 (1 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-one-2008-12-30.html	authored <br> line breaks, fWo roleplay 46935 (315 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-two-2009-01-01.html	authored <br> line breaks, fWo roleplay 46938 (280 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-three-2009-01-01.html	authored <br> line breaks, fWo roleplay 46939 (201 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-four-2009-01-03.html	authored <br> line breaks, fWo roleplay 46946 (215 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-five-2009-01-07.html	authored <br> line breaks, fWo roleplay 46965 (199 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-six-2009-01-07.html	authored <br> line breaks, fWo roleplay 46966 (189 restored)
+promotions/fwo-fans-1998/rp/the-one-in-south-california-part-seven-final-2009-01-07.html	authored <br> line breaks, fWo roleplay 46967 (125 restored)
+promotions/fwo-fans-1998/rp/people-caught-in-love-like-whirlwinds-2002-02-01.html	authored <br> line breaks, fWo roleplay 47133 (15 restored)
+promotions/fwo-fans-1998/rp/the-longest-weekend-part-ii-2009-05-27.html	authored <br> line breaks, fWo roleplay 47135 (1 restored)
+promotions/fwo-fans-1998/rp/between-angels-and-insects-part-10-of-10-2002-01-10.html	authored <br> line breaks, fWo roleplay 47871 (7 restored)
+promotions/fwo-fans-1998/rp/awakening-2002-10-26.html	authored <br> line breaks, fWo roleplay 47878 (3 restored)

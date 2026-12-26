@@ -1,0 +1,62 @@
+[
+ {
+  "id": "the-real-deals-epw-oxford-2004",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Real Deals",
+  "caption": "The EPW Tag Team Champions of October 2004, XTC and Anton Chase, who beat the Jabroni Brothers on 10 October and again at The Uprising and bicker over who gets the next World title shot.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "pages": 3,
+    "members": 2
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "epw-oxford-2004",
+    "first_seen": "2004-10-10",
+    "last_seen": "2004-10-27",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/epw-oxford-2004/archive/domination-2004-10-10.html; promotions/epw-oxford-2004/archive/the-uprising-2004-10-24.html; promotions/epw-oxford-2004/archive/news-2004-10-27.html"
+   }
+  ],
+  "members": [
+   "xtc-epw-oxford-2004",
+   "anton-chase-epw-oxford-2004"
+  ]
+ },
+ {
+  "id": "the-jabroni-brothers-epw-oxford-2004",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The Jabroni Brothers",
+  "caption": "Jabroni Jim and Jabroni John, challengers for the EPW Tag Team Championship on 10 October and at The Uprising on 24 October 2004, beaten both times by The Real Deals.",
+  "caption_asof": {
+   "written": "2026-11-07",
+   "author": "ai",
+   "evidence": {
+    "pages": 2,
+    "members": 2
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "epw-oxford-2004",
+    "first_seen": "2004-10-10",
+    "last_seen": "2004-10-24",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/epw-oxford-2004/archive/domination-2004-10-10.html; promotions/epw-oxford-2004/archive/the-uprising-2004-10-24.html"
+   }
+  ],
+  "members": [
+   "jabroni-jim-epw-oxford-2004",
+   "jabroni-john-epw-oxford-2004"
+  ]
+ }
+]

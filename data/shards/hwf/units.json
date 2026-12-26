@@ -1,0 +1,188 @@
+[
+ {
+  "id": "the-new-outlaws-hwf",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "The New Outlaws",
+  "members": [
+   {
+    "name": "John Jamison",
+    "character_id": "john-jamison-hwf"
+   },
+   {
+    "name": "William Revolver",
+    "character_id": "william-revolver-hwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "hwf",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/hwf/archive/hwf-wrestlecade-2-1998-04-18.html"
+   }
+  ],
+  "caption": "Tag team of John Jamison and William Revolver, champions with no challenger on the night after the Disasters were dropped from the card, beaten up by the Alkoholic Krew.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "alkoholic-krew-hwf",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Alkoholic Krew",
+  "members": [
+   {
+    "name": "Stone Cold Killa",
+    "character_id": "stone-cold-killa-hwf"
+   },
+   {
+    "name": "Pimp Daddy Mack",
+    "character_id": "pimp-daddy-mack-hwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "hwf",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/hwf/archive/hwf-wrestlecade-2-1998-04-18.html",
+    "entrance_music": {
+     "verbatim": "Natural Born Killaz"
+    }
+   }
+  ],
+  "caption": "Brawlers who came to the ring with trash cans and a bat to answer the New Outlaws' open challenge.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ },
+ {
+  "id": "the-flock-hwf",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "The Flock",
+  "members": [
+   {
+    "name": "Raven Michaels",
+    "character_id": "raven-michaels-hwf"
+   },
+   {
+    "name": "Stevie Michaels",
+    "character_id": "stevie-michaels-hwf"
+   },
+   {
+    "name": "One Eye",
+    "character_id": "one-eye-hwf"
+   },
+   {
+    "name": "Jack Hammer",
+    "character_id": "jack-hammer-hwf"
+   },
+   {
+    "name": "Flu Shot",
+    "character_id": "flu-shot-hwf"
+   },
+   {
+    "name": "Big Man",
+    "character_id": "big-man-hwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "hwf",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/hwf/archive/hwf-wrestlecade-2-1998-04-18.html"
+   }
+  ],
+  "caption": "Raven Michaels' group, whose members chanted over the Hanson brothers at the announce table.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "flock-swf-baltimore-1997",
+     "the-flock-cwa-association-2003"
+    ],
+    "note": "Shares only its name with records of other wings; no site address, operator or page of the post ties it to any of them, so none is joined to it."
+   }
+  ]
+ },
+ {
+  "id": "degeneration-w-hwf",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Degeneration W",
+  "members": [
+   {
+    "name": "Stan Riley",
+    "character_id": "stan-riley-hwf"
+   },
+   {
+    "name": "Polish Devil",
+    "character_id": "polish-devil-hwf"
+   },
+   {
+    "name": "Heidi",
+    "character_id": "heidi-hwf"
+   },
+   {
+    "name": "The Extremeist",
+    "character_id": "the-extremeist-hwf"
+   },
+   {
+    "name": "King of Spades",
+    "character_id": "king-of-spades-hwf"
+   },
+   {
+    "name": "Irish Devil",
+    "character_id": "irish-devil-hwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "hwf",
+    "first_seen": "1998-04-18",
+    "last_seen": "1998-04-18",
+    "source": "/promotions/hwf/archive/hwf-wrestlecade-2-1998-04-18.html"
+   }
+  ],
+  "caption": "A group that accompanied Irish Devil to the ring and stood with Stan Riley and Heidi on the card.",
+  "caption_asof": {
+   "written": "2026-11-25",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  }
+ }
+]

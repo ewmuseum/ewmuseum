@@ -1,0 +1,411 @@
+[
+ {
+  "id": "naw-1998-homicidal-maniacs",
+  "type": "unit",
+  "name": "The Homicidal Maniacs",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Pain",
+    "character_id": "pain-naw-1998"
+   },
+   {
+    "name": "Pyro",
+    "character_id": "pyro-naw-1998"
+   }
+  ],
+  "notes": "Won the N.A.W. World Tag Team Championship by disqualification the week before Monday Night Distress, then lost it there to the Midnight Strikers.",
+  "caption": "A tag team who won the N.A.W. World Tag Team Championship by disqualification and lost it a week later on Monday Night Distress.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "\"Breathe\", by Prodigy",
+     "title": "Breathe",
+     "artist": "Prodigy"
+    }
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-midnight-strikers",
+  "type": "unit",
+  "name": "The Midnight Strikers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Rude Ray",
+    "character_id": "rude-ray-naw-1998"
+   },
+   {
+    "name": "Steve the Stud",
+    "character_id": "steve-the-stud-naw-1998"
+   }
+  ],
+  "notes": "Won the N.A.W. World Tag Team Championship from the Homicidal Maniacs on Monday Night Distress with a chair-assisted pin.",
+  "caption": "A tag team who won the N.A.W. World Tag Team Championship from the Homicidal Maniacs on Monday Night Distress.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "\"Stranglehold\" by Ted Nugent"
+    },
+    "source": "/promotions/naw-1998/archive/naw-monday-night-distress-1998-03-02-part-7.html"
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-dallas-connection",
+  "type": "unit",
+  "name": "The Dallas Connection",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "John Harper",
+    "character_id": "john-harper-naw-1998"
+   },
+   {
+    "name": "James Harper",
+    "character_id": "james-harper-naw-1998"
+   }
+  ],
+  "notes": "Beat the Towers of Power on Tuesday Night Tango.",
+  "caption": "A tag team who beat the Towers of Power on Tuesday Night Tango.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "\"Torn\" by Creed"
+    },
+    "source": "/promotions/naw-1998/archive/naw-tuesday-night-tango-1998-06-09-hour-3.html"
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-towers-of-power",
+  "type": "unit",
+  "name": "The Towers of Power",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "James Sears",
+    "character_id": "james-sears-naw-1998"
+   },
+   {
+    "name": "John Huntsman",
+    "character_id": "john-huntsman-naw-1998"
+   }
+  ],
+  "notes": "Lost to the Dallas Connection on Tuesday Night Tango.",
+  "caption": "A tag team beaten by the Dallas Connection on Tuesday Night Tango.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "\"Elmopalooza\"",
+     "title": "Elmopalooza"
+    },
+    "source": "/promotions/naw-1998/archive/naw-tuesday-night-tango-1998-06-04-hour-3.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-towers-of-power-wewf",
+     "towers-of-power-pwa-1992"
+    ],
+    "note": "A team name also carried by unrelated held wings; no shared operator or roster evidence found."
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-new-generation",
+  "type": "unit",
+  "name": "The New Generation",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jack Vars",
+    "character_id": "jack-vars-naw-1998"
+   },
+   {
+    "name": "Havok",
+    "character_id": "havok-naw-1998"
+   }
+  ],
+  "notes": "Beat the Booger Brothers on Tuesday Night Tango.",
+  "caption": "A tag team who beat the Booger Brothers on Tuesday Night Tango.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "\"Rhyme Stealer\" By Sugar Ray"
+    },
+    "source": "/promotions/naw-1998/archive/naw-tuesday-night-tango-1998-06-09-hour-1.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "new-generation-bawf-1997b"
+    ],
+    "note": "A team name also carried by an unrelated held wing; no shared operator or roster evidence found."
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-booger-brothers",
+  "type": "unit",
+  "name": "The Booger Brothers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Flem",
+    "character_id": "flem-naw-1998"
+   },
+   {
+    "name": "Snot",
+    "character_id": "snot-naw-1998"
+   }
+  ],
+  "notes": "Managed by Q-Tip; lost to the New Generation on Tuesday Night Tango.",
+  "caption": "A tag team, managed by Q-Tip, beaten by the New Generation on Tuesday Night Tango.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "Sticky Fingaz"
+    },
+    "source": "/promotions/naw-1998/archive/naw-tuesday-night-tango-1998-06-04-hour-3.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-booger-brothers-inwi"
+    ],
+    "note": "The held INWI wing (1997) portrays a tag team of the same name and manager; each promotion's own portrayal is held as its own record."
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-bladeliners",
+  "type": "unit",
+  "name": "The Bladeliners",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jade \"The Blade\"",
+    "character_id": "jade-the-blade-naw-1998"
+   },
+   {
+    "name": "J.W. Storm",
+    "character_id": "j-w-storm-naw-1998"
+   }
+  ],
+  "notes": "Retained N.A.W.'s Tag Team Championship against the Widow Makers on Tuesday Night Tango with Jade's Blade Liner.",
+  "caption": "A tag team who retained N.A.W.'s Tag Team Championship against the Widow Makers on Tuesday Night Tango.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "Iron Man"
+    },
+    "source": "/promotions/naw-1998/archive/naw-tuesday-night-tango-1998-04-28-hour-2.html"
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-widow-makers",
+  "type": "unit",
+  "name": "The Widow Makers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Rorschach Nishimura",
+    "character_id": "rorschach-nishimura-naw-1998"
+   },
+   {
+    "name": "Yoshiaki Nishimura",
+    "character_id": "yoshiaki-nishimura-naw-1998"
+   }
+  ],
+  "notes": "Challenged the Bladeliners for N.A.W.'s Tag Team Championship on Tuesday Night Tango and lost.",
+  "caption": "A tag team who challenged the Bladeliners for N.A.W.'s Tag Team Championship on Tuesday Night Tango and lost.",
+  "caption_asof": {
+   "written": "2026-09-10",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "entrance_music": {
+     "verbatim": "\"Thunderkiss '65\" by White Zombe"
+    },
+    "source": "/promotions/naw-1998/archive/naw-tuesday-night-tango-1998-04-28-hour-2.html"
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-stalkers",
+  "type": "unit",
+  "name": "The Stalkers",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jeff \"The Machine\" Keenan",
+    "character_id": "jeff-keenan-naw-1998"
+   },
+   {
+    "name": "Wrath of Kane",
+    "character_id": "wrath-of-kane-naw-1998"
+   },
+   {
+    "name": "Torture of Kahn",
+    "character_id": "torture-of-kahn-naw-1998"
+   },
+   {
+    "name": "Rastan Atlas",
+    "character_id": "rastan-atlas-naw-1998"
+   },
+   {
+    "name": "Bishop",
+    "character_id": "bishop-naw-1998"
+   }
+  ],
+  "notes": "Came to the ring with Jeff \"The Machine\" Keenan for his first-round tournament match with \"Outstanding\" Brad Randal on Monday Night Distress of 9 March 1998, and beat Randal with chairs after it until Jim Vickens ran in.",
+  "caption": "A stable of Jeff \"The Machine\" Keenan, Wrath of Kane, Torture of Kahn, Rastan Atlas and Bishop, who beat \"Outstanding\" Brad Randal with chairs after Keenan's first-round tournament win on Monday Night Distress of 9 March 1998.",
+  "caption_asof": {
+   "written": "2026-11-27",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-stalkers-sewf"
+    ],
+    "note": "Shares a label with a record in another wing; nothing on this page ties it to that one, so it is filed apart under the collision doctrine (identity links only, never a name join)."
+   }
+  ]
+ },
+ {
+  "id": "naw-1998-the-soul-stealers",
+  "type": "unit",
+  "name": "The Soul Stealers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Homicide",
+    "character_id": "homicide-naw-1998"
+   },
+   {
+    "name": "Regicide",
+    "character_id": "regicide-naw-1998"
+   }
+  ],
+  "caption": "A tag team of Homicide and Regicide, brought to the ring by Psycho Killer in the Death R Us roleplay of 19 February 1998.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "appearances": 0,
+    "rps": 1
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "naw-1998",
+    "first_seen": "1998-02-19",
+    "last_seen": "1998-02-19",
+    "source": "the fed's own 'Death R Us' roleplay of 19 February 1998, served at naw-1998/rp/naw-death-r-us-1998-02-19.html",
+    "entrance_music": {
+     "verbatim": "\"The Beautiful People\", by Marilyn Manson",
+     "title": "The Beautiful People",
+     "artist": "Marilyn Manson"
+    }
+   }
+  ]
+ }
+]

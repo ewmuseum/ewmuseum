@@ -1,0 +1,276 @@
+[
+ {
+  "id": "bronx-bomb-squad-emwo",
+  "type": "unit",
+  "name": "The Bronx Bomb Squad",
+  "tenures": [
+   {
+    "promotion": "emwo",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-08-02",
+    "last_seen": "1998-09-06",
+    "grade": "primary-source",
+    "source": "/promotions/emwo/archive/summer-sizzler-preview-show-part-2-1998-08-02.html; /promotions/emwo/archive/grand-finale-hour-3-part-1-1998-09-06.html",
+    "entrance_music": {
+     "verbatim": "\"Deja Vu\" by Lord Tariq and Peter Gunz",
+     "title": "Deja Vu",
+     "artist": "Lord Tariq and Peter Gunz"
+    }
+   }
+  ],
+  "caption": "A tag team billed against the Destroyers for the Tag Team Title at Summer Sizzler, waiting outside the building for their opponents until four police officers moved them on.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Boss Playa",
+    "character_id": "boss-playa-emwo"
+   },
+   {
+    "name": "\"Baller\" Rico Brown",
+    "character_id": "baller-rico-brown-emwo"
+   }
+  ]
+ },
+ {
+  "id": "destroyers-emwo",
+  "type": "unit",
+  "name": "The Destroyers",
+  "tenures": [
+   {
+    "promotion": "emwo",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-07-18",
+    "last_seen": "1998-08-02",
+    "grade": "primary-source",
+    "source": "/promotions/emwo/archive/summer-sizzler-preview-show-part-2-1998-08-02.html; /promotions/emwo/archive/saturday-night-live-hour-2-part-2-1998-07-18.html",
+    "entrance_music": {
+     "verbatim": "\"Imperial March\" by John Williams",
+     "title": "Imperial March",
+     "artist": "John Williams"
+    }
+   }
+  ],
+  "caption": "A tag team billed against the Bronx Bomb Squad for the Tag Team Title at Summer Sizzler, which declined to speak on the preview broadcast.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Butler"
+   },
+   {
+    "name": "White"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "destroyers-nefw"
+    ],
+    "note": "Same-named records are on file elsewhere; no served document ties this EMWO record of 1998 to any of them, so the records stay apart and the question is not settled."
+   }
+  ]
+ },
+ {
+  "id": "rising-sun-incorporated-emwo",
+  "type": "unit",
+  "name": "Rising Sun Incorporated",
+  "tenures": [
+   {
+    "promotion": "emwo",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-08-02",
+    "last_seen": "1998-08-02",
+    "grade": "primary-source",
+    "source": "/promotions/emwo/archive/summer-sizzler-preview-show-part-2-1998-08-02.html"
+   }
+  ],
+  "caption": "A stable that spoke from its own training ring on the Summer Sizzler preview broadcast, calling itself the stable to beat ahead of a cage match for the NAWA Television Title.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"Flamboyant\" Paul Dare",
+    "character_id": "paul-dare-emwo"
+   },
+   {
+    "name": "\"Equaliser\" Rob the Rock",
+    "character_id": "rob-the-rock-crow"
+   },
+   {
+    "name": "Giant Kabukii",
+    "character_id": "giant-kabukii-emwo"
+   },
+   {
+    "name": "Master Ito",
+    "character_id": "master-ito-crow"
+   }
+  ]
+ },
+ {
+  "id": "far-east-brawlers-emwo",
+  "type": "unit",
+  "name": "Far East Brawlers",
+  "tenures": [
+   {
+    "promotion": "emwo",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-08-02",
+    "last_seen": "1998-08-02",
+    "grade": "primary-source",
+    "source": "/promotions/emwo/archive/summer-sizzler-preview-show-part-2-1998-08-02.html"
+   }
+  ],
+  "caption": "The tag team of Rising Sun Incorporated, presented on the Summer Sizzler preview broadcast as its manager's athletic and powerful pair.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "\"Equaliser\" Rob the Rock",
+    "character_id": "rob-the-rock-crow"
+   },
+   {
+    "name": "Giant Kabukii",
+    "character_id": "giant-kabukii-emwo"
+   }
+  ]
+ },
+ {
+  "type": "unit",
+  "name": "Republic of Warriors",
+  "aka": [
+   "RoW",
+   "ROW"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"the Punisher\" Alex Fury",
+    "character_id": "alex-fury-emwo"
+   },
+   {
+    "name": "Jack Vars",
+    "character_id": "jack-vars-rspwf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "emwo",
+    "first_seen": "1998-08-02",
+    "last_seen": "1998-08-15",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/emwo/archive/summer-sizzler-preview-show-part-4-1998-08-02.html; /promotions/emwo/archive/summer-sizzler-hour-3-part-5-1998-08-02.html",
+    "note": "\"the Punisher\" Alex Fury says on the preview broadcast that he and Jack Vars are recruiting for the Republic of Warriors and that they mean to rule the promotion; at the end of the third hour the two of them beat Christian York down together after the main event, which the commentary calls the Republic of Warriors' work."
+   }
+  ],
+  "caption": "The stable \"the Punisher\" Alex Fury and Jack Vars recruited for in the summer of 1998, and which closed Summer Sizzler by beating down the new World Heavyweight Champion.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "id": "republic-of-warriors-emwo",
+  "identity": []
+ },
+ {
+  "type": "unit",
+  "name": "The D-Brigade",
+  "aka": [
+   "D-Brigade"
+  ],
+  "unit_kind": "stable",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "emwo",
+    "first_seen": "1998-08-02",
+    "last_seen": "1998-08-02",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/emwo/archive/summer-sizzler-hour-1-part-5-1998-08-02.html",
+    "note": "Brawls with Rising Sun Incorporated as the first hour's closing match breaks down and is declared a no contest; the page names the stable and not its line-up."
+   }
+  ],
+  "caption": "The stable whose brawl with Rising Sun Incorporated ended the first hour of Summer Sizzler in a no contest, with the NAWA World Television Title declared vacant.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "id": "d-brigade-emwo",
+  "identity": []
+ }
+]

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "dark-karnevil-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "Dark Karnevil",
+  "unit_kind": "stable",
+  "caption": "The four-member stable led by Xstatic: Flash, Willow Rainn and Acrimony, who spend these shows attacking the Saviors and the Honor Guard after their matches.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2018-11-11",
+    "last_seen": "2019-03-12",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2018-11-11.html; promotions/iconic-pro-wrestling-2018/archive/chaos-an-ipw-thanksgiving-2018-11-25.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2018-12-09.html; promotions/iconic-pro-wrestling-2018/archive/chaos-christmas-clash-2018-12-30.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-01-13.html; promotions/iconic-pro-wrestling-2018/archive/chaos-love-hurts-2019-02-10.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-02-24.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-03-12.html",
+    "entrance_music": {
+     "verbatim": "Marilyn Manson’s “(s)AINT”",
+     "title": "(s)AINT",
+     "artist": "Marilyn Manson"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Xstatic",
+    "character_id": "xstatic-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Flash",
+    "character_id": "flash-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Willow Rainn",
+    "character_id": "willow-rainn-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Acrimony",
+    "character_id": "acrimony-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "wicked-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "Wicked",
+  "unit_kind": "tag-team",
+  "caption": "Stasi Herveaux and Astrid Sedin's team, managed by Daveena, named for the first time on Chaos “An IPW Thanksgiving”.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2018-11-25",
+    "last_seen": "2019-01-13",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-an-ipw-thanksgiving-2018-11-25.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2018-12-09.html; promotions/iconic-pro-wrestling-2018/archive/chaos-christmas-clash-2018-12-30.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-01-13.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Stasi Herveaux",
+    "character_id": "stasi-herveaux-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Astrid Sedin",
+    "character_id": "astrid-sedin-iconic-pro-wrestling-2018"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "wicked-dwo",
+     "wicked-esw-2003"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own character, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "the-honor-guard-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The Honor Guard",
+  "unit_kind": "stable",
+  "caption": "The fan favourites who answered the General Manager's Call to Heroes against the Dark Karnevil: Nico Rider, Jessie Roberts, Silver Kazama and Sah'ta Thor.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2018-11-25",
+    "last_seen": "2019-01-13",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-an-ipw-thanksgiving-2018-11-25.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2018-12-09.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-01-13.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Nico Rider",
+    "character_id": "nico-rider-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Jessie Roberts",
+    "character_id": "jessie-roberts-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Silver Kazama",
+    "character_id": "silver-kazama-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Sah'ta Thor",
+    "character_id": "sahta-thor-iconic-pro-wrestling-2018"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-honor-guard-usew"
+    ],
+    "note": "A unit of this wing's own pages. Every same-name record in another wing is its own character, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "the-queen-bees-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The Queen Bees",
+  "unit_kind": "tag-team",
+  "caption": "Brianna Rissi and Astrid Sedin, with Daveena at their side, who beat Nico Rider and Florence-Marie with simultaneous pinfalls on 13 January 2019 and win the Love Hurts main event with Corey Lazarus.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-01-13",
+    "last_seen": "2019-04-30",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2019-01-13.html; promotions/iconic-pro-wrestling-2018/archive/chaos-love-hurts-2019-02-10.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-02-24.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-03-26.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-03-31.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-04-30.html",
+    "entrance_music": {
+     "verbatim": "Mayhem by Halestorm",
+     "title": "Mayhem",
+     "artist": "Halestorm"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Brianna Rissi",
+    "character_id": "brianna-rissi-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Astrid Sedin",
+    "character_id": "astrid-sedin-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "royal-controversy-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "Royal Controversy",
+  "unit_kind": "tag-team",
+  "caption": "Marisol Hawkes and Timothy Hunt, a tag team of Metal, billed on 9 April 2019 to meet the Summer Boyz for the first Heavyweight Tag Team Championships.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-03-26",
+    "last_seen": "2019-05-31",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2019-03-26.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-03-31.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-04-09.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-04-30.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-05-31.html",
+    "entrance_music": {
+     "verbatim": "\"Army of the Night\"",
+     "title": "Army of the Night"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Marisol Hawkes",
+    "character_id": "marisol-hawkes-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Timothy Hunt",
+    "character_id": "timothy-hunt-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "the-headhunters-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The Headhunters",
+  "unit_kind": "tag-team",
+  "caption": "Eric and Dexter Calloway, two Southern brothers who walk out to Slayer, brawl with Toku Addiction on 15 May 2019 and then stand with Stasi Herveaux and Brooklyn Holloway.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-04-30",
+    "last_seen": "2019-07-10",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/metal-2019-04-30.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-05-15.html; promotions/iconic-pro-wrestling-2018/archive/chaos-im-better-than-you-2019-05-29.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-05-31.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-12.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-26.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-07-10.html",
+    "entrance_music": {
+     "verbatim": "“God Hates Us All”",
+     "title": "God Hates Us All"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Eric Calloway",
+    "character_id": "eric-calloway-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Dexter Calloway",
+    "character_id": "dexter-calloway-iconic-pro-wrestling-2018"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-headhunters-glw"
+    ],
+    "note": "A character of this wing's own pages. Every same-name record in another wing is its own character, and characters are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "sons-of-gold-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "Sons of Gold",
+  "unit_kind": "tag-team",
+  "caption": "Hiro and Kono Masaki, managed by Jon Kellar, who lose their first main event to Oliver Black and Aaron Kostan on 26 June 2019 when Black pins Hiro after a low blow.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-06-12",
+    "last_seen": "2019-07-10",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-12.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-26.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-07-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Hiro Masaki",
+    "character_id": "hiro-masaki-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Kono Masaki",
+    "character_id": "kono-masaki-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "savoir-faire-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "Savoir Faire",
+  "unit_kind": "tag-team",
+  "caption": "Cheriè and Victoire, the Tag Team Champions who, with Bliss, beat the Headhunters and Stasi Herveaux in the main event of 12 June 2019.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-03-26",
+    "last_seen": "2019-06-12",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2019-03-26.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-03-31.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-04-30.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-05-31.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-12.html",
+    "entrance_music": {
+     "verbatim": "“Girls, Girls, Girls” by Mötley Crew",
+     "title": "Girls, Girls, Girls",
+     "artist": "Mötley Crew"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Cheriè",
+    "character_id": "cherie-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Victoire",
+    "character_id": "victoire-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "the-new-regime-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The New Regime",
+  "unit_kind": "stable",
+  "caption": "The enforcers of Brooklyn Holloway: Stasi Herveaux, the Headhunters and their spokesman Benedict Mason Wentworth, who face Loyalty from 26 June 2019.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-06-12",
+    "last_seen": "2019-07-10",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-12.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-06-26.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-07-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Benedict Mason Wentworth",
+    "character_id": "benedict-mason-wentworth-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Stasi Herveaux",
+    "character_id": "stasi-herveaux-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Eric Calloway",
+    "character_id": "eric-calloway-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Dexter Calloway",
+    "character_id": "dexter-calloway-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Mike Mason",
+    "character_id": "mike-mason-iconic-pro-wrestling-2018"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-the-new-regime"
+    ],
+    "note": "A character of this wing's own pages. Every same-name record in another wing is its own character, and characters are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "the-bombtrax-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The BombTrax",
+  "unit_kind": "tag-team",
+  "caption": "Press and Flaming Youth, a Las Vegas tag team who wreck Captain All-Star and Maggie D on 16 December 2019, lose their debut to Astrid Samson and Mike Mason on 13 January 2020, and on 17 February take over the commentary desk and wreck Brianna Rissi and Jason Dave.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-12-16",
+    "last_seen": "2020-02-17",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-2019-12-16.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2020-01-13.html; promotions/iconic-pro-wrestling-2018/archive/chaos-love-hurts-ii-2020-02-17.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Press",
+    "character_id": "press-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Youth",
+    "character_id": "youth-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "the-benson-family-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The Benson Family",
+  "unit_kind": "stable",
+  "caption": "Bobby Benson's stable, which Willie Pete wrestles for from 17 February 2020 and which Benson promises to expand; on 10 March 2020 he brings out Kip Classic, who nearly chokes a fan at ringside.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2020-02-17",
+    "last_seen": "2020-03-10",
+    "role": "stable",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/chaos-love-hurts-ii-2020-02-17.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2020-03-10.html"
+   }
+  ],
+  "members": [
+   {
+    "name": "Bobby Benson",
+    "character_id": "bobby-benson-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Willie Pete",
+    "character_id": "willie-pete-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "the-disaster-squad-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The Disaster Squad",
+  "unit_kind": "tag-team",
+  "caption": "Tyr and Balder, two giants led to the ring by their manager Hel, who lose their METAL debut to the Summer Boyz on 31 March 2019 and to Savoir Faire on 30 April, then lose a handicap match to Olivia Rhodes and Fierce on 31 May.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-03-31",
+    "last_seen": "2019-05-31",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/metal-2019-03-31.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-04-30.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-05-31.html",
+    "entrance_music": {
+     "verbatim": "”Ameno” by Era",
+     "title": "Ameno",
+     "artist": "Era"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "”Viking Death March” by Billy Talent",
+      "first_page": "/promotions/iconic-pro-wrestling-2018/archive/metal-2019-03-31.html",
+      "title": "Viking Death March",
+      "artist": "Billy Talent"
+     }
+    ]
+   }
+  ],
+  "members": [
+   {
+    "name": "Tyr",
+    "character_id": "tyr-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Balder",
+    "character_id": "balder-iconic-pro-wrestling-2018"
+   }
+  ]
+ },
+ {
+  "id": "the-summer-boyz-iconic-pro-wrestling-2018",
+  "type": "unit",
+  "name": "The Summer Boyz",
+  "unit_kind": "tag-team",
+  "caption": "Bill and Don Summer, veteran tag partners who win their METAL debut over the Disaster Squad on 31 March 2019; before the three-way for the vacant belts on 31 May the Headhunters beat Bill's legs with a chair, and the match goes ahead without them.",
+  "tenures": [
+   {
+    "promotion": "iconic-pro-wrestling-2018",
+    "first_seen": "2019-03-31",
+    "last_seen": "2019-05-31",
+    "role": "tag-team",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/iconic-pro-wrestling-2018/archive/metal-2019-03-31.html; promotions/iconic-pro-wrestling-2018/archive/chaos-2019-04-09.html; promotions/iconic-pro-wrestling-2018/archive/metal-2019-05-31.html",
+    "entrance_music": {
+     "verbatim": "\"Drop the Bombshell\" by Powerman 5000",
+     "title": "Drop the Bombshell",
+     "artist": "Powerman 5000"
+    }
+   }
+  ],
+  "members": [
+   {
+    "name": "Bill Summer",
+    "character_id": "bill-summer-iconic-pro-wrestling-2018"
+   },
+   {
+    "name": "Don Summer",
+    "character_id": "don-summer-iconic-pro-wrestling-2018"
+   }
+  ]
+ }
+]

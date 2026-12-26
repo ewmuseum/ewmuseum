@@ -1,0 +1,334 @@
+[
+ {
+  "id": "icw-spwa-1997-fjpw-chaos-1",
+  "type": "show",
+  "name": "FJPW Saturday Night CHAOS #1",
+  "promotion": "icw-spwa-1997",
+  "date": {
+   "date": "1997-11-02",
+   "precision": "exact",
+   "source": "Both held parts are dated 2 November 1997."
+  },
+  "page": "/promotions/icw-spwa-1997/archive/fjpw-chaos-1-part-1-1997-11-02.html",
+  "collection": "0148",
+  "notes": "The fed's own first full show, billed at least four parts long; only Part I (the opening interview segment and Match #1) and Part IV (the Match #6 main event) are in the held record. Matches #2-5 are not held and are not structured.",
+  "appearances": [
+   {
+    "who": "icw-spwa-1997-doug-silver",
+    "kind": "angle",
+    "capacity": "interviewer"
+   },
+   {
+    "who": "mike-madland-icew",
+    "kind": "angle"
+   },
+   {
+    "who": "poe-icew",
+    "kind": "angle"
+   },
+   {
+    "who": "icw-spwa-1997-ezon",
+    "kind": "angle"
+   },
+   {
+    "who": "icw-spwa-1997-radon",
+    "kind": "angle"
+   },
+   {
+    "who": "tommy-van-dam-ecwa",
+    "kind": "angle"
+   },
+   {
+    "who": "icw-spwa-1997-hajori-koonasha",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "icw-spwa-1997-stan-neil",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "icw-spwa-1997-max-verbatim",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "icw-spwa-1997-craig-miller",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   },
+   {
+    "who": "icw-spwa-1997-lions-den",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-igor-taktorov",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-boss-vorhees",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-blaine-idol",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-brian-fields",
+    "kind": "billed",
+    "source": "/promotions/icw-spwa-1997/archive/fjpw-chaos-1-part-1-1997-11-02.html"
+   },
+   {
+    "who": "eric-cooper-ecwa",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-shane-starbuck",
+    "kind": "match"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "icw-spwa-1997-lions-den",
+      "icw-spwa-1997-igor-taktorov",
+      "icw-spwa-1997-boss-vorhees"
+     ],
+     [
+      "icw-spwa-1997-blaine-idol"
+     ]
+    ],
+    "winner_side": 0,
+    "note": "Billed as a tag match against Blaine Idol and Brian Fields, but Fields never appeared (commentary blames a mid-show medical emergency), leaving Idol to face the Lion's Den alone."
+   },
+   {
+    "order": 6,
+    "sides": [
+     [
+      "eric-cooper-ecwa"
+     ],
+     [
+      "icw-spwa-1997-shane-starbuck"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "Steel Cage",
+    "note": "Main event. Starbuck won by schoolboy cradle after Mike Madland and Tommy Van Dam, both guest stars, brawled into the cage; Madland struck Cooper with a china plate before Van Dam knocked Madland off the cage with a flying body press."
+   }
+  ]
+ },
+ {
+  "id": "icw-spwa-1997-fjpw-blood-sweat-and-tears",
+  "type": "show",
+  "name": "FJPW Blood, Sweat, and Tears",
+  "promotion": "icw-spwa-1997",
+  "date": {
+   "date": "1997-11-14",
+   "precision": "exact",
+   "source": "Billed to run 14-17 November 1997; no more specific date is given for the special attraction match below."
+  },
+  "collected": false,
+  "evidence": [
+   {
+    "source": "/promotions/icw-spwa-1997/archive/fjpw-blood-sweat-and-tears-preview-1997-10-26.html",
+    "note": "The fed's own final card preview, 26 October 1997, billing a Mike Madland vs. Tommy Van Dam special attraction match, an E-1 Tournament bracket (unnamed entrants), and an Icon Tag Team title battle royal. No results document for this event survives in the held record."
+   }
+  ],
+  "notes": "The promised E-1 Invitational tournament final and the Icon Tag Team title battle royal are billed in the same preview but name no confirmed entrants beyond seed numbers and are not structured here.",
+  "appearances": [
+   {
+    "who": "mike-madland-icew",
+    "kind": "billed",
+    "source": "/promotions/icw-spwa-1997/archive/fjpw-blood-sweat-and-tears-preview-1997-10-26.html"
+   },
+   {
+    "who": "tommy-van-dam-ecwa",
+    "kind": "billed",
+    "source": "/promotions/icw-spwa-1997/archive/fjpw-blood-sweat-and-tears-preview-1997-10-26.html"
+   }
+  ]
+ },
+ {
+  "id": "icw-spwa-1997-spwa-thrills-1",
+  "type": "show",
+  "name": "SPWA Thrills 1",
+  "promotion": "icw-spwa-1997",
+  "page": "/promotions/icw-spwa-1997/archive/spwa-thrills-1-part-1-1997-09-20.html",
+  "collection": "0148",
+  "date": {
+   "date": "1997-09-20",
+   "precision": "exact",
+   "source": "The newsgroup posting date, 20 September 1997 (all three parts); the card prints no date of its own, calling itself Thursday Night Thrills."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-thrills-1-part-2-1997-09-20.html",
+    "note": "Part 2 of this show, posted to the group as its own article the same day; served in full."
+   },
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-thrills-1-part-3-1997-09-20.html",
+    "note": "Part 3 of this show, the main event, posted to the group as its own article the same day; served in full."
+   }
+  ],
+  "venue": "East Middle School",
+  "city": "Farrington Hills, Michigan",
+  "appearances": [
+   {
+    "who": "icw-spwa-1997-derrik-kane",
+    "kind": "match"
+   },
+   {
+    "who": "the-ruiner-rdw",
+    "kind": "match"
+   },
+   {
+    "who": "eric-cooper-ecwa",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-shane-starbuck",
+    "kind": "match"
+   },
+   {
+    "who": "submarine-rdw",
+    "kind": "match"
+   },
+   {
+    "who": "tommy-van-dam-ecwa",
+    "kind": "match"
+   },
+   {
+    "who": "icw-spwa-1997-doug-windham",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "icw-spwa-1997-max-verbatim",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "icw-spwa-1997-zack-martin",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   },
+   {
+    "who": "icw-spwa-1997-dan-cole",
+    "kind": "angle",
+    "capacity": "referee"
+   },
+   {
+    "who": "icw-spwa-1997-rj-woods",
+    "kind": "angle",
+    "capacity": "authority"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "participants": [
+     "icw-spwa-1997-derrik-kane"
+    ],
+    "winner": "icw-spwa-1997-derrik-kane",
+    "note": "Derrik Kane defeated ETown Concrete at 3:06 in the first of the three dark matches listed ahead of the broadcast; the other two (Ken Masters and Dr. Mel Practice to a no contest at 6:07, Bobby Taylor over Jason at 9:34) name no one on record."
+   },
+   {
+    "order": 2,
+    "participants": [
+     "the-ruiner-rdw"
+    ],
+    "winner": "the-ruiner-rdw",
+    "note": "The Ruiner defeated the Texas Playboy to win the SPWA International Championship. Brass knuckles, a chair across the back, a low blow and a missed somersault plancha mark the match; the Ruiner finishes the champion with the Heresy, a double leg pickup powerbomb, for the three count, and referee Dan Cole hands him the belt. SPWA CEO RJ Woods moons the assistant principal in the middle of the match."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "eric-cooper-ecwa"
+     ],
+     [
+      "icw-spwa-1997-shane-starbuck"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "Falls Count Anywhere",
+    "note": "Shane Starbuck pinned Eric Cooper to become the new number-one contender after a brawl through classrooms, the cafeteria and into the ring. Starbuck's desk and table spots and Cooper's piledriver through a table trade near falls; Cara Melons hits Cooper with a frying pan, a move called the Phenomenon ends it, and Melons then hands the unconscious Cooper divorce papers. Derrik Kane and the new International Champion join the celebration."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "submarine-rdw"
+     ],
+     [
+      "tommy-van-dam-ecwa"
+     ]
+    ],
+    "winner_side": 1,
+    "note": "Tommy Van Dam defeated Submarine in a non-title match billed against \"A VERY SPECIAL MYSTERY PARTNER\" after the Tough Ass Kickers are shown dead earlier in the night. After a chair brainbuster, a Van Damager, a Tombstone dropped onto the chair and a Singapore cane shot, Eric Cooper slides in a hub cap and Van Dam hits Submarine with it during the Sonar Splash for the pin."
+   }
+  ],
+  "notes": "The first SPWA Thrills in three parts, staged in the East Middle School gym with a crowd of about 500: an opening segment with the school principal, RJ Woods and Eric Cooper; Vulture's debut win over \"Raging\" Al Koholic; the Ruiner's win over the Texas Playboy for the International Championship; Eric Cooper's falls-count-anywhere loss to Shane Starbuck with Cara Melons' divorce papers; and the Submarine and Tommy Van Dam main event, with Michael Buffer chaired out of the ring. Vulture, \"Raging\" Al Koholic, the Texas Playboy, Cara Melons, Jay Spelling, Brian Cooper, Michael Buffer, Haus, Ruff and Tuff, the school's principal and assistant principal (billed by name on part 1) appear in the text but have no record on the wing; they are not entered. Halloween Heat 97 at the Delta Center in Salt Lake City is advertised for 26 October."
+ },
+ {
+  "id": "icw-spwa-1997-spwa-dog-days-of-summer-1997-08-13",
+  "type": "show",
+  "name": "SPWA Dog Days of Summer 97",
+  "promotion": "icw-spwa-1997",
+  "date": {
+   "date": "1997-08-13",
+   "precision": "exact",
+   "source": "Part 1 prints the date of the show, August 13th, 1997."
+  },
+  "page": "/promotions/icw-spwa-1997/archive/spwa-dog-days-of-summer-1997-part-1-1997-08-13.html",
+  "collection": "0148",
+  "venue": "SPWA Carnage Center",
+  "city": "Chicago, Illinois",
+  "evidence": [
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-dog-days-of-summer-1997-part-2-1997-08-13.html",
+    "note": "Part 2: Eric Cooper against Derrik Kane."
+   },
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-dog-days-of-summer-1997-part-3-1997-08-13.html",
+    "note": "Part 3: Shane Starbuck against Andru Edwards."
+   },
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-dog-days-of-summer-1997-part-4-1997-08-13.html",
+    "note": "Part 4: Tommy Van Dam against Submarine."
+   },
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-dog-days-of-summer-1997-part-5-1997-08-13.html",
+    "note": "Part 5: the King of the Hill battle royal for the Super Heavyweight Championship."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "All five parts are served: the dark matches, the steel cage opener and a ring interview with Submarine, Eric Cooper against Derrik Kane, Shane Starbuck against Andru Edwards, Tommy Van Dam against Submarine, and the King of the Hill battle royal for the Super Heavyweight Championship."
+ },
+ {
+  "id": "icw-spwa-1997-spwa-slaughtercade-episode-1-1997-08",
+  "type": "show",
+  "name": "SPWA Slaughtercade, Episode #1",
+  "promotion": "icw-spwa-1997",
+  "date": {
+   "date": "1997-08",
+   "precision": "month",
+   "source": "The subject lines date the episode 8/23/97, a Saturday, while the federation's own words call Slaughtercade its Monday show; the day is not proved."
+  },
+  "page": "/promotions/icw-spwa-1997/archive/spwa-slaughtercade-episode-1-part-1-1997-08.html",
+  "collection": "0148",
+  "venue": "China Club",
+  "city": "New York City, New York",
+  "evidence": [
+   {
+    "source": "/promotions/icw-spwa-1997/archive/spwa-slaughtercade-episode-1-part-4-1997-08.html",
+    "note": "Part 4 of four: the four way main event for the Super Heavyweight Championship."
+   }
+  ],
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
+  "notes": "Parts 1 and 4 of four are served; parts 2 and 3 are not served. Part 1 holds a dark match, Paul Dawson against Shyft, a clip of three wrestlers leaving and Mike Donovan against Dr. Mel Practice; part 4 holds the four way main event for the Super Heavyweight Championship."
+ }
+]

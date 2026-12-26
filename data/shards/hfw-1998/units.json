@@ -1,0 +1,60 @@
+[
+ {
+  "id": "theater-of-pain-hfw-1998",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Theater of Pain",
+  "members": [
+   {
+    "name": "Levi Ash",
+    "character_id": "levi-ash-hfw-1998"
+   },
+   {
+    "name": "Death Machine",
+    "character_id": "death-machine-hfw-1998"
+   },
+   {
+    "name": "Christian Antamarius",
+    "character_id": "christian-antamarius-hfw-1998"
+   },
+   {
+    "name": "\"Tigerheart\" Rally Jackson",
+    "character_id": "tigerheart-rally-jackson-hfw-1998"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "hfw-1998",
+    "first_seen": "1998-10-31",
+    "last_seen": "1998-10-31",
+    "source": "/promotions/hfw-1998/archive/hfw-king-of-halloween-1998-10-31.html",
+    "entrance_music": {
+     "verbatim": "\"Ace of Spades\" by Motorhead",
+     "title": "Ace of Spades",
+     "artist": "Motorhead"
+    }
+   }
+  ],
+  "caption": "A stable that came to the ring behind a white tiger and its handler, and took in two new members on the King of Halloween pay-per-view.",
+  "caption_asof": {
+   "written": "2026-11-28",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "theater-of-pain-gwnw-1999"
+    ],
+    "note": "Not settled: shares its ring name, or part of it, with the records named here; the name alone ties nothing, so none is joined to it and this record stands apart."
+   }
+  ]
+ }
+]

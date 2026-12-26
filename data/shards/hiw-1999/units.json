@@ -1,0 +1,74 @@
+[
+  {
+    "id": "the-scorpions-hiw-1999",
+    "type": "unit",
+    "name": "The Scorpions",
+    "tenures": [
+      {
+        "promotion": "hiw-1999",
+        "first_seen": "1999-07-11",
+        "last_seen": "1999-07-11",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/hiw-1999/archive/hiw-sunday-night-luau-1999-07-11-part1.html",
+        "note": "Debut, a twenty-minute draw with Lethal Injection, recalled on the opening part of 11 July."
+      }
+    ],
+    "caption": "A tag team who make their debut earlier in the night of the 11 July 1999 Luau against the new team Lethal Injection and fight them to a twenty-minute time-limit draw.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0,
+        "awards": 0,
+        "relationships": 0
+      }
+    },
+    "identity": [
+      {
+        "assertion": "distinct",
+        "grade": "presumed",
+        "with": [],
+        "note": "A unit of this wing: another wing's record of the same name is its own record; no document ties any of them to this one. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: the-scorpions-nefw."
+      }
+    ],
+    "membership_unknown": true
+  },
+  {
+    "id": "lethal-injection-hiw-1999",
+    "type": "unit",
+    "name": "Lethal Injection",
+    "tenures": [
+      {
+        "promotion": "hiw-1999",
+        "first_seen": "1999-07-11",
+        "last_seen": "1999-07-11",
+        "grade": "primary-source",
+        "roles": [
+          "wrestler"
+        ],
+        "source": "/promotions/hiw-1999/archive/hiw-sunday-night-luau-1999-07-11-part1.html",
+        "note": "A twenty-minute draw with the Scorpions, recalled on the opening part of 11 July."
+      }
+    ],
+    "caption": "A new tag team who fight the debuting Scorpions to a twenty-minute time-limit draw earlier in the night of the 11 July 1999 Luau.",
+    "caption_asof": {
+      "written": "2026-11-20",
+      "author": "ai",
+      "evidence": {
+        "tenures": 1,
+        "reigns": 0,
+        "appearances": 1,
+        "rps": 0,
+        "awards": 0,
+        "relationships": 0
+      }
+    },
+    "membership_unknown": true
+  }
+]

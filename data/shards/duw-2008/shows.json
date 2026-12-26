@@ -1,0 +1,193 @@
+[
+ {
+  "id": "duw-2008-saturday-night-danger-2008-07-19",
+  "type": "show",
+  "name": "Saturday Night Danger (19 July 2008)",
+  "promotion": "duw-2008",
+  "date": {
+   "date": "2008-07-19",
+   "precision": "exact",
+   "source": "The results thread's own header: \"Show: Saturday Night Danger / Date: 7/19/08\"."
+  },
+  "page": "/promotions/duw-2008/archive/saturday-night-danger-2008-07-19.html",
+  "collection": "0754",
+  "city": "Las Vegas, Nevada",
+  "notes": "The weekly show of 19 July 2008, posted the following night in five parts: a fatal four way billed as a debut match, a singles match, a grudge match with a manager at ringside, a steel cage match and an inferno match for the X-Treme Championship, with a card game in the A.K.A.'s backstage office running between them and a limousine arrival that opens and closes the broadcast. The crowd is given as 6123.",
+  "evidence": [
+   {
+    "source": "/promotions/duw-2008/archive/saturday-night-danger-2008-07-19.html",
+    "note": "The results thread: the whole show, its five matches and the segments between them."
+   }
+  ],
+  "appearances": [
+   {
+    "who": "tha-joka-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "barney-green-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "loki-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "shadow-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "dw-kendra-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "mike-copani-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "chris-peppers-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "slade-craven-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "dozer-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "d-tox-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "james-blaze-duw-2008",
+    "kind": "match"
+   },
+   {
+    "who": "carmine-moltisanti-duw-2008",
+    "kind": "angle",
+    "subtype": "interference",
+    "capacity": "manager"
+   },
+   {
+    "who": "benny-hayze-duw-2008",
+    "kind": "angle",
+    "subtype": "interference",
+    "capacity": "manager"
+   },
+   {
+    "who": "john-simpson-duw-2008",
+    "kind": "angle",
+    "capacity": "ring-announcer"
+   },
+   {
+    "who": "daniel-mills-duw-2008",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "chris-murphy-duw-2008",
+    "kind": "angle",
+    "capacity": "commentary"
+   },
+   {
+    "who": "scott-cool-duw-2008",
+    "kind": "angle",
+    "capacity": "interviewer"
+   },
+   {
+    "who": "jack-purcell-duw-2008",
+    "kind": "angle"
+   },
+   {
+    "who": "drake-daniels-duw-2008",
+    "kind": "angle"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "tha-joka-duw-2008"
+     ],
+     [
+      "barney-green-duw-2008"
+     ],
+     [
+      "loki-duw-2008"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Triple Threat, Dangerous Rules",
+    "method": "pinfall",
+    "note": "Tha Joka pinned Loki with a wrap-around school boy after Loki's own chair shot rebounded off the ropes into his face."
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "shadow-duw-2008"
+     ],
+     [
+      "dw-kendra-duw-2008"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Pinfall or Submission",
+    "method": "pinfall",
+    "note": "Shadow pinned D.W Kendra with a roll-up after sending her into the turnbuckle."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "mike-copani-duw-2008"
+     ],
+     [
+      "chris-peppers-duw-2008"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Pinfall or Submission",
+    "method": "pinfall",
+    "note": "Mike Copani pinned Chris Peppers with Greetings from Newark while the referee was checking on Carmine Moltisanti at ringside."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "slade-craven-duw-2008"
+     ],
+     [
+      "dozer-duw-2008"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Steel Cage",
+    "method": "knockout",
+    "note": "Slade Craven hit the Cliq Kick on top of the cage and sent Dozer back into the ring, where he was counted out of the match unconscious."
+   },
+   {
+    "order": 5,
+    "sides": [
+     [
+      "d-tox-duw-2008"
+     ],
+     [
+      "james-blaze-duw-2008"
+     ]
+    ],
+    "winner_side": 0,
+    "stipulation": "Inferno Match",
+    "method": "stipulation",
+    "title": [
+     "duw-2008-x-treme"
+    ],
+    "title_change": true,
+    "note": "D-ToX took the X-Treme Championship from James Blaze with the KAL Cutter, pulling the champion into the flaming ropes as he leapt clear of them."
+   }
+  ]
+ }
+]

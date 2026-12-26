@@ -1,0 +1,87 @@
+[
+ {
+  "id": "models-inc-zcw-2003",
+  "type": "unit",
+  "name": "Models Inc",
+  "tenures": [
+   {
+    "promotion": "zcw-2003",
+    "first_seen": "2003-08-01",
+    "last_seen": "2003-08-01",
+    "grade": "primary-source",
+    "source": "promotions/zcw-2003/archive/zcw-livewire-2003-08-01.html",
+    "note": "Primps backstage under Paul Anderson, enters to purple and pink lighting, and wins the brawl against the Steeles."
+   }
+  ],
+  "caption": "Tag team of Dan Butler and Zack Styne, managed by Paul Anderson, who beat the Steeles with a chair and interference.",
+  "caption_asof": {
+   "written": "2026-11-29",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Dan Butler",
+    "character_id": "dan-butler-zcw-2003"
+   },
+   {
+    "name": "Zack Styne",
+    "character_id": "zack-styne-zcw-2003"
+   }
+  ]
+ },
+ {
+  "id": "the-steeles-zcw-2003",
+  "type": "unit",
+  "name": "The Steeles",
+  "tenures": [
+   {
+    "promotion": "zcw-2003",
+    "first_seen": "2003-08-01",
+    "last_seen": "2003-08-01",
+    "grade": "primary-source",
+    "source": "promotions/zcw-2003/archive/zcw-livewire-2003-08-01.html",
+    "note": "Walks into the ring ahead of Models Inc and loses the brawl when Zack Styne hits the brothers with a chair."
+   }
+  ],
+  "caption": "Family of construction workers, Chris, Chad and Heather Steele, who lose a brawl to Models Inc.",
+  "caption_asof": {
+   "written": "2026-11-29",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "unit_kind": "trio",
+  "aka": [
+   "The Steele's"
+  ],
+  "members": [
+   {
+    "name": "Chris Steele",
+    "character_id": "chris-steele-zcw-2003"
+   },
+   {
+    "name": "Chad Steele",
+    "character_id": "chad-steele-zcw-2003"
+   },
+   {
+    "name": "Heather Steele",
+    "character_id": "heather-steele-zcw-2003"
+   }
+  ]
+ }
+]

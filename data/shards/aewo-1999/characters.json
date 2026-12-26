@@ -1,0 +1,62 @@
+[
+ {
+  "id": "mangler-jackyl-aewo-rspwf",
+  "type": "character",
+  "name": "Mangler",
+  "aka": [
+   "Jackyl"
+  ],
+  "notes": "Known from one post to rec.sport.pro-wrestling.fantasy (11 July 1999), served at /promotions/rspwf/archive/mangler-roleplay-read-critique-1999-07-11.html: a shoulder-length-haired, black-eyed AEWO champion who says he is a god",
+  "caption": "A self-styled god who allies with Lord Phear, July 1999.",
+  "caption_asof": {
+   "written": "2026-10-09",
+   "author": "ai",
+   "evidence": {
+    "tenures": 0,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "jackyl-ngw",
+     "mangler-agw",
+     "mangler-icpw-1999",
+     "mangler-rspwf"
+    ],
+    "note": "Recorded distinct, not merged: the name matches these held entities, but the page this record rests on (read whole) gives no receipt that ties it to any of them (a different fed, date or description). Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "aewo-1999",
+    "first_seen": "1998-12-23",
+    "last_seen": "1999-02-15",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/aewo-1999/archive/aewo-wednesday-night-of-woe-1998-12-23.html; /promotions/aewo-1999/archive/aewo-saturday-night-chaos-1998-12-26.html; /promotions/aewo-1999/archive/aewo-wednesday-night-of-woe-1998-12-30.html; /promotions/aewo-1999/archive/aewo-saturday-night-chaos-1999-01-02.html; /promotions/aewo-1999/archive/aewo-commencement-of-carnage-1999-01-06.html; /promotions/aewo-1999/archive/aewo-wednesday-night-of-woe-1999-01-13.html; /promotions/aewo-1999/archive/aewo-saturday-night-chaos-1999-01-16.html; /promotions/aewo-1999/archive/aewo-wednesday-night-of-woe-1999-01-22.html; /promotions/aewo-1999/archive/aewo-wednesday-night-of-woe-1999-01-30.html; /promotions/aewo-1999/archive/aewo-annihilation-1999-02-15.html",
+    "note": "Wrestles for AEWO from the December 1998 reopening, wins the World Heavyweight title at Commencement of Carnage and loses it in the steel cage at AEWO: Annihilation.",
+    "entrance_music": {
+     "verbatim": "\"Blind\" by Korn",
+     "title": "Blind",
+     "artist": "Korn"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Respect\"",
+      "first_page": "/promotions/aewo-1999/archive/aewo-annihilation-1999-02-15.html",
+      "title": "Respect"
+     }
+    ]
+   }
+  ]
+ }
+]

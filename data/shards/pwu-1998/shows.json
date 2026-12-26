@@ -1,0 +1,112 @@
+[
+ {
+  "id": "pwu-1998-christmas-bash-1998",
+  "type": "show",
+  "name": "PWU Christmas Bash '98",
+  "promotion": "pwu-1998",
+  "date": {
+   "date": "1998-12-06",
+   "precision": "exact",
+   "source": "The federation's handbook of 3 December 1998 gives the show as Sunday, December 6th; the card was posted on 24 December 1998."
+  },
+  "page": "/promotions/pwu-1998/archive/pwu-christmas-bash-1998-12-24.html",
+  "collection": "0148",
+  "venue": "CYO Center",
+  "city": "Trenton, New Jersey",
+  "evidence": [
+   {
+    "source": "The card's own script, posted to the group on 24 December 1998.",
+    "note": "Gives the whole main event: the ring announcer's stipulations, the entrances, the commentary and the finish of the PWU Heavyweight Championship Christmas Death Match."
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "jack-vars-pwu-1998"
+     ],
+     [
+      "evan-manchester-pwu-1998"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "PWU Heavyweight Championship, Christmas Death Match",
+    "finish": "Vars pinned Manchester with a Fisherman's DDT on a hubcap to retain the title.",
+    "note": "Santa Claus came to the ring every five minutes with a bag of wrapped weapons, among them a crutch, a plastic coat hanger, a hubcap and a fire extinguisher, and the match could end only by pinfall or submission. After the bell a chair shot from Santa revealed the man in the suit."
+   }
+  ],
+  "appearances": [
+   {
+    "who": "jack-vars-pwu-1998",
+    "kind": "match"
+   },
+   {
+    "who": "evan-manchester-pwu-1998",
+    "kind": "match"
+   },
+   {
+    "who": "lawrence-williams-pwu-1998",
+    "kind": "match",
+    "capacity": "referee"
+   },
+   {
+    "who": "james-ismean-pwu-1998",
+    "kind": "billed",
+    "capacity": "ring-announcer",
+    "source": "/promotions/pwu-1998/archive/pwu-christmas-bash-1998-12-24.html"
+   },
+   {
+    "who": "rick-healy-pwu-1998",
+    "kind": "billed",
+    "capacity": "commentary",
+    "source": "/promotions/pwu-1998/archive/pwu-christmas-bash-1998-12-24.html"
+   },
+   {
+    "who": "john-lockjaw-pwu-1998",
+    "kind": "billed",
+    "capacity": "commentary",
+    "source": "/promotions/pwu-1998/archive/pwu-christmas-bash-1998-12-24.html"
+   },
+   {
+    "who": "shane-alexander-pwu-1998",
+    "kind": "angle",
+    "subtype": "unmasking",
+    "note": "Unmasked from the Santa suit after hitting the champion with a chair once the bell had rung."
+   }
+  ]
+ },
+ {
+  "id": "pwu-1998-saturday-night-riot-1998-07-11",
+  "type": "show",
+  "name": "PWU Saturday Night Riot Extravaganza",
+  "promotion": "pwu-1998",
+  "date": {
+   "date": "1998-07-11",
+   "precision": "exact",
+   "source": "The card's own header gives 11 July 1998, and the subject lines of its postings give 7.11.98."
+  },
+  "page": "/promotions/pwu-1998/archive/saturday-night-riot-part-1-1998-07-11.html",
+  "collection": "0148",
+  "venue": "PWU Electric Factory",
+  "city": "South Philadelphia, Pennsylvania",
+  "evidence": [
+   {
+    "source": "/promotions/pwu-1998/archive/saturday-night-riot-part-1-1998-07-11.html",
+    "note": "Part 1: the card head, the opening, Sunfire against Todd Lucchesi, an address by Al Robertson and Brad Taylor against Jack Vars."
+   },
+   {
+    "source": "/promotions/pwu-1998/archive/saturday-night-riot-part-2-1998-07-11.html",
+    "note": "Part 2: the return of Fang, the Philadelphia Street Fight between Al Robertson and Ian Walsh, and The Amazing Aussie against Matt Blazer."
+   },
+   {
+    "source": "/promotions/pwu-1998/archive/saturday-night-riot-main-event-1998-07-11.html",
+    "note": "Main event: Shane Andrews against Chris Bonte, and the arrival of Spencer Blue after it."
+   }
+  ],
+  "matches": [],
+  "appearances": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ }
+]

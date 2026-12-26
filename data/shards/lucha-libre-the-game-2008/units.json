@@ -1,0 +1,158 @@
+[
+ {
+  "id": "rated-rko-lucha-libre-the-game-2008",
+  "type": "unit",
+  "name": "Rated RKO",
+  "aka": [
+   "Team Rated RKO"
+  ],
+  "tenures": [
+   {
+    "promotion": "lucha-libre-the-game-2008",
+    "first_seen": "2008-03-14",
+    "last_seen": "2008-04-14",
+    "grade": "primary-source",
+    "role": "tag team: Randy Orton and Edge",
+    "source": "promotions/lucha-libre-the-game-2008/rp/hell-in-a-cell-rated-rko-vs-kane-hhh-special-referee-post-4497-2008-03-14.html; promotions/lucha-libre-the-game-2008/rp/hell-in-a-cell-rated-rko-vs-kane-hhh-special-referee-post-4502-2008-03-14.html; promotions/lucha-libre-the-game-2008/rp/hell-in-a-cell-rated-rko-vs-kane-hhh-special-referee-post-7333-2008-03-26.html; promotions/lucha-libre-the-game-2008/rp/raw-13-04-2008-main-event-hhh-vs-randy-edge-post-9010-2008-04-14.html",
+    "note": "Randy Orton and Edge fight together as Team Rated RKO against Cena, Triple H and Trish in the cage and against Kane and Triple H in Hell in a Cell; they are said to have kidnapped Stephanie McMahon."
+   }
+  ],
+  "caption": "La pareja de Randy Orton y Edge, que se enfrenta a Cena, Triple H y Trish en la jaula y a Kane y Triple H en Hell in a Cell, y a la que se acusa de secuestrar a Stephanie McMahon.",
+  "caption_en": "The pair of Randy Orton and Edge, who fight Cena, Triple H and Trish in the cage and Kane and Triple H in Hell in a Cell, and who are said to have kidnapped Stephanie McMahon.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-10-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 4,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "rated-rko-league-of-champions-2007"
+    ],
+    "note": "A unit of this wing's own board. Every same-name record in another wing is its own record, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Randy Orton",
+    "character_id": "randy-orton-lucha-libre-the-game-2008"
+   },
+   {
+    "name": "Edge",
+    "character_id": "edge-lucha-libre-the-game-2008"
+   }
+  ]
+ },
+ {
+  "id": "d-generation-x-lucha-libre-the-game-2008",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "D-Generation X",
+  "members": [
+   {
+    "name": "Triple H",
+    "character_id": "triple-h-lucha-libre-the-game-2008"
+   },
+   {
+    "name": "Shawn Michaels",
+    "character_id": "shawn-michaels-lucha-libre-the-game-2008"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "lucha-libre-the-game-2008",
+    "grade": "primary-source",
+    "first_seen": "2008-03-03",
+    "last_seen": "2008-05-19",
+    "source": "/promotions/lucha-libre-the-game-2008/rp/dx-vs-the-rock-and-f-u-conecction-post-3801-2008-03-03.html (the thread of 3 March 2008: DX against The Rock and Cena, Triple H makes the DX sign and Shawn Michaels is at his side); /promotions/lucha-libre-the-game-2008/rp/triple-h-vs-shawn-michaels-post-12063-2008-05-06.html (\"DX NO SE VA A ROMPER\", \"vernos a HBK y a mi\"); /promotions/lucha-libre-the-game-2008/rp/triple-h-vs-shawn-michaels-post-12208-2008-05-07.html (\"Entonces Shawn y Hunter suben al ring y explota la pirotecnia de DX\"); /promotions/lucha-libre-the-game-2008/rp/moday-night-raw-12-05-2008-dx-vs-rated-rko-post-15064-2008-05-19.html (\"D-Generation-X, todavia no a hecho nada\")"
+   }
+  ],
+  "caption": "D-Generation X, el equipo de Triple H y Shawn Michaels, que en mayo de 2008 le planta cara a Regal y a Vince McMahon y se enfrenta a Rated RKO en un combate por equipos.",
+  "caption_en": "D-Generation X, the team of Triple H and Shawn Michaels, who in May 2008 stand up to Regal and Vince McMahon and meet Rated RKO in a tag match.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-10-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "d-generation-x-ebwf-2001",
+     "d-generation-x-extreme-fed-2006",
+     "d-generation-x-pwr-fed-2008",
+     "degeneration-x-agw",
+     "degeneration-x-ewa-email",
+     "degeneration-x-fob",
+     "dx-chwe"
+    ],
+    "note": "A unit of this wing's own board. Every same-name record in another wing is its own record, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ },
+ {
+  "id": "new-age-outlaws-lucha-libre-the-game-2008",
+  "type": "unit",
+  "unit_kind": "tag-team",
+  "name": "New Age Outlaws",
+  "members": [
+   {
+    "name": "Road Dogg",
+    "character_id": "road-dogg-lucha-libre-the-game-2008"
+   },
+   {
+    "name": "Billy Gunn",
+    "character_id": "billy-gunn-lucha-libre-the-game-2008"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "lucha-libre-the-game-2008",
+    "grade": "primary-source",
+    "first_seen": "2008-07-05",
+    "last_seen": "2008-07-15",
+    "source": "/promotions/lucha-libre-the-game-2008/archive/night-of-champions-29-06-08-road-billy-vs-benoit-eddie-post-23172-2008-07-05.html (\"Los New Age Outlaws no estan ahora en su mejor estado\"); /promotions/lucha-libre-the-game-2008/rp/friday-night-smackdown-15-07-08-billy-gunn-vs-chris-benoit-post-25433-2008-07-15.html (\"Road Dogg\" ... \"The New Age Outlaws\")"
+   }
+  ],
+  "caption": "Los New Age Outlaws, Road Dogg y Billy Gunn, campeones por parejas en julio de 2008: Chris Benoit les planta cara en Night of Champions y Billy debuta oficialmente en SmackDown.",
+  "caption_en": "The New Age Outlaws, Road Dogg and Billy Gunn, the tag team champions in July 2008: Chris Benoit takes them on at Night of Champions and Billy makes his official SmackDown debut.",
+  "caption_en_author": "ai",
+  "caption_asof": {
+   "written": "2026-10-31",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-new-age-outlaws-ewa-email",
+     "the-new-age-outlaws-wewa-alliance-2010"
+    ],
+    "note": "A unit of this wing's own board. Every same-name record in another wing is its own record, and units are never merged across promotions; no document ties any of them to this one."
+   }
+  ]
+ }
+]

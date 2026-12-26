@@ -1,0 +1,287 @@
+[
+ {
+  "id": "chain-gang-mcwf-1997",
+  "type": "unit",
+  "name": "The Chain Gang",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "112471"
+   },
+   {
+    "name": "123174"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "mcwf-1997",
+    "first_seen": "1997-12-03",
+    "last_seen": "1998-04-28",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/mcwf-1997/archive/mcwf-tuesday-night-undercooked-300-1997-12-03.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-03-17.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-04-07.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-invasion-1998-04-28-part-1.html",
+    "note": "Beats the Letter People on 17 March, trained to fight back on the arena screen on 7 April and kept from Invasion on 28 April 1998 by the change of date."
+   }
+  ],
+  "caption": "The Chain Gang, a tag team led to the ring in leg irons by Warden Buford Jones from the San Quentin Maximum Security State Prison, who beat the Letter People on 17 March 1998 and are promised a title shot at the Blood Brothers.",
+  "caption_asof": {
+   "written": "2026-11-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "chain-gang-ewwf-surrender-2002",
+     "the-chain-gang-czwf",
+     "the-chain-gang-wewf"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this run to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "blood-brothers-mcwf-1997",
+  "type": "unit",
+  "name": "The Blood Brothers",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Carl Blood"
+   },
+   {
+    "name": "David Blood"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "mcwf-1997",
+    "first_seen": "1998-03-17",
+    "last_seen": "1998-04-28",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-03-17.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-04-07.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-invasion-1998-04-28-part-1.html",
+    "note": "Champions from the tag tournament named on 17 March, interviewed by Mark Pinto and in a non-title win on 7 April, and a title match with the Chain Gang called off on 28 April 1998."
+   }
+  ],
+  "caption": "The Blood Brothers, Carl Blood and David Blood, the MCWF Tag Team Champions who beat Hamm and Eggerr with the Blood Pool on 7 April 1998 and are due to defend against The Chain Gang.",
+  "caption_asof": {
+   "written": "2026-11-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "blood-brothers-lcw-1997",
+     "euwc-the-blood-brothers",
+     "the-blood-brothers-ccw",
+     "the-blood-brothers-cswa",
+     "the-blood-brothers-pcw",
+     "the-blood-brothers-raw-carolina-2001",
+     "the-blood-brothers-wewa-alliance-2010"
+    ],
+    "note": "Same-named records are on record elsewhere; no served document ties this run to any of them, so the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "hamm-and-egger-mcwf-1997",
+  "type": "unit",
+  "name": "Hamm and Egger",
+  "aka": [
+   "Hamm and Eggerr"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Hamm"
+   },
+   {
+    "name": "Egger"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "mcwf-1997",
+    "first_seen": "1998-04-07",
+    "last_seen": "1998-06-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-04-07.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-06-02.html; /promotions/mcwf-1997/archive/mcwf-nitrous-1998-06-17.html",
+    "note": "Beaten by the Blood Brothers on 7 April 1998 and by the Chain Gang on 2 June, and named by Rexx Ryder on 17 June as the team the Thundercats saved."
+   }
+  ],
+  "caption": "Hamm and Egger, a tag team beaten by the Blood Brothers and then crushed by the Chain Gang, with Egger trapped under the steel ring steps, until the Thundercats run in to save them.",
+  "caption_asof": {
+   "written": "2026-11-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-thundercats-mcwf-1997",
+  "type": "unit",
+  "name": "The Thundercats",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "TheCat",
+    "character_id": "thecat-mcwf-1997"
+   },
+   {
+    "name": "Thunder",
+    "character_id": "thunder-mcwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "mcwf-1997",
+    "first_seen": "1998-06-02",
+    "last_seen": "1998-06-17",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-06-02.html; /promotions/mcwf-1997/archive/mcwf-nitrous-1998-06-17.html",
+    "note": "Rescue Hamm and Egger on 2 June 1998 and are interrupted by the Chain Gang in their match with Davey and Goliath on 17 June, when the Commissioner announces a Triple Threat Tag Match for the number one contendership.",
+    "entrance_music": {
+     "verbatim": "the theme from the old cartoon, Thundercats"
+    }
+   }
+  ],
+  "caption": "The Thundercats, TheCat and Thunder, a tag team from Niagara Falls, Ontario, and Parts Unknown who clear the Chain Gang from the ring on 2 June 1998 and meet Davey and Goliath on 17 June.",
+  "caption_asof": {
+   "written": "2026-11-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "davey-and-goliath-mcwf-1997",
+  "type": "unit",
+  "name": "Davey and Goliath",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Davey"
+   },
+   {
+    "name": "Goliath"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "mcwf-1997",
+    "first_seen": "1997-12-03",
+    "last_seen": "1998-08-11",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/mcwf-1997/archive/mcwf-tuesday-night-undercooked-300-1997-12-03.html; /promotions/mcwf-1997/archive/mcwf-nitrous-1998-06-17.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-06-23.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-07-21.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-08-11.html",
+    "note": "Billed at a combined 600 pounds on the 3 December 1997 show; on 17 June 1998 their match with the Thundercats is interrupted by the Chain Gang; in the Triple Threat Tag Match of 23 June the Commissioner rules them out under the Equal Opportunity Clause; they clear Commander Cody and Porno Inferno from the ring on 21 July, and are named among the first signed for the Royal Rumble on 11 August 1998."
+   }
+  ],
+  "caption": "Davey and Goliath, a tag team from Kansas City and Vancouver at a combined 625 pounds, in which the 425-pound Goliath carries the small Davey to the ring on his shoulders and who join a brawl to save Tree Hugger and Weinberg.",
+  "caption_asof": {
+   "written": "2026-11-14",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "warped-enterprises-mcwf-1997",
+  "type": "unit",
+  "name": "Warped Enterprises",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Manimal",
+    "character_id": "manimal-mcwf-1997"
+   },
+   {
+    "name": "Zelfurus",
+    "character_id": "zelfurus-mcwf-1997"
+   },
+   {
+    "name": "Dr. Robert Beckwith",
+    "character_id": "dr-robert-beckwith-mcwf-1997"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "mcwf-1997",
+    "first_seen": "1998-06-23",
+    "last_seen": "1998-08-24",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-06-23.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-07-21.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-08-04.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-08-11.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-main-event-1998-06-30.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-08-18.html; /promotions/mcwf-1997/archive/mcwf-tuesday-nitrous-1998-08-24.html",
+    "note": "Billed on 23 June 1998 as making its MCWF debut, named on 21 July as the group Zelfurus represents in the War of Attrition, attacks Chris Simmons on 4 August, and on 11 August Beckwith speaks for it in a promo with Manimal at his feet and Zelfurus behind him.",
+    "entrance_music": {
+     "verbatim": "\"Terror\""
+    }
+   }
+  ],
+  "caption": "Warped Enterprises, Manimal and Zelfurus with their therapist Dr. Robert Beckwith, billed as a team for its MCWF debut on 23 June 1998, which attacks Chris Simmons's taped ribs on 4 August and sends a promo on 11 August.",
+  "caption_asof": {
+   "written": "2026-11-14",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

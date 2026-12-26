@@ -1,0 +1,80 @@
+[
+ {
+  "id": "eric-james-ncw-1999",
+  "type": "character",
+  "name": "Eric James",
+  "caption": "A wrestler heard in one promo, training with his manager ahead of a first match in the federation against a rookie, and promising to finish it with the Wrath Cycle.",
+  "caption_asof": {
+   "written": "2026-11-29",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "ncw-1999",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1999-08-06",
+    "last_seen": "1999-08-06",
+    "source": "/promotions/ncw-1999/rp/ncw-eric-james-promo-1999-08-06.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "eric-james-fsw-florida-2005"
+    ],
+    "note": "Shares its name with a live record of another federation; the shard row of each was read, no document ties the two together or tells them apart, so the question is not settled and the records stay apart."
+   }
+  ]
+ },
+ {
+  "id": "mitch-wilson-ncw-1999",
+  "type": "character",
+  "name": "Mitch Wilson",
+  "caption": "The manager who trains a wrestler for his first match in the federation and tells the opponent to be ready.",
+  "caption_asof": {
+   "written": "2026-11-29",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "ncw-1999",
+    "roles": [
+     "manager"
+    ],
+    "first_seen": "1999-08-06",
+    "last_seen": "1999-08-06",
+    "source": "/promotions/ncw-1999/rp/ncw-eric-james-promo-1999-08-06.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-dude-fwo-1998"
+    ],
+    "note": "Shares its name with a live record of another federation; the shard row of each was read, no document ties the two together or tells them apart, so the question is not settled and the records stay apart."
+   }
+  ]
+ }
+]

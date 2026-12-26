@@ -1,0 +1,53 @@
+[
+ {
+  "id": "the-family-tirw-1999",
+  "type": "unit",
+  "name": "The Family",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Antonio Rocca",
+    "character_id": "antonio-rocca-tirw-1999"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "tirw-1999",
+    "first_seen": "1999-06-28",
+    "last_seen": "1999-06-28",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/tirw-1999/archive/tirw-monday-night-mayhem-1999-06-28-match4.html; /promotions/tirw-1999/archive/tirw-monday-night-mayhem-1999-06-28-match1.html",
+    "grade": "primary-source"
+   }
+  ],
+  "caption": "The Italian-themed gang that surrounds the ring with 2x4s and chairs in the triple threat to get revenge on the Junk Yard Dogg, and is pulled out of the ring on the Commish's order.",
+  "caption_asof": {
+   "written": "2026-11-26",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-family-acewf-2000",
+     "the-family-high-impact-productions-1997",
+     "the-family-iiwf",
+     "the-family-owa-online",
+     "the-family-pccw",
+     "the-family-pwa-pioneer",
+     "the-family-xuw"
+    ],
+    "note": "Recorded distinct, not merged: the name is the bare word Family and the held units of that name are in other feds and years; the nearest, a mob-gimmick group of 1996, is three years earlier in a different fed and shares only an Italian theme and a first name with the man named here, which is no receipt. Reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ }
+]

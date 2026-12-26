@@ -1,0 +1,266 @@
+[
+ {
+  "id": "the-dark-riders-epw-excite-2002",
+  "type": "unit",
+  "name": "The Dark Riders",
+  "aka": [
+   "DarkRiders"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Dan Cichon",
+    "character_id": "dan-cichon-epw-excite-2002"
+   },
+   {
+    "name": "Lexy",
+    "character_id": "lexy-epw-excite-2002"
+   },
+   {
+    "name": "Robb Hardy",
+    "character_id": "robb-hardy-ngw"
+   },
+   {
+    "name": "JJ Jarone",
+    "character_id": "jj-jarone-gw"
+   },
+   {
+    "name": "Dwight Maverick",
+    "character_id": "dwight-maverick-epw-excite-2002"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "epw-excite-2002",
+    "first_seen": "2003-01",
+    "last_seen": "2003-04",
+    "role": "stable",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/epw-excite-2002/archive/epw-stables-2003-04.html; promotions/epw-excite-2002/archive/epw-excite-show-2003-01.html; promotions/epw-excite-2002/archive/epw-face-to-face-2-2003-04.html",
+    "note": "The stables page of 22 April 2003 lists Dan Cichon, Lexy, Robb Hardy and JJ Jarone; Robb Hardy is welcomed in at the end of the Excite show of 1 January 2003; Dwight Maverick is billed a member at Face to Face 2."
+   }
+  ],
+  "caption": "EPW's Dark Riders, the stable of Dan Cichon, Lexy, Robb Hardy and JJ Jarone on its stables page of April 2003, which Robb Hardy joined on the Excite show of 1 January and which Dwight Maverick is billed in at Face to Face 2.",
+  "caption_asof": {
+   "written": "2026-10-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dark-riders-crow",
+     "dark-riders-fwo-1998"
+    ],
+    "note": "Shares a name with 2 other held units of other federations. Nothing held connects them beyond the name (no shared roster, owner, era or hometown); recorded as a collision, not a merge."
+   }
+  ]
+ },
+ {
+  "id": "downcore-epw-excite-2002",
+  "type": "unit",
+  "name": "DownCore",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Red Wolf",
+    "character_id": "red-wolf-epw-excite-2002"
+   },
+   {
+    "name": "Chaos X",
+    "character_id": "chaos-x-epw-excite-2002"
+   },
+   {
+    "name": "Twist",
+    "character_id": "twist-epw-excite-2002"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "epw-excite-2002",
+    "first_seen": "2003-04",
+    "last_seen": "2003-04",
+    "role": "stable",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/epw-excite-2002/archive/epw-stables-2003-04.html; promotions/epw-excite-2002/archive/epw-face-to-face-2-2003-04.html",
+    "note": "The stables page of 22 April 2003 lists Red Wolf, Chaos X and Twist; Twist is announced as joining it at Face to Face 2."
+   }
+  ],
+  "caption": "EPW's DownCore stable of Red Wolf, Chaos X and Twist, which Twist joined at Face to Face 2 by hitting the president with a steel chair and writing its initials on his forehead.",
+  "caption_asof": {
+   "written": "2026-10-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "revolution-epw-excite-2002",
+  "type": "unit",
+  "name": "Revolution",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Time Bomb",
+    "character_id": "time-bomb-ngw"
+   },
+   {
+    "name": "Syphon X",
+    "character_id": "syphon-x-epw-excite-2002"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "epw-excite-2002",
+    "first_seen": "2003-04",
+    "last_seen": "2003-04",
+    "role": "tag team",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/epw-excite-2002/archive/epw-face-to-face-2-2003-04.html; promotions/epw-excite-2002/archive/epw-front-page-2003-04.html; promotions/epw-excite-2002/archive/epw-champions-2003-04.html",
+    "note": "Time Bomb is announced at Face to Face 2 as one half of Revolution and Syphon X as the other half; the front page of 13 April and the champions page of 22 April 2003 list them as Tag Team champions."
+   }
+  ],
+  "caption": "The tag team of Time Bomb and Syphon X, billed as the two halves of Revolution at Face to Face 2 and listed as EPW's Tag Team champions on its front page of April 2003.",
+  "caption_asof": {
+   "written": "2026-10-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-the-revolution",
+     "the-r-p-a"
+    ],
+    "note": "Shares a name with 2 other held units of other federations. Nothing held connects them beyond the name (no shared roster, owner, era or hometown); recorded as a collision, not a merge."
+   }
+  ]
+ },
+ {
+  "id": "the-rough-riders-epw-excite-2002",
+  "type": "unit",
+  "name": "The Rough Riders",
+  "unit_kind": "stable",
+  "membership_unknown": true,
+  "tenures": [
+   {
+    "promotion": "epw-excite-2002",
+    "first_seen": "2002-09",
+    "last_seen": "2003-04",
+    "role": "stable",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/epw-excite-2002/archive/epw-front-page-2002-09.html; promotions/epw-excite-2002/archive/epw-hall-of-fame-2003-04.html",
+    "note": "Tag Team champions on the front page of 11 September 2002; the Hall of Fame of April 2003 names them the best stable to hit EPW. No member is named on a page held."
+   }
+  ],
+  "caption": "A stable listed as EPW's Tag Team champions on its front page of September 2002 and named in its Hall of Fame as the best stable to hit the fed.",
+  "caption_asof": {
+   "written": "2026-10-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 1,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "nww-epw-excite-2002",
+  "type": "unit",
+  "name": "NWW",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Ortiz"
+   },
+   {
+    "name": "Black Knight"
+   },
+   {
+    "name": "Stone cold killer"
+   },
+   {
+    "name": "rader"
+   },
+   {
+    "name": "banner"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "epw-excite-2002",
+    "first_seen": "?",
+    "last_seen": "2003-03",
+    "role": "stable",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "source": "promotions/epw-excite-2002/archive/epw-hall-of-shame-2003-03.html",
+    "note": "Listed fourth in the Hall of Shame of March 2003 with five names under it and the verdict that the president killed it."
+   }
+  ],
+  "caption": "A stable of Ortiz, Black Knight, Stone cold killer, rader and banner that EPW's Hall of Shame lists fourth, with the verdict that the president killed it.",
+  "caption_asof": {
+   "written": "2026-10-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "new-wave-of-wrestling-npwa"
+    ],
+    "note": "Shares the initials NWW with the NPWA federation New Wave of Wrestling; nothing held connects the two, and EPW's Hall of Shame gives this stable's members as five names, a different roster."
+   }
+  ]
+ }
+]

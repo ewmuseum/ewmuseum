@@ -1,0 +1,37 @@
+page	why
+# Served documents the three reflow passes are OFFERED even when the museum's own provenance data
+# would exempt them (between-cycles hook c368, 2026-10-16). Column 1 is the served page path,
+# relative to the museum root. '#' lines and this header are ignored; a missing file includes
+# nothing.
+# THE RULING. The Janitor's D645 (desk send 2026-10-16T06:35Z; GAVELS 2026-10-16, first row):
+# "repair the wrapping on those 21 (exception)" -- the 21 feds' own pages whose PUBLISHED TEXT WAS
+# ITSELF HARD-WRAPPED keep the window's wrap repair ("an exception list beside c365's exemption");
+# they are not restored. D632 (hook c364) and D643 (hook c365) exempt a fed's own records from the
+# passes because the break there is the writer's own markup; on these 21 the writer's own text
+# arrived machine-wrapped (the line ending at each break clusters in a wrap band, median 60-88
+# characters, and the next line continues the sentence), so the join IS a wrapping repair.
+# THIS LIST NEVER OVERRIDES scripts/reflow-exempt.tsv. A page on c362's hand-made authored-breaks
+# list stays exempt and is reported, whatever this file says.
+# Measured by lane D643 (the workshop's desk/between-cycles/c365-proof/shape.out) and split out of
+# wave-REFLOW-BREAKS-RESTORE-1015 by lane RESTVER (holdings/HELD-D645.tsv): 21 pages, 1,868 breaks.
+promotions/action-2002/archive/action-2002-pressure-point-18-2002-06-26.html	D645 exception: the page's own published text was itself hard-wrapped (648 break(s)); the window's wrap repair is kept
+promotions/acw-alpha-2004/archive/alpha-cw-home-page-2006-03-01.html	D645 exception: the page's own published text was itself hard-wrapped (6 break(s)); the window's wrap repair is kept
+promotions/ccw-cyberspace/archive/clockwork-tangerine-2003-02-11.html	D645 exception: the page's own published text was itself hard-wrapped (90 break(s)); the window's wrap repair is kept
+promotions/ccw-cyberspace/archive/irish-spring-spoilers-2002-04-02.html	D645 exception: the page's own published text was itself hard-wrapped (1 break(s)); the window's wrap repair is kept
+promotions/ccw-cyberspace/archive/show-30-may-30-1999-1999-05-30.html	D645 exception: the page's own published text was itself hard-wrapped (140 break(s)); the window's wrap repair is kept
+promotions/ccw-cyberspace/rp/again-2002-05-11.html	D645 exception: the page's own published text was itself hard-wrapped (15 break(s)); the window's wrap repair is kept
+promotions/ccw-cyberspace/rp/the-truth-begins-to-unfold-2002-04-17.html	D645 exception: the page's own published text was itself hard-wrapped (8 break(s)); the window's wrap repair is kept
+promotions/emwc/archive/brody-thunder-vs-ronnie-d-bullrope-match-emwc-showtime-v-1998-04-30.html	D645 exception: the page's own published text was itself hard-wrapped (372 break(s)); the window's wrap repair is kept
+promotions/emwc/archive/jeff-madfox-matthews-vs-ronnie-d-emwc-an-evening-to-the-extreme-1998-04-06.html	D645 exception: the page's own published text was itself hard-wrapped (113 break(s)); the window's wrap repair is kept
+promotions/epw-exevent/rp/the-road-to-2004-08-10.html	D645 exception: the page's own published text was itself hard-wrapped (33 break(s)); the window's wrap repair is kept
+promotions/evo-2002/archive/quasar-the-great-evo-2002-site-bio.html	D645 exception: the page's own published text was itself hard-wrapped (20 break(s)); the window's wrap repair is kept
+promotions/fcw-creatures-2003/archive/fcw-home-page-2003-08-03.html	D645 exception: the page's own published text was itself hard-wrapped (12 break(s)); the window's wrap repair is kept
+promotions/gcw-livewire-2000/archive/rules-november-2004-2004-11-07.html	D645 exception: the page's own published text was itself hard-wrapped (34 break(s)); the window's wrap repair is kept
+promotions/gdwa/archive/the-rookie-review-lady-tiger-1997-01-20.html	D645 exception: the page's own published text was itself hard-wrapped (29 break(s)); the window's wrap repair is kept
+promotions/gdwa/rp/lady-tiger-introduction-of-muffins-1998-09.html	D645 exception: the page's own published text was itself hard-wrapped (23 break(s)); the window's wrap repair is kept
+promotions/gw/rp/streetz-are-watching-pt-ii-2004-04-03.html	D645 exception: the page's own published text was itself hard-wrapped (86 break(s)); the window's wrap repair is kept
+promotions/nticw-2000/archive/nu-era-nticw-roster-2002-08-25.html	D645 exception: the page's own published text was itself hard-wrapped (18 break(s)); the window's wrap repair is kept
+promotions/osf-2003/archive/assault-results-2003-09-02.html	D645 exception: the page's own published text was itself hard-wrapped (73 break(s)); the window's wrap repair is kept
+promotions/pcw/archive/akiyama-move-list-2002-11-24.html	D645 exception: the page's own published text was itself hard-wrapped (44 break(s)); the window's wrap repair is kept
+promotions/pww-worldwide-1999/rp/teaser-4-2004.html	D645 exception: the page's own published text was itself hard-wrapped (45 break(s)); the window's wrap repair is kept
+promotions/ufw-ultra-2000/archive/ufw-tributes.html	D645 exception: the page's own published text was itself hard-wrapped (58 break(s)); the window's wrap repair is kept

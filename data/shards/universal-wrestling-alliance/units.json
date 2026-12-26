@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "devestation-crew-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Devestation Crew",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-03-23",
+    "last_seen": "1998-08-15",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-15-uwa-bottom-line-part-1-4.html; /promotions/universal-wrestling-alliance/archive/1998-08-15-uwa-saturday-night-slaughterhouse-part-1-6.html; /promotions/universal-wrestling-alliance/archive/1998-03-23-uwa-march-madness-part-4.html; /promotions/universal-wrestling-alliance/archive/1998-04-21-uwa-tuesday-night-war-part-3-3.html",
+    "note": "Billed in the line-up of the pre-Slaughterhouse edition of the Bottom Line.",
+    "entrance_music": {
+     "verbatim": "\"Breathe\" by Prodigy",
+     "title": "Breathe",
+     "artist": "Prodigy"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Welcome To The Jungle\" by Guns N' Roses",
+      "title": "Welcome To The Jungle",
+      "artist": "Guns N' Roses",
+      "first_page": "/promotions/universal-wrestling-alliance/archive/1998-04-03-uwa-friday-night-fights-part-3-3.html"
+     },
+     {
+      "verbatim": "\"Pretty Noose\" by Soundgarden",
+      "first_page": "/promotions/universal-wrestling-alliance/archive/1998-04-21-uwa-tuesday-night-war-part-3-3.html"
+     },
+     {
+      "verbatim": "The theme music from the TV show \"Cops\"",
+      "first_page": "/promotions/universal-wrestling-alliance/archive/1998-08-15-uwa-saturday-night-slaughterhouse-part-1-6.html"
+     }
+    ]
+   }
+  ],
+  "caption": "A tag team billed in the line-up of the pre-Slaughterhouse edition of the Bottom Line.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "devestation-crew-uiwf-1998"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ],
+  "membership_unknown": true,
+  "members": [
+   {
+    "name": "Scott Storm",
+    "character_id": "scott-storm-universal-wrestling-alliance"
+   },
+   {
+    "name": "Buzz Craven",
+    "character_id": "buzz-craven-universal-wrestling-alliance"
+   }
+  ]
+ },
+ {
+  "id": "forces-of-orient-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Forces of Orient",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Jeffrey Kee",
+    "character_id": "jeffrey-kee-universal-wrestling-alliance"
+   },
+   {
+    "name": "Joseph Chong",
+    "character_id": "joseph-chong-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-03-23",
+    "last_seen": "1998-08-22",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-2-7.html",
+    "note": "Announced at SuperFights II from Beijing at a combined 490 pounds and billed as undefeated in tag competition; the team wins the four-way elimination tag and keeps the billing afterwards."
+   }
+  ],
+  "caption": "An undefeated tag team billed from Beijing, who win the four-way elimination tag at SuperFights II.",
+  "caption_asof": {
+   "written": "2026-12-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-untouchables-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "The Untouchables",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Clemenza",
+    "character_id": "clemenza-universal-wrestling-alliance"
+   },
+   {
+    "name": "Fabrizio",
+    "character_id": "fabrizio-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-04-14",
+    "last_seen": "1998-05-25",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-2-7.html; /promotions/universal-wrestling-alliance/archive/1998-04-14-uwa-tuesday-night-war-part-2-4.html",
+    "note": "Enter the four-way elimination tag at SuperFights II to \"The Pickup\" in suits and fedoras, billed from Palermo at a combined 647 pounds; they eliminate one team with Dante's Cross and are then eliminated by a reverse powerbomb. Later the same night they come out with the locker room to escort an injured champion from the building.",
+    "entrance_music": {
+     "verbatim": "\"The Pickup\" by Nino Rota",
+     "title": "The Pickup",
+     "artist": "Nino Rota"
+    }
+   }
+  ],
+  "caption": "A tag team billed from Palermo in black suits and fedoras, who take the first elimination of a four-way tag and then go out themselves.",
+  "caption_asof": {
+   "written": "2026-12-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-untouchables-aawc",
+     "the-untouchables-bcw-newa",
+     "the-untouchables-chz",
+     "the-untouchables-core-wrestling-2002",
+     "the-untouchables-gcw-xoom-1997",
+     "the-untouchables-iga-2003",
+     "the-untouchables-pwa-pioneer",
+     "the-untouchables-uwf-arena-1998",
+     "the-untouchables-wcl",
+     "the-untouchables-wwa-wwarocks-2000"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "silver-gold-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Silver & Gold",
+  "aka": [
+   "Silver and Gold"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Silver",
+    "character_id": "silver-universal-wrestling-alliance"
+   },
+   {
+    "name": "Gold",
+    "character_id": "gold-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-04-07",
+    "last_seen": "1998-05-25",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-4-7.html; /promotions/universal-wrestling-alliance/archive/1998-04-07-uwa-tuesday-night-war-part-3-3.html",
+    "note": "Announced at SuperFights II as the UWA World Tag Team Champions from Atlantic City at a combined 487 pounds, entering to \"We are the Champions\"; one is cut open before the bell, and the team keeps the titles with a snap suplex and a frog splash off the top.",
+    "entrance_music": {
+     "verbatim": "\"Sharp Dressed Man\" by ZZ Top",
+     "title": "Sharp Dressed Man",
+     "artist": "ZZ Top"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"We are the Champions\" by Queen",
+      "title": "We are the Champions",
+      "artist": "Queen",
+      "first_page": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-4-7.html"
+     }
+    ]
+   }
+  ],
+  "caption": "The UWA World Tag Team Champions from Atlantic City, who keep the belts at SuperFights II.",
+  "caption_asof": {
+   "written": "2026-12-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "silver-and-gold-fwo-1998",
+     "silver-and-gold-grw",
+     "silver-and-gold-uiwf-1998"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "vertigo-s-justice-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Vertigo's Justice",
+  "aka": [
+   "V'sJ",
+   "VJustice"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Vertigo",
+    "character_id": "vertigo-universal-wrestling-alliance"
+   },
+   {
+    "name": "Justice",
+    "character_id": "justice-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-03-22",
+    "last_seen": "1998-05-25",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-4-7.html; /promotions/universal-wrestling-alliance/archive/1998-03-22-uwa-march-madness-part-2-6.html",
+    "note": "Announced at SuperFights II as the former tag team champions at over 600 pounds combined, entering to green lasers and \"The Playa Way\" with a valet; the team works the title match with thumbs to the eye and low blows and loses it after stopping to celebrate.",
+    "entrance_music": {
+     "verbatim": "The Playa Way by Ma$e",
+     "title": "The Playa Way",
+     "artist": "Ma$e"
+    }
+   }
+  ],
+  "caption": "The former UWA tag team champions, who challenge for the belts at SuperFights II and lose the fall while celebrating.",
+  "caption_asof": {
+   "written": "2026-12-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "the-fatal-clan-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "The Fatal Clan",
+  "aka": [
+   "Fatal Clan"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Danny Diamond",
+    "character_id": "danny-diamond-universal-wrestling-alliance"
+   },
+   {
+    "name": "Brian Wallace",
+    "character_id": "brian-wallace-universal-wrestling-alliance"
+   },
+   {
+    "name": "Miss Havoc",
+    "character_id": "miss-havoc-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-05-25",
+    "last_seen": "1998-05-25",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-4-7.html",
+    "note": "Billed at SuperFights II as the former stablemates of the man attacking the Television Champion: the valet calls them out, two of them carry in a table and a barbed-wire guitar, and they block the aisle so security cannot reach the beating."
+   }
+  ],
+  "caption": "A stable called out from the back at SuperFights II to block the aisle while the Television Champion is beaten.",
+  "caption_asof": {
+   "written": "2026-12-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "natural-currency-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Natural Currency",
+  "aka": [
+   "NC"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Devine Dave Stein",
+    "character_id": "devine-dave-stein-universal-wrestling-alliance"
+   },
+   {
+    "name": "Relik",
+    "character_id": "relik-universal-wrestling-alliance"
+   },
+   {
+    "name": "Caster Troy",
+    "character_id": "caster-troy-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-03-23",
+    "last_seen": "1998-05-25",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-05-25-uwa-superfights-ii-part-2-7.html; /promotions/universal-wrestling-alliance/archive/1998-04-14-uwa-tuesday-night-war-part-1-4.html",
+    "note": "Named on the 12 May 1998 Tuesday Night War in the ring announcement of one of its members; at SuperFights II the commentary calls the stable collapsed, with two members said to have turned on the third, who is booted out and beaten in the memorial match staged against him.",
+    "entrance_music": {
+     "verbatim": "\"Phenomenon\" by LL Cool J"
+    }
+   }
+  ],
+  "caption": "A stable the commentary calls prominent in the UWA's past, which breaks up at SuperFights II when two of its three turn on the third.",
+  "caption_asof": {
+   "written": "2026-12-13",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "new-confederacy-wcf-2000"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "dirty-rotten-gentlemen-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Dirty Rotten Gentlemen",
+  "aka": [
+   "DRG"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Handsome Henry",
+    "character_id": "handsome-henry-universal-wrestling-alliance"
+   },
+   {
+    "name": "Edgar Caspian",
+    "character_id": "edgar-caspian-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-16",
+    "last_seen": "1998-08-16",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-16-uwa-saturday-night-slaughterhouse-part-4-6.html",
+    "note": "Introduced by the ring announcer as the best tag team in the UWA; the team claims a tournament win over five named teams and puts the trophy on the line in this match.",
+    "entrance_music": {
+     "verbatim": "\"Marche Slave\" by Wagner",
+     "title": "Marche Slave",
+     "artist": "Wagner"
+    }
+   }
+  ],
+  "caption": "A tag team who carry a trophy from a Rio de Janeiro tournament, win a falls-count-anywhere match with it, and break what is left of it over a special referee's head.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dirty-rotten-gentlemen-uiwf-1998",
+     "drg-ewn-1999",
+     "dark-riders-gang-wcf-2000",
+     "dag-riddik-gang-wcf-2000"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "five-o-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Five-O",
+  "aka": [
+   "5-0",
+   "Five-0"
+  ],
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Rodney K. Beater",
+    "character_id": "rodney-k-beater-universal-wrestling-alliance"
+   },
+   {
+    "name": "O.J. Bruiser",
+    "character_id": "o-j-bruiser-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-09",
+    "last_seen": "1998-08-22",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-09-uwa-saturday-night-slaughterhouse-part-4-6.html",
+    "note": "Billed from New York City and announced as champions; enter through the crowd behind their challengers after a jumbotron promo.",
+    "entrance_music": {
+     "verbatim": "\"Sabotage\" by the Beastie Boys",
+     "title": "Sabotage",
+     "artist": "the Beastie Boys"
+    }
+   }
+  ],
+  "caption": "A police-gimmick tag team who hold the UWA World Tag Team Title, keep it with a nightstick, and lose it the week after.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "five-0-uiwf-1998"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "lynch-mob-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Lynch Mob",
+  "aka": [
+   "L-mob",
+   "The Lynch Mob"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "\"The Confessor\" Rey Jeran",
+    "character_id": "rey-jeran-universal-wrestling-alliance"
+   },
+   {
+    "name": "Setzer Van Strife",
+    "character_id": "setzer-van-strife-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-22",
+    "last_seen": "1998-08-22",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-23-uwa-saturday-night-slaughterhouse-part-1-9.html",
+    "note": "Named on three of the parts held here; the two men who walk out under its banner name themselves as it, and a third man is named on another part as its leader without appearing. The federation's president is said to have signed both members separately believing the group was finished.",
+    "entrance_music": {
+     "verbatim": "\"Mr. Self Destruct\" by NiN",
+     "title": "Mr. Self Destruct",
+     "artist": "NiN",
+     "corrected": "\"Mr. Self Destruct\" by Nine Inch Nails"
+    }
+   }
+  ],
+  "caption": "An invading pair who announce themselves from the ring, refuse any affiliation with the UWA or the UIWF, and promise revenge on the same broadcast.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "lynch-mob-ewwf-alliance-1999",
+     "lynch-mob-ewwf-east-1998",
+     "lynch-mob-nlwp",
+     "lynch-mob-uiwf-1998",
+     "the-lynch-mob-vwf-vegas-2003"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "team-extreme-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Team Extreme",
+  "aka": [
+   "The Extreme Team",
+   "Extreme Team"
+  ],
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "R.A.D.",
+    "character_id": "r-a-d-universal-wrestling-alliance"
+   },
+   {
+    "name": "Vile Vince Viper",
+    "character_id": "vile-vince-viper-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-15",
+    "last_seen": "1998-08-15",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-15-uwa-bottom-line-part-2-4.html",
+    "note": "Named on three of the parts held here. Its own member hosts the Extreme Quarter Hour and names the second member on it; the ring announcer introduces the host as a member on two cards. Another wrestler guesses a wider membership on camera, which no part confirms."
+   }
+  ],
+  "caption": "A stable whose members hold the UWA International Title and a Rage in the Cage place, and whose own quarter-hour talk show runs on the federation's interview broadcast.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "team-extreme-chz",
+     "cwfpro-team-extreme-angelica-alvertez-ninja-x",
+     "team-extreme-giwf",
+     "team-extreme-gwc-connection-2001",
+     "team-extreme-iwo-online",
+     "team-extreme-wewa-alliance-2010",
+     "the-extreme-team-brutal-wrestling-federation-1998",
+     "extreme-team-empire-state-1997",
+     "extreme-team-wcl",
+     "extreme-team-wiw-1997",
+     "wpwf-extreme-team"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "the-vindicators-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "The Vindicators",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Oleg Popnov",
+    "character_id": "oleg-popnov-universal-wrestling-alliance"
+   },
+   {
+    "name": "Bolander Watts",
+    "character_id": "bolander-watts-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-22",
+    "last_seen": "1998-08-22",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-23-uwa-saturday-night-slaughterhouse-part-1-9.html",
+    "note": "Announced as a new team at a combined 733 pounds; commentary calls them a new tag team and the crowd cheers them in.",
+    "entrance_music": {
+     "verbatim": "\"If You Want Blood\" by AC/DC",
+     "title": "If You Want Blood",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "caption": "A tag team formed to clean up the UWA, announced at a combined 733 pounds and cheered on their first night out.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "vindicators-uiwf-1998",
+     "the-vindicators-wwa"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "id": "trapeze-girls-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Trapeze Girls",
+  "unit_kind": "entourage",
+  "members": [
+   {
+    "name": "Ginger",
+    "character_id": "ginger-universal-wrestling-alliance"
+   },
+   {
+    "name": "Gena",
+    "character_id": "gena-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-09",
+    "last_seen": "1998-08-09",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-09-uwa-saturday-night-slaughterhouse-part-4-6.html",
+    "note": "Named as a pair and described as near-identical; the two men they second are away and do not appear."
+   }
+  ],
+  "caption": "A valet pair left behind by the wrestlers they second, who open a broadcast segment with an aisle walk and are escorted out by security.",
+  "caption_asof": {
+   "written": "2026-12-15",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ },
+ {
+  "id": "solid-gold-universal-wrestling-alliance",
+  "type": "unit",
+  "unit_kind": "stable",
+  "name": "Solid Gold",
+  "caption": "The stable founded by Scott Daniels, swept in the March 1998 elimination tag rematch.",
+  "caption_asof": {
+   "author": "ai",
+   "written": "2026-12-16",
+   "evidence": {
+    "members": 4
+   }
+  },
+  "members": [
+   {
+    "character_id": "scott-daniels-universal-wrestling-alliance",
+    "name": "Scott Daniels"
+   },
+   {
+    "character_id": "christopher-maxwell-universal-wrestling-alliance",
+    "name": "Christopher Maxwell"
+   },
+   {
+    "character_id": "oleg-popnov-universal-wrestling-alliance",
+    "name": "Oleg Popnov"
+   },
+   {
+    "character_id": "flaming-bob-universal-wrestling-alliance",
+    "name": "Flaming Bob"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1998-03-23",
+    "last_seen": "1998-03-23",
+    "grade": "primary-source",
+    "note": "Billed as a four-man team in the elimination tag rematch against Natural Currency and eliminated without taking a fall; the commentary says one of the four was not in the stable at the first meeting and places another as the man who started the opposing stable.",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-03-23-uwa-march-madness-part-6.html",
+    "entrance_music": {
+     "verbatim": "\"Hell's Kitchen\" by Dream Theater",
+     "title": "Hell's Kitchen",
+     "artist": "Dream Theater"
+    }
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "solid-gold-bwf-el-paso-2000",
+     "solid-gold-inwi",
+     "jarvis-reynolds-nticw-2000"
+    ],
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable."
+   }
+  ]
+ },
+ {
+  "caption": "A tag team billed against Vertigo's Justice on the April 1998 Tuesday Night War card.",
+  "caption_asof": {
+   "author": "ai",
+   "evidence": {
+    "appearances": 1,
+    "awards": 0,
+    "reigns": 0,
+    "relationships": 0,
+    "rps": 0,
+    "tenures": 1
+   },
+   "written": "2026-12-17"
+  },
+  "id": "perfectionists-universal-wrestling-alliance",
+  "name": "Perfectionists",
+  "notes": "Billed against Vertigo's Justice in the line-up the closing part of this card prints.",
+  "tenures": [
+   {
+    "first_seen": "1998-04-14",
+    "grade": "primary-source",
+    "last_seen": "1998-05-01",
+    "note": "Billed against Vertigo's Justice in the line-up the closing part of this card prints.",
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-04-15-uwa-tuesday-night-war-part-4-4.html; /promotions/universal-wrestling-alliance/archive/1998-04-21-uwa-tuesday-night-war-part-2-3.html; /promotions/universal-wrestling-alliance/archive/1998-05-01-uwa-friday-night-fights-part-3-4.html",
+    "entrance_music": {
+     "verbatim": "\"The thunder rolls\" by Garth Brooks"
+    }
+   }
+  ],
+  "type": "unit",
+  "members": [],
+  "membership_unknown": true,
+  "unit_kind": "tag-team"
+ },
+ {
+  "caption": "A stable that runs to the ring to break up the beating of the Cruiserweight champion in the April 1998 Tuesday Night War main event.",
+  "caption_asof": {
+   "author": "ai",
+   "evidence": {
+    "appearances": 1,
+    "awards": 0,
+    "reigns": 0,
+    "relationships": 0,
+    "rps": 0,
+    "tenures": 1
+   },
+   "written": "2026-12-17"
+  },
+  "id": "venom-corp-universal-wrestling-alliance",
+  "name": "Venom Corp",
+  "notes": "Johnny Coals and a masked man are called its men as they charge ringside, put down the five men in firemen's suits and fight the Knights through the main event; commentary has the stable weighing whether to come out before they do.",
+  "tenures": [
+   {
+    "first_seen": "1998-04-14",
+    "grade": "primary-source",
+    "last_seen": "1998-04-14",
+    "note": "Johnny Coals and a masked man are called its men as they charge ringside, put down the five men in firemen's suits and fight the Knights through the main event; commentary has the stable weighing whether to come out before they do.",
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-04-15-uwa-tuesday-night-war-part-4-4.html"
+   }
+  ],
+  "type": "unit",
+  "members": [
+   {
+    "character_id": "johnny-coals-universal-wrestling-alliance",
+    "name": "Johnny Coals"
+   }
+  ],
+  "membership_unknown": true,
+  "unit_kind": "stable"
+ },
+ {
+  "caption": "A stable, also called the Knights, behind the fire-hose ambush of the Cruiserweight champion in the April 1998 Tuesday Night War main event.",
+  "caption_asof": {
+   "author": "ai",
+   "evidence": {
+    "appearances": 1,
+    "awards": 0,
+    "reigns": 0,
+    "relationships": 0,
+    "rps": 0,
+    "tenures": 1
+   },
+   "written": "2026-12-17"
+  },
+  "id": "kotr-universal-wrestling-alliance",
+  "name": "KOTR",
+  "notes": "Commentary credits the ambush to Billy Joe McCallister and the Knights, and has the stable running to reach a third man who attacks McCallister; the part names none of its other men.",
+  "tenures": [
+   {
+    "first_seen": "1998-04-14",
+    "grade": "primary-source",
+    "last_seen": "1998-04-14",
+    "note": "Commentary credits the ambush to Billy Joe McCallister and the Knights, and has the stable running to reach a third man who attacks McCallister; the part names none of its other men.",
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-04-15-uwa-tuesday-night-war-part-4-4.html"
+   }
+  ],
+  "type": "unit",
+  "aka": [
+   "the Knights"
+  ],
+  "members": [
+   {
+    "character_id": "billy-joe-mccallister-universal-wrestling-alliance",
+    "name": "Billy Joe McCallister"
+   }
+  ],
+  "membership_unknown": true,
+  "unit_kind": "stable",
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Shares its name with the records listed in with[], on other wings; read by shard row only, and nothing held beyond the name ties this record to any of them: not settled, recorded apart and reopenable.",
+    "with": [
+     "the-knights-ehwa-entity-a"
+    ]
+   }
+  ]
+ },
+ {
+  "caption": "A stable formed on the June 1998 Wednesday Night War, when a wrestler calls for everyone held back by the promotion's board to join him in the ring and two men answer.",
+  "caption_asof": {
+   "author": "ai",
+   "evidence": {
+    "appearances": 1,
+    "awards": 0,
+    "reigns": 0,
+    "relationships": 0,
+    "rps": 0,
+    "tenures": 1
+   },
+   "written": "2026-12-17"
+  },
+  "id": "the-irish-republic-universal-wrestling-alliance",
+  "name": "The Irish Republic",
+  "notes": "Caster Troy declares war on the promotion and its board, asks anyone who shares his beliefs to walk down the ramp, and Nick Wright and Brian Smith come out and join him; the three chant the country's name together.",
+  "tenures": [
+   {
+    "first_seen": "1998-06-03",
+    "grade": "primary-source",
+    "last_seen": "1998-06-03",
+    "note": "Caster Troy declares war on the promotion and its board, asks anyone who shares his beliefs to walk down the ramp, and Nick Wright and Brian Smith come out and join him; the three chant the country's name together.",
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-06-03-uwa-wednesday-night-war-part-1-5.html"
+   }
+  ],
+  "type": "unit",
+  "members": [
+   {
+    "character_id": "caster-troy-universal-wrestling-alliance",
+    "name": "Caster Troy"
+   },
+   {
+    "character_id": "nick-wright-universal-wrestling-alliance",
+    "name": "Nick Wright"
+   },
+   {
+    "character_id": "brian-smith-universal-wrestling-alliance",
+    "name": "Brian Smith"
+   }
+  ],
+  "membership_unknown": true,
+  "unit_kind": "stable"
+ },
+ {
+  "id": "slaughterhouse-girls-universal-wrestling-alliance",
+  "type": "unit",
+  "name": "Slaughterhouse Girls",
+  "aka": [
+   "The Slaughterhouse girls"
+  ],
+  "unit_kind": "entourage",
+  "members": [
+   {
+    "name": "Chunky",
+    "character_id": "chunky-universal-wrestling-alliance"
+   },
+   {
+    "name": "Porky",
+    "character_id": "porky-universal-wrestling-alliance"
+   },
+   {
+    "name": "Fatty",
+    "character_id": "fatty-universal-wrestling-alliance"
+   },
+   {
+    "name": "Piggy",
+    "character_id": "piggy-universal-wrestling-alliance"
+   },
+   {
+    "name": "Gerty",
+    "character_id": "gerty-universal-wrestling-alliance"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "universal-wrestling-alliance",
+    "roles": [
+     "other"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1998-08-22",
+    "last_seen": "1998-08-22",
+    "source": "/promotions/universal-wrestling-alliance/archive/1998-08-23-uwa-saturday-night-slaughterhouse-part-3-9.html",
+    "note": "Five women introduced by nickname by the commentators, who come out in tight spandex, kick and bounce for half a minute and collapse in a heap while the crowd explodes."
+   }
+  ],
+  "caption": "Five women billed together who open a segment with a routine ending in a collapse, to the crowd's loud reaction.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  }
+ }
+]

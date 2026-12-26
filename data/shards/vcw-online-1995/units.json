@@ -1,0 +1,399 @@
+[
+ {
+  "id": "the-stone-chizzlers-vcwol95",
+  "type": "unit",
+  "name": "The Stone Chizzlers",
+  "caption": "The powerhouse Sand Stone and the high flyer Marble Stone, the tag team the booth says has dominated the tag title since the start of VCW: they beat the Gladiators in :48 on 1 May 1995, feud on, and take their first loss from the Equalizers on 22 May.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "sand-stone-vcwol95",
+    "name": "Sand Stone"
+   },
+   {
+    "character_id": "marble-stone-vcwol95",
+    "name": "Marble Stone"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-9-1995-05-01.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-10-1995-05-08.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-11-1995-05-15.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ]
+ },
+ {
+  "id": "the-gladiators-vcwol95",
+  "type": "unit",
+  "name": "The Gladiators",
+  "caption": "Brute and Massacre, managed by the masked Dark One: beaten by the Stone Chizzlers in :48 on 1 May 1995, they brawl with the Stone stable that week and the next, and beat Doom and Disaster in 4:49 on 15 May.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "brute-vcwol95",
+    "name": "Brute"
+   },
+   {
+    "character_id": "massacre-vcwol95",
+    "name": "Massacre"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-9-1995-05-01.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-10-1995-05-08.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-11-1995-05-15.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-gladiators"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this unit to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "doom-and-disaster-vcwol95",
+  "type": "unit",
+  "name": "Doom and Disaster",
+  "caption": "A tag team at war with Bad Karma, who pop out of the crowd on 1 May 1995 as Doom and Disaster start for the ring; the booth thinks little of them and the Gladiators beat them in 4:49 on 15 May.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "doom-vcwol95",
+    "name": "Doom"
+   },
+   {
+    "character_id": "disaster-vcwol95",
+    "name": "Disaster"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-05-22",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-9-1995-05-01.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-10-1995-05-08.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-11-1995-05-15.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "doom-and-disaster-usew"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this unit to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "the-equalizers-vcwol95",
+  "type": "unit",
+  "name": "The Equalizers",
+  "caption": "Mike Lavin and Mike Schmidt: in the Bedlam Breakout of 8 May 1995, then winners of the VCW World Tag Team Titles over the Stone Chizzlers on 22 May and champions again on 5 June, when World Champion the Enforcer joins them as The Regulators.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "mike-landmine-lavin-vcwol95",
+    "name": "Mike \"Landmine\" Lavin"
+   },
+   {
+    "character_id": "mike-madman-schmidt-vcwol95",
+    "name": "Mike \"Madman\" Schmidt"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-08",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-10-1995-05-08.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-equalizers-lcw-1997",
+     "the-equalizers-usew"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this unit to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "devastation-vcwol95",
+  "type": "unit",
+  "name": "Devastation",
+  "caption": "Krudd and Skumm, a new heavyweight tag team: they go to the time limit with Infiltration, Inc. in their debut on 22 May 1995 and lose to The Order in a qualifying match for the Intercontinental Tag Team belts on 5 June.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "krudd-vcwol95",
+    "name": "Krudd"
+   },
+   {
+    "character_id": "skumm-vcwol95",
+    "name": "Skumm"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-22",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-devastation",
+     "devastation-fwf-1992",
+     "pike-rose-gfwa",
+     "devastation-napw",
+     "devastation-team",
+     "devastation-wcwf-mayhem-1997",
+     "devastation-wewf"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this unit to any of them, and no identity is asserted with them."
+   }
+  ]
+ },
+ {
+  "id": "demolition-vcwol95",
+  "type": "unit",
+  "name": "Demolition",
+  "caption": "Smash and Crash, hockey masked men with a sledgehammer and a lightning bolt tattoo: introduced on 22 May 1995 as a new team after the tag titles, and winners over the Psycho Ward in 3:41 on 5 June after a missed tag.",
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "character_id": "smash-vcwol95",
+    "name": "Smash"
+   },
+   {
+    "character_id": "crash-vcwol95",
+    "name": "Crash"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-22",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "demolition-rspwf",
+     "demolition-cwo",
+     "demolition-lcw-legends-2005",
+     "demolition-mbc-1998",
+     "demolition-paw",
+     "demolition-rswa",
+     "demolition-triple-a-wrestling-1998",
+     "demolition-uwf-uwow",
+     "demolition-uwow",
+     "demolition-vwa-virtual-1995",
+     "demolition-wcl",
+     "demolition-wfoew-1995",
+     "demolition-wiw-ng",
+     "wpwf-demolition",
+     "ax-xwf-uwow",
+     "smash-xwf-uwow",
+     "crush-xwf-uwow",
+     "demolition-xwf-uwow"
+    ],
+    "note": "The records listed here carry the same name in other promotions; nothing on the wing's pages ties this unit to any of them, and no identity is asserted with them. The same-name portrayal(s) of other forum leagues not yet on the site are kept apart in the same way: demolition-ufwf-1995."
+   }
+  ]
+ },
+ {
+  "id": "the-psycho-ward-vcwol95",
+  "type": "unit",
+  "name": "The Psycho Ward",
+  "caption": "A stable of Brandon Welsh, Dylan Mackey and David Sliver: a masked partner joins Mackey and Sliver to beat the Stone Triangle in 1:48 on 4 June 1995, lose to Demolition on 5 June, and straitjacket Actagon that day.",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "character_id": "brandon-welsh-vcwol95",
+    "name": "Brandon Welsh"
+   },
+   {
+    "character_id": "dylan-mackey-vcwol95",
+    "name": "Dylan Mackey"
+   },
+   {
+    "name": "David Sliver"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-9-1995-05-01.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-10-1995-05-08.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ]
+ },
+ {
+  "id": "the-studliettes-vcwol95",
+  "type": "unit",
+  "name": "The Studliettes",
+  "caption": "The women around Ugly Jim Studly, seated at the Bedlam Breakout of 8 May 1995 and at ringside for his matches, with a new pair added on 22 May; the booth says applications are pouring in, and a hotline sells a talk with one on 5 June.",
+  "unit_kind": "entourage",
+  "members": [
+   {
+    "character_id": "felicity-vcwol95",
+    "name": "Felicity"
+   },
+   {
+    "character_id": "tammy-vcwol95",
+    "name": "Tammy"
+   },
+   {
+    "character_id": "marie-vcwol95",
+    "name": "Marie"
+   },
+   {
+    "name": "Sara"
+   },
+   {
+    "name": "Tiffany"
+   },
+   {
+    "name": "Melinda"
+   },
+   {
+    "name": "Buffy"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-11-20",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "tenures": [
+   {
+    "promotion": "vcw-online-1995",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-06-05",
+    "grade": "primary-source",
+    "source": "/promotions/vcw-online-1995/archive/vcw-online-1995-issue-9-1995-05-01.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-10-1995-05-08.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-12-1995-05-22.html; /promotions/vcw-online-1995/archive/vcw-online-1995-issue-14-1995-06-05.html"
+   }
+  ]
+ }
+]

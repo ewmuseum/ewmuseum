@@ -1,0 +1,201 @@
+[
+ {
+  "id": "team-saiyan-uctf",
+  "type": "unit",
+  "name": "Team Saiyan",
+  "unit_kind": "tag team",
+  "members": [
+   {
+    "name": "Hystalin DeWarrloc",
+    "character_id": "hystalin-dewarrloc-uctf"
+   },
+   {
+    "name": "Ryokun",
+    "character_id": "ryokun-uctf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "uctf",
+    "first_seen": "2002-07",
+    "last_seen": "2002-07",
+    "grade": "primary-source",
+    "source": "promotions/uctf/archive/summer-chaos-iii-2002-07-22.html",
+    "role": "former Tag Team Champions, challenging at Summer Chaos III",
+    "entrance_music": {
+     "verbatim": "War Ensemble"
+    }
+   }
+  ],
+  "caption": "The former tag team champions, billed from Planet Angelus at a combined 360 pounds, who challenged for the belts at Summer Chaos III and lost them on a single kick.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {}
+  }
+ },
+ {
+  "id": "pink-tsunami-uctf",
+  "type": "unit",
+  "name": "Pink Tsunami",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Joe Higashi",
+    "character_id": "joe-higashi-uctf"
+   },
+   {
+    "name": "Hurricane Helms",
+    "character_id": "hurricane-helms-uctf"
+   },
+   {
+    "name": "Mr. Satan",
+    "character_id": "mr-satan-uctf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "uctf",
+    "first_seen": "2002-07",
+    "last_seen": "2002-07",
+    "grade": "primary-source",
+    "source": "promotions/uctf/archive/summer-chaos-iii-2002-07-22.html"
+   }
+  ],
+  "caption": "A three-man stable booed from its entrance at Summer Chaos III and the winner of the night's six-man match, taken by a reverse piledriver after a ring-wide fire attack.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {}
+  }
+ },
+ {
+  "id": "badd-company-uctf",
+  "type": "unit",
+  "name": "Badd Company",
+  "unit_kind": "stable",
+  "members": [
+   {
+    "name": "Jin Saotome",
+    "character_id": "jin-saotome-uctf"
+   },
+   {
+    "name": "Eiji Kisaragi",
+    "character_id": "eiji-kisaragi-uctf"
+   },
+   {
+    "name": "Exeus Chakan",
+    "character_id": "exeus-chakan-uctf"
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "uctf",
+    "first_seen": "2002-07",
+    "last_seen": "2002-07",
+    "grade": "primary-source",
+    "source": "promotions/uctf/archive/summer-chaos-iii-2002-07-22.html"
+   }
+  ],
+  "caption": "A three-man stable whose members came to the ring one at a time at Summer Chaos III, each to help the last, and lost the six-man match to the stable they had been beating.",
+  "caption_asof": {
+   "written": "2026-12-16",
+   "author": "ai",
+   "evidence": {}
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "euwc-badd-company"
+    ],
+    "note": "Shares a billing with 1 record(s) in other federations and other years, each read by its own record, pages and years. Nothing in the pages ties them to this federation, and the record is filed apart and names them."
+   }
+  ]
+ },
+ {
+  "id": "dead-silence-uctf",
+  "type": "unit",
+  "name": "Dead Silence",
+  "tenures": [
+   {
+    "promotion": "uctf",
+    "first_seen": "2015-09",
+    "last_seen": "2015-09",
+    "grade": "primary-source",
+    "source": "promotions/uctf/archive/cyberslam-viii-2015-09-10.html"
+   }
+  ],
+  "caption": "The Tag Team Champions at Cyberslam VIII, who kept the belts against the new number-one contenders minutes after that pair had won them.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {}
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "X-23",
+    "character_id": "x-23-uctf"
+   },
+   {
+    "name": "Batgirl",
+    "character_id": "batgirl-uctf"
+   }
+  ]
+ },
+ {
+  "id": "boyfriends-club-uctf",
+  "type": "unit",
+  "name": "Boyfriends Club",
+  "tenures": [
+   {
+    "promotion": "uctf",
+    "first_seen": "2015-09",
+    "last_seen": "2015-09",
+    "grade": "primary-source",
+    "source": "promotions/uctf/archive/cyberslam-viii-2015-09-10.html"
+   }
+  ],
+  "caption": "A pair who entered the ten-way Weaponmaster Championship Invitational at Cyberslam VIII together, cleared most of the field between them and then knocked each other out.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {}
+  },
+  "unit_kind": "tag-team",
+  "members": [
+   {
+    "name": "Bryan Amethyst",
+    "character_id": "bryan-amethyst-uctf"
+   },
+   {
+    "name": "Raven Darc",
+    "character_id": "raven-darc-uctf"
+   }
+  ]
+ },
+ {
+  "id": "the-hand-uctf",
+  "type": "unit",
+  "name": "The Hand",
+  "tenures": [
+   {
+    "promotion": "uctf",
+    "first_seen": "2015-09",
+    "last_seen": "2015-09",
+    "grade": "primary-source",
+    "source": "promotions/uctf/archive/cyberslam-viii-2015-09-10.html"
+   }
+  ],
+  "caption": "A clan of ninjas hired by the federation's benefactor, who broke up three matches at Cyberslam VIII and were cleared out of the ring twice.",
+  "caption_asof": {
+   "written": "2026-12-17",
+   "author": "ai",
+   "evidence": {}
+  },
+  "unit_kind": "stable",
+  "membership_unknown": true
+ }
+]

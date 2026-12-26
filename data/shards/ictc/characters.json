@@ -1,0 +1,88 @@
+[
+ {
+  "id": "al-robertson-ictc",
+  "type": "character",
+  "name": "\"No Gimmicks Necessary\" Al Robertson",
+  "caption": "ICTC's own founder and host, who unveiled the tournament's 24-man, three-division bracket at its own founding press conference.",
+  "caption_asof": {
+   "written": "2026-09-05",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "Shares a name with al-robertson-rspwf, known only from an RSPWF Top 200 placing (1998, #164, tagged LWC/UEW) with no tenure of its own. No shared federation tag, roster, or crossover document found linking that placing to ICTC — a bare name match is not evidence of a join under the identity-join test, so this stays distinct pending any actual corroboration.",
+    "with": [
+     "al-robertson-rspwf"
+    ]
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ictc",
+    "roles": [
+     "authority-figure"
+    ],
+    "role": "authority-figure — tournament founder and host",
+    "first_seen": "1998-10",
+    "last_seen": "1998-10",
+    "source": "ICTC's own founding press conference (msg_id ybU38G37TR8J, 24 October 1998): hosts the announcement of all three divisional brackets from the podium."
+   }
+  ]
+ },
+ {
+  "id": "confident-lawrence-williams-ictc",
+  "type": "character",
+  "name": "\"Confident\" Lawrence Williams",
+  "caption": "An ICTC tournament entrant who, speaking from the tournament's own interview room, counted an interfederational supercard victory as the one thing missing from a career of titles and accolades.",
+  "caption_asof": {
+   "written": "2026-12-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 0,
+    "rps": 1,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "5 record(s) in other wings carry this billing or a nickname-stripped form of it. The record of the same name that holds tenures across several federations was read whole, its registry row and its page, and the others were read by their registry rows: nothing but the name ties any of them to this entry -- no shared federation tag, no roster, no crossover document, and neither page names the other. A bare name match is not evidence of a join, so this record stands distinct and the question is not settled.",
+    "with": [
+     "confident-lawrence-williams-rspwf",
+     "lawrence-williams-glow-1999",
+     "lawrence-williams-owf-ohio-1998",
+     "lawrence-williams-pwu-1998",
+     "lawrence-williams-swp"
+    ]
+   }
+  ],
+  "tenures": [
+   {
+    "promotion": "ictc",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler — tournament entrant",
+    "first_seen": "1998-10",
+    "last_seen": "1999-01",
+    "grade": "primary-source",
+    "source": "the tournament's own founding press conference, served under this wing (/promotions/ictc/archive/ictc-press-conference-1-1998-10-24.html), which bills him among the entrants; and his own roleplay of 7 January 1999, served under this wing (/promotions/ictc/rp/confident-lawrence-williams-1999-01-07.html).",
+    "note": "Enters the tournament's interview room in the roleplay and promises to take the interfederational card he says he has never won."
+   }
+  ]
+ }
+]

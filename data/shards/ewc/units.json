@@ -1,0 +1,1721 @@
+[
+ {
+  "id": "cosmic-commandos-ewc",
+  "type": "unit",
+  "name": "Cosmic Commandos",
+  "unit_kind": "tag-team",
+  "members": [
+   "corporal-comet-ewc",
+   "lieutenant-laser-ewc"
+  ],
+  "caption": "A laser-and-pyro gimmick tag team who won the federation's own 1 April 1996 return show over the Gershwin Brothers.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "gershwin-brothers-ewc",
+  "type": "unit",
+  "name": "The Gershwin Brothers",
+  "unit_kind": "tag-team",
+  "members": [
+   "ivan-gershwin-ewc",
+   "greg-gershwin-ewc"
+  ],
+  "caption": "A musician-gimmick tag team who lost the federation's own 1 April 1996 return show to the Cosmic Commandos.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  }
+ },
+ {
+  "id": "triple-threat-ewc",
+  "type": "unit",
+  "name": "Triple Threat",
+  "unit_kind": "stable",
+  "members": [
+   "justin-shimodo-ewc",
+   "prof-dino-crippler-ewc"
+  ],
+  "caption": "A managed stable of EWC wrestlers under Tamara; two of its three members wrestled and won on the federation's own 1 April 1996 return show.",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "first_seen": "1996-04-01",
+    "last_seen": "1996-04-01",
+    "source": "promotions/ewc/archive/ewc-first-card-back-1996-04-01.html"
+   }
+  ],
+  "notes": "A third member is billed but not named in this collection's own held record; not invented here.",
+  "caption_asof": {
+   "written": "2026-09-04",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "note": "The same billing exists in other wings; this entity was minted from its own federation's 1997 documents with no receipt joining it to those — held distinct under the no-auto-merge-and-no-silent-distinctness rule; reopenable on a shared-handler or cross-fed receipt.",
+    "with": [
+     "triple-threat-rwa-rugged",
+     "triple-threat-wwa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "killer-kats-ewc",
+  "type": "unit",
+  "name": "The Killer Kats",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   },
+   {
+    "promotion": "usew",
+    "first_seen": "1996",
+    "last_seen": "1996",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestlers, managed by Sylvester T. Foxx",
+    "source": "promotions/usew/archive/usew-monday-night-blow-out-4-8-1996-04-13.html"
+   }
+  ],
+  "caption": "The television tag team champions, whose defence of 15 May 1995 was thrown out as a double disqualification with the belts still theirs.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Ali Bengal",
+    "character_id": "ali-bengal-ewc"
+   },
+   {
+    "name": "The White Panther",
+    "character_id": "white-panther-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "killer-k-bcw-2008",
+     "killer-k-ihwf",
+     "killer-ngw",
+     "killer-rwa-rugged"
+    ],
+    "note": "Containment on the single word Killer, which this hobby reused everywhere. Unrelated. Recorded rather than left silent."
+   }
+  ]
+ },
+ {
+  "id": "the-volunteers-ewc",
+  "type": "unit",
+  "name": "The Volunteers",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html",
+    "entrance_music": {
+     "verbatim": "\"Rocky Top\" by the Nashville Brass plays over the",
+     "title": "Rocky Top",
+     "artist": "the Nashville Brass"
+    }
+   }
+  ],
+  "caption": "A tag team billed from Tennessee, who won in six minutes fifty-five seconds on the card of 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Jimmy Jackson",
+    "character_id": "jimmy-jackson-ewc"
+   },
+   {
+    "name": "Mike Marsh",
+    "character_id": "mike-marsh-ewc"
+   }
+  ]
+ },
+ {
+  "id": "bad-karma-ewc",
+  "type": "unit",
+  "name": "Bad Karma",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "A tag team beaten in six minutes fifty-five seconds on the card of 15 May 1995.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "\"The Crippler\" Ken Masterson",
+    "character_id": "ken-masterson-ewc"
+   },
+   {
+    "name": "Bret \"The Breaker\" Parker",
+    "character_id": "bret-parker-ewc"
+   }
+  ]
+ },
+ {
+  "id": "menaces-ii-society-ewc",
+  "type": "unit",
+  "name": "Menaces II Society",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-09",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html; promotions/ewc/archive/ewc-stargate-philadelphia-part-three-1995-05-15.html; promotions/ewc/archive/ewc-tag-team-chaos-round-one-1995-09.html",
+    "entrance_music": {
+     "verbatim": "(Crowd starts to BOOOOO as \"Slam\" by Onyx is played over the speakers)",
+     "title": "Slam",
+     "artist": "Onyx"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "came down to \"Kings of Rock\" by Run DMC",
+      "first_page": "/promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html"
+     },
+     {
+      "verbatim": "who came down to\n\"The Humpty Dance\" by Digital Underground",
+      "first_page": "/promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html"
+     },
+     {
+      "verbatim": "(Mostly boos as \"Bring the Noise\" by Public Enemy comes over the PA.",
+      "first_page": "/promotions/ewc/archive/ewc-tag-team-chaos-round-one-1995-09.html"
+     }
+    ]
+   }
+  ],
+  "caption": "A duo interviewed on the card of 15 May 1995, who answered the night's tag team title match by calling themselves the division's future.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Rico Rock",
+    "character_id": "rico-rock-ewc"
+   },
+   {
+    "name": "D.J. Flavor",
+    "character_id": "dj-flavor-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-foxx-den-ewc",
+  "type": "unit",
+  "name": "The Foxx Den",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler",
+     "manager"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-15",
+    "last_seen": "1995-05-15",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html"
+   }
+  ],
+  "caption": "The stable whose members filled the ring during the television tag team title match of 15 May 1995 until the referee threw it out.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Sylvester T. Foxx",
+    "character_id": "sylvester-t-foxx-usew"
+   },
+   {
+    "name": "Max Moose",
+    "character_id": "max-moose-ewc"
+   },
+   {
+    "name": "Kid Kodiak",
+    "character_id": "kid-kodiak-ewc"
+   },
+   {
+    "name": "Ali Bengal",
+    "character_id": "ali-bengal-ewc"
+   },
+   {
+    "name": "The White Panther",
+    "character_id": "white-panther-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-savages-ewc",
+  "type": "unit",
+  "name": "The Savages",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1995-05-01",
+    "last_seen": "1995-09",
+    "source": "promotions/ewc/archive/ewc-stargate-1995-05-15.html; promotions/ewc/archive/ewc-galaxy-house-show-1995-05-01.html; promotions/ewc/archive/ewc-hot-summer-nights-part-one-1995-09-05.html; promotions/ewc/archive/ewc-world-title-tournament-round-two-1995-09.html",
+    "entrance_music": {
+     "verbatim": "(\"Rusty Cage\" by Soundgarden starts up as the crowd pops HEINOUSLY!!!!)",
+     "title": "Rusty Cage",
+     "artist": "Soundgarden"
+    }
+   }
+  ],
+  "caption": "The world tag team champions, who walked the dark-match winner to the ring on 15 May 1995; the card does not name them man by man.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 4,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-savages-epw-evolution-2009"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ],
+  "members": [
+   {
+    "name": "Sangre",
+    "character_id": "sangre-ewc"
+   },
+   {
+    "name": "Muerte",
+    "character_id": "muerte-ewc"
+   }
+  ]
+ },
+ {
+  "id": "scotland-yard-ewc",
+  "type": "unit",
+  "name": "Scotland Yard",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A police-themed tag team that won the opening match of the Iron Team Tournament and finished it on 40 points.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Inspector Michael Whitebread",
+    "character_id": "inspector-michael-whitebread-ewc"
+   },
+   {
+    "name": "Inspector Reginald Ryebread",
+    "character_id": "inspector-reginald-ryebread-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-iconoclasts-ewc",
+  "type": "unit",
+  "name": "The Iconoclasts",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A tag team billed from the Isle of Yap that finished the Iron Team Tournament on 20 points.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Lord Thomas Imperius",
+    "character_id": "lord-thomas-imperius-ewc"
+   },
+   {
+    "name": "Steve the Insane",
+    "character_id": "steve-the-insane-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-iconoclasts-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "the-vigilantes-ewc",
+  "type": "unit",
+  "name": "The Vigilantes",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A tag team billed from Seattle and managed by a third man, who finished the Iron Team Tournament on 45 points.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Brad \"The Blade\" Jacobs",
+    "character_id": "brad-the-blade-jacobs-ewc"
+   },
+   {
+    "name": "Derik \"Duke\" Mitcell",
+    "character_id": "derik-duke-mitcell-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-vigilantes-nwwf-national-1997"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "the-wolfpack-ewc",
+  "type": "unit",
+  "name": "The Wolfpack",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A tag team of two brothers that finished the Iron Team Tournament on 25 points.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "T. Wolf",
+    "character_id": "t-wolf-ewc"
+   },
+   {
+    "name": "Brandon Wolf",
+    "character_id": "brandon-wolf-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "wolfpack-ewuk",
+     "the-wolfpack-ywa-2010"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "the-hillside-stranglers-ewc",
+  "type": "unit",
+  "name": "The Hillside Stranglers",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "\"How I Could Just Kill A Man\" by Cypress Hill",
+     "title": "How I Could Just Kill A Man",
+     "artist": "Cypress Hill"
+    }
+   }
+  ],
+  "caption": "A tag team billed from the San Fernando Valley, brought in by their manager, who finished the Iron Team Tournament on 30 points and were banned from the federation afterwards.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Thomas DeWitt",
+    "character_id": "thomas-dewitt-ewc"
+   },
+   {
+    "name": "Johnathan Moore",
+    "character_id": "johnathan-moore-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-hillside-stranglers-usew"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "madhouse-wrestling-ewc",
+  "type": "unit",
+  "name": "Madhouse Wrestling",
+  "unit_kind": "other",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A group from another federation who came out in referee shirts and joined the brawl in round one of the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "the-hoodies-ewc",
+  "type": "unit",
+  "name": "The Hoodies",
+  "unit_kind": "other",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-21",
+    "last_seen": "1995-05-21",
+    "source": "promotions/ewc/archive/ewc-may-hem-part-one-iron-teams-1995-05-21.html",
+    "roles": [
+     "other"
+    ]
+   }
+  ],
+  "caption": "The hooded crowd that interfered for the Hillside Stranglers all night, many of them arrested before the end of the Iron Team Tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "the-mat-marshalls-ewc",
+  "type": "unit",
+  "name": "The Mat Marshalls",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-06-26",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The tag team billed as fill-ins for the opening match of 26 June 1995, beaten in a match the winners' own antics outlasted.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Wyatt",
+    "character_id": "wyatt-ewc"
+   }
+  ]
+ },
+ {
+  "id": "animal-instinct-ewc",
+  "type": "unit",
+  "name": "Animal Instinct",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(\"Wildside\" starts up)",
+     "title": "Wildside"
+    }
+   }
+  ],
+  "caption": "A tag team returning to the ring on 26 June 1995 under a manager who wheeled a bin to ringside, who won on a count-out and were seeded for the coming tag tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Black Cheetah",
+    "character_id": "black-cheetah-ewc"
+   },
+   {
+    "name": "Kid Kodiak",
+    "character_id": "kid-kodiak-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "animal-instinct-rspwf"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "the-cleanup-crew-ewc",
+  "type": "unit",
+  "name": "The Cleanup Crew",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A tag team billed from Sicily, popular with the children at ringside, who dominated the match of 26 June 1995 and lost it on a count-out.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Rick \"The Trashman\" Capone",
+    "character_id": "rick-capone-ewc"
+   },
+   {
+    "name": "Mike \"The Janitor\" DiRaffaelle",
+    "character_id": "mike-diraffaelle-ewc"
+   }
+  ]
+ },
+ {
+  "id": "dogs-of-war-ewc",
+  "type": "unit",
+  "name": "Dogs of War",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-04",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html; promotions/ewc/archive/ewc-house-show-madison-square-garden-1995-05-04.html; promotions/ewc/archive/ewc-may-hem-night-two-part-two-1995-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(\"Iron Man\" comes up...  Crowd continues to boo...)",
+     "title": "Iron Man"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Dogs of War\" by Pink Floyd now accompanies the two to ringside",
+      "first_page": "/promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html"
+     }
+    ]
+   }
+  ],
+  "caption": "A tag team disqualified on 26 June 1995 in a match staked on an entrance song, which they lost the right to use.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Beast",
+    "character_id": "beast-usew"
+   },
+   {
+    "name": "Reaper",
+    "character_id": "reaper-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "dogs-of-war-cwo"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "legion-of-destruction-ewc",
+  "type": "unit",
+  "name": "Legion of Destruction",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-04",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html; promotions/ewc/archive/ewc-house-show-madison-square-garden-1995-05-04.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(\"Iron Man\" starts up as the Legion of Destruction comes out...)",
+     "title": "Iron Man"
+    }
+   }
+  ],
+  "caption": "A tag team returning on 26 June 1995, also billed as the League of Disaster, who won on a disqualification and kept the entrance song the match was staked on.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Behemoth",
+    "character_id": "behemoth-ewc"
+   },
+   {
+    "name": "Phoenix",
+    "character_id": "phoenix-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-dream-team-ewc",
+  "type": "unit",
+  "name": "The Dream Team",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-06-26",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "their new music, \"Dream Warriors\", by Dokken",
+     "title": "Dream Warriors",
+     "artist": "Dokken"
+    }
+   }
+  ],
+  "caption": "A tag team of two former champions, interviewed in the gym on 26 June 1995 and entered for the coming tag tournament, who held off two men after the night's double disqualification.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Brian Andrews",
+    "character_id": "brian-andrews-ewc"
+   },
+   {
+    "name": "Erik Kelly",
+    "character_id": "erik-kelly-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-dream-team-cswa",
+     "euwc-the-dream-team",
+     "dream-team-iwwf-1996",
+     "the-dream-team",
+     "the-dream-team-ufwf-1995",
+     "the-dream-team-wcf-2000",
+     "the-dream-team-wmw"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "the-upstarts-ewc",
+  "type": "unit",
+  "name": "The Upstarts",
+  "unit_kind": "other",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-04-30",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-stargate-part-one-1995-06-26.html; promotions/ewc/archive/ewc-stargate-charlottesville-part-one-1995-04-30.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(Crowd pops, then boos as \"Nihilism\" by Rancid starts to play...)"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "(The old Curt Hennig theme song comes up...  Boos and objects rain down",
+      "first_page": "/promotions/ewc/archive/ewc-may-hem-part-two-war-games-1995-05-31.html"
+     }
+    ],
+    "note": "The stint's start moves back to the broadcast of 30 April 1995, which showed on tape this billing's three-on-two handicap cage match from March Madness."
+   }
+  ],
+  "caption": "The pair who worked over the winning side after the double disqualification of 26 June 1995 and shouted that the opposing team would not exist in the coming tournament.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 3,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Ty Kross",
+    "character_id": "ty-kross-ewc"
+   },
+   {
+    "name": "DaCosta",
+    "character_id": "dacosta-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-upstarts-cwc-championship-1998"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "hell-on-wheels-ewc",
+  "type": "unit",
+  "name": "Hell on Wheels",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "AC/DC's \"Hell's Bells\") played",
+     "title": "Hell's Bells",
+     "artist": "AC/DC"
+    }
+   }
+  ],
+  "caption": "A biker tag team entered at short notice for the 1995 tag tournament, who rode to the ring on motorcycles and went out in the first round.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Benjamin \"Balrog\" Maguire",
+    "character_id": "balrog-maguire-ewc"
+   },
+   {
+    "name": "\"Hellfire\" Hamish Fenton",
+    "character_id": "hellfire-fenton-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-hellhammers-ewc",
+  "type": "unit",
+  "name": "The Hellhammers",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A tag team drawn into the first round of the 1995 tournament who never reached the arena: the report has them arrested in Norway the night before and deported, and the match awarded against them.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "the-showtime-twins-ewc",
+  "type": "unit",
+  "name": "The Showtime Twins",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-04-30",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html; promotions/ewc/archive/ewc-stargate-charlottesville-part-two-1995-05-01.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "the Showtime's enter to \"Kickstart my Heart\" by\n Motley Crue",
+     "title": "Kickstart my Heart",
+     "artist": "Motley Crue"
+    }
+   }
+  ],
+  "caption": "A masked tag team who asked for the hardest bracket of the 1995 tournament and beat a pair of aristocrats in the first round; the report cannot tell the two apart under the masks and names neither.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "the-aristocrats-ewc",
+  "type": "unit",
+  "name": "The Aristocrats",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(The theme to the 1984 Olympics plays over the loudspeakers as the Aristocrats\n are led to the ring",
+     "title": "the theme to the 1984 Olympics"
+    }
+   }
+  ],
+  "caption": "A tag team led to the ring by a manager and two valets, beaten in the first round of the 1995 tournament while holding a guaranteed world title match.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "LePain",
+    "character_id": "lepain-ewc"
+   },
+   {
+    "name": "Cunningham",
+    "character_id": "cunningham-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "the-aristocrats-gcw-gcwonline-2001",
+     "the-aristocrats-gw"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "the-x-pistols-ewc",
+  "type": "unit",
+  "name": "The X-Pistols",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html; promotions/ewc/archive/ewc-may-hem-night-two-part-four-1995-05.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(Crowd starts to ROAR as \"Anarchy in the UK\" plays over the speakers as X and",
+     "title": "Anarchy in the UK"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"I Wanna Be Sedated\" by the Ramones starts up",
+      "first_page": "/promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html"
+     }
+    ]
+   }
+  ],
+  "caption": "A punk tag team whose three-count on 3 July 1995 was overturned and turned into a disqualification against them.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Generation X",
+    "character_id": "generation-x-ewc"
+   },
+   {
+    "name": "Fifi Pistol",
+    "character_id": "fifi-pistol-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-monster-squad-ewc",
+  "type": "unit",
+  "name": "The Monster Squad",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A monster tag team awarded a first-round tournament win by forfeit on 3 July 1995, who then beat two fill-in teams inside a minute for the crowd.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Grim Weibaq",
+    "character_id": "grim-weibaq-ewc"
+   },
+   {
+    "name": "The Experimental Man",
+    "character_id": "experimental-man-ewc"
+   }
+  ]
+ },
+ {
+  "id": "fourth-level-of-enlightenment-ewc",
+  "type": "unit",
+  "name": "The Fourth Level of Enlightenment",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-03",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "A tag team drawn into the first round of the 1995 tournament who never emerged: the report has them held at customs over their manager's taser, and the match awarded against them.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true
+ },
+ {
+  "id": "the-new-excalibur-ewc",
+  "type": "unit",
+  "name": "The NEW Excalibur",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-03",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "came down to the ring to \"Nihilism\" by Rancid",
+     "title": "Nihilism",
+     "artist": "Rancid"
+    }
+   }
+  ],
+  "caption": "A young tag team, one half billed from the host city, who won the last match of the preliminary round on 3 July 1995 and advanced.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "The Silver Spectre",
+    "character_id": "silver-spectre-ewc"
+   },
+   {
+    "name": "Baron Marc von Hauser",
+    "character_id": "marc-von-hauser-ewc"
+   }
+  ]
+ },
+ {
+  "id": "the-next-breed-ewc",
+  "type": "unit",
+  "name": "The Next Breed",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-05-04",
+    "last_seen": "1995-09",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-preliminary-round-1995-07-03.html; promotions/ewc/archive/ewc-house-show-madison-square-garden-1995-05-04.html; promotions/ewc/archive/ewc-may-hem-night-two-part-three-1995-05.html; promotions/ewc/archive/ewc-world-title-tournament-round-two-1995-09.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "(Crowd boos LOUDLY as \"Anarchy in the UK\" starts to play over the loudspeakers)",
+     "title": "Anarchy in the UK"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "(The crowd actually cheers this time, knowing their opponents... \"God Save the Queen\" by the Sex Pistols starts up as well...)",
+      "first_page": "/promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html"
+     }
+    ]
+   }
+  ],
+  "caption": "The English tag team who came back from six weeks in hospital to take the organisation's world tag team titles on 3 July 1995, carrying the remains of a barbed-wire bat to ringside.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 2,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Johnny Rancid",
+    "character_id": "johnny-rancid-ewc"
+   },
+   {
+    "name": "Syd Malicious",
+    "character_id": "syd-malicious-ewc"
+   }
+  ]
+ },
+ {
+  "id": "concrete-justice-ewc",
+  "type": "unit",
+  "name": "Concrete Justice",
+  "unit_kind": "tag-team",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-07-22",
+    "last_seen": "1995-07-22",
+    "source": "promotions/ewc/archive/ewc-francois-dominic-laramee-cup-1995-07-22.html",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "entered first to \"Plowed\" by Sponge",
+     "title": "Plowed",
+     "artist": "Sponge"
+    }
+   }
+  ],
+  "caption": "The tag team of a road worker and a champion flyer, drawn together for the 1995 tournament and billed by this name in the second round, where the report says they had never teamed before and the broadcast desk credited them with more than anyone expected.",
+  "caption_asof": {
+   "written": "2026-12-08",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Fuego",
+    "character_id": "fuego-ewc"
+   },
+   {
+    "name": "The Highway Worker",
+    "character_id": "highway-worker-ewc"
+   }
+  ]
+ },
+ {
+  "id": "murder-inc-ewc",
+  "type": "unit",
+  "name": "Murder, Inc.",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler"
+    ]
+   }
+  ],
+  "caption": "The stable that came to ringside on 20 September 1995 when a pre-match attack drew a rival stable out, the report naming none of its members.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "membership_unknown": true,
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "murder-inc-ccw",
+     "murder-incorporated-ncw"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "tnt-enterprises-ewc",
+  "type": "unit",
+  "name": "TNT Enterprises",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler",
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The management group whose arrival in the federation was announced on 20 September 1995, taking one of the biggest receptions of the night.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Ace Diamond",
+    "character_id": "ace-diamond-ewc"
+   },
+   {
+    "name": "Cannonball Calhoun",
+    "character_id": "cannonball-calhoun-ewc"
+   }
+  ],
+  "identity": [
+   {
+    "assertion": "distinct",
+    "grade": "presumed",
+    "with": [
+     "tnt-enterprises"
+    ],
+    "note": "The same billing is on file in other wings. Every row listed here was read as a row -- its own wing, its own years, its own sources -- and none of them is tied to this card by a document read here; a shared ring name never joins two records. Filed apart, not settled, and reopenable the moment either side gains a record the other can be checked against."
+   }
+  ]
+ },
+ {
+  "id": "stone-stable-ewc",
+  "type": "unit",
+  "name": "The Stone Stable",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler",
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The four-man stable that returned to the federation from a wooden stage on 20 September 1995 after months away, two of its men named and two not.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Stone Man",
+    "character_id": "stone-man-ewc"
+   },
+   {
+    "name": "Diamond Stone",
+    "character_id": "diamond-stone-ewc"
+   }
+  ]
+ },
+ {
+  "id": "perfect-stable-ewc",
+  "type": "unit",
+  "name": "The \"Perfect\" Stable",
+  "unit_kind": "stable",
+  "tenures": [
+   {
+    "promotion": "ewc",
+    "grade": "primary-source",
+    "first_seen": "1995-09-20",
+    "last_seen": "1995-09-20",
+    "source": "promotions/ewc/archive/ewc-world-championship-tournament-round-one-1995-09-20.html",
+    "roles": [
+     "wrestler",
+     "manager"
+    ]
+   }
+  ],
+  "caption": "The stable of two wrestlers and their manager that warned its rivals fines meant nothing to it before the first round of the September 1995 world title tournament.",
+  "caption_asof": {
+   "written": "2026-12-11",
+   "author": "ai",
+   "evidence": {
+    "tenures": 1,
+    "reigns": 0,
+    "appearances": 1,
+    "rps": 0,
+    "awards": 0,
+    "relationships": 0
+   }
+  },
+  "members": [
+   {
+    "name": "Brian Andrews",
+    "character_id": "brian-andrews-ewc"
+   },
+   {
+    "name": "Erik Kelly",
+    "character_id": "erik-kelly-ewc"
+   },
+   {
+    "name": "\"Perfect\" Pamela D.",
+    "character_id": "perfect-pamela-d-ewc"
+   }
+  ]
+ }
+]
