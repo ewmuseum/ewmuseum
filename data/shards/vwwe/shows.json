@@ -571,7 +571,8 @@
     "note": "The card for the night: its event, venue and date lines and the result of every match, the tag title defence among them."
    }
   ],
-  "notes": "America West, Phoenix, Arizona, as the card prints it."
+  "notes": "America West, Phoenix, Arizona, as the card prints it.",
+  "venue_id": "america-west-arena"
  },
  {
   "id": "vwwe-raw-is-war-2002-05-13",
@@ -595,7 +596,8 @@
     "note": "The card for the night: its event, venue and date lines and the result of every match, three title defences among them."
    }
   ],
-  "notes": "Air Canada Center, Toronto, Ontario, Canada, as the card prints it."
+  "notes": "Air Canada Center, Toronto, Ontario, Canada, as the card prints it.",
+  "venue_id": "air-canada-centre"
  },
  {
   "id": "vwwe-raw-is-war-2002-05-27",
@@ -830,7 +832,8 @@
     "note": "The card for the night: the building, the date, the attendance, the theme song and the result of every match in order, the pre-show battle royal included."
    }
   ],
-  "notes": "AllState Arena, Chicago, IL, with seventeen thousand one hundred and fifty-nine in the building as the card prints it."
+  "notes": "AllState Arena, Chicago, IL, with seventeen thousand one hundred and fifty-nine in the building as the card prints it.",
+  "venue_id": "allstate-arena"
  },
  {
   "id": "vwwe-ecw-one-night-stand-2007",
@@ -995,9 +998,21 @@
    {
     "source": "/promotions/vwwe/archive/wrestlemania-xxiv-2008-pre-show-page-22-of-24.html",
     "note": "The twenty-second page of the pre-show script: the film of the main event's build and the contract signing of the two men in it."
+   },
+   {
+    "source": "/promotions/vwwe/archive/wrestlemania-xxiv-2008-hours-three-and-four-page-01-of-16.html",
+    "note": "Hours three and four, the first page: Primal against The Big Show for both their titles."
+   },
+   {
+    "source": "/promotions/vwwe/archive/wrestlemania-xxiv-2008-hours-three-and-four-page-08-of-16.html",
+    "note": "Hours three and four, the eighth page: The Undertaker against Doomsday inside Hell in a Cell."
+   },
+   {
+    "source": "/promotions/vwwe/archive/wrestlemania-xxiv-2008-hours-three-and-four-page-13-of-16.html",
+    "note": "Hours three and four, the thirteenth page: a film announcing a new signing."
    }
   ],
-  "notes": "Citrus Bowl, Orlando, as the page's own commentary gives it; the first two hours of the broadcast ran to fifteen pages, of which one is served here.",
+  "notes": "Citrus Bowl, Orlando, as the page's own commentary gives it; the first two hours of the broadcast ran to fifteen pages, of which one is served here, and the third and fourth hours to sixteen, of which three are served: Primal beat The Big Show for both the Intercontinental and United States titles, and The Undertaker beat Doomsday inside Hell in a Cell. The night's card is served, and fifteen of the pre-show's twenty-four pages.",
   "venue_id": "citrus-bowl-orlando"
  },
  {
@@ -1248,6 +1263,360 @@
     "note": "The seventh and last page: the final induction, with its speech, its film, the inductee's own speech and the confrontation that closed the ceremony."
    }
   ],
-  "notes": "Fox Theater, Detroit Michigan, as the script itself gives it, on the eve of the federation's WrestleMania 23; the ceremony ran to seven pages, of which five are served here."
+  "notes": "Fox Theater, Detroit Michigan, as the script itself gives it, on the eve of the federation's WrestleMania 23; the ceremony ran to seven pages, of which five are served here.",
+  "venue_id": "fox-theatre-detroit"
+ },
+ {
+  "id": "vwwe-raw-2009-after-survivor-series",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2009",
+   "precision": "year",
+   "source": "A backstage interview on one of the night's pages speaks of carrying a feud into this new year and of what the show lacked in 2008."
+  },
+  "page": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-01-of-21.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-01-of-21.html",
+    "note": "The opening page: the opening films."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-09-of-21.html",
+    "note": "A backstage interview."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-04-of-21.html",
+    "note": "Mr McMahon returns as Chairman and sets out a tag title tournament."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-12-of-21.html",
+    "note": "A scene in Mr McMahon's office."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-13-of-21.html",
+    "note": "A challenge to the Women's Champion and the answer to it."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-15-of-21.html",
+    "note": "A film of Kane's history."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-after-survivor-series-page-17-of-21.html",
+    "note": "A scene at Mr McMahon's hotel room."
+   }
+  ],
+  "notes": "Seven of the night's twenty-one pages are served; none of the seven carries a match finish."
+ },
+ {
+  "id": "vwwe-raw-2009-wolstein-center",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2009",
+   "precision": "year",
+   "source": "A commentator on one of the night's pages looks ahead to the first pay-per-view of 2009."
+  },
+  "venue": "Wolstein Center",
+  "city": "Cleveland Ohio",
+  "page": "/promotions/vwwe/archive/raw-2009-wolstein-center-page-01-of-20.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-wolstein-center-page-01-of-20.html",
+    "note": "The opening page: the opening films and the welcome from the Wolstein Center."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-wolstein-center-page-02-of-20.html",
+    "note": "The first match of the McMahon Invitational Tag Tournament."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-2009-wolstein-center-page-17-of-20.html",
+    "note": "The commentators look ahead to the Royal Rumble."
+   }
+  ],
+  "notes": "Three of the night's twenty pages are served; in the one match among them Cody Rhodes and Ted Dibiase beat The Rock and Mick Foley."
+ },
+ {
+  "id": "vwwe-raw-hallam-arena",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "unknown",
+   "precision": "unknown",
+   "source": "The pages served give no date for the night."
+  },
+  "venue": "Hallam Arena",
+  "city": "Sheffield, England",
+  "page": "/promotions/vwwe/archive/raw-hallam-arena-sheffield-page-02-of-03.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-hallam-arena-sheffield-page-02-of-03.html",
+    "note": "The first hour: three matches and the scenes between them."
+   }
+  ],
+  "notes": "One of the night's three pages is served: Forxx beat Unknown Myth, Kane beat The Great Muta, and The Dudley Boyz took the World Tag Team Championships from Batista and Ric Flair."
+ },
+ {
+  "id": "vwwe-raw-2006-mohegan-sun-arena",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2006",
+   "precision": "year",
+   "source": "The page introduces Randy Orton as the King of the Ring 2006 in a week of new season premieres; the year is likely, no day is proved."
+  },
+  "venue": "Mohegan Sun Arena",
+  "city": "Uncasville",
+  "page": "/promotions/vwwe/archive/raw-2006-mohegan-sun-arena-page-01-of-17.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-2006-mohegan-sun-arena-page-01-of-17.html",
+    "note": "The opening page: Randy Orton, Mr McMahon and the return of Hulk Hogan."
+   }
+  ],
+  "notes": "The first of the night's seventeen pages is served; it carries no match."
+ },
+ {
+  "id": "vwwe-raw-2007-02-05",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2007-02-05",
+   "precision": "exact",
+   "source": "The commentary on the page names the night 5 February 2007."
+  },
+  "page": "/promotions/vwwe/archive/raw-2007-02-05-page-15-of-15.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-2007-02-05-page-15-of-15.html",
+    "note": "The main event, a lumberjack match for the WWE Championship."
+   }
+  ],
+  "notes": "The last of the night's fifteen pages is served: Forxx won the WWE Championship from Randy Orton in a lumberjack match that also held The Undertaker."
+ },
+ {
+  "id": "vwwe-raw-2008-primal-punk",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2008",
+   "precision": "year",
+   "source": "The commentary on the page calls Primal undefeated in 2008."
+  },
+  "page": "/promotions/vwwe/archive/raw-2008-primal-punk-page-17-of-21.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-2008-primal-punk-page-17-of-21.html",
+    "note": "The Intercontinental Championship match."
+   }
+  ],
+  "notes": "One of the night's twenty-one pages is served: CM Punk took the Intercontinental Championship from Primal."
+ },
+ {
+  "id": "vwwe-raw-new-half-owner",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2009",
+   "precision": "year",
+   "source": "A page of the night puts the Royal Rumble a week away, and another page of the site calls that Rumble the first pay-per-view of 2009."
+  },
+  "page": "/promotions/vwwe/archive/raw-new-half-owner-page-01-of-16.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-new-half-owner-page-01-of-16.html",
+    "note": "The opening page: Mr McMahon's announcement and Stone Cold's return."
+   },
+   {
+    "source": "/promotions/vwwe/archive/raw-new-half-owner-page-04-of-16.html",
+    "note": "John Cena's address and Mr McMahon's answer."
+   }
+  ],
+  "notes": "Two of the night's sixteen pages are served; neither carries a match."
+ },
+ {
+  "id": "vwwe-raw-rock-james-steele",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2007",
+   "precision": "year",
+   "source": "The commentary speaks of Primal's defeat at WrestleMania 23, which the wing dates to 2007; the year is likely, no day is proved."
+  },
+  "page": "/promotions/vwwe/archive/raw-rock-james-steele-page-12-of-19.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-rock-james-steele-page-12-of-19.html",
+    "note": "The Intercontinental Championship match."
+   }
+  ],
+  "notes": "One of the night's nineteen pages is served: The Rock took the Intercontinental Championship from James Steele."
+ },
+ {
+  "id": "vwwe-raw-hunter-randy-orton",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2006",
+   "precision": "year",
+   "source": "The night is a King of the Ring tournament night, and another page of the site calls Randy Orton the King of the Ring 2006; the year is likely, no day is proved."
+  },
+  "page": "/promotions/vwwe/archive/raw-hunter-randy-orton-page-17-of-22.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-hunter-randy-orton-page-17-of-22.html",
+    "note": "The King of the Ring second round match for the Intercontinental Championship."
+   }
+  ],
+  "notes": "One of the night's twenty-two pages is served: Randy Orton beat Hunter, taking the Intercontinental Championship and a place in the King of the Ring semi final."
+ },
+ {
+  "id": "vwwe-tna-impact-thanksgiving",
+  "type": "show",
+  "name": "TNA iMPACT!",
+  "promotion": "vwwe",
+  "date": {
+   "date": "unknown",
+   "precision": "unknown",
+   "source": "The pages served give no date for the night."
+  },
+  "venue": "iMPACT Zone",
+  "page": "/promotions/vwwe/archive/tna-impact-thanksgiving-page-01-of-15.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/tna-impact-thanksgiving-page-01-of-15.html",
+    "note": "The opening page: Paul Heyman's address from the ring."
+   }
+  ],
+  "notes": "The first of the night's fifteen pages is served; it carries no match."
+ },
+ {
+  "id": "vwwe-raw-week-before-summerslam",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "unknown",
+   "precision": "unknown",
+   "source": "The pages served give no date for the night."
+  },
+  "page": "/promotions/vwwe/archive/raw-week-before-summerslam-page-01-of-22.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-week-before-summerslam-page-01-of-22.html",
+    "note": "The opening page: the opening films and the welcome."
+   }
+  ],
+  "notes": "The first of the night's twenty-two pages is served; it carries no match."
+ },
+ {
+  "id": "vwwe-raw-angle-corino",
+  "type": "show",
+  "name": "Raw",
+  "promotion": "vwwe",
+  "date": {
+   "date": "unknown",
+   "precision": "unknown",
+   "source": "The pages served give no date for the night."
+  },
+  "page": "/promotions/vwwe/archive/raw-angle-corino-sphere-wolf-dawg-page-18-of-29.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/raw-angle-corino-sphere-wolf-dawg-page-18-of-29.html",
+    "note": "The Raw tag titles match."
+   }
+  ],
+  "notes": "One of the night's twenty-nine pages is served: Sphere and Wolf Dawg take the Raw tag titles from Angle and Corino."
+ },
+ {
+  "id": "vwwe-royal-rumble-2009",
+  "type": "show",
+  "name": "Royal Rumble 2009",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2009",
+   "precision": "year",
+   "source": "The page crowns new holders of the previously vacant tag titles; another page of the site puts that tournament's final at the Royal Rumble, and the site's news archive for early 2009 names the Royal Rumble 2009."
+  },
+  "page": "/promotions/vwwe/archive/world-tag-title-morrison-nebraska-punk-suffering-page-16-of-17.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/world-tag-title-morrison-nebraska-punk-suffering-page-16-of-17.html",
+    "note": "The World Tag Team Championships match and the presentation of the titles."
+   }
+  ],
+  "notes": "One of the night's seventeen pages is served: John Morrison and Joey Nebraska beat CM Punk and Suffering for the vacant World Tag Team Championships."
+ },
+ {
+  "id": "vwwe-wrestlemania-xx-2004",
+  "type": "show",
+  "name": "WrestleMania XX",
+  "promotion": "vwwe",
+  "date": {
+   "date": "2004-03-14",
+   "precision": "exact",
+   "source": "The results card's own date line reads 03/14/04."
+  },
+  "venue": "Madison Square Garden",
+  "city": "New York, New York",
+  "page": "/promotions/vwwe/archive/wrestlemania-xx-2004-results-card.html",
+  "collection": "0736",
+  "partial": true,
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/vwwe/archive/wrestlemania-xx-2004-results-card.html",
+    "note": "The results card for the night: every match and its result."
+   }
+  ],
+  "notes": "Madison Square Garden, with an attendance of twenty thousand as the results card prints it; the card gives the outcome of every match. In the title matches John Cena, Blizzard and Hotbody won the United States Championship from Unknown Myth's side, Kevin Nash and Scott Hall the World Tag Team Championship, Rogue the Womens Championship from Chyna, Jamie Noble the Cruiserweight Championship and Suffering the Intercontinental Championship from Mav; The Hardy Boys kept the WWE Tag Team Championships, Kane beat The Undertaker in the WWE Championship casket match and Hulk Hogan pinned Shawn Michaels for the World Heavyweight Championship."
  }
 ]

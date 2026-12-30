@@ -284,7 +284,8 @@
     "note": "Part 4 of the card, served whole."
    }
   ],
-  "notes": "The Seattle Wrestling Federation's Sunday Night Reign from the Mercer Arena in Seattle, posted in four parts on 23 June 1998 and served whole. Part 1 opens with a video package and the Jade Dragon and Jim Studly contest, part 2 has Nightstalker against Ivan Leapine, the dry ice water attack on Nightstalker and the Logan Gunz and Shooting Star no contest, part 3 the Television champion's confrontation with Don Matreuse and the Emerald City Tag Team Championship match, and part 4 the Emerald City Heavyweight Championship match and the Glory Week announcement."
+  "notes": "The Seattle Wrestling Federation's Sunday Night Reign from the Mercer Arena in Seattle, posted in four parts on 23 June 1998 and served whole. Part 1 opens with a video package and the Jade Dragon and Jim Studly contest, part 2 has Nightstalker against Ivan Leapine, the dry ice water attack on Nightstalker and the Logan Gunz and Shooting Star no contest, part 3 the Television champion's confrontation with Don Matreuse and the Emerald City Tag Team Championship match, and part 4 the Emerald City Heavyweight Championship match and the Glory Week announcement.",
+  "venue_id": "mercer-arena-seattle"
  },
  {
   "id": "swf-seattle-2000-sunday-night-reign-1998-05-10",
@@ -300,8 +301,19 @@
   },
   "venue": "Mercer Arena",
   "city": "Seattle",
-  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
-  "note": "The first part of the card is served; it breaks off during the match between John Detone and Shooting Star."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Both parts of the card are served. LudiCris and Tony Capone beat the Destroyers in the first round of the tag tournament, Ron Lauren beats Marvin Scinturon, Shooting Star beats John Detone, Soul Shadow beats Ivan LeApine, and Andrew Pierce and Sam Leever beat JB Superstar and Nightstalker.",
+  "evidence": [
+   {
+    "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-sunday-night-reign-1998-05-10-part1.html",
+    "note": "Part 1 of the card."
+   },
+   {
+    "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-sunday-night-reign-1998-05-10-part2.html",
+    "note": "Part 2 of the card."
+   }
+  ],
+  "venue_id": "mercer-arena-seattle"
  },
  {
   "id": "swf-seattle-2000-sunday-night-reign-1998-05-24",
@@ -317,8 +329,19 @@
   },
   "venue": "Mercer Arena",
   "city": "Seattle",
-  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
-  "note": "The first part of the card is served; it breaks off during the tag team main event."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Both parts of the card are served. Graphic Violence beats Ivan LeApine, Ron Lauren beats the Destroyers, Shooting Star beats Jake Steed, and LudiCris and Tony Capone beat the Outlanders and then the Dynamic Studs to become the first Emerald City Tag Team champions.",
+  "evidence": [
+   {
+    "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-sunday-night-reign-1998-05-24-part1.html",
+    "note": "Part 1 of the card."
+   },
+   {
+    "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-sunday-night-reign-1998-05-24-part2.html",
+    "note": "Part 2 of the card."
+   }
+  ],
+  "venue_id": "mercer-arena-seattle"
  },
  {
   "id": "swf-seattle-2000-retribution-1998-05-31",
@@ -334,8 +357,8 @@
   },
   "venue": "Seattle Center",
   "city": "Seattle",
-  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
-  "note": "Parts 1, 2, 3, 5, 6 and 7 of seven are served. Part 4, which follows the announcement of the Seattle Streetfight, is not served.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "All seven parts of the card are served. The Twin Killing beat the Destroyers, Corporal Punishment beats Marvin Scinturon, Devestator beats Firestar, the Revolution beat Too Extreme, Shooting Star beats Ron Lauren in the Seattle Street Fight, Soul Shadow takes the Television title from Tony Pride, Andrew Pierce keeps the Emerald City Heavyweight title when Nightstalker is disqualified, and Redd Pike and Aztex Blaze keep the NWC World Tag Team titles on a countout.",
   "evidence": [
    {
     "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-retribution-1998-05-31-part2.html",
@@ -344,6 +367,10 @@
    {
     "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-retribution-1998-05-31-part3.html",
     "note": "Part 3 of the card."
+   },
+   {
+    "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-retribution-1998-05-31-part4.html",
+    "note": "Part 4 of the card."
    },
    {
     "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-retribution-1998-05-31-part5.html",
@@ -356,6 +383,28 @@
    {
     "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-retribution-1998-05-31-part7.html",
     "note": "Part 7 of the card."
+   }
+  ],
+  "venue_id": "seattle-center"
+ },
+ {
+  "id": "swf-seattle-2000-wednesday-night-wrath-1998-05-06",
+  "type": "show",
+  "name": "SWF Wednesday Night Wrath",
+  "promotion": "swf-seattle-2000",
+  "page": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-wednesday-night-wrath-1998-05-06.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-05-06",
+   "precision": "exact",
+   "source": "Not printed on the report. The word Wednesday stands in the posting's subject line, and in the Reign card of 10 May 1998, which recaps Wednesday Night Wrath. The report looks ahead to that Sunday's Reign and Motor City Wrestling's Cobo Slam V, which the Reign of Sunday 10 May 1998 simulcast; the Wednesday before is 6 May 1998. It was posted on 13 May 1998."
+  },
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "A written report of the card. Jake Steed beats the Shack, Sam Leever beats Eddie Bryant, Corporal Punishment beats Mack Truck, Firestar beats Mr. O'Neal, and the Dynamic Studs beat the Renegade Rebels in the first round of the Emerald City tag tournament.",
+  "evidence": [
+   {
+    "source": "/promotions/swf-seattle-2000/archive/swf-seattle-2000-wednesday-night-wrath-1998-05-06.html",
+    "note": "The report of the card, served whole."
    }
   ]
  }

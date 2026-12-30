@@ -5108,11 +5108,15 @@
     "finish": "the officials at ringside count the moonsaults each wrestler executed inside the five minutes and declare the three medals"
    }
   ],
-  "notes": "The second of the IWL Olympics' three hours, 28 February 1998: the Obstacle Course Relay Event and the Moonsault Event, with the team standings printed before and after them. Commentary is JP Décosse and Rob Dell-Ross, with Ed Barnaby announcing. JP Décosse states on air that the IWL World Title is being vacated, to be filled in the Apocalypse match. The standings read Team ROT 20, Team TIC 14, Team SuperPowers 10, Team Arousal 5, Team Phalanx 2, Team WU JAM 0 before the two events, and Team TIC 39, Team ROT 30, Team Phalanx 17, Team SuperPowers 10, Team Arousal 10, Team WU JAM 2 after them, as printed.",
+  "notes": "The second of the IWL Olympics' three hours, 28 February 1998: the Obstacle Course Relay Event and the Moonsault Event, with the team standings printed before and after them. Commentary is JP Décosse and Rob Dell-Ross, with Ed Barnaby announcing. JP Décosse states on air that the IWL World Title is being vacated, to be filled in the Apocalypse match. The standings read Team ROT 20, Team TIC 14, Team SuperPowers 10, Team Arousal 5, Team Phalanx 2, Team WU JAM 0 before the two events, and Team TIC 39, Team ROT 30, Team Phalanx 17, Team SuperPowers 10, Team Arousal 10, Team WU JAM 2 after them, as printed. The third hour is served with this one: Xavier Stone takes the gold medal of the Ladder Ascent, Savage Steele wins the Finishing Move Event, the Empress of Darkness wins the Team Battle Royal, and Team TIC takes the overall gold.",
   "evidence": [
    {
     "source": "/promotions/iwl-internet-1997/archive/iwl-olympics-1998-02-28-hour-2.html",
     "note": "This hour's own card; served in full. The hour ends \"CONTINUED IN HOUR THREE\"."
+   },
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-olympics-1998-02-28-hour-3.html",
+    "note": "The third hour's own card; served in full."
    }
   ]
  },
@@ -5822,7 +5826,8 @@
   ],
   "notes": "A New Year's Eve IWL broadcast from Lee's Palace in Toronto, called by the federation's president beside Big Al Marvelous, whose home city it is, and opened by a Spazzz promo from the locker rooms. Oriana, the Empress of Darkness, beats Belladonna in a no-disqualification bout whose winner receives the crown of Empress, in what the broadcast gives as Belladonna's first sanctioned match and Oriana's return to the ring; Marlena, refereeing her first IWL bout, reverses her own decision and gives the grudge match to 'The Kliq Kid' John Marc when she finds The Capitol's golf club in the corner; Slam and The Vindicator are both disqualified after going through the timekeeper's table, and Slam calls for a falls-count-anywhere rematch; Dale D'Amico walks out of a six-man tag match with a broken hand, leaving his team beaten on a countout after his partners are tied together backstage; and Spazzz keeps the IWL World Championship against the Dark Jester, the first successful defence of that reign, before Dominik the Destroyer drops him with Das Todesbett.",
   "venue": "Lee's Palace",
-  "city": "Toronto"
+  "city": "Toronto",
+  "venue_id": "lees-palace-toronto"
  },
  {
   "id": "iwl-wednesday-night-rumble-1998-01-28",
@@ -5832,9 +5837,9 @@
   "page": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-01-28.html",
   "collection": "0148",
   "date": {
-   "date": "1998-01-28",
+   "date": "1998-02-11",
    "precision": "exact",
-   "source": "The card's own banner, \"January 28th, 1998\", under its WEDNESDAY NIGHT RUMBLE title; the show bills the federation's second Olympics, of 28 February 1998, as a month away."
+   "source": "The posting's subject line gives 11 February 1998, and the card answers the law letter read on the Fever of 7 February; its banner prints January 28th, the night of another card."
   },
   "appearances": [
    {
@@ -7178,7 +7183,7 @@
   "evidence": [
    {
     "source": "/promotions/iwl-internet-1997/archive/iwl-olympics-1998-02-28-hour-1.html",
-    "note": "This hour's own card; served in full. The wing's own page for the second hour carries the rest of the night."
+    "note": "This hour's own card; served in full. The wing's own pages for the second and third hours carry the rest of the night."
    }
   ]
  },
@@ -10154,5 +10159,266 @@
   "matches": [],
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The second edition of the federation's own interview programme, hosted by Big Al Marvelous with Miss Heather; it also shows a clip of a title match from another federation."
+ },
+ {
+  "id": "iwl-wednesday-night-rumble-1998-01-14",
+  "type": "show",
+  "name": "Wednesday Night Rumble",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-01-14.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-01-14",
+   "precision": "exact",
+   "source": "The posting's subject line gives 14 January 1998; the card's banner prints 7 January, a date on which another card is served. The card of 16 January recalls this card's drum-set incident as happening on Wednesday Night Rumble."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Disciple beats Dark Jester. John Marc and Deathcall beat WU-JAM. In the Television Championship match against Malibu Mike Madison a double disqualification is called and overruled, and BadBoy JC Blake wins the title when it continues. Estrago beats Fire Mexica in a non-title bout. Robert Champion interviews The Phalanx in the ring.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-01-14.html",
+    "note": "A card page of this show; served in full."
+   }
+  ]
+ },
+ {
+  "id": "iwl-friday-night-funk-1998-01-16",
+  "type": "show",
+  "name": "IWL Friday Night Funk",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-friday-night-funk-1998-01-16.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-01-16",
+   "precision": "exact",
+   "source": "The posting's subject line gives 16 January 1998; the card's banner prints January 16th with the year 1997."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The preview show of the Asian Invasion Tour. Scarlet Psycho and v1 d30 draw at the time limit, Tigress Matsuka beats El Super Pantera by disqualification, and General Ike D. Pentagon beats The Capitol in a no holds barred main event.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-friday-night-funk-1998-01-16.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "city": "Taipei"
+ },
+ {
+  "id": "iwl-asian-invasion-1998-01-17",
+  "type": "show",
+  "name": "IWL Asian Invasion Tour, Day One",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-asian-invasion-1998-01-17.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-01-17",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Vindicator beats BadBoy JC Blake in an I Quit match, Deathcall beats Slam in a Korean Death Match, and General Ike D. Pentagon beats Avalanche by disqualification when Disciple interferes. Victoria's Secret take the World Tag Team Championship from the Merry Men.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-asian-invasion-1998-01-17.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "city": "Seoul"
+ },
+ {
+  "id": "iwl-wednesday-night-rumble-british-columbia-1998-01-28",
+  "type": "show",
+  "name": "Wednesday Night Rumble",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-british-columbia-1998-01-28.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-01-28",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "A card from British Columbia. Brett Rose beats John Marc, the Bomb Squad beat the Daughters of Pandora by disqualification, v1 d30 beats The Hangman, AzteK beats Dominik the Destroyer, and BadBoy JC Blake keeps the Television Championship by disqualification over Pugslee the Pug.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-british-columbia-1998-01-28.html",
+    "note": "A card page of this show; served in full."
+   }
+  ]
+ },
+ {
+  "id": "iwl-saturday-night-fever-1998-01-31",
+  "type": "show",
+  "name": "Saturday Night Fever",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-01-31.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-01-31",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Empress of Darkness beats Tammy Vicious; the Horrorfiers against The Vindicator and Savage Steele ends in a double disqualification; Malibu Mike Madison beats Dark Jester; El Super Pantera and Tigress Matsuka beat WU-JAM; Disciple beats Avalanche; and General Ike D. Pentagon takes the Intercontinental Championship from Estrago. Big Al Marvelous joins the Inner Circle's Olympic team.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-01-31.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "city": "Vancouver"
+ },
+ {
+  "id": "iwl-saturday-night-fever-1998-02-07",
+  "type": "show",
+  "name": "Saturday Night Fever",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-02-07.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-02-07",
+   "precision": "exact",
+   "source": "The posting's subject line gives 7 February 1998, a Saturday; the card's banner prints February 8th. It is the Fever between those of 31 January and 14 February and speaks of last Wednesday."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Xavier Stone beats The Hangman, Pugslee the Pug and Savage Steele beat WU-JAM, the Daughters of Pandora beat the Horrorfiers by disqualification, The Vindicator beats Dale D'Amico, AzteK wins by forfeit over Scarlet Psycho, and Arakida Yoshio keeps the Cruiserweight Championship against Fire Mexica.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-02-07.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "city": "Quebec City"
+ },
+ {
+  "id": "iwl-wednesday-night-rumble-1998-02-18",
+  "type": "show",
+  "name": "Wednesday Night Rumble",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-02-18.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-02-18",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Empress of Darkness wins by forfeit over BadBoy JC Blake, the Cyclones beat WU-JAM, Brett Rose beats v1 d30, Cerberus beats Boris Ykzterg, the Daughters of Pandora beat the Galaxian Overlords by disqualification, and The Capitol beats Malibu Mike Madison by disqualification in the Television Championship match.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-02-18.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "venue": "Hockey Arena at Boston University",
+  "city": "Boston"
+ },
+ {
+  "id": "iwl-saturday-night-fever-1998-03-21",
+  "type": "show",
+  "name": "Saturday Night Fever",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-03-21.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-03-21",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Daughters of Pandora beat The Canary and Boris Ykzterg, Brett Rose beats Knightrous, Roy Cahoots beats Captain Countout by countout in a bout the federation calls unsanctioned, WU-JAM beat the Bomb Squad and then take the World Tag Team Championship from Victoria's Secret, and General Ike D. Pentagon keeps the Intercontinental Championship against Dark Jester.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-03-21.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "city": "Green Bay"
+ },
+ {
+  "id": "iwl-friday-night-funk-1998-03-27",
+  "type": "show",
+  "name": "IWL Friday Night Funk",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-friday-night-funk-1998-03-27.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-03-27",
+   "precision": "exact",
+   "source": "The posting's subject line gives 27 March 1998 and the card previews the Apocalypse match of the next night; its banner prints February 27th."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The preview show for Apocalypse '98. BadBoy JC Blake beats Avalanche, Slam beats Cyclone #3, and Xavier Stone keeps the Television Championship against AzteK.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-friday-night-funk-1998-03-27.html",
+    "note": "A card page of this show; served in full."
+   }
+  ],
+  "city": "St. Paul"
+ },
+ {
+  "id": "iwl-wednesday-night-rumble-1998-04-08",
+  "type": "show",
+  "name": "Wednesday Night Rumble",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-04-08.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-04-08",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Inner Circle's UN-Invitational tournament opens. BadBoy JC Blake beats Slam by countout, The Vindicator, masked, beats Distruct, Brett Rose beats Carl V. Drake in a non-title bout, Cerberus beats AzteK, Tigress Matsuka beats Jimmy Callahan, and Xavier Stone keeps the Television Championship against The Hangman.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-wednesday-night-rumble-1998-04-08.html",
+    "note": "A card page of this show; served in full."
+   }
+  ]
+ },
+ {
+  "id": "iwl-saturday-night-fever-1998-04-18",
+  "type": "show",
+  "name": "Saturday Night Fever",
+  "promotion": "iwl-internet-1997",
+  "page": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-04-18.html",
+  "collection": "0148",
+  "date": {
+   "date": "1998-04-18",
+   "precision": "exact",
+   "source": "The card's own dateline and the posting's subject line."
+  },
+  "appearances": [],
+  "matches": [],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "BlueBell beat the Daughters of Pandora, Dead Meat beats AJ Sikes, Chicago's Finest beat the SkyHawks, Carl V. Drake beats Slam, Malibu Mike Madison against Estrago ends in no contest, and BadBoy JC Blake takes the Television Championship from Xavier Stone.",
+  "evidence": [
+   {
+    "source": "/promotions/iwl-internet-1997/archive/iwl-saturday-night-fever-1998-04-18.html",
+    "note": "A card page of this show; served in full."
+   }
+  ]
  }
 ]

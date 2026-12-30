@@ -1,17 +1,75 @@
 [
-  {
-    "id": "xcw-thegym-summer-blast-98-1998-07-10",
-    "type": "show",
-    "name": "XCW Summer Blast 98",
-    "promotion": "xcw-thegym-1998",
-    "date": {
-      "date": "1998-07-10",
-      "precision": "exact",
-      "source": "The posts' own dateline."
-    },
-    "page": "/promotions/xcw-thegym-1998/archive/xcw-summer-blast-98-1998-07-10.html",
-    "collection": "0148",
-    "notes": "The fed's own Summer Blast pay-per-view, hosted at www.thegym.net/xcw.",
-    "no_appearances_reason": "Thin mint, under the tier rule and the holdings bar: this wing has no structured records except the served show record; character-level minting is left for later rather than structured partially."
-  }
+ {
+  "id": "xcw-thegym-summer-blast-98-1998-07-10",
+  "type": "show",
+  "name": "XCW Summer Blast 98",
+  "promotion": "xcw-thegym-1998",
+  "date": {
+   "date": "1998-07-05",
+   "precision": "exact",
+   "source": "The show of 19 June promotes Summer Blast for July 5th (/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-06-19-part-2.html) and the special edition before it says Summer Blast is this Sunday (/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-07-part-2.html); 5 July 1998 was a Sunday. The 10 July date is that of the postings of the write-up."
+  },
+  "page": "/promotions/xcw-thegym-1998/archive/xcw-summer-blast-98-1998-07-10.html",
+  "collection": "0148",
+  "notes": "The fed's own Summer Blast pay-per-view, hosted at www.thegym.net/xcw.",
+  "no_appearances_reason": "Thin mint, under the tier rule and the holdings bar: this wing has no structured records except the served show record; character-level minting is left for later rather than structured partially."
+ },
+ {
+  "id": "xcw-thegym-1998-friday-night-fight-fest-1998-06-19",
+  "type": "show",
+  "name": "XCW Friday Night Fight Fest",
+  "promotion": "xcw-thegym-1998",
+  "date": {
+   "date": "1998-06-19",
+   "precision": "exact",
+   "source": "The postings' own subject lines say the show is for 6-19-98."
+  },
+  "page": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-06-19-part-1.html",
+  "collection": "0148",
+  "evidence": [
+   {
+    "source": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-06-19-part-1.html",
+    "note": "Part 1 of the three parts of the night."
+   },
+   {
+    "source": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-06-19-part-2.html",
+    "note": "Part 2 of the three parts of the night."
+   },
+   {
+    "source": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-06-19-part-3.html",
+    "note": "Part 3 of the three parts of the night."
+   }
+  ],
+  "notes": "All three parts are served. Dominator beats Alex Schmidt; Dale Devola beats Buster Jones; Jack McGriff beats Paul Knight; Tone Def Perry beats Bob Lewinski; Darren Mayne beats Dominator; Chris Manson beats Crash Jackson.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "xcw-thegym-1998-friday-night-fight-fest-1998-07",
+  "type": "show",
+  "name": "XCW Friday Night Fight Fest, special edition",
+  "promotion": "xcw-thegym-1998",
+  "date": {
+   "date": "1998-07",
+   "precision": "month",
+   "source": "Posted 8 July 1998 as the show before Summer Blast; the show of 19 June dates Summer Blast to July 5th, so it was likely staged on 3 July, but the day is not proved."
+  },
+  "page": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-07-part-1.html",
+  "collection": "0148",
+  "evidence": [
+   {
+    "source": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-07-part-1.html",
+    "note": "Part 1 of the three parts of the night."
+   },
+   {
+    "source": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-07-part-2.html",
+    "note": "Part 2 of the three parts of the night."
+   },
+   {
+    "source": "/promotions/xcw-thegym-1998/archive/xcw-friday-night-fight-fest-1998-07-part-3.html",
+    "note": "Part 3 of the three parts of the night."
+   }
+  ],
+  "notes": "All three parts are served. Mike White beats Sugar Daddy Raines; Dominator beats Buster Jones; Tigerclaw Oni beats Alex Schmidt; Magnus Pike pins Dale Devola to win the six man match for his side with Jack McGriff and Crash Jackson.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ }
 ]

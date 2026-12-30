@@ -195,8 +195,8 @@
     "capacity": "manager"
    }
   ],
-  "no_appearances_reason": "Parts 2 and 3 of the four-part posting are served and structured here, so the appearances below cover those two parts and the excerpt already served; part 1 is still held, and the names billed only on its own running order are not minted from it.",
-  "notes": "A four-part card combining a 'Summer Tour' stop billed from Paris, France with a studio-set 'Ultimate Sunday' broadcast; features a battle royal, a tag-title defense, and continuing angles among a large invented roster. The part served first is an EXCERPT (cold open, one debut match, and the fed's own news segment); parts 2 and 3 are served in full, and part 1 remains held, not served, per no-bulk-mirroring. No title change is confirmed in the served text. The matches below are the dark matches reported from the UEW Control Center in part 3 and the main-card bouts of part 2, in the order the served parts themselves give them; the card's own full running order is in part 1, which is still held. The Los Angeles Sports Arena results recapped inside part 2 belong to a separate, undated and unnamed house-show card and are left in that page's own text rather than filed as this show's matches.",
+  "no_appearances_reason": "The appearances and matches here are read from parts 2 and 3 and the earlier excerpt; those of part 1 are not yet structured.",
+  "notes": "Two broadcasts are held under this date: Ultimate Saturday, served in three parts, whose first part carries an Ultimate Thursday banner from Paris, and Ultimate Sunday, of which an earlier excerpt serves the cold open, the debut handicap match and the news segment. In Saturday's first part Michael Faulkner pins Chow Min, Megahertz beats the Mercenary by disqualification and the Japanese Dragons take the Television tag team titles from the Southern Posse. On Sunday Bobby Whitestar beats Ska-Core. The matches entered below are those of Saturday's parts 2 and 3. The Los Angeles Sports Arena results recapped inside part 2 belong to a separate, undated house show.",
   "matches": [
    {
     "order": 1,
@@ -308,7 +308,14 @@
     "winner_side": 0,
     "method": "submission",
     "finish": "\"Offensive\" Alex Adams makes Ska-Core submit to the Attitude Adjuster, a figure four leg lock.",
-    "note": "Adams's UEW debut, a handicap match against both of Ska-Core with Steve Salazar at ringside. Bobby Whitestar comes down afterwards, cracks Adams with a chair and drops him with the Trail of Tears."
+    "note": "Adams's UEW debut, a handicap match against both of Ska-Core with Steve Salazar at ringside. Bobby Whitestar comes down afterwards, cracks Adams with a chair and drops him with the Trail of Tears.",
+    "anchor": {
+     "id": "m7",
+     "page": "/promotions/uew-1996/archive/ultimate-saturday-1996-06-17.html",
+     "w": "wb04def81c8",
+     "tier": "certain",
+     "by": "reader/fairly"
+    }
    }
   ],
   "evidence": [
@@ -319,8 +326,13 @@
    {
     "source": "/promotions/uew-1996/archive/ultimate-saturday-1996-06-17-part-3.html",
     "note": "Part 3 of the card's own four-part posting: the UEW Control Center and the dark matches."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/ultimate-saturday-1996-06-17-part-1.html",
+    "note": "Part 1 of this card's posting, served in full."
    }
-  ]
+  ],
+  "partial": true
  },
  {
   "id": "uew-1996-4th-of-july-bash-1996-07-04",
@@ -335,8 +347,23 @@
   "page": "/promotions/uew-1996/archive/4th-of-july-bash-1996-07-04.html",
   "collection": "0148",
   "appearances": [],
-  "no_appearances_reason": "Mint pass, honest tier-2 scope: the show is served and registered, but its ~20-name roster is not structured into appearances/characters, consistent with this same accession's own held-wing convention (e.g. WWO, ACEW) of registering a show without minting its roster the same pass.",
-  "notes": "A themed multi-title card (battle royal, cage match, war match, endurance match) closing with the fed's own self-reported records and a 26-name ranking list crediting Octane as Ultimate Champion, \"Offensive\" Alex Adams as American Champion and \"Spartan\" Troy Walters as TV Champion at the time of posting; these title lines are not structured into titles.json/reigns.json. Served page combines the opening card-lineup excerpt (Part 1) with the fed's own closing recap/rankings post (Part 4, served complete); Parts 2-3 remain held, not served, per no-bulk-mirroring."
+  "no_appearances_reason": "Parts 2 and 3, the opening line-up and the closing post are served; the matches and appearances are not yet structured.",
+  "notes": "Parts 2 and 3 of the card are served in full. The earlier page serves the opening line-up from part 1 and the whole closing post with its recaps and rankings. \"Offensive\" Alex Adams wins the rumble for the American title and the Lethal Leaders win the four-team tag match for the title shot. Havok keep the Television tag team titles over the Misfits, the Legion of Light beat the Palladium Powers, and \"Spartan\" Troy Walters wins the endurance match for the Television title. Guts & Glory keep the Ultimate tag team titles over the Lethal Leaders, and Octane keeps the Ultimate title over the Executioner.",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/4th-of-july-bash-1996-07-04-part-2.html",
+    "note": "Part 2 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/4th-of-july-bash-1996-07-04-part-3.html",
+    "note": "Part 3 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/4th-of-july-bash-1996-07-04.html",
+    "note": "The opening line-up and the closing rankings, served."
+   }
+  ],
+  "partial": true
  },
  {
   "id": "uew-1996-ides-of-march-1997-03-15",
@@ -387,7 +414,14 @@
     ],
     "winner_side": 0,
     "stipulation": "Double Ladder Match",
-    "note": "For the UEW Television Championship (Kamikaze, champion) and UEW Internet Championship (Whitestar, champion) at once; the loser's title was retired, not passed on."
+    "note": "For the UEW Television Championship (Kamikaze, champion) and UEW Internet Championship (Whitestar, champion) at once; the loser's title was retired, not passed on.",
+    "anchor": {
+     "id": "m1",
+     "page": "/promotions/uew-1996/archive/ides-of-march-1997-03-15.html",
+     "w": "w270b335b0e",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 2,
@@ -404,11 +438,36 @@
     ],
     "winner_side": 1,
     "stipulation": "Triple Threat Match",
-    "note": "For the UEW Ultimate Championship (Styles, champion); a rotating-interval format decided by coin flips before becoming a three-way after 40 minutes. Kappu was eliminated first by an interval coin flip; Kolinski pinned Styles to win the title."
+    "note": "For the UEW Ultimate Championship (Styles, champion); a rotating-interval format decided by coin flips before becoming a three-way after 40 minutes. Kappu was eliminated first by an interval coin flip; Kolinski pinned Styles to win the title.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/ides-of-march-1997-03-15.html",
+     "w": "w817b8715de",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    }
   ],
-  "notes": "The fed's own last pay-per-view under its outgoing president, posted the same day as the relaunch manifesto that installed his successor; also carried an unstructured 20-man Bunkhouse Brawl, a six-man tag match, and a scaffold match for the UEW Ultimate Tag Team Championship (the Southern Posse defending against Havok), none of which are structured into matches[].",
-  "venue_id": "superdome"
+  "notes": "The fed's last pay-per-view under its outgoing president, from the New Orleans Superdome; all seven parts are served, parts 4 to 7 together on one page. Havok take the Ultimate tag team titles from the Southern Posse on the scaffold, Blade Runner Rock wins the Bunkhouse Brawl, the New Alliance win the six-man tag match when Michael Faulkenburg covers \"Spartan\" Troy Walters, Kyle Kamikaze beats Bobby Whitestar in the ladder match and keeps the Television title, and Ivan Kolinski wins the triple threat match and the Ultimate title.",
+  "venue_id": "superdome",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/ides-of-march-1997-03-15-part-1.html",
+    "note": "Part 1 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/ides-of-march-1997-03-15-part-2.html",
+    "note": "Part 2 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/ides-of-march-1997-03-15-part-3.html",
+    "note": "Part 3 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/ides-of-march-1997-03-15.html",
+    "note": "Parts 4 to 7 of this card's posting, served."
+   }
+  ]
  },
  {
   "id": "uew-1996-sunday-night-heat-1997-04-06",
@@ -466,7 +525,22 @@
     "note": "For the UEW Ultimate Tag Team Championship (Havok, champions); read directly, msg_id -fu9e7-B46YJ."
    }
   ],
-  "notes": "The debut edition of the fed's own new weekly under its incoming president; the card's own main event, a UEW Ultimate Championship rematch between Rick Styles and Ivan Kolinski, was billed for a separate broadcast from Wembley Stadium, London (the fed's own UEW Tour of England) and is not structured. Also carried a non-title singles match (Rick Styles lost to \"Spartan\" Troy Walters by disqualification) and a post-match beatdown angle on Styles and Walters by two unminted attackers, neither structured."
+  "notes": "The first Sunday Night Heat, from UEW Gardens, all three parts served. Grunge pins Bladerunner Rock, Dakota Harmon pins the Dancing Lion, the Dark Knight pins the Giant Devastator, Havok keep the Ultimate tag team titles over the Deadly Duo, \"Spartan\" Troy Walters beats Rick Styles by disqualification, and from Wembley Stadium in London the Lethal Leaders win the three-team street fight.",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-04-06-part-1.html",
+    "note": "Part 1 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-04-06-part-2.html",
+    "note": "Part 2 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-04-06-part-3.html",
+    "note": "Part 3 of this card's posting, served in full."
+   }
+  ],
+  "venue": "UEW Gardens"
  },
  {
   "id": "uew-1996-saturday-night-special-1997-06-21",
@@ -525,9 +599,9 @@
   "name": "Summer Dreams '97",
   "promotion": "uew-1996",
   "date": {
-   "date": "1997-07-16",
+   "date": "1997-07-15",
    "precision": "exact",
-   "source": "The fed's own sixteen-part pay-per-view posting, msg_ids including kKH7TFzHpmIJ/Gc1T05PDjhsJ (pt. 15) and z2Mt9XWsWmYJ (pt. 16), all 16 Jul 1997."
+   "source": "The fed's own words: part 1 of the card's posting and part 14 give 15 July as the day; the sixteen parts were posted on 16 July."
   },
   "page": "/promotions/uew-1996/archive/summer-dreams-97-1997-07-16.html",
   "collection": "0148",
@@ -959,7 +1033,7 @@
     "note": "Ivan Kolinski pins Kyle Kamikaze with the Cold War through heavy interference, but President Steele reverses the decision: Kolinski wins by disqualification (Rick Styles interfered first) and Kamikaze keeps the UEW American title."
    }
   ],
-  "notes": "The card ran to sixteen parts. Parts 1, 2, 3, 5, 6, 8, 9, 10 (second half), 11 and 13 are served in full beside the main event of parts 15 and 16, and their bouts are entered in matches[]: Christian Cannon over Little Billy, Chris Harrison's debut win over the Mercenary, the American Dreams over the Explosion by countout, the Double Dog Collar match, Rob Magnum's Television title defence against Jeff Matthews and Ivan Kolinski's disqualification win over Kyle Kamikaze, with the eliminations of the eight-team Unholy War served so far. Part 6 also carries a non-title steel cage match from another fed, TWA, in which Mysterio beat Jimmy \"Pitbull\" Walker; none of the four wrestlers named there is registered, so it is described here only. Part 11 is served in full and carries the Unholy War finish, won by the reigning Lethal Leaders at 59:48; the card's other parts are not yet served. Part 1 prints the card's date as 15 July 1997 and was posted on 16 July. Four more parts are served from this pass: both halves of part 7, which carry the Magnum/Matthews history and their whole Television title bout up to the last cover that part holds; the first half of part 10, which carries the F.B.I.'s elimination from the Unholy War and registers the team as that match's eighth side; and the first half of part 12, the Kolinski/Kamikaze history package. Body Count's two men, Anthony Thomas and Al Barber, are named at ringside in part 7.",
+  "notes": "All sixteen parts of the card are served, parts 15 and 16 on the earlier excerpt page. The card was held on 15 July 1997 by the fed's own words; it was posted on 16 July. Christian Cannon beats Little Billy, Chris Harrison beats the Mercenary, the American Dreams beat the Explosion by countout, J'ster and the Angel of Death beat Doug Allen and Wildstar, Rob Magnum keeps the Television title against Jeff Matthews, Broadkill beats the True Supernatural in the casket match, the Lethal Leaders win the eight-team Unholy War, Ivan Kolinski beats Kyle Kamikaze by disqualification while Kamikaze keeps the American title, and Professor Payne takes the Ultimate title from Rick Styles. Part 6 also carries a steel cage match of another fed, TWA, in which Mysterio beats Jimmy \"Pitbull\" Walker. The casket match is not yet among the matches entered below.",
   "venue_id": "skydome",
   "evidence": [
    {
@@ -1021,6 +1095,18 @@
    {
     "note": "Part 12 (first half) of this show's results, posted to RSPWF as its own article; served in full.",
     "source": "/promotions/uew-1996/archive/summer-dreams-97-1997-07-16-part-12-first-half.html"
+   },
+   {
+    "source": "/promotions/uew-1996/archive/summer-dreams-97-1997-07-16-part-4.html",
+    "note": "Part 4 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/summer-dreams-97-1997-07-16-part-12-second-half.html",
+    "note": "Part 12 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/summer-dreams-97-1997-07-16-part-14.html",
+    "note": "Part 14 of this card's posting, served in full."
    }
   ]
  },
@@ -1030,9 +1116,9 @@
   "name": "Rumble in the Bronx '97",
   "promotion": "uew-1996",
   "date": {
-   "date": "1997-10-01",
+   "date": "1997-09-24",
    "precision": "exact",
-   "source": "The fed's own sixteen-part-plus-intermission pay-per-view posting, msg_ids including 81mDyyyQAD0J (pt. 1) through CYyO5Dr3USEJ (pt. 16), all 1 Oct 1997."
+   "source": "The broadcast's own banner, in Part 1 of the pay-per-view, prints September 24, 1997; the sixteen parts and the intermission were posted on 1 October 1997."
   },
   "collection": "0148",
   "appearances": [
@@ -1268,25 +1354,82 @@
     "capacity": "commentary"
    }
   ],
-  "no_appearances_reason": "A UEW-vs-DWO War Games invasion angle anchors this card; the UEW side of that match crosses with several unminted DWO-billed entrants, and minting them under this wing would misattribute a rival federation's own roster (the two feds' own join is unresolved and left as a lead). The card's Ultimate Tag Team Championship forfeit, and the fed president's live reversal of it, are served from the broadcast's own part 10; the rescheduled title match itself is in a part that remains held, so no match row is filed for either.",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
   "page": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-10-01-part-12.html",
   "evidence": [
    {
-    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-10-01-part-12.html",
-    "note": "Part 12 of the broadcast's own sixteen-part posting: the War Games post-match."
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-1.html",
+    "note": "Part 1 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-2.html",
+    "note": "Part 2 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-3.html",
+    "note": "Part 3 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-4.html",
+    "note": "Part 4 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-5.html",
+    "note": "Part 5 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-6.html",
+    "note": "Part 6 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-7.html",
+    "note": "Part 7 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-intermission.html",
+    "note": "The broadcast's intermission posting, served."
    },
    {
     "note": "Part 8 of this show's results, posted to RSPWF as its own article; served in full.",
     "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-10-01-part-8.html"
    },
    {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-9.html",
+    "note": "Part 9 of the broadcast's own sixteen-part posting, served."
+   },
+   {
     "note": "Part 10 of this show's results, posted to RSPWF as its own article; served in full.",
     "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-10-01-part-10.html"
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-11.html",
+    "note": "Part 11 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-10-01-part-12.html",
+    "note": "Part 12 of the broadcast's own sixteen-part posting: the War Games post-match."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-13.html",
+    "note": "Part 13 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-14.html",
+    "note": "Part 14 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-15.html",
+    "note": "Part 15 of the broadcast's own sixteen-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-part-16.html",
+    "note": "Part 16 of the broadcast's own sixteen-part posting, served."
    }
   ],
-  "notes": "Part 12 of the sixteen-part broadcast is served: the UEW-vs-DWO War Games post-match, called first by the DWO's own booth and then by the UEW's. The broadcast's own result line reads \"Team DWO defeats Team UEW in War Games when Kyle Kamikaze submitted\"; the entrants of each side are billed in parts that remain held, so the result is recorded here and no match row is filed with sides this part does not settle. In the post-match Moo Kame carries out James Jean's announced surprise with a cane on Kamikaze and Guido, Brian Vandergriff and the American Dreams pull Christian Cannon from the cage, Rob Magnum and Mannifred Lester fight back with chairs, the masked man is revealed as Jeff \"Madfox\" Matthews, Dark Vanity turns on his own side and is unmasked as \"The Trouble Man\" Martin Richards, Mike Bilodeau fires four men on-mic, and the Dark Destroyer appears last. Parts 8 and 10 are served from this pass. Part 8 opens on the aftermath of the American title match, in which Rob Magnum unlatched the cable of the blimp Jeff Matthews was riding and dropped him into the crowd; the Angel of Death then hunts “The Real Deal” Shawn Harrison backstage, and a locker-room ruling by the fed's own head of security pulls Michael Faulkenburg, ruptured kneecap and all, and Dakota Harmon from the Television Tag Team title match, leaving the three-way between Havok, the Suicidal Stallions and the Explosion that part 8 then opens. Part 10 carries the Ultimate Tag Team title forfeit: the F.B.I. cannot answer the count, the Lethal Leaders are announced as four-time champions, and President Steele reverses it on the microphone, declares the reign never happened, moves War Games up and rebooks the title match for later the same night.",
+  "notes": "UEW's Rumble in the Bronx '97 of 24 September 1997, its pay-per-view from Yankee Stadium, posted on 1 October. All sixteen parts and the intermission are served; the recovered text of parts 9, 14, 15 and 16 breaks off before the action it reports is over, and the rest is not served. The Mercenary beats Leper Messiah, Body Count beat America's Least Wanted, the Angel of Death beats Shawn Harrison, and Doug Milne wins the thirty-five-man battle royal. Jeff \"Madfox\" Matthews beats J'ster, and Rob Magnum then drops Matthews from the blimp. The Suicidal Stallions are later named the new Television tag team champions. Team DWO wins War Games when Kyle Kamikaze quits. The Lethal Leaders beat the F.B.I. for the Ultimate tag team titles, and their match with the Last Rites ends in a double disqualification. The served text of the triple threat main event breaks off before a result. The intermission gives the results of the Extra Dark card held earlier in Queens.",
   "venue": "Yankee Stadium",
-  "city": "the Bronx"
+  "city": "the Bronx",
+  "partial": true
  },
  {
   "id": "uew-1996-holiday-horror-2-1997-12-25",
@@ -1398,7 +1541,14 @@
      ]
     ],
     "winner_side": 1,
-    "note": "For the UEW Ultimate Championship (Styles, champion), read directly (msg_id HzRR6ZDoz0AJ). Styles' own New Alliance stablemate Kyle Kamikaze secretly tripped him into Magnum's finisher, an interference the broadcast's own instant replay confirmed and Kamikaze himself later refused to deny -- a heel turn on his own leader played out in the match's immediate aftermath."
+    "note": "For the UEW Ultimate Championship (Styles, champion), read directly (msg_id HzRR6ZDoz0AJ). Styles' own New Alliance stablemate Kyle Kamikaze secretly tripped him into Magnum's finisher, an interference the broadcast's own instant replay confirmed and Kamikaze himself later refused to deny -- a heel turn on his own leader played out in the match's immediate aftermath.",
+    "anchor": {
+     "id": "m1",
+     "page": "/promotions/uew-1996/archive/holiday-horror-2-1997-12-25.html",
+     "w": "w3abf4770f5",
+     "tier": "certain",
+     "by": "reader/fairly"
+    }
    },
    {
     "order": 2,
@@ -1454,7 +1604,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "The Mercenary attacks Bladerunner Rock in the aisle before the bell with a loaded ammo belt and the officials take it from him; Rock asks for the match to go on, and the Mercenary pins him after the Enema and the Payoff. The Lethal Leaders and four masked men out of the crowd then attack both men until a newcomer, the Spanish Armada, chokeslams Cancer and clears the ring, and Grunge attacks Rock on his way to the back."
+    "note": "The Mercenary attacks Bladerunner Rock in the aisle before the bell with a loaded ammo belt and the officials take it from him; Rock asks for the match to go on, and the Mercenary pins him after the Enema and the Payoff. The Lethal Leaders and four masked men out of the crowd then attack both men until a newcomer, the Spanish Armada, chokeslams Cancer and clears the ring, and Grunge attacks Rock on his way to the back.",
+    "anchor": {
+     "id": "m1",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "w17b312f319",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 2,
@@ -1468,7 +1625,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "The Black Knight pins “The Funky Pimp” Johnny Sleaze with the Leaping Piledriver on his billed return to UEW."
+    "note": "The Black Knight pins “The Funky Pimp” Johnny Sleaze with the Leaping Piledriver on his billed return to UEW.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "w9bdec8a9e7",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 3,
@@ -1482,7 +1646,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "Dakota “The Stranger” Harmon pins Rob Magnum after a jacknife and a sidewalk slam."
+    "note": "Dakota “The Stranger” Harmon pins Rob Magnum after a jacknife and a sidewalk slam.",
+    "anchor": {
+     "id": "m3",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "w07cc3ec5d7",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 4,
@@ -1495,7 +1666,14 @@
      ]
     ],
     "method": "countout",
-    "note": "The Franchise and the True Supernatural fought to a double countout, the True Supernatural holding a Spinal Crunch outside the ring through the bell until the officials broke it."
+    "note": "The Franchise and the True Supernatural fought to a double countout, the True Supernatural holding a Spinal Crunch outside the ring through the bell until the officials broke it.",
+    "anchor": {
+     "id": "m4",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "w59aa3bc1ac",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 5,
@@ -1511,7 +1689,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "The Lethal Leaders beat the Head Hunters, Heatstroke's heatstrike off the top rope ending it."
+    "note": "The Lethal Leaders beat the Head Hunters, Heatstroke's heatstrike off the top rope ending it.",
+    "anchor": {
+     "id": "m5",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "w906f7fbd91",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 6,
@@ -1525,7 +1710,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "The Highlander controlled the bout and pinned the debuting “Cold Hearted” Jack Rancid."
+    "note": "The Highlander controlled the bout and pinned the debuting “Cold Hearted” Jack Rancid.",
+    "anchor": {
+     "id": "m6",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "w3d3a5430c4",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 7,
@@ -1537,7 +1729,14 @@
       "spartan-troy-walters-uew-1996"
      ]
     ],
-    "note": "Main event, former New Alliance stablemate against current: “Raging Pit Bull” Michael Faulkenburg against “Spartan” Troy Walters. Part 1 carries the introductions; the finish is in part 2, which is not served."
+    "note": "Main event, former New Alliance stablemate against current: “Raging Pit Bull” Michael Faulkenburg against “Spartan” Troy Walters. Part 1 carries the introductions; the finish is in part 2, which is not served.",
+    "anchor": {
+     "id": "m7",
+     "page": "/promotions/uew-1996/archive/uew-anarchy-1997-03-26-part-1.html",
+     "w": "wc03cedb6d9",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    }
   ],
   "appearances": [
@@ -1651,7 +1850,17 @@
   },
   "collection": "0148",
   "appearances": [],
-  "no_appearances_reason": "Midweek angle-and-hype show; this pass structured the marquee title-bearing cards of the season (Ides of March, Sunday Night Heat 4/6, the reconstructed Saturday Night Special, Summer Dreams, Holiday Horror 2) and did not independently re-read this edition's own primary text for its own card."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/uew-anarchy-1997-04-02.html",
+    "note": "The posting itself, served in full."
+   }
+  ],
+  "notes": "UEW Anarchy from the Molsen Center in Montreal, one posting, served. The Dark Knight pins the Warlock in the main event. The recap gives the Angel of Death over Vinny Van Dam, the American Dreams over the Japanese Dragons, Khujo over Jeff Matthews, Heatstroke over Piper, the Southern Posse over Double Trouble and the Moonlight Knight over RAGE.",
+  "venue": "Molsen Center",
+  "city": "Montreal",
+  "partial": true
  },
  {
   "id": "uew-1996-uew-anarchy-1997-04-09",
@@ -1665,7 +1874,17 @@
   },
   "collection": "0148",
   "appearances": [],
-  "no_appearances_reason": "Midweek angle-and-hype show; this pass structured the marquee title-bearing cards of the season (Ides of March, Sunday Night Heat 4/6, the reconstructed Saturday Night Special, Summer Dreams, Holiday Horror 2) and did not independently re-read this edition's own primary text for its own card."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/uew-anarchy-1997-04-09.html",
+    "note": "The posting itself, served in full."
+   }
+  ],
+  "notes": "UEW Anarchy from Wembley Stadium in London, one posting, served. Dakota Harmon beats Bobby Whitestar when the referee stops the stretcher match. The recap from the Palace at Auburn Hills gives Lonnie Thompson Lincoln over Killer, the Japanese Dragons over the Head Hunters, the Twin Towers over Double Trouble, the F.B.I. over the Cyberboyz, Wildstar over Deathbringer and Jeff Matthews over Dane Allen.",
+  "venue": "Wembley Stadium",
+  "city": "London",
+  "partial": true
  },
  {
   "id": "uew-1996-no-action-zone-1997-04-02",
@@ -1719,7 +1938,13 @@
   },
   "collection": "0148",
   "appearances": [],
-  "no_appearances_reason": "Monday magazine/news format -- rankings, injury reports, arrivals/departures, and upcoming-card previews, per the fed's own format for this series; no in-ring matches to structure."
+  "no_appearances_reason": "Monday magazine/news format -- rankings, injury reports, arrivals/departures, and upcoming-card previews, per the fed's own format for this series; no in-ring matches to structure.",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/no-action-zone-1997-08-04.html",
+    "note": "The posting itself, served in full."
+   }
+  ]
  },
  {
   "id": "uew-1996-no-action-zone-1997-10-13",
@@ -1876,7 +2101,7 @@
     "capacity": "ring-announcer"
    }
   ],
-  "no_appearances_reason": "The appearances and matches here are read from the one part of this card served in this pass; the card's other parts are not served, and the figures billed only in them are not minted from them.",
+  "no_appearances_reason": "The appearances and matches here are read from part 3 of the first hour; those of the other five parts are not yet structured.",
   "matches": [
    {
     "order": 1,
@@ -1902,9 +2127,31 @@
    {
     "note": "Hour 1, Part 3 of this card's own posting, served in full.",
     "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-12-hour-1-part-3.html"
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-12-hour-1-part-1.html",
+    "note": "Part 1 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-12-hour-1-part-2.html",
+    "note": "Part 2 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-12-hour-2-part-4.html",
+    "note": "Part 4 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-12-hour-2-part-5.html",
+    "note": "Part 5 of this card's posting, served in full."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-12-hour-2-part-6.html",
+    "note": "Part 6 of this card's posting, served in full."
    }
   ],
-  "notes": "Of this card's own posting, the third part of the first hour is served here: a tag match, an in-ring interview, the week's hype and the fed's own on-air commercial. The matches and appearances below are read from that part alone."
+  "notes": "All six parts of this card's posting are served, three to each hour. Nathan Chambers pins Zack Sharp, Doug Milne beats Kevin Douglass, Havok beat the American Dreams, the American Hero beats Kyle Kamikaze, Greg Knight beats Sick Rick by disqualification, and the Mercenary beats Rob Magnum by countout, so Magnum keeps the Television title. The match and appearances entered below are those of part 3.",
+  "venue": "UEW Gardens",
+  "partial": true
  },
  {
   "id": "uew-1996-sunday-night-heat-1997-10-19",
@@ -2103,7 +2350,7 @@
     "who": "real-deal-babes-uew-1996"
    }
   ],
-  "no_appearances_reason": "The appearances and matches here are read from the four parts of this card served in this pass; the card's other parts are not served, and the figures billed only in them are not minted from them.",
+  "no_appearances_reason": "The appearances and matches here are read from parts 2, 3, 5 and 6; those of part 4 are not yet structured, and part 1 is not served.",
   "matches": [
    {
     "order": 1,
@@ -2189,10 +2436,15 @@
    {
     "note": "Part 6 of this card's own posting, served in full.",
     "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-19-part-6.html"
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1997-10-19-part-4.html",
+    "note": "Part 4 of this card's posting, served in full."
    }
   ],
-  "notes": "Four parts of this card's posting are served here (parts 2, 3, 5 and 6) and their bouts are entered below in the order those parts give them. The card's other parts are not served. Clip packages recapping earlier cards earn no appearance here, and the figures billed only in the broadcast's own commercials are not entered as appearances of the show.",
-  "venue": "UEW Gardens"
+  "notes": "Parts 2 to 6 of this card's posting are served; part 1 is not. The Explosion beat the Southern Posse, Sick Rick pins Moo Kame, Professor Payne pins Cancer, the Angel of Death and Heatstroke are counted out, and the Suicidal Stallions keep the Television tag team titles by disqualification over the Glamour Boys. The matches entered below are those of parts 2, 3, 5 and 6.",
+  "venue": "UEW Gardens",
+  "partial": true
  },
  {
   "id": "uew-1996-sunday-night-heat-1997-10-26",
@@ -3557,7 +3809,14 @@
     ],
     "winner": "doc-holliday-rspwf",
     "stipulation": "Fifteen-man international battle royal for the newly introduced Cruiserweight Championship",
-    "note": "Introduced the title with a fifteen-man field; only the outgoing and incoming champions are structured here, and the winning elimination came with help from a masked ally at ringside. A further thirteen entrants are not named here."
+    "note": "Introduced the title with a fifteen-man field; only the outgoing and incoming champions are structured here, and the winning elimination came with help from a masked ally at ringside. A further thirteen entrants are not named here.",
+    "anchor": {
+     "id": "m1",
+     "page": "/promotions/uew-1996/archive/holiday-horror-3-1999-01-01.html",
+     "w": "w4ef5360161",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 2,
@@ -3568,7 +3827,14 @@
     ],
     "winner": "liam-rogan-uew-1996",
     "stipulation": "Four-way Television Championship match with the rules changing every five minutes (\"Choose Your Poison\")",
-    "note": "The defending champion was blindfolded by his own ally's plan gone wrong and counted out by mistake. A fourth entrant in the match is not named here."
+    "note": "The defending champion was blindfolded by his own ally's plan gone wrong and counted out by mistake. A fourth entrant in the match is not named here.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/holiday-horror-3-1999-01-01.html",
+     "w": "w1fa6308a12",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 3,
@@ -3596,7 +3862,14 @@
     ],
     "winner_side": 1,
     "win_method": "disqualification",
-    "note": "The Ultimate Championship main event, decided by disqualification after New Alliance interference. The fed's new majority owner overruled the finish on-air rather than let a disqualification change the title, ordered a rematch, and handed the belt back to the defending champion at the show's close."
+    "note": "The Ultimate Championship main event, decided by disqualification after New Alliance interference. The fed's new majority owner overruled the finish on-air rather than let a disqualification change the title, ordered a rematch, and handed the belt back to the defending champion at the show's close.",
+    "anchor": {
+     "id": "m4",
+     "page": "/promotions/uew-1996/archive/holiday-horror-3-1999-01-01.html",
+     "w": "w5757b6f56c",
+     "tier": "certain",
+     "by": "reader/fairly"
+    }
    }
   ],
   "appearances": [
@@ -3693,7 +3966,14 @@
     ],
     "winner": "doc-holliday-rspwf",
     "stipulation": "Three-way Cruiserweight Championship match",
-    "note": "The champion retained after a third challenger's own manager helped turn the finish; that third challenger is not named here. Kyle Kamikaze allowed himself to be counted out early in the match without explanation."
+    "note": "The champion retained after a third challenger's own manager helped turn the finish; that third challenger is not named here. Kyle Kamikaze allowed himself to be counted out early in the match without explanation.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/ides-of-march-1999-03-15.html",
+     "w": "w3348aa6ae3",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 3,
@@ -3704,7 +3984,14 @@
     ],
     "winner": "chris-tyler-uew-1996",
     "stipulation": "Three-way Ultimate Championship match",
-    "note": "The defending champion retained on a guest referee's count that the broadcast itself called highly debatable; a post-match brawl drew in wrestlers from three different stables. Part 19, served as its own page, carries the opening: Alex Extreme walks out first with Tex James and the Mercenary, who wires the guardrail with current; Mark R. Rose introduces Alex Martinez, who comes out behind Tempest; and Chris Tyler arrives with Jonathan Regnigh and Marcus Manson as his bodyguards. Martinez and Tyler brawl through the crowd and the broadcast area before Ivan Kolinski rings the bell, and the first interval ends with the referee's coin toss sending Martinez out of the ring."
+    "note": "The defending champion retained on a guest referee's count that the broadcast itself called highly debatable; a post-match brawl drew in wrestlers from three different stables. Part 19, served as its own page, carries the opening: Alex Extreme walks out first with Tex James and the Mercenary, who wires the guardrail with current; Mark R. Rose introduces Alex Martinez, who comes out behind Tempest; and Chris Tyler arrives with Jonathan Regnigh and Marcus Manson as his bodyguards. Martinez and Tyler brawl through the crowd and the broadcast area before Ivan Kolinski rings the bell, and the first interval ends with the referee's coin toss sending Martinez out of the ring.",
+    "anchor": {
+     "id": "m3",
+     "page": "/promotions/uew-1996/archive/ides-of-march-1999-03-15.html",
+     "w": "w0096a471fb",
+     "tier": "certain",
+     "by": "reader/fairly"
+    }
    }
   ],
   "appearances": [
@@ -3951,7 +4238,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Scott Haggarty beats Rick Rage with the Twister in the first round of the UEW Television title tournament, the number 4 seed against the number 13."
+    "note": "Scott Haggarty beats Rick Rage with the Twister in the first round of the UEW Television title tournament, the number 4 seed against the number 13.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-18-part-2.html",
+     "w": "wa0e064bc9c",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 3,
@@ -3964,7 +4258,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "The Angel of Death pins Billy Bolton with the Death from Above."
+    "note": "The Angel of Death pins Billy Bolton with the Death from Above.",
+    "anchor": {
+     "id": "m3",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-18-part-3.html",
+     "w": "w1d3500e439",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 4,
@@ -3977,7 +4278,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "The Mercenary rolls Wildstar up, with a handful of tights, helped by Magnus Colby."
+    "note": "The Mercenary rolls Wildstar up, with a handful of tights, helped by Magnus Colby.",
+    "anchor": {
+     "id": "m4",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-18-part-4.html",
+     "w": "w234f1427bf",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 5,
@@ -3990,7 +4298,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Bob Todd beats Apollo with the Suicide Express, with \"Samantha Spencer-Lane\" at ringside."
+    "note": "Bob Todd beats Apollo with the Suicide Express, with \"Samantha Spencer-Lane\" at ringside.",
+    "anchor": {
+     "id": "m5",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-18-part-5.html",
+     "w": "w3e025d8f59",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 6,
@@ -4005,7 +4320,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Defending UEW Ultimate Tag Team Champions, the Suicidal Stallions beat Supreme Destruction after a frog splash."
+    "note": "Defending UEW Ultimate Tag Team Champions, the Suicidal Stallions beat Supreme Destruction after a frog splash.",
+    "anchor": {
+     "id": "m6",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-18-part-6.html",
+     "w": "w2e5b52fc70",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    }
   ],
   "notes": "UEW's Sunday Night Heat of 18 January 1998, live from a jam-packed UEW Gardens: Shane Sanders's return match, the Angel of Death against Billy Bolton, the Mercenary against Wildstar, Bob Todd against Apollo and the Suicidal Stallions' defence of the Ultimate tag titles against Supreme Destruction. Part 2 brings the newcomer \"Cyclone\" Steve Manley into the ring for an interview with Josh Taylor, a promo from \"Ladykiller\" Chris Tyler, the first-round match of the Television title tournament in which Scott Haggarty beats Rick Rage, and Josh Taylor's announcement of the Ides of March '98 main event for England. Parts 1 through 6 are served."
@@ -4124,7 +4446,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Magnus Colby beats Doug Milne with the Boston crab; the man in the ring is the Mercenary disguised as Milne."
+    "note": "Magnus Colby beats Doug Milne with the Boston crab; the man in the ring is the Mercenary disguised as Milne.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-25-part-3.html",
+     "w": "we138aada8b",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 3,
@@ -4137,7 +4466,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Alex Extreme beats Cris Rio with the Extreme DDT and a moonsault pin."
+    "note": "Alex Extreme beats Cris Rio with the Extreme DDT and a moonsault pin.",
+    "anchor": {
+     "id": "m3",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-25-part-4.html",
+     "w": "w42c432175c",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 4,
@@ -4150,7 +4486,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Eric Smart rolls Christian Cannon up, with a handful of tights, after a distraction by Kyle Kamikaze."
+    "note": "Eric Smart rolls Christian Cannon up, with a handful of tights, after a distraction by Kyle Kamikaze.",
+    "anchor": {
+     "id": "m4",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-01-25-part-5.html",
+     "w": "w614d8a3a0c",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 5,
@@ -5043,7 +5386,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Alex Extreme beats J.D. Carter when Carter submits to a figure four armlock; Extreme keeps the hold on after the bell and officials pull him off, and the New Alliance throw sandbags at Extreme and the officials from above the entranceway."
+    "note": "Alex Extreme beats J.D. Carter when Carter submits to a figure four armlock; Extreme keeps the hold on after the bell and officials pull him off, and the New Alliance throw sandbags at Extreme and the officials from above the entranceway.",
+    "anchor": {
+     "id": "m1",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-2.html",
+     "w": "w4a2e5024c4",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 2,
@@ -5074,7 +5424,14 @@
      ]
     ],
     "winner_side": 0,
-    "note": "Dark Vanity beats Robert d'Artois by disqualification when d'Artois strikes the referee while holding the Noble's Blessing camel clutch; afterwards Vanity's axe swing meant for d'Artois hits Mike Bilodeau, who is stretchered out."
+    "note": "Dark Vanity beats Robert d'Artois by disqualification when d'Artois strikes the referee while holding the Noble's Blessing camel clutch; afterwards Vanity's axe swing meant for d'Artois hits Mike Bilodeau, who is stretchered out.",
+    "anchor": {
+     "id": "m3",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-4.html",
+     "w": "wd145ee6e13",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 4,
@@ -5088,7 +5445,14 @@
     ],
     "winner_side": 0,
     "method": "dq",
-    "note": "Tommy Lane beats J'ster, the Television champion, by disqualification when Liam Rogan runs in out of the referee's sight and hits Tommy Lane with a chair, after the Mercenary is shown on the Ultimatron blowing up J'ster's house and Alex Extreme's syringe leaves J'ster's arm limp; Tommy Lane is announced the winner, but the belt does not change hands on a disqualification and J'ster remains champion."
+    "note": "Tommy Lane beats J'ster, the Television champion, by disqualification when Liam Rogan runs in out of the referee's sight and hits Tommy Lane with a chair, after the Mercenary is shown on the Ultimatron blowing up J'ster's house and Alex Extreme's syringe leaves J'ster's arm limp; Tommy Lane is announced the winner, but the belt does not change hands on a disqualification and J'ster remains champion.",
+    "anchor": {
+     "id": "m4",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-5.html",
+     "w": "we76ba14c4b",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 5,
@@ -5104,7 +5468,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "Kyle Kamikaze and Alex Martinez beat Magnus Colby and Jeff Matthews in an elimination match: Matthews takes the microphone, says he is through with the same old battles and walks out with Shawn Harrison, is counted out, and Colby is left alone against both, flooring them until Martinez's firebomb chokeslam gets Kamikaze the pin; Nick Leshenn then attacks both winners with a chair."
+    "note": "Kyle Kamikaze and Alex Martinez beat Magnus Colby and Jeff Matthews in an elimination match: Matthews takes the microphone, says he is through with the same old battles and walks out with Shawn Harrison, is counted out, and Colby is left alone against both, flooring them until Martinez's firebomb chokeslam gets Kamikaze the pin; Nick Leshenn then attacks both winners with a chair.",
+    "anchor": {
+     "id": "m5",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-6.html",
+     "w": "wc9e47ecb0c",
+     "tier": "certain",
+     "by": "reader/fairly"
+    }
    },
    {
     "order": 6,
@@ -5120,7 +5491,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "Rick Styles and Callista Fairchild beat Professor Payne and Rob Magnum in the finals of the Second Annual Dream Partner Tag Team Tournament: Payne's knee is worked over all match, Jarred Harris and Jonathan Witt interfere, and Alex Martinez drops Magnum on a chair with a firebomb chokeslam, lays Callista on top of him and holds his legs for the three count; Nick Leshenn drops Martinez afterwards."
+    "note": "Rick Styles and Callista Fairchild beat Professor Payne and Rob Magnum in the finals of the Second Annual Dream Partner Tag Team Tournament: Payne's knee is worked over all match, Jarred Harris and Jonathan Witt interfere, and Alex Martinez drops Magnum on a chair with a firebomb chokeslam, lays Callista on top of him and holds his legs for the three count; Nick Leshenn drops Martinez afterwards.",
+    "anchor": {
+     "id": "m6",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-26-part-7.html",
+     "w": "w06b6873fa8",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    }
   ],
   "notes": "UEW's Sunday Night Heat of 26 July 1998, live from UEW Gardens, the card after Summer Dreams '98: the finals of the Dream Partner Tag Team Tournament (Professor Payne and Rob Magnum against Rick Styles and Callista Fairchild), an elimination tag between Jeff \"Madfox\" Matthews and Magnus Colby and Kyle Kamikaze and Alex Martinez, Tommy Lane against J'ster for the Television title, the Explosion against the Lethal Leaders for the Television tag titles, Dark Vanity against Robert d'Artois and Alex Extreme against J.D. Carter. All eight parts are served. In part 5 Tommy Lane challenges J'ster for the Television title and wins by disqualification when Liam Rogan hits him with a chair, J'ster keeping the belt, after the Mercenary blows up J'ster's house on video and Kevin Diamond sets him up to beat four members of the JOB Squad during the commercial break, which is described afterwards and not entered as matches; in part 6 Kyle Kamikaze and Alex Martinez beat Magnus Colby and Jeff Matthews in the elimination tag after Matthews walks out, the Circle of Death show the Inner Circle sign, and Chris Tyler agrees to defend the American title against Joe Malloy under I Quit rules only if Malloy pays off his patrimony settlements should Tyler win; in parts 7 and 8 Rick Styles and Callista Fairchild beat Professor Payne and Rob Magnum to win the Second Annual Dream Partner Tag Team Tournament, Mannifred Lester pulls his offer of the Saturday Night Special title shot from Payne, and the card closes with the Saturday Night Special of 1 August 1998 announced. Part 1 opens with a recap of the last Sunday Night Heat (Payne and Magnum over Malloy and RAGE, Styles and Callista over Nevermind), which is replayed footage and not entered. In part 2 Jonathan Witt, Caitlin Fairchild and the lawyer Davis Jefferson announce legal action against Professor Payne, and Callista Fairchild comes out from the crowd; in parts 3 and 4 Rick Styles names the opponents for the Saturday Night Special of 2 August 1998, and the Dark Vanity and Robert d'Artois match ends with Mike Bilodeau stretchered out."
@@ -5857,7 +6235,14 @@
     ],
     "winner_side": 0,
     "method": "countout",
-    "note": "Brock Carden beats Dark Vanity by countout in the opening match: Bryan Sullivan interrupts the introductions, introduces both men himself and gives Carden a mocking billing, Dark Vanity refuses to fight and then demands Greco Roman rules and strips to his underwear, and after both go over the guardrail Mannifred Lester appears on the Gardentron, says he will see them in the Land of Nod and sends the Gremlins of Nod out from under the ring, so the referee counts both out and Carden rolls back in with Caitlin Fairchild's help to be named the winner while Vanity is counted out; Sullivan then attacks Carden with the Hellraiser."
+    "note": "Brock Carden beats Dark Vanity by countout in the opening match: Bryan Sullivan interrupts the introductions, introduces both men himself and gives Carden a mocking billing, Dark Vanity refuses to fight and then demands Greco Roman rules and strips to his underwear, and after both go over the guardrail Mannifred Lester appears on the Gardentron, says he will see them in the Land of Nod and sends the Gremlins of Nod out from under the ring, so the referee counts both out and Carden rolls back in with Caitlin Fairchild's help to be named the winner while Vanity is counted out; Sullivan then attacks Carden with the Hellraiser.",
+    "anchor": {
+     "id": "m1",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-08-16-part-2.html",
+     "w": "w8bcb5a72fc",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 2,
@@ -5871,7 +6256,14 @@
     ],
     "winner_side": 0,
     "method": "dq",
-    "note": "Liam Rogan beats Eric Travers by disqualification: Travers, who has announced that he has left the Inner Circle so that the ban on stablemates at ringside does not apply to him, is hit from behind by Steve Spector, who tells him he has two weeks to run, and Rogan works on his arm while his three clowns trip up the Inner Circle with a wire; The Prophet clocks Rogan from behind, rolls Travers on top of him and shoves Rogan's foot off the ropes, and the referee rings the bell and disqualifies Travers, after which Shawn Harrison hits Travers with the Showstopper."
+    "note": "Liam Rogan beats Eric Travers by disqualification: Travers, who has announced that he has left the Inner Circle so that the ban on stablemates at ringside does not apply to him, is hit from behind by Steve Spector, who tells him he has two weeks to run, and Rogan works on his arm while his three clowns trip up the Inner Circle with a wire; The Prophet clocks Rogan from behind, rolls Travers on top of him and shoves Rogan's foot off the ropes, and the referee rings the bell and disqualifies Travers, after which Shawn Harrison hits Travers with the Showstopper.",
+    "anchor": {
+     "id": "m2",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-08-16-part-3.html",
+     "w": "wd5ec5e8ee2",
+     "tier": "certain",
+     "by": "reader/fairly"
+    }
    },
    {
     "order": 3,
@@ -5885,7 +6277,14 @@
     ],
     "winner_side": 0,
     "method": "pinfall",
-    "note": "Jonathan Witt beats Johnny Glamour with the Witt's End DDT in the special challenge match and hands Glamour the first loss of his UEW career: Jonathan Regnigh and Marcus Manson of the Circle of Death attack Witt before the bell and Liam Rogan clears the ring with his Circle Breaker chair, Glamour hits Witt from behind, Shawn Harrison superkicks Glamour, and after the three count Witt says the Inner Circle will soon be at Witt's End and shakes hands with Rogan; Mannifred Lester then comes out of the crowd and puts Glamour in the Cannibal Clutch until the officials arrive."
+    "note": "Jonathan Witt beats Johnny Glamour with the Witt's End DDT in the special challenge match and hands Glamour the first loss of his UEW career: Jonathan Regnigh and Marcus Manson of the Circle of Death attack Witt before the bell and Liam Rogan clears the ring with his Circle Breaker chair, Glamour hits Witt from behind, Shawn Harrison superkicks Glamour, and after the three count Witt says the Inner Circle will soon be at Witt's End and shakes hands with Rogan; Mannifred Lester then comes out of the crowd and puts Glamour in the Cannibal Clutch until the officials arrive.",
+    "anchor": {
+     "id": "m3",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-08-16-part-4.html",
+     "w": "w8fbffe7742",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 4,
@@ -5898,7 +6297,14 @@
      ]
     ],
     "result": "no-contest",
-    "note": "Nevermind and J'ster fight to a no contest in the match whose winner was to meet the Mercenary for the Television title: J'ster comes out in a Chris Tyler style robe to Tyler's old music, Nevermind goes after him with a suicide plancha and a running elbow, Joe Malloy plays a voice crying I quit over the loudspeakers from a remote and is ejected, Mannifred Lester hits J'ster with a chair, J'ster hits Nevermind with Tyler's Homewrecker Neckbreaker, and Shawn Harrison superkicks Nevermind and gives J'ster the Witt's End DDT in front of the referee, who rules the match a no contest."
+    "note": "Nevermind and J'ster fight to a no contest in the match whose winner was to meet the Mercenary for the Television title: J'ster comes out in a Chris Tyler style robe to Tyler's old music, Nevermind goes after him with a suicide plancha and a running elbow, Joe Malloy plays a voice crying I quit over the loudspeakers from a remote and is ejected, Mannifred Lester hits J'ster with a chair, J'ster hits Nevermind with Tyler's Homewrecker Neckbreaker, and Shawn Harrison superkicks Nevermind and gives J'ster the Witt's End DDT in front of the referee, who rules the match a no contest.",
+    "anchor": {
+     "id": "m4",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-08-16-part-5.html",
+     "w": "we8a9f9754b",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 5,
@@ -5916,7 +6322,14 @@
     ],
     "winner_side": 1,
     "method": "pinfall",
-    "note": "The Explosion beat Havok and remain the UEW Television tag team champions: Liam Rogan and another man in black attack Havok with chairs on the way down the aisle, masked impostors bring coffins with flaming dummies of Havok to ringside before Fire and Nitro attack from the crowd, Hellpop fights on a hurt leg, Horton Horsfield splashes Guy Stone on the floor, Marcus Manson trips Hellpop, and Nitro pins him with a cradle that hooks his good leg; the Circle of Death then apologise to Havok in the ring."
+    "note": "The Explosion beat Havok and remain the UEW Television tag team champions: Liam Rogan and another man in black attack Havok with chairs on the way down the aisle, masked impostors bring coffins with flaming dummies of Havok to ringside before Fire and Nitro attack from the crowd, Hellpop fights on a hurt leg, Horton Horsfield splashes Guy Stone on the floor, Marcus Manson trips Hellpop, and Nitro pins him with a cradle that hooks his good leg; the Circle of Death then apologise to Havok in the ring.",
+    "anchor": {
+     "id": "m5",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-08-16-part-6.html",
+     "w": "wb5af18dbc7",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    },
    {
     "order": 6,
@@ -5932,7 +6345,14 @@
     ],
     "winner_side": 1,
     "method": "pinfall",
-    "note": "Rick Styles and Jeff Matthews beat Mannifred Lester and Alex Extreme in the main event, Styles pinning Lester at 18:34: Shawn Harrison seconds Matthews, Styles breaks Matthews's Singapore cane over Lester, tables are splintered in turn and Lester and Extreme go through them in the Extreme Moonsault Legdrop, Harrison hits the referee and Liam Rogan clears him off the apron with a barbed-wire bat, and Styles finishes Lester with a sock of pewter chess pieces while Matthews distracts the referee."
+    "note": "Rick Styles and Jeff Matthews beat Mannifred Lester and Alex Extreme in the main event, Styles pinning Lester at 18:34: Shawn Harrison seconds Matthews, Styles breaks Matthews's Singapore cane over Lester, tables are splintered in turn and Lester and Extreme go through them in the Extreme Moonsault Legdrop, Harrison hits the referee and Liam Rogan clears him off the apron with a barbed-wire bat, and Styles finishes Lester with a sock of pewter chess pieces while Matthews distracts the referee.",
+    "anchor": {
+     "id": "m6",
+     "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-08-16-part-7.html",
+     "w": "wc22f9c1ce6",
+     "tier": "certain",
+     "by": "reader/sure"
+    }
    }
   ],
   "notes": "UEW's Sunday Night Heat of 16 August 1998, live from a sold-out UEW Gardens, the first Heat after the Saturday Night Special of 1 August 1998, where Mannifred Lester powerbombed Rick Styles through the ring and won the Ultimate title for a second time. The announced card: Dark Vanity against Brock Carden in a rematch from Summer Dreams '98, Liam Rogan against Eric Travers with all stable members banned from ringside, Johnny Glamour against Jonathan Witt in a special challenge match, Nevermind against J'ster for a shot at the Television title, the Explosion against Havok for the Television tag team titles, and Alex Extreme and Mannifred Lester against Jeff Matthews and Rick Styles in the main event. All seven parts are served. Part 5 opens with Magnus Colby and Chris Flint previewing Nevermind against J'ster, whose winner is to face the Mercenary for the Television title, and Sal Summiter and Mick Mann call the match, which ends in a no contest after Joe Malloy, Mannifred Lester and Shawn Harrison all interfere; the Mercenary then throws off a white sheet, quarrels with Harrison, who calls himself the number one contender, and J'ster hits Harrison and the Mercenary with brass knuckles from a sock. The part closes with Johnny Cappuccino in the ring to introduce \"Ladykiller\" Chris Tyler. Part 6 carries Tyler's interview, in which he reads the UEW rankings of 13 July, names Rob Magnum and Professor Payne as the contenders for his American title and lists the men he has already beaten, then the Television tag team title match called by Lady Veronica and Maxwell Stewart, in which Havok, attacked on the way down the aisle by Liam Rogan, lose to Fire and Nitro of the Explosion, led by Zach Rose, after Horton Horsfield splashes Guy Stone and Marcus Manson trips Horatio Hellpop. Part 7 carries the main event, called by Wally Wolverton and Jay Romero after a skit on a video feed: Mannifred Lester and Alex Extreme against Rick Styles and Jeff Matthews with Shawn Harrison at ringside, ending when Styles pins Lester at 18:34 with a sock of chess pieces, and the two commentators sign off with the week off announced. Part 1 opens with a replay of the Saturday Night Special's finish that is cut off by Rick Styles, who comes to the ring with Guido, hands out New Alliance shirts and says the stable will reveal two of its three newest members and a new manager that night; Chris Flint and Kevin Diamond then preview the card with Magnus Colby, back from the injury Alex Martinez gave him, and Eric Travers comes out to say he has left the Inner Circle. Part 2 carries Brock Carden against Dark Vanity, called by Frankie Taylor and Smiley Tinker with Bryan Sullivan hosting the introductions, and Mike Haynes calling out Nick Leshenn, who answers from the basement on the Gardentron and refuses a free contract. Part 3 carries Liam Rogan against Eric Travers, called by JR Johnny Rodgers and Lou Jefferson with Rogan's clowns, the Happy Pants Trio, at ringside, then a parody spot for the commentators, the tour dates and a commercial for Ivan Kolinski's Cold War T-shirt. Part 4 opens with Josh Taylor introducing the Mercenary as the new Television champion under a white sheet and the Mercenary announcing that title shots will go to whoever offers him the most in something other than money, then Jonathan Witt against Johnny Glamour, called by Dick Velcro and Vanilla Batcave, and a commercial for Tommy Lane's Path of Gold T-shirt."
@@ -9524,7 +9944,7 @@
   "date": {
    "date": "1998-07-12",
    "precision": "exact",
-   "source": "The subject line of the part names the broadcast of 12 July 1998, and the part, posted to RSPWF on 18 July 1998, closes that broadcast's last match before the announcers sign off."
+   "source": "The show's own banner, in Part 1 of the broadcast, prints July 12, 1998."
   },
   "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-8.html",
   "collection": "0148",
@@ -9588,11 +10008,39 @@
   ],
   "evidence": [
    {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-1.html",
+    "note": "Part 1 of this broadcast's own eight-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-2.html",
+    "note": "Part 2 of this broadcast's own eight-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-3.html",
+    "note": "Part 3 of this broadcast's own eight-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-4.html",
+    "note": "Part 4 of this broadcast's own eight-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-5.html",
+    "note": "Part 5 of this broadcast's own eight-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-6.html",
+    "note": "Part 6 of this broadcast's own eight-part posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-7.html",
+    "note": "Part 7 of this broadcast's own eight-part posting, served."
+   },
+   {
     "note": "Part 8 of this broadcast's results, posted to RSPWF as its own article; served in full.",
     "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-07-12-part-8.html"
    }
   ],
-  "notes": "UEW's Sunday Night Heat of 12 July 1998, from UEW Gardens. One part is served here: part 8, which carries the aftermath of the main event between Alex Extreme and Kyle Kamikaze, the desk's closing remarks and the fed's announced cards for the broadcasts of 15, 19, 22 and 26 July 1998. The broadcast's other parts are not served here, so the order number counts the one match this part resolves."
+  "notes": "UEW's Sunday Night Heat of 12 July 1998, from UEW Gardens. All eight parts of the broadcast are served. Johnny Glamour beats Doug Milne. Magnus Colby beats Scott Haggarty by disqualification. The Suicidal Stallions beat the Lethal Leaders. Chris Tyler keeps the American title against Eric Travers. The Prophet leaves the building and his match with Dark Vanity is not wrestled. Alex Extreme beats Kyle Kamikaze in the no disqualification main event, whose aftermath part 8 carries with the fed's announced cards for 15, 19, 22 and 26 July 1998. Only that main event is in the match list; the earlier bouts are not yet structured."
  },
  {
   "id": "uew-1996-sunday-night-heat-1998-08-30",
@@ -10392,5 +10840,131 @@
   ],
   "no_appearances_reason": "Weekly news and features programme of the fed's own: its host's run-down, its rules to its own players and two twenty-question sheets the wrestlers fill in themselves; no bout is staged or resolved in it.",
   "notes": "The third part of UEW's own No-Action Zone programme for the week of 3 February 1999: the host's invitation to the federation's official page, twenty-question sheets from Billy \"Idol\" Scott and \"Screaming Drillbit\" Jason Keening, the house rules the fed sets its own handlers -- among them a rule named for a Fleetwood Mac song -- and the billing of the Ides of March card for 15 March 1999 in three named places. The programme's own banner gives the week; the run-down inside it has the cards of 6 February and 15 March still to come."
+ },
+ {
+  "id": "uew-1996-extra-dark-1997-09-24",
+  "type": "show",
+  "name": "Extra Dark (Rumble in the Bronx '97 edition)",
+  "promotion": "uew-1996",
+  "date": {
+   "date": "1997-09-24",
+   "precision": "exact",
+   "source": "The broadcast's intermission reports the card as held earlier that evening; Part 1's banner prints September 24, 1997."
+  },
+  "collection": "0148",
+  "page": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-intermission.html",
+  "venue": "Flushing Meadows Park",
+  "city": "Queens",
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/rumble-in-the-bronx-1997-09-24-intermission.html",
+    "note": "The intermission posting reports the card's results."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "partial": true,
+  "notes": "UEW's Extra Dark card of 24 September 1997, held in Flushing Meadows Park, Queens, earlier on the evening of Rumble in the Bronx '97, whose intermission reports it. Zack Sharp beats Little Billy, the Southern Posse beat the Chain Gang, Jesse Ewiak beats Dr. Death, Scott Haggarty beats Dex Rowe, the Disciples of Devastation beat Double Trouble, John \"Mad Dog\" Meehan beats RAGE and Nathan Chambers beats Dark Avenger."
+ },
+ {
+  "id": "uew-1996-sunday-night-heat-1998-02-22",
+  "type": "show",
+  "name": "Sunday Night Heat (2/22/98)",
+  "promotion": "uew-1996",
+  "date": {
+   "date": "1998-02-22",
+   "precision": "exact",
+   "source": "Part 1 of the fed's own report prints the date in the show's banner, February 22, 1998."
+  },
+  "collection": "0148",
+  "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-1.html",
+  "venue": "UEW Gardens",
+  "partial": true,
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-1.html",
+    "note": "Part 1 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-2.html",
+    "note": "Part 2 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-3.html",
+    "note": "Part 3 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-4.html",
+    "note": "Part 4 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-5.html",
+    "note": "Part 5 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-6.html",
+    "note": "Part 6 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-02-22-part-7.html",
+    "note": "Part 7 of this card's own posting, served."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "UEW's Sunday Night Heat of 22 February 1998, from UEW Gardens. All seven parts of the fed's own report are served. In part 1 Gigantor, standing in for Robski, beats Ric Douglass. In part 2 Eric Smart pins the Angel of Death. In part 3 Kyle Kamikaze beats Sick Rick by outside interference when Rick Styles attacks Kamikaze. In part 4 the Circle of Death beat the Lethal Leaders by countout. In part 5 Alex Extreme keeps the Television title against Wildstar. Part 6 lists the card of the Ides of March. In part 7 Jeff \"Madfox\" Matthews pins Magnus Colby."
+ },
+ {
+  "id": "uew-1996-sunday-night-heat-1998-10-18",
+  "type": "show",
+  "name": "Sunday Night Heat (10/18/98)",
+  "promotion": "uew-1996",
+  "date": {
+   "date": "1998-10-18",
+   "precision": "exact",
+   "source": "Part 1 of the fed's own report prints the date in the show's banner, October 18, 1998."
+  },
+  "collection": "0148",
+  "page": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-1.html",
+  "venue": "UEW Gardens",
+  "partial": true,
+  "evidence": [
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-1.html",
+    "note": "Part 1 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-2.html",
+    "note": "Part 2 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-3.html",
+    "note": "Part 3 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-4.html",
+    "note": "Part 4 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-5.html",
+    "note": "Part 5 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-6.html",
+    "note": "Part 6 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-7.html",
+    "note": "Part 7 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-8.html",
+    "note": "Part 8 of this card's own posting, served."
+   },
+   {
+    "source": "/promotions/uew-1996/archive/sunday-night-heat-1998-10-18-part-9.html",
+    "note": "Part 9 of this card's own posting, served."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "UEW's Sunday Night Heat of 18 October 1998, from UEW Gardens. All nine parts of the fed's own report are served. Johnny Glamour beats the CandyMan. Partners In Crime beat the Chaos Crew by disqualification. Chris Tyler beats Setzer Van Strife. The Perfectly Perfect Duo win the four-corners match over the Suicidal Stallions, the Explosion and the Lethal Leaders. Nevermind keeps the American title against the Mercenary. The main event, Creed and Marcus Manson against Rick Styles and Alex Martinez, breaks into a brawl between the two stables with no result."
  }
 ]

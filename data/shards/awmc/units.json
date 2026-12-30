@@ -146,9 +146,12 @@
   "tenures": [
    {
     "promotion": "awmc",
-    "first_seen": "1999-09-19",
-    "last_seen": "1999-09-19",
-    "source": "the federation's own Revenge, Redemption, Resurrection pay-per-view announcement (10 August 1999) and Updated Title Histories (19 September 1999)"
+    "first_seen": "1999-08-22",
+    "last_seen": "1999-12-01",
+    "source": "the federation's own Revenge, Redemption, Resurrection pay-per-view announcement (10 August 1999) and Updated Title Histories (19 September 1999); /promotions/awmc/archive/motor-city-madness-1999-09.html; /promotions/awmc/archive/explosion-1999-10-24-hour-two.html; /promotions/awmc/archive/explosion-1999-08-22-part-1.html; /promotions/awmc/archive/explosion-1999-11-28-hour-one.html; /promotions/awmc/archive/explosion-1999-11-28-hour-two.html; /promotions/awmc/archive/motor-city-madness-1999-12-01.html",
+    "entrance_music": {
+     "verbatim": "\"Duel of the Fates\""
+    }
    }
   ],
   "caption": "Won the AWMC Tag Team Championship from Kindred Blood in a triple threat match at Revenge, Redemption, Resurrection that September.",
@@ -174,9 +177,18 @@
   "tenures": [
    {
     "promotion": "awmc",
-    "first_seen": "1999-09-19",
-    "last_seen": "1999-09-19",
-    "source": "the federation's own Revenge, Redemption, Resurrection pay-per-view announcement (10 August 1999)"
+    "first_seen": "1999-08-22",
+    "last_seen": "1999-11-14",
+    "source": "the federation's own Revenge, Redemption, Resurrection pay-per-view announcement (10 August 1999); /promotions/awmc/archive/never-say-die-1999-10-31-hour-two.html; /promotions/awmc/archive/explosion-1999-11-14-hour-one.html; /promotions/awmc/archive/explosion-1999-08-22-part-1.html",
+    "entrance_music": {
+     "verbatim": "Dirty Deeds Done Dirt Cheap by AC/DC"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Take On Me\" by A Ha",
+      "first_page": "/promotions/awmc/archive/explosion-1999-11-14-hour-one.html"
+     }
+    ]
    }
   ],
   "caption": "Competed for the AWMC Tag Team Championship in a triple threat match at Revenge, Redemption, Resurrection that September.",
@@ -402,17 +414,21 @@
   },
   "tenures": [
    {
-    "first_seen": "1999-02-22",
+    "first_seen": "1999-02-15",
     "grade": "primary-source",
     "last_seen": "1999-02-22",
     "note": "Wins a debut tag match, then clears the ring of two teams, on the Monday card of 22 February 1999.",
     "promotion": "awmc",
-    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-24-part-3.html; /promotions/awmc/archive/monday-night-motor-madness-1999-02-24-part-5.html",
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-24-part-3.html; /promotions/awmc/archive/monday-night-motor-madness-1999-02-24-part-5.html; /promotions/awmc/archive/monday-night-motor-madness-1999-02-15-part-6.html",
     "entrance_music": {
-     "verbatim": "\"Here Come the Hotstepper\"",
-     "title": "Here Come the Hotstepper"
+     "verbatim": "nWo's Black and White music"
     },
     "entrance_music_later": [
+     {
+      "verbatim": "\"Here Come the Hotstepper\"",
+      "title": "Here Come the Hotstepper",
+      "first_page": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-24-part-3.html"
+     },
      {
       "verbatim": "\"Hard Time\"",
       "first_page": "/promotions/awmc/archive/friday-night-explosion-1999-03-20-part-4.html",

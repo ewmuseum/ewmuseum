@@ -10,17 +10,21 @@
      "wrestler"
     ],
     "grade": "primary-source",
-    "first_seen": "2002-10-27",
+    "first_seen": "2002-07-28",
     "last_seen": "2003-07-11",
     "role": "wrestler: World Champion on the home page of 11 July 2003",
-    "source": "promotions/sft-strike-towers-1998/archive/sft-home-page-2003-07-11.html",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html; promotions/sft-strike-towers-1998/archive/holy-wars-2-chaos-versus-order-2002-09-29.html; promotions/sft-strike-towers-1998/archive/sft-home-page-2003-07-11.html",
     "note": "The home page of 11 July 2003: \"World Champion Radiant\".",
     "entrance_music": {
-     "verbatim": "\"TNT\" by AC/DC",
-     "title": "TNT",
-     "artist": "AC/DC"
+     "verbatim": "\"Gimme Fuel, Gimme Fire, Gimme which that I Desire!!!\" by Metallica"
     },
     "entrance_music_later": [
+     {
+      "verbatim": "\"TNT\" by AC/DC",
+      "title": "TNT",
+      "artist": "AC/DC",
+      "first_page": "/promotions/sft-strike-towers-1998/archive/holy-wars-2-chaos-versus-order-2002-09-29.html"
+     },
      {
       "verbatim": "\"Got Me Wrong\" by Alice In Chains",
       "first_page": "/promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-12-14.html",
@@ -34,6 +38,51 @@
       "artist": "Living Colour"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-01-23",
+    "last_seen": "2005-02-27",
+    "role": "wrestler: Radiant",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2005-01-23.html; promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html",
+    "note": "Named on the SFT show pages of 23 January 2005, 27 February 2005.",
+    "entrance_music": {
+     "verbatim": "“Cult of Personality”"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-12-14",
+    "role": "wrestler: Radiant",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-12-14.html",
+    "note": "Named on the SFT show pages of 28 August 2005, 14 December 2005.",
+    "entrance_music": {
+     "verbatim": "\"Cult of Personality\" by Living Colour"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2008-08-31",
+    "last_seen": "2008-08-31",
+    "role": "wrestler: Radiant",
+    "source": "promotions/sft-strike-towers-1998/archive/chaos-theory-2008-08-31.html",
+    "note": "Named on the SFT show pages of 31 August 2008.",
+    "entrance_music": {
+     "verbatim": "\"Tom Sawyer\" by Rush"
+    }
    }
   ],
   "caption": "Listed as World Champion on the fed's home page of 11 July 2003.",
@@ -76,6 +125,21 @@
     "role": "wrestler: Intercontinental Champion on the home page of 11 July 2003",
     "source": "promotions/sft-strike-towers-1998/archive/sft-home-page-2003-07-11.html",
     "note": "The home page of 11 July 2003: \"Intercontinental Champion Brandi James\"."
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-07-28",
+    "role": "wrestler: Brandi James",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html",
+    "note": "Named on the SFT show pages of 28 July 2002.",
+    "entrance_music": {
+     "verbatim": "“Never Gonna Stop” by Rob Zombie"
+    }
    }
   ],
   "caption": "Listed as Intercontinental Champion on the fed's home page of 11 July 2003.",
@@ -118,6 +182,36 @@
     "role": "wrestler: United States Champion on the home page of 11 July 2003",
     "source": "promotions/sft-strike-towers-1998/archive/sft-home-page-2003-07-11.html",
     "note": "The home page of 11 July 2003: \"United States Champion Damien Sparks\"."
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-07-28",
+    "role": "wrestler: Damien Sparks",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html",
+    "note": "Named on the SFT show pages of 28 July 2002.",
+    "entrance_music": {
+     "verbatim": "\"Cocky\" by Kid Rock"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2004-03-28",
+    "last_seen": "2004-03-28",
+    "role": "wrestler: Damien Sparks",
+    "source": "promotions/sft-strike-towers-1998/archive/bittersweetness-2004-03-28.html",
+    "note": "Named on the SFT show pages of 28 March 2004.",
+    "entrance_music": {
+     "verbatim": "“Gasoline Dreams” by Outkast"
+    }
    }
   ],
   "caption": "Listed as United States Champion on the fed's home page of 11 July 2003.",
@@ -294,6 +388,21 @@
     "entrance_music": {
      "verbatim": "\"The Way You Like It\"",
      "title": "The Way You Like It"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2004-03-28",
+    "last_seen": "2004-03-28",
+    "role": "wrestler: Sean Lane",
+    "source": "promotions/sft-strike-towers-1998/archive/bittersweetness-2004-03-28.html",
+    "note": "Named on the SFT show pages of 28 March 2004.",
+    "entrance_music": {
+     "verbatim": "\"Possum Kingdom\""
     }
    }
   ],
@@ -784,6 +893,21 @@
       "title": "Blind"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-08-28",
+    "role": "wrestler: Dave Steel",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html",
+    "note": "Named on the SFT show pages of 28 August 2005.",
+    "entrance_music": {
+     "verbatim": "\"Trip Like I Do\" by Filter"
+    }
    }
   ],
   "caption": "Dave Steel, in SFT; on SFT's cards of October and November 2001: loses to Triple X and Eliminator (SFT Tag Team Title triple threat table match, made an elimination match by ICON, 28 October 2001), beats Rico Smith (SFT United States Title match, 28 October 2001), beats John John Earle and Fox (XCW World Heavyweight Title Flaming Vein match, 28 October 2001), beats Junior (XCW World Heavyweight Title match, 17 November 2001), beats Triple X and Eliminator (SFT Tag Team Titles match, 20 November 2001).",
@@ -1000,6 +1124,21 @@
     "role": "wrestler: Incubus",
     "source": "promotions/sft-strike-towers-1998/archive/october-pain-2001-10-28.html; promotions/sft-strike-towers-1998/archive/november-reign-2001-11-25.html; promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-12-14.html; promotions/sft-strike-towers-1998/archive/when-hell-freezes-over-2001-12-30.html",
     "note": "Named on the SFT show pages of 28 October 2001, 25 November 2001, 14 December 2001, 30 December 2001."
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-07-28",
+    "role": "wrestler: Incubus",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html",
+    "note": "Named on the SFT show pages of 28 July 2002.",
+    "entrance_music": {
+     "verbatim": "Gone Away by Cold"
+    }
    }
   ],
   "caption": "Incubus, in SFT; on SFT's cards of October and November 2001: loses to Killer and Mark Barnes and Big Jerry (SFT Stable Cup match, 28 October 2001).",
@@ -1080,6 +1219,36 @@
     "note": "Named on the SFT show pages of 28 October 2001, 17 November 2001, 25 November 2001, 11 December 2001, 14 December 2001, 30 December 2001, 27 January 2002.",
     "entrance_music": {
      "verbatim": "Voices\" by Disturbed"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2004-03-28",
+    "last_seen": "2004-03-28",
+    "role": "wrestler: Fox",
+    "source": "promotions/sft-strike-towers-1998/archive/bittersweetness-2004-03-28.html",
+    "note": "Named on the SFT show pages of 28 March 2004.",
+    "entrance_music": {
+     "verbatim": "\"Last Serenade\" by Killswitch Engage"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-01-23",
+    "last_seen": "2005-02-27",
+    "role": "wrestler: Fox",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2005-01-23.html; promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html",
+    "note": "Named on the SFT show pages of 23 January 2005, 27 February 2005.",
+    "entrance_music": {
+     "verbatim": "\"Last Serenade\""
     }
    }
   ],
@@ -1403,6 +1572,21 @@
       "title": "Head like a Hole"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2008-08-09",
+    "last_seen": "2008-08-31",
+    "role": "wrestler: Myris",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-08-09.html; promotions/sft-strike-towers-1998/archive/chaos-theory-2008-08-31.html",
+    "note": "Named on the SFT show pages of 9 August 2008, 31 August 2008.",
+    "entrance_music": {
+     "verbatim": "'Head like a Hole'"
+    }
    }
   ],
   "caption": "Myris, in SFT; on SFT's cards of October and November 2001: is in the fatal four way hell in a cell match with Hunter Johnson and Kirk Canyon and Top Gun (2 November 2001), beats Iceth (Regular match, 21 November 2001).",
@@ -1478,6 +1662,36 @@
     "role": "wrestler: Ice, the only woman to have been XCW World Champion",
     "source": "promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-11-02.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2001-11-17.html; promotions/sft-strike-towers-1998/archive/november-reign-2001-11-25.html; promotions/sft-strike-towers-1998/archive/tuesday-night-titans-2001-12-11.html; promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-12-14.html; promotions/sft-strike-towers-1998/archive/when-hell-freezes-over-2001-12-30.html",
     "note": "Named on the SFT show pages of 2 November 2001, 17 November 2001, 25 November 2001, 11 December 2001, 14 December 2001, 30 December 2001."
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-02-27",
+    "last_seen": "2005-02-27",
+    "role": "wrestler: Ice",
+    "source": "promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html",
+    "note": "Named on the SFT show pages of 27 February 2005.",
+    "entrance_music": {
+     "verbatim": "“Under Pressure” by Queen and David Bowie"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-08-28",
+    "role": "wrestler: Ice",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html",
+    "note": "Named on the SFT show pages of 28 August 2005.",
+    "entrance_music": {
+     "verbatim": "\"Under Pressure\" by Queen Featuring David Bowie"
+    }
    }
   ],
   "caption": "Ice, in SFT: Ice, the only woman to have been XCW World Champion; on SFT's cards of October and November 2001: beats Hardcore Jack (Intercontinental Title match, 2 November 2001), loses to Fox (Intercontinental Title match, 17 November 2001), loses to Mike Flair (SFT Television Title match, 25 November 2001).",
@@ -1546,6 +1760,21 @@
     "note": "Named on the SFT show pages of 28 October 2001, 2 November 2001, 16 November 2001, 25 November 2001, 11 December 2001, 14 December 2001, 18 December 2001, 30 December 2001, 9 February 2002.",
     "entrance_music": {
      "verbatim": "Last Resort\" by Papa Roach"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2004-03-28",
+    "last_seen": "2004-03-28",
+    "role": "wrestler: ICON",
+    "source": "promotions/sft-strike-towers-1998/archive/bittersweetness-2004-03-28.html",
+    "note": "Named on the SFT show pages of 28 March 2004.",
+    "entrance_music": {
+     "verbatim": "\"Last Resort\" by Papa Roach"
     }
    }
   ],
@@ -1771,6 +2000,21 @@
       "artist": "Eminem ft. 50 Cent, Cashis, and Lloyd Banks"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2008-05-17",
+    "last_seen": "2008-08-31",
+    "role": "wrestler: Big T",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-17.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-30.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-06-14.html; promotions/sft-strike-towers-1998/archive/chaos-theory-2008-08-31.html",
+    "note": "Named on the SFT show pages of 17 May 2008, 30 May 2008, 14 June 2008, 31 August 2008.",
+    "entrance_music": {
+     "verbatim": "“You Don’t Know” by Eminem, 50 Cent, Cashis, and Lloyd Banks"
+    }
    }
   ],
   "caption": "Big T, in SFT: Big T, of The Outlawz with MM; on SFT's cards of October and November 2001: beats DeBone (Regular match, 13 November 2001), beats Hunter Johnson and Extreme (Tag team match, The Outlawz against The Midnight Stalkers, 20 November 2001).",
@@ -1977,7 +2221,13 @@
     "note": "Named on the SFT show pages of 16 November 2001, 21 November 2001, 12 December 2001, 14 December 2001.",
     "entrance_music": {
      "verbatim": "Fear\" by Kalypso"
-    }
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Slaming\" by Buckcherry",
+      "first_page": "/promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html"
+     }
+    ]
    }
   ],
   "caption": "Goldeneye, in SFT; on SFT's cards of October and November 2001: beats Biohazard and Ronnie Suicide (Triple threat match, 16 November 2001), beats Rachel (Regular match, 21 November 2001).",
@@ -2217,6 +2467,51 @@
     "role": "wrestler: Ace",
     "source": "promotions/sft-strike-towers-1998/archive/october-pain-2001-10-28.html; promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-11-16.html; promotions/sft-strike-towers-1998/archive/tuesday-night-titans-2001-12-18.html; promotions/sft-strike-towers-1998/archive/from-the-ashes-of-the-past-2002-01-27.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2002-02-09.html",
     "note": "Named on the SFT show pages of 28 October 2001, 16 November 2001, 18 December 2001, 27 January 2002, 9 February 2002."
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-09-29",
+    "role": "wrestler: Ace",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html; promotions/sft-strike-towers-1998/archive/holy-wars-2-chaos-versus-order-2002-09-29.html",
+    "note": "Named on the SFT show pages of 28 July 2002, 29 September 2002.",
+    "entrance_music": {
+     "verbatim": "\"Boom\" by P.O.D."
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-08-28",
+    "role": "wrestler: Ace",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html",
+    "note": "Named on the SFT show pages of 28 August 2005.",
+    "entrance_music": {
+     "verbatim": "\"Set It Off\" by Audioslave"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2008-08-31",
+    "last_seen": "2008-08-31",
+    "role": "wrestler: Ace",
+    "source": "promotions/sft-strike-towers-1998/archive/chaos-theory-2008-08-31.html",
+    "note": "Named on the SFT show pages of 31 August 2008.",
+    "entrance_music": {
+     "verbatim": "\"Set It Off\" by Audioslave"
+    }
    }
   ],
   "caption": "Ace, in SFT; on SFT's cards of October and November 2001: beats Kyle Murphy and Anthrax and Marie (Six person Stable Cup match, 16 November 2001).",
@@ -2307,7 +2602,7 @@
     "source": "promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-11-16.html; promotions/sft-strike-towers-1998/archive/november-reign-2001-11-25.html; promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-12-07.html; promotions/sft-strike-towers-1998/archive/tuesday-night-titans-2001-12-18.html; promotions/sft-strike-towers-1998/archive/when-hell-freezes-over-2001-12-30.html",
     "note": "Named on the SFT show pages of 16 November 2001, 25 November 2001, 7 December 2001, 18 December 2001, 30 December 2001.",
     "entrance_music": {
-     "verbatim": "Enter Sandman by Metallica",
+     "verbatim": "\"Enter Sandman\" by Metallica",
      "title": "Enter Sandman",
      "artist": "Metallica"
     },
@@ -2325,6 +2620,51 @@
       "artist": "Killswitch Engage"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2004-03-28",
+    "last_seen": "2004-03-28",
+    "role": "wrestler: Kyle Murphy",
+    "source": "promotions/sft-strike-towers-1998/archive/bittersweetness-2004-03-28.html",
+    "note": "Named on the SFT show pages of 28 March 2004.",
+    "entrance_music": {
+     "verbatim": "\"Enter Sandman\" by Metallica"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-12-14",
+    "role": "wrestler: Kyle Murphy",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-11-02.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-11-09.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-12-14.html",
+    "note": "Named on the SFT show pages of 28 August 2005, 2 November 2005, 9 November 2005, 14 December 2005.",
+    "entrance_music": {
+     "verbatim": "\"Enter Sandman\" by Metallica"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2008-05-10",
+    "last_seen": "2008-08-31",
+    "role": "wrestler: Kyle Murphy",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-10.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-17.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-30.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2008-06-04.html; promotions/sft-strike-towers-1998/archive/chaos-theory-2008-08-31.html",
+    "note": "Named on the SFT show pages of 10 May 2008, 17 May 2008, 30 May 2008, 4 June 2008, 31 August 2008.",
+    "entrance_music": {
+     "verbatim": "\"Enter Sandman\" by Metallica"
+    }
    }
   ],
   "caption": "Kyle Murphy, in SFT; on SFT's cards of October and November 2001: loses to Mark Barnes and Ace and Orange Blossum (Six person Stable Cup match, 16 November 2001), beats Ian Wynn and Eliminator and ICON and Blade and Hardcore Jack (Over the top battle royal for the vacant SFT United States Title, 25 November 2001).",
@@ -2451,6 +2791,21 @@
     "note": "Named on the SFT show pages of 28 October 2001, 16 November 2001, 25 November 2001, 7 December 2001, 30 December 2001, 27 January 2002.",
     "entrance_music": {
      "verbatim": "Click Click Boom\" by Saliva"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-09-29",
+    "role": "wrestler: Fireball",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html; promotions/sft-strike-towers-1998/archive/holy-wars-2-chaos-versus-order-2002-09-29.html",
+    "note": "Named on the SFT show pages of 28 July 2002, 29 September 2002.",
+    "entrance_music": {
+     "verbatim": "Click Click Boom"
     }
    }
   ],
@@ -2621,6 +2976,66 @@
     "entrance_music": {
      "verbatim": "\"Mack Daddy\" by Sir Mix-a-Lot",
      "title": "Mack Daddy"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-09-29",
+    "role": "wrestler: Connor MacDaddy",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html; promotions/sft-strike-towers-1998/archive/holy-wars-2-chaos-versus-order-2002-09-29.html",
+    "note": "Named on the SFT show pages of 28 July 2002, 29 September 2002.",
+    "entrance_music": {
+     "verbatim": "Broken Man"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2004-03-28",
+    "last_seen": "2004-03-28",
+    "role": "wrestler: Connor MacDaddy",
+    "source": "promotions/sft-strike-towers-1998/archive/bittersweetness-2004-03-28.html",
+    "note": "Named on the SFT show pages of 28 March 2004.",
+    "entrance_music": {
+     "verbatim": "\"Got You By The Balls\" by AC/DC"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-08-28",
+    "role": "wrestler: Connor MacDaddy",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html",
+    "note": "Named on the SFT show pages of 28 August 2005.",
+    "entrance_music": {
+     "verbatim": "\"Mack Daddy\" by Sir Mix-a-lot"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2008-05-07",
+    "last_seen": "2008-08-31",
+    "role": "wrestler: Connor MacDaddy",
+    "source": "promotions/sft-strike-towers-1998/archive/wednesday-night-war-2008-05-07.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-10.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-17.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-05-30.html; promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2008-06-14.html; promotions/sft-strike-towers-1998/archive/chaos-theory-2008-08-31.html",
+    "note": "Named on the SFT show pages of 7 May 2008, 10 May 2008, 17 May 2008, 30 May 2008, 14 June 2008, 31 August 2008.",
+    "entrance_music": {
+     "verbatim": "\"Mack Daddy\" by Sir Mix-a-lot"
     }
    }
   ],
@@ -2904,7 +3319,7 @@
     "source": "promotions/sft-strike-towers-1998/archive/october-pain-2001-10-28.html; promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-11-02.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2001-11-21.html; promotions/sft-strike-towers-1998/archive/november-reign-2001-11-25.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2001-12-12.html; promotions/sft-strike-towers-1998/archive/friday-night-inferno-2001-12-14.html; promotions/sft-strike-towers-1998/archive/when-hell-freezes-over-2001-12-30.html; promotions/sft-strike-towers-1998/archive/from-the-ashes-of-the-past-2002-01-27.html",
     "note": "Named on the SFT show pages of 28 October 2001, 2 November 2001, 21 November 2001, 25 November 2001, 12 December 2001, 14 December 2001, 30 December 2001, 27 January 2002.",
     "entrance_music": {
-     "verbatim": "Enter Sandman by Metallica",
+     "verbatim": "\"Enter Sandman\" by Metallica",
      "title": "Enter Sandman",
      "artist": "Metallica"
     }
@@ -3058,6 +3473,21 @@
     "note": "Named on the SFT show pages of 28 October 2001, 16 November 2001, 17 November 2001, 25 November 2001, 7 December 2001, 27 January 2002.",
     "entrance_music": {
      "verbatim": "Shoots and Ladders\" by KoRn"
+    }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-08-28",
+    "last_seen": "2005-11-16",
+    "role": "wrestler: Shadow",
+    "source": "promotions/sft-strike-towers-1998/archive/genesis-2005-08-28.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-11-09.html; promotions/sft-strike-towers-1998/archive/wednesday-night-war-2005-11-16.html",
+    "note": "Named on the SFT show pages of 28 August 2005, 9 November 2005, 16 November 2005.",
+    "entrance_music": {
+     "verbatim": "\"Shoots and Ladders\" by Korn"
     }
    }
   ],
@@ -3803,6 +4233,27 @@
       "artist": "Saliva"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-01-23",
+    "last_seen": "2005-02-27",
+    "role": "wrestler: Christian Cage",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2005-01-23.html; promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html",
+    "note": "Named on the SFT show pages of 23 January 2005, 27 February 2005.",
+    "entrance_music": {
+     "verbatim": "“How we do” by Game feat. 50 cent"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Moment of Clarity\" by Jay Z",
+      "first_page": "/promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html"
+     }
+    ]
    }
   ],
   "caption": "Christian Cage, in SFT; on SFT's cards of December 2001 and January 2002: loses to Violator (SFT Hardcore Title match, 27 January 2002).",
@@ -4031,7 +4482,13 @@
     "entrance_music": {
      "verbatim": "“Wherever I May Roam”",
      "title": "Wherever I May Roam"
-    }
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"All About the Bejamins\"",
+      "first_page": "/promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html"
+     }
+    ]
    }
   ],
   "caption": "Mad Dogg, in SFT: Mad Dogg, SFT's President from December 2001, of the Immortal Outlawz and then of The Regulators; on SFT's cards of December 2001 and January 2002: beats Ace and Joe Gunn (Lethal Lottery tag team match, 27 January 2002).",
@@ -4239,6 +4696,21 @@
       "artist": "Jay-Z and Linkin Park"
      }
     ]
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-01-23",
+    "last_seen": "2005-02-27",
+    "role": "wrestler: Johnny Fierce",
+    "source": "promotions/sft-strike-towers-1998/archive/saturday-night-slaughter-2005-01-23.html; promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html",
+    "note": "Named on the SFT show pages of 23 January 2005, 27 February 2005.",
+    "entrance_music": {
+     "verbatim": "\"99 problems/Points of Authority Remix\" by Jay-Z and Linkin Park"
+    }
    }
   ],
   "caption": "Johnny Fierce, in SFT; on SFT's cards of December 2001 and January 2002: beats Violator and Big T and Joe Gunn (Four corners elimination match, 12 December 2001), loses to Iceman (Regular match, 18 December 2001).",
@@ -4989,6 +5461,21 @@
      "title": "Pollyanna Flower",
      "artist": "Alanis Morissette"
     }
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "referee"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2005-02-27",
+    "last_seen": "2005-02-27",
+    "role": "referee: Megan the Monster",
+    "source": "promotions/sft-strike-towers-1998/archive/body-count-iii-2005-02-27.html",
+    "note": "Named on the SFT show pages of 27 February 2005.",
+    "entrance_music": {
+     "verbatim": "‘Killer Queen’ by Queen"
+    }
    }
   ],
   "caption": "Megan the Monster, in SFT; on SFT's pay-per-view card of 27 October 2002: wins the vacant SFT Hardcore Title, pinning Ricochet and Gunz together after a dive through a table.",
@@ -5098,6 +5585,21 @@
     "role": "wrestler: Fugitive",
     "source": "promotions/sft-strike-towers-1998/archive/fallout-3-lottery-from-hell-2002-10-27.html",
     "note": "Named on the SFT show page of 27 October 2002."
+   },
+   {
+    "promotion": "sft-strike-towers-1998",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "2002-07-28",
+    "last_seen": "2002-07-28",
+    "role": "wrestler: Fugitive",
+    "source": "promotions/sft-strike-towers-1998/archive/winds-of-change-2002-07-28.html",
+    "note": "Named on the SFT show pages of 28 July 2002.",
+    "entrance_music": {
+     "verbatim": "Genocide by The Offspring"
+    }
    }
   ],
   "caption": "Fugitive, in SFT; on SFT's pay-per-view card of 27 October 2002: one of the three men on the Dangerous X side of the handicap match that beats Rico Smith.",

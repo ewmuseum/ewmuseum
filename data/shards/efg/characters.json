@@ -145,13 +145,21 @@
      "wrestler"
     ],
     "role": "wrestler: HOW owner Lee Best's son Michael Lee Best, four-time HOFC Champion, a Hall of Famer of the fed his father founded",
-    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/bio-mike-best.html; promotions/how-2009/archive/bio-eric-dane.html",
+    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/bio-mike-best.html; promotions/how-2009/archive/bio-eric-dane.html; promotions/how-2009/archive/refueled-ix-2019-11-22.html",
     "note": "The same character as this record's other tenure: EFG's record of Mike Best calls him an eight-time world champion and Hall of Famer at his own promotion; on EFG's own forum Mike Best himself says 'I'm a Hall of Famer BECAUSE of my in-ring performance. I've won eight HOW World Championships' (24 February 2015, promotions/efg/archive/efg-blood-ill-give-them-2015-02-23.html) and 'The worst wrestlers in HOW are better than you miserable fucks, and I have beaten them all' (24 February 2015, promotions/efg/archive/efg-youll-all-suffer-my-judgement-2015-02-22.html); HOW's own 2019 card bills Michael Lee Best, 'the son of HOW creator Lee Best', a Hall of Famer of December 2014 with twenty championship reigns who hung up his boots in April 2015.",
     "entrance_music": {
-     "verbatim": "“Power” by Kanye West",
-     "title": "Power",
-     "artist": "Kanye West"
-    }
+     "verbatim": "“Power” by Kanye West"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“The Best Around” by Joe Esposito",
+      "first_page": "/promotions/how-2009/archive/memory-lane-friday-night-chaos.html"
+     },
+     {
+      "verbatim": "“Personal Yeezus” by Depeche Mode ft. Kayne West",
+      "first_page": "/promotions/how-2009/archive/refueled-ix-2019-11-22.html"
+     }
+    ]
    }
   ]
  },
@@ -671,7 +679,7 @@
      "wrestler"
     ],
     "role": "wrestler: a Texas brawler of the Stevens family; by his bio a Hall of Famer (2021) and three-time World and ICON Champion",
-    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-scott-stevens.html",
+    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-scott-stevens.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html",
     "note": "Named on the HOFC, TV and HOTv histories and his own bio (entrance, moveset, strengths, weaknesses, accomplishments and family). The same character as this record's other tenure: EFG's served roster application (promotions/efg/archive/efg-roster-scott-stevens.html, 22 February 2015) gives 'Current EFed (if any): High Octane Wrestling', 'Character Name: Scott Stevens', 6'6\", 256 lbs, Houston, and HOW accolades of three ICON reigns, the LSD and Tag Team titles and the 2012 Rookie of the Year; HOW's own bio has the same height, weight and hometown, ICON Champion (3x) and Rookie of the Year (2012).",
     "entrance_music": {
      "verbatim": "“For Whom the Bell Tolls” by Metallica",
@@ -683,6 +691,10 @@
       "verbatim": "“Til I Collapse”",
       "first_page": "/promotions/how-2009/archive/may-19th-2015-war-games-2015-blaze-of-glory-the-battle-between-the-davidsons.html",
       "title": "Til I Collapse"
+     },
+     {
+      "verbatim": "“Ain’t No Rest for the Wicked” by Cage the Elephant",
+      "first_page": "/promotions/how-2009/archive/refueled-v-results-2019-06-28.html"
      }
     ]
    }
@@ -828,60 +840,6 @@
      "artist": "Solace"
     }
    }
-  ]
- },
- {
-  "id": "lord-raab-efg",
-  "type": "character",
-  "name": "Lord Raab",
-  "caption": "A masked German monster-heel managed by his own anger-management sponsor, entered representing three promotions at once.",
-  "caption_asof": {
-   "written": "2026-09-07",
-   "author": "ai",
-   "evidence": {
-    "tenures": 1,
-    "reigns": 0,
-    "appearances": 1,
-    "rps": 0,
-    "awards": 0,
-    "relationships": 0
-   }
-  },
-  "tenures": [
-   {
-    "promotion": "efg",
-    "roles": [
-     "wrestler"
-    ],
-    "first_seen": "2015-02-22",
-    "last_seen": "2015-04-09",
-    "source": "The entrant's own signup application, posted to EFG's own Battlemania sub-forum (2015-02-22), and the fed's own Final Point Tallies document (9 April 2015), both served. Billed as representing WEW, Indy SCW and 4CW in the entrant's own application.",
-    "entrance_music": {
-     "verbatim": "Monster by Skillet",
-     "title": "Monster",
-     "artist": "Skillet"
-    }
-   },
-   {
-    "promotion": "4cw",
-    "first_seen": "2015-01-28",
-    "last_seen": "2015-01-28",
-    "grade": "primary-source",
-    "roles": [
-     "wrestler"
-    ],
-    "role": "wrestler",
-    "source": "promotions/4cw/archive/4cw-winter-wasteland-028-2015-01-28.html",
-    "note": "Opened Winter Wasteland against Shane Borderland in an extreme match, superplexed him into a pile of folding chairs, won with a bridging German suplex and stamped on his neck past the bell.",
-    "entrance_music": {
-     "verbatim": "“Monster” by Skillet",
-     "title": "Monster",
-     "artist": "Skillet"
-    }
-   }
-  ],
-  "aka": [
-   "The Masked German Monster"
   ]
  },
  {

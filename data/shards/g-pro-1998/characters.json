@@ -12,18 +12,20 @@
     "grade": "primary-source",
     "first_seen": "1998-08",
     "last_seen": "1999-03-07",
-    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; promotions/g-pro-1998/archive/battlefield-1999-01-11.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-3.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-5.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-6.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-8.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-11.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-12.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-14.html",
+    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; promotions/g-pro-1998/archive/battlefield-1999-01-11.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-3.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-5.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-6.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-8.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-11.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-12.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-14.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-07-part-2.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-8.html",
     "entrance_music": {
-     "verbatim": "\"Come As You Are\" by Nirvana",
-     "title": "Come as You Are",
-     "artist": "Nirvana"
+     "verbatim": "\"Them\" by King Diamond"
     },
     "entrance_music_later": [
      {
-      "verbatim": "\"Them\" by King Diamond",
-      "first_page": "/promotions/g-pro-1998/archive/battlefield-1998-12-13.html",
-      "title": "Them",
-      "artist": "King Diamond"
+      "verbatim": "\"You Shook Me All Night Long\" by ACDC",
+      "first_page": "/promotions/g-pro-1998/archive/battlefield-1998-08-08.html"
+     },
+     {
+      "verbatim": "\"Come As You Are\" by Nirvana",
+      "title": "Come as You Are",
+      "artist": "Nirvana",
+      "first_page": "/promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html"
      },
      {
       "verbatim": "\"Hits from the Bong\" by Cypress Hill",
@@ -179,13 +181,19 @@
     "grade": "primary-source",
     "first_seen": "1998-08",
     "last_seen": "1999-02-28",
-    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; /promotions/g-pro-1998/archive/battlefield-1999-02-28-part-5.html",
+    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; /promotions/g-pro-1998/archive/battlefield-1999-02-28-part-5.html; /promotions/g-pro-1998/archive/battlefield-1998-08-29-part-4.html",
     "note": "Billed with his Daimyo stablemate Sho Satsuma as the promotion's new Combative Tag Team Champions on the 5 February 1999 newsletter, wrestling as a two-man pairing distinct from the full Daimyo trio.",
     "entrance_music": {
-     "verbatim": "\"Love Gun\" by KISS",
-     "title": "Love Gun",
-     "artist": "KISS"
-    }
+     "verbatim": "\"Kiss of Death\" by Dokken"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Love Gun\" by KISS",
+      "title": "Love Gun",
+      "artist": "KISS",
+      "first_page": "/promotions/g-pro-1998/archive/battlefield-1999-01-26-part-9.html"
+     }
+    ]
    },
    {
     "promotion": "emwc",
@@ -378,7 +386,10 @@
     "grade": "primary-source",
     "first_seen": "1998-08",
     "last_seen": "1998-08",
-    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html"
+    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-3.html",
+    "entrance_music": {
+     "verbatim": "\"Hail To The Chief\""
+    }
    }
   ],
   "caption": "Lost the Super-Middleweight Title tournament's opening round to Kabuki Master on the debut show.",
@@ -468,7 +479,10 @@
     "grade": "primary-source",
     "first_seen": "1998-08-21",
     "last_seen": "1998-09",
-    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html"
+    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html; /promotions/g-pro-1998/archive/battlefield-1998-08-22-part-6.html",
+    "entrance_music": {
+     "verbatim": "The theme from \"Halloween\""
+    }
    }
   ],
   "caption": "The first man eliminated from the scaffold battle royal for the inaugural Jisatsu Championship.",
@@ -498,7 +512,10 @@
     "grade": "primary-source",
     "first_seen": "1998-08-14",
     "last_seen": "1998-09",
-    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html"
+    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-4.html",
+    "entrance_music": {
+     "verbatim": "\"Sabbath Bloody Sabbath\" by Bruce Dickinson and Godspeed"
+    }
    }
   ],
   "caption": "Eliminated by Demon Boy Ishrinku from the scaffold battle royal for the inaugural Jisatsu Championship.",
@@ -528,7 +545,10 @@
     "grade": "primary-source",
     "first_seen": "1998-08-21",
     "last_seen": "1998-09",
-    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html"
+    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html; /promotions/g-pro-1998/archive/battlefield-1998-08-22-part-7.html",
+    "entrance_music": {
+     "verbatim": "The theme to Halloween"
+    }
    }
   ],
   "caption": "Competed in both Jisatsu title matches, eliminated from the first and disqualified from deciding the second with a board of nails.",
@@ -853,7 +873,7 @@
     "grade": "primary-source",
     "first_seen": "1998-08",
     "last_seen": "1999-05-02",
-    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-2.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-1.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-5.html",
+    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-2.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-1.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-5.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-5.html",
     "entrance_music": {
      "verbatim": "\"Killing in the Name\" by Rage Against the Machine",
      "title": "Killing in the Name",
@@ -862,7 +882,7 @@
     "entrance_music_later": [
      {
       "verbatim": "Pitchshifter's \"Genius\"",
-      "first_page": "/promotions/g-pro-1998/archive/battlefield-1998-08-29-part-8.html",
+      "first_page": "/promotions/g-pro-1998/archive/battlefield-1998-08-15-part-5.html",
       "title": "Genius",
       "artist": "Pitchshifter"
      },
@@ -1072,16 +1092,20 @@
      "wrestler"
     ],
     "grade": "primary-source",
-    "first_seen": "1998-09",
+    "first_seen": "1998-08",
     "last_seen": "1999-05-02",
-    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html; /promotions/g-pro-1998/archive/battlefield-1999-02-28-part-8.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-1.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-4.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-8.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-9.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-10.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-2.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-1.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-5.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-1.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-6.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-14.html",
+    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html; /promotions/g-pro-1998/archive/battlefield-1999-02-28-part-8.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-1.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-4.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-8.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-9.html; /promotions/g-pro-1998/archive/battlefield-1999-03-07-part-10.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1999-04-30-part-2.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-1.html; /promotions/g-pro-1998/archive/battlefield-1999-05-02-part-5.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-1.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-6.html; /promotions/g-pro-1998/archive/cold-blood-1999-02-07-part-14.html; promotions/g-pro-1998/archive/battlefield-1998-08-08.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-8.html",
     "entrance_music": {
-     "verbatim": "\"Love Phantom\" by B'z",
-     "title": "Love Phantom",
-     "artist": "B'z"
+     "verbatim": "\"Harvester of Sorrow\" by Metallica"
     },
     "note": "Wins the Super-Middleweight title from The Banshee in the ironman match of Cold Blood on 7 February 1999 (part 14), three falls to two, with the Wanizame Bomb '98 and the TORA Especiale.",
     "entrance_music_later": [
+     {
+      "verbatim": "\"Love Phantom\" by B'z",
+      "title": "Love Phantom",
+      "artist": "B'z",
+      "first_page": "/promotions/g-pro-1998/archive/battlefield-1999-01-31-part-7.html"
+     },
      {
       "verbatim": "\"Descent\" by Fear Factory",
       "title": "Descent",
@@ -1095,30 +1119,10 @@
     "roles": [
      "wrestler"
     ],
-    "grade": "primary-source",
     "first_seen": "1999-09-19",
     "last_seen": "1999-10-03",
-    "source": "The region's own weekly lineup bulletin, 19 September 1999."
-   },
-   {
-    "promotion": "g-pro-1998",
-    "roles": [
-     "wrestler"
-    ],
     "grade": "primary-source",
-    "first_seen": "1998-08",
-    "last_seen": "1998-09",
-    "source": "promotions/g-pro-1998/archive/battlefield-1998-08-08.html"
-   },
-   {
-    "promotion": "nwcj-1999",
-    "roles": [
-     "wrestler"
-    ],
-    "first_seen": "1999-09-26",
-    "last_seen": "1999-09-26",
-    "grade": "primary-source",
-    "source": "Happy Hour page: /promotions/nwcj-1999/archive/nwcj-sthh-1999-09-26-part-4.html",
+    "source": "Happy Hour page: /promotions/nwcj-1999/archive/nwcj-sthh-1999-09-26-part-4.html; The region's own weekly lineup bulletin, 19 September 1999.",
     "entrance_music": {
      "verbatim": "\"Tora Tora Tora\"",
      "title": "Tora Tora Tora"
@@ -1660,7 +1664,10 @@
     "grade": "primary-source",
     "first_seen": "1998-08-21",
     "last_seen": "1998-09",
-    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html"
+    "source": "promotions/g-pro-1998/archive/mini-supercard-1998-09-12.html; /promotions/g-pro-1998/archive/battlefield-1998-08-29-part-6.html",
+    "entrance_music": {
+     "verbatim": "theme from \"2001\""
+    }
    }
   ],
   "caption": "An undefeated wrestler whose contract was terminated after he struck the promotion's president with a chair the previous month.",
@@ -1965,7 +1972,10 @@
     "grade": "primary-source",
     "first_seen": "1998-08-21",
     "last_seen": "1998-10",
-    "source": "promotions/g-pro-1998/archive/battlefield-1998-10-03.html"
+    "source": "promotions/g-pro-1998/archive/battlefield-1998-10-03.html; /promotions/g-pro-1998/archive/battlefield-1998-08-29-part-4.html",
+    "entrance_music": {
+     "verbatim": "\"Back in Black\" by AC/DC"
+    }
    }
   ],
   "caption": "A wrestler beaten by Ozeki Shumasita by submission on Battlefield.",
@@ -2885,24 +2895,13 @@
     "roles": [
      "wrestler"
     ],
-    "source": "/promotions/g-pro-1998/archive/this-week-1-1998-08-13.html; /promotions/g-pro-1998/archive/luchamania-98-1998-12-06.html; /promotions/g-pro-1998/archive/battlefield-1998-12-13.html; /promotions/g-pro-1998/archive/battlefield-1999-01-11.html",
-    "note": "Is distracted by Ms. Miki's belongings during the search, and later takes a chair shot to the head from Trent Gunryo in the men's room.",
+    "source": "/promotions/g-pro-1998/archive/this-week-1-1998-08-13.html; /promotions/g-pro-1998/archive/luchamania-98-1998-12-06.html; /promotions/g-pro-1998/archive/battlefield-1998-12-13.html; /promotions/g-pro-1998/archive/battlefield-1999-01-11.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html",
+    "note": "Is distracted by Ms. Miki's belongings during the search, and later takes a chair shot to the head from Trent Gunryo in the men's room. Billed on Battle Stations of 14 August 1998 against Kashan Akuma, with the experience said to be on Akuma's side. On the Battlefield of 15 August he is the opponent of Akuma, who comes out as the parody \"Kabuki Krap\", knocks him over with a palm thrust, falls over the top rope onto him, and pins him after a Kamikaze Drop.",
     "entrance_music": {
      "verbatim": "\"Still Strokin\" by Clarence Carter",
      "title": "Still Strokin",
      "artist": "Clarence Carter"
     }
-   },
-   {
-    "promotion": "g-pro-1998",
-    "first_seen": "1998-08-14",
-    "last_seen": "1998-08-15",
-    "grade": "primary-source",
-    "roles": [
-     "wrestler"
-    ],
-    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html",
-    "note": "Billed on Battle Stations of 14 August 1998 against Kashan Akuma, with the experience said to be on Akuma's side. On the Battlefield of 15 August he is the opponent of Akuma, who comes out as the parody \"Kabuki Krap\", knocks him over with a palm thrust, falls over the top rope onto him, and pins him after a Kamikaze Drop."
    }
   ],
   "caption": "A Zokugun Sangai trainee who searches Ms. Miki's dressing room for Mr. Fletcher on 13 December 1998 and is flattened by Trent Gunryo's chair that night.",
@@ -4737,8 +4736,11 @@
     "roles": [
      "wrestler"
     ],
-    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-22-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html; /promotions/g-pro-1998/archive/battle-stations-1998-09-10-part-1.html",
-    "note": "Previewed on Battle Stations of 14 August 1998 as a G-Pro newcomer who has won the NEW Heavyweight title in the US, against Hakishi Takahashi on the Battlefield of 15 August; a taped interview in a car park has him complain that the camera crew are late, and Frazer Fury says his gaijin style will not help him. On 28 August he is the third man of the trio with Jason Storm and Brass Knuckles billed against International Brotherhood, and Wildcat Jim Lewis Jr. calls him the fifth best cruiserweight in the world. The roster of This Week issue 3 (2 September 1998) lists him as outgoing, contract expired."
+    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-22-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html; /promotions/g-pro-1998/archive/battle-stations-1998-09-10-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-3.html",
+    "note": "Previewed on Battle Stations of 14 August 1998 as a G-Pro newcomer who has won the NEW Heavyweight title in the US, against Hakishi Takahashi on the Battlefield of 15 August; a taped interview in a car park has him complain that the camera crew are late, and Frazer Fury says his gaijin style will not help him. On 28 August he is the third man of the trio with Jason Storm and Brass Knuckles billed against International Brotherhood, and Wildcat Jim Lewis Jr. calls him the fifth best cruiserweight in the world. The roster of This Week issue 3 (2 September 1998) lists him as outgoing, contract expired.",
+    "entrance_music": {
+     "verbatim": "\"Fire It Up\" by Busta Rhymes"
+    }
    }
   ],
   "caption": "An American heavyweight who likes to be called \"Uncensored\", billed as a former NEW Heavyweight champion on his first trip to the Orient, previewed against Hakishi Takahashi in August 1998 and listed as contract expired in the roster of 2 September 1998.",
@@ -4778,8 +4780,11 @@
     "roles": [
      "wrestler"
     ],
-    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html",
-    "note": "Previewed on Battle Stations of 14 August 1998 against \"Suicide\" Sid Snow in the battle of the jisatsu gaijin, with a taped interview in which he finds a sign advertising his debut torn down by the camera crew. On 28 August he is the power man of the trio with Jason Storm and Vinny Vitrone billed against International Brotherhood, and Simon McQuaid says he respects his reputation. The roster of This Week issue 3 (2 September 1998) lists him as outgoing, contract expired."
+    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-4.html",
+    "note": "Previewed on Battle Stations of 14 August 1998 against \"Suicide\" Sid Snow in the battle of the jisatsu gaijin, with a taped interview in which he finds a sign advertising his debut torn down by the camera crew. On 28 August he is the power man of the trio with Jason Storm and Vinny Vitrone billed against International Brotherhood, and Simon McQuaid says he respects his reputation. The roster of This Week issue 3 (2 September 1998) lists him as outgoing, contract expired.",
+    "entrance_music": {
+     "verbatim": "\"No Shelter\" by Rage Against the Machine"
+    }
    }
   ],
   "caption": "An American gaijin, well known from his career in the US, previewed to debut on the Battlefield of 15 August 1998 against \"Suicide\" Sid Snow in a jisatsu match, later billed in a trios match with Jason Storm and Vinny Vitrone and listed as contract expired on 2 September 1998.",
@@ -4821,8 +4826,11 @@
     "roles": [
      "wrestler"
     ],
-    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html",
-    "note": "Previewed on Battle Stations of 21 August 1998 in a rematch with Jason Storm, who beat him by submission the week before, with Sabre refusing to talk to G-Pro cameras and training in the gym instead. On 28 August he is billed against Sho Satsuma in a first round Heavyweight title tournament match, said to have failed to impress and struggled to adjust to the Japanese style. The roster of This Week issue 3 (2 September 1998) lists him as outgoing, released."
+    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-14-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-5.html; /promotions/g-pro-1998/archive/battlefield-1998-08-29-part-2.html",
+    "note": "Previewed on Battle Stations of 21 August 1998 in a rematch with Jason Storm, who beat him by submission the week before, with Sabre refusing to talk to G-Pro cameras and training in the gym instead. On 28 August he is billed against Sho Satsuma in a first round Heavyweight title tournament match, said to have failed to impress and struggled to adjust to the Japanese style. The roster of This Week issue 3 (2 September 1998) lists him as outgoing, released.",
+    "entrance_music": {
+     "verbatim": "\"Perfect Strangers\" By Deep Purple"
+    }
    }
   ],
   "caption": "A G-Pro heavyweight, one half of the Twilight Express, beaten by submission by Jason Storm and given a rematch on the Battlefield of 22 August 1998, then billed against Sho Satsuma in the first round of the Heavyweight title tournament; released by 2 September 1998.",
@@ -4855,8 +4863,11 @@
     "roles": [
      "wrestler"
     ],
-    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html; /promotions/g-pro-1998/archive/battle-stations-1998-09-10-part-1.html; /promotions/g-pro-1998/archive/this-week-4-1998-09-16.html; /promotions/g-pro-1998/archive/line-up-1998-09-29.html",
-    "note": "Previewed on Battle Stations of 21 August 1998 as making his G-Pro debut, billed against Chakushi Tenno and nicknamed \"KO\", with a taped interview with Jinsei Yakamotu. By Battle Stations of 10 September 1998 he is said to have lost clean in his last two outings to Kashan Akuma and The Banshee, is working out in his private gym in a taped interview, and is billed against Hassuru Danshigan on the special show of Friday 11 September."
+    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-21-part-1.html; /promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/recap-1998-09-02-part-1.html; /promotions/g-pro-1998/archive/this-week-3-1998-09-02.html; /promotions/g-pro-1998/archive/battle-stations-1998-09-10-part-1.html; /promotions/g-pro-1998/archive/this-week-4-1998-09-16.html; /promotions/g-pro-1998/archive/line-up-1998-09-29.html; /promotions/g-pro-1998/archive/battlefield-1998-08-22-part-2.html",
+    "note": "Previewed on Battle Stations of 21 August 1998 as making his G-Pro debut, billed against Chakushi Tenno and nicknamed \"KO\", with a taped interview with Jinsei Yakamotu. By Battle Stations of 10 September 1998 he is said to have lost clean in his last two outings to Kashan Akuma and The Banshee, is working out in his private gym in a taped interview, and is billed against Hassuru Danshigan on the special show of Friday 11 September.",
+    "entrance_music": {
+     "verbatim": "\"Panama\" by Van Halen"
+    }
    }
   ],
   "caption": "A young super-middleweight nicknamed \"KO\" who debuts in G-Pro in August 1998 with an impressive win, loses clean to Kashan Akuma and The Banshee, and is billed against Hassuru Danshigan on the special show previewed on 10 September 1998.",
@@ -5066,14 +5077,17 @@
   "tenures": [
    {
     "promotion": "g-pro-1998",
-    "first_seen": "1998-08-28",
+    "first_seen": "1998-08-15",
     "last_seen": "1998-08-28",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
-    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html",
-    "note": "In the third dark match before the Battlefield of 22 August 1998, recapped on Battle Stations of 28 August, he is pinned by Jinsei Shakanuzi after a tigerbomb and a Japanese slamdriver."
+    "source": "/promotions/g-pro-1998/archive/battle-stations-1998-08-28-part-1.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-7.html",
+    "note": "In the third dark match before the Battlefield of 22 August 1998, recapped on Battle Stations of 28 August, he is pinned by Jinsei Shakanuzi after a tigerbomb and a Japanese slamdriver.",
+    "entrance_music": {
+     "verbatim": "\"Perfect Strangers\" by Deep Purple"
+    }
    }
   ],
   "caption": "A masked American known simply as Gaijin, who looks rusty and is pinned by Jinsei Shakanuzi after a tigerbomb and a Japanese slamdriver in a dark match of 22 August 1998.",

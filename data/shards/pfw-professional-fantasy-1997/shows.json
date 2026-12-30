@@ -680,7 +680,8 @@
   "collection": "0148",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "Fargo Dome",
-  "city": "North Dakota"
+  "city": "North Dakota",
+  "venue_id": "fargo-dome"
  },
  {
   "id": "pfw-vengeance-1999-04-23",
@@ -716,7 +717,14 @@
   },
   "page": "/promotions/pfw-professional-fantasy-1997/archive/pfw-purple-haze-1999-05-28-part-2.html",
   "collection": "0148",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/pfw-professional-fantasy-1997/archive/pfw-purple-haze-1999-05-28-part-1.html",
+    "note": "Purple Haze 5/28/99, part 1 of 2, served whole."
+   }
+  ],
+  "venue": "Alamodome"
  },
  {
   "id": "pfw-hardcore-monday-1999-06-07",
@@ -730,7 +738,13 @@
   },
   "page": "/promotions/pfw-professional-fantasy-1997/archive/pfw-hardcore-monday-1999-06-07-hour-2.html",
   "collection": "0148",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/pfw-professional-fantasy-1997/archive/pfw-hardcore-monday-1999-06-07-hour-1.html",
+    "note": "Hardcore Monday 6/7/99, hour 1, served whole."
+   }
+  ]
  },
  {
   "id": "pfw-primetime-players-friday-night-1999-06-11",
@@ -874,6 +888,7 @@
     "source": "/promotions/pfw-professional-fantasy-1997/archive/pfw-hardcore-monday-1999-07-05-part-8.html",
     "note": "Hardcore Monday 7/5/99, part 8 of 8, served whole."
    }
-  ]
+  ],
+  "venue_id": "baltimore-arena"
  }
 ]

@@ -192,7 +192,15 @@ for (const [pg, row] of byPage) {
     // SECOND HALF (lane SRCHOLD2, 2026-12-14, same ruling): where the ruling withholds the URL alone (a machine-shaped
     // msg_id whose Groups url still carries the mailbox-shaped value), the entry keeps its id and its url becomes the
     // same house marker. ONE PREDICATE for both halves: the marker in the entry's msg_id or in its url.
-    const withheldSource = (row.sources || []).some((s) => s && ["msg_id", "url"].some((k) => typeof s[k] === "string" && s[k].trim() === "[detail withheld]"));
+    // hook c1003 (lane SRCLINK1, 2026-12-28): THE SAME, FOR AN ADDRESS THAT NEVER EXISTED. A Google Groups url
+    // built from the MESSAGE id, because the store held no thread id, opens nowhere; the fixer drops it and the house
+    // marker "[no public address]" stands in the entry's url, so the page renders "<newsgroup>, message <id>" with no
+    // link. source-link-present-total is a MIN ratchet, so without this line mending the 1,236 declared pages would
+    // itself turn the gate red. A mended page counts as PRESENT, exactly as a withheld one does, and never under
+    // source-link-missing-forward. Nothing else moves: the land-check twin (_c1003_noaddress) carries the narrow
+    // test -- the marker in the url and nothing else, the id and the newsgroup still there, the page on the declared
+    // list -- and refuses anything outside it.
+    const withheldSource = (row.sources || []).some((s) => s && ["msg_id", "url"].some((k) => typeof s[k] === "string" && (s[k].trim() === "[detail withheld]" || s[k].trim() === "[no public address]")));
     if (m && (/<a\s+href/i.test(m[1]) || withheldSource)) lawHit("source-link-present-total");
     if (m && !/<a\s+href/i.test(m[1]) && !noPublicSource && !withheldSource) {
       lawHit("source-link-missing-total");

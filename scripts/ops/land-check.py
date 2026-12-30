@@ -6018,7 +6018,15 @@ for _src, _r in _mints:
 _wave_wings = {r.get("id") for _s, r in _mints if r.get("id")}
 _held_wings = set(live)
 _served_nonstructured = []
-_GG = _lre.compile(r"^https://groups\.google\.com/g/[^/]+/c/[^/]+/m/[^/]+$")
+# ---- c1003 (hook c1003, lane SRCLINK1, 2026-12-28). NO /c/ SLOT THAT IS NOT A THREAD ID.
+# Google's own walk mints a thread id from [A-Za-z0-9_-], 11 or 12 characters (measured at HEAD: 30,750 sound
+# links, 24,062 of length 11 and 6,391 of 12). A Usenet MESSAGE id is never one. This pattern accepted any token
+# in the thread slot, so every build whose store held no thread id (the Giganews census, accession 0153, and the
+# other backups) wrote the message id there and the law set passed it: 1,229 served pages carry an address that
+# has never existed -- three were asked on 2026-12-28 and all three answered "The requested conversation cannot
+# be found." The one change is the /c/ segment; the /m/ segment is untouched, because a message id is what
+# belongs there. build-skeleton.py's _FB_GG is pinned to this line and takes the same change.
+_GG = _lre.compile(r"^https://groups\.google\.com/g/[^/]+/c/[A-Za-z0-9_-]{6,24}/m/[^/]+$")
 _WSPATH = _lre.compile(r"^(?:file:|/home/|/mnt/|\.{1,2}/)|(?:^|[/\"'\s])archive/(?:digests|usenet-retro|direct-collected|privacy|desk|collect-never-serve|geo-mirrors)/", _lre.I)
 try:
     _mdj = _lj.load(open(f"{_MUSEUM}/data/documents.json", encoding="utf-8")); _mdj = _mdj.get("documents", _mdj) if isinstance(_mdj, dict) else _mdj
@@ -6077,6 +6085,73 @@ def _d1020_withheld(_s):
     except Exception:
         return False
 # ---- end c1020
+# ---- c1003 (hook c1003, lane SRCLINK1, 2026-12-28). THE SOURCE LINKS EXCEPTION FOR AN ADDRESS THAT NEVER EXISTED.
+# THE FAULT: the url above was built from the MESSAGE id because the store held no thread id, so it opens nowhere.
+# scripts/fixers/fix-source-link-nonexistent.py drops it -- the house marker below stands in its place -- and the page
+# renders provenance-block.tpl's ROW source-newsgroup-nourl, "<newsgroup>, message <id>", the group and the id as plain
+# text, every word of it true. A dropped address that never existed is no lost source link.
+# THE EXCEPTION, NARROW, in D1020's shape and no wider: the marker in the url AND NOTHING ELSE, plus a newsgroup, plus
+# EITHER the posting's own message id OR a page named in the declared list. Anything else exempts nothing, and an
+# unreadable list exempts nothing (fails CLOSED), so every count blocks exactly as it blocks today.
+#   WHY "message id OR listed", and not both (the coordinator's ruling, 2026-12-28 05:40, after SRCLINK1V):
+#   * WITH a message id -- THE LAWFUL FORM FOR ANY NEW THREAD-LESS POSTING, on any page, listed or not. Until now a
+#     batch whose store holds no thread id had NO lawful form at all: the advice said "leave the url off", and a row
+#     with no url reds in all three tests below, so the only way to pass was to invent an address. That is how 1,251
+#     pages came to carry one. A new posting now declares the marker and renders the house's own template -- the group
+#     and the day, with the message id as text -- and lands.
+#   * WITHOUT one, only on a LISTED page -- the 22 rows of the mend that carry no msg_id key at all. RULED: their line
+#     gives the group and the day only, plainly, and they are mended, not skipped. Requiring msg_id here (the first
+#     cut did) left those 22 permanently red and permanently unmendable.
+# THE SECOND LIST, ops/source-link-placeholder.txt: 79 pages whose thread slot holds the bare placeholder "x" while a
+# sound message id stands in /m/. A DIFFERENT defect -- the address is recoverable, so the mend is to REPAIR the link,
+# not to unlink it -- and until it is repaired the law line below would red a wave that merely re-files one of them for
+# a fault it did not introduce. Naming them keeps that from happening, and ONLY that: the exception reaches a
+# placeholder address on a page of that list and nothing else, and a page leaves the list when it is repaired.
+_C1003_NO_ADDRESS = "[no public address]"
+def _c1003_read_list(_path):
+    """the first column of a c1003 list file, as a frozenset of page paths; never raises."""
+    try:
+        _o = set()
+        for _l in open(_path, encoding="utf-8"):
+            _l = _l.strip()
+            if _l and not _l.startswith("#"):
+                _o.add("/" + _l.split("\t")[0].lstrip("/"))
+        return frozenset(_o)
+    except Exception:
+        return frozenset()
+try:   # the museum root inside the f-string is read INSIDE the try too: an unreadable
+       # root may exempt nothing, but it may never stop the law set from running at all
+    _C1003_PAGES = _c1003_read_list(f"{_MUSEUM}/ops/source-link-nonexistent.txt")
+    _C1003_PLACEHOLDER = _c1003_read_list(f"{_MUSEUM}/ops/source-link-placeholder.txt")
+except Exception:
+    _C1003_PAGES = _C1003_PLACEHOLDER = frozenset()
+def _c1003_noaddress(_pg, _s):
+    """True when this source's public address never existed and the house's plain form stands in its place."""
+    try:
+        if not isinstance(_s, dict) or _s.get("kind") != "newsgroup":
+            return False
+        if str(_s.get("url") or "").strip() != _C1003_NO_ADDRESS:
+            return False
+        if not _s.get("newsgroup"):
+            return False
+        return bool(_s.get("msg_id")) or str(_pg or "") in _C1003_PAGES
+    except Exception:
+        return False
+def _c1003_placeholder(_pg, _s):
+    """True when this source carries a not-yet-repaired placeholder address on a page of the second list."""
+    try:
+        if not isinstance(_s, dict) or _s.get("kind") != "newsgroup":
+            return False
+        if str(_pg or "") not in _C1003_PLACEHOLDER:
+            return False
+        _m = _lre.match(r"^https://groups\.google\.com/g/([^/]+)/c/([^/]+)/m/([^/]+)$", str(_s.get("url") or ""))
+        return bool(_m) and not _lre.match(r"^[A-Za-z0-9_-]{6,24}$", _m.group(2))
+    except Exception:
+        return False
+def _c1003_ok(_pg, _s):
+    """either c1003 exception: the plain form in place of an address that never existed, or a listed placeholder."""
+    return _c1003_noaddress(_pg, _s) or _c1003_placeholder(_pg, _s)
+# ---- end c1003
 # ---- L-LIVESERVED (hook c814, lane LAWTWIN2, 2026-11-19) -------------------------------------------------------
 # THE TWIN of the gate's `live-site-served` ratchet (scripts/law-baseline.json, scope validate, max 0). CURATION
 # #dead-only-rule as amended v75/v98 + GAVELS 2026-08-26 THE LIVING-PRESERVATION CLAUSE: a living promotion IS
@@ -6272,6 +6347,7 @@ for _f in sorted(_lg.glob(f"{_WAVE}/delta/data/documents-append*.json")):
                 _prob("L-WSPATH", f"{_pg}: source url {_u[:80]!r} is a workshop file path, not a public source")
             if _c619_same(_pg, _s): continue   # hook c619: the live row's own newsgroup source is backfill, not forward
             if _d1020_withheld(_s): continue   # hook cNNN (D1020): a withheld message id is no lost source link
+            if _c1003_ok(_pg, _s): continue   # hook c1003: this address never existed, and the ruling covers this page
             if not _grandfathered and _s["kind"] == "newsgroup" and "/attach/" not in str(_s.get("url") or ""):  # 2026-09-21: post attachments (469 museum rows) carry the attachment URL, not a message URL
                 if not _s.get("msg_id"):
                     _prob("L-SRC", f"{_pg}: a newsgroup source carries no msg_id")
@@ -6718,6 +6794,321 @@ def _lch_stands(_cred, _served):
         if not _one or any(_served.startswith(_p) for _p in _one): return False
     return True
 # ---- end L-CREDIT-HANDLE-ALLOW builder (hook c369-lcredit-handle-allow)
+# ---- CREDLAW2 BEGIN (hook number to reserve at install; lane CREDLAW2, 2026-12-26; GAVELS D487b, D707; CARE-CARD 5, 6, 6.1a;
+# the CREDLAW order of lane CREDMEND2). L-CREDIT SEES EVERY CREDIT. Out of the story a real person
+# stands with first name and last initial. L-CREDIT read only "<handler label>: <Forename> <Surname>" on the raw line, and
+# on 25 and 26 December readers found about 500 full names at credits outside the story that it let through. This is the
+# SAME rule, in the same place, given five things (the coordinator's order, point 8), each read on the page's PLAIN text:
+#   (1) TAG-STRIPPING: tags removed, entities decoded; a <br> between forename and surname is crossed, every other block
+#       tag (p, div, li, tr, td, h1-6 ...) is a wall a name never crosses; a name inside a link is read as text.
+#   (2) AN OPTIONAL MIDDLE INITIAL after a credit label, and the label list of the order: written / directed / produced /
+#       edited / designed / created / founded / owned / booked / maintained / compiled / handled BY (separator optional),
+#       and producer(s), executive producer, co-producer, webmaster, contact, editor, site / web design(er) (separator
+#       required: "Contact Information" is no credit). A copyright line ("Copyright 2001 <name>", "(c) <name>") likewise.
+#   (3) A SIGN-OFF PASS over the last eight text lines of the body: a name alone, or after thanks / sincerely / regards /
+#       cheers / signing off / signed / source / by / from; never a speaker label (a colon after the name, ":: name ::").
+#   (4) A SURNAME AFTER A SHORTENED SPAN: <span class="name-shortened">First L.</span> followed, on the same line or the
+#       next, by a word that begins with L -- the surname the shortening missed. And any full name on the page whose
+#       forename and initial stand short on the same page is a name standing short elsewhere: always sure.
+#   (5) CONTENTS CONTEXT: under a heading Contents / In this issue / Staff / Credits / Masthead (40 lines), a line
+#       "by <name>" or "<item>: <name>" is a credit; under Credits it is sure, elsewhere sure only when the forename and
+#       initial stand short somewhere on the wing (live pages + this batch's), else a warning.
+# IT MUST NOT CRY WOLF (the detector alone was right once in sixteen). A finding of the NEW shapes BLOCKS only where the
+# shape is sure (a credit word, a copyright line, a sign-off word or the page's last text line, a Credits list, a name
+# standing short on the page) AND the name is none of: a character's or unit's billing (L-CREDIT-BILLING's forms, with
+# or without the middle initial), a promotion / company the data lists (hook c404's rows), a name an allow row reaching
+# the page serves whole (a public figure), a name billed or speaking on the page (a "vs" / "def." line, a speaker
+# label, a link to a character page, or three or more mentions: a person in the story). A company or an allowed name is
+# no finding at all; a billing and every other finding that is not sure is a WARNING line with a count, never a block
+# (a billing at an out-of-story shape is a person staged as themselves: a mending lane reads it; c238's deny rows still
+# decide it at the gate). The old handler-credit matches (_c981_credits) are yielded first and judged exactly as before
+# (new findings are judged before c238's billing line, so that line stays the old matches' own). Terms never printed.
+import html as _cl2_html, glob as _cl2_glob, time as _cl2_time
+_CL2_UP = "A-ZÀ-ÖØ-Þ"
+_CL2_LO = "a-zß-öø-ÿ"
+_CL2_CAP = rf"(?:Mc|Mac|O['’])?[{_CL2_UP}][{_CL2_LO}]{{1,15}}(?:[-'’][{_CL2_UP}]?[{_CL2_LO}]{{1,15}})?"
+def _cl2_name(_gap):
+    # a third capitalised word after the two ("Just B Cuz Productions", "Kick Ass Wrestling") makes a title, not a name
+    return rf"({_CL2_CAP}(?: [{_CL2_UP}]\.?)?{_gap}{_CL2_CAP})(?![{_CL2_UP}{_CL2_LO}0-9\x02])(?! [{_CL2_UP}0-9])"
+_CL2_NAME = _cl2_name(r"(?: | ?\x01 ?(?:\n ?)?)")   # (1) a <br> (\x01) between the two parts is crossed
+_CL2_NAME1 = _cl2_name(r" ")                                 # one text line only
+_CL2_BYLAB = r"(?i:written(?: and (?:directed|produced))?|directed|produced|edited|designed|created|founded|booked|maintained|compiled|handled) (?i:by)"
+_CL2_NOUNLAB = r"(?i:executive producers?|co-?producers?|producers?|webmaster|web ?master|contact|editor(?:-in-chief)?|site design(?:er)?|web ?design(?:er)?|source)"
+_CL2_END = r"(?=[ \t.,;!]*(?:$|[\x01\x04\n]))"   # the name closes its text line
+# a label's separator may cross the walls of a <dt>label</dt><dd>name</dd> pair (\x04), never other text; after a noun
+# label (source, contact, webmaster ...) the name must close its line ("Source: Google Groups, rec.sport..." is no credit)
+_CL2_LABEL_RE = _lre.compile(rf"(?<![{_CL2_UP}{_CL2_LO}]){_CL2_BYLAB}(?![-{_CL2_UP}{_CL2_LO}])")
+_CL2_NOUN_RE = _lre.compile(rf"(?<![{_CL2_UP}{_CL2_LO}]){_CL2_NOUNLAB}(?![-{_CL2_UP}{_CL2_LO}])")
+_CL2_MAILFROM_RE = _lre.compile(rf"(?m)^[ \t\x04]*From: ?\"? ?{_CL2_NAME1}")                       # a mail header's sender
+_CL2_BYLINE_RE = _lre.compile(rf"(?m)(?:^|(?<=[\x01\x04]))[^\n\x01\x04]{{0,40}}?\d{{4}}[ \t,.]*(?i:by) {_CL2_NAME1}{_CL2_END}")   # a dateline or dash byline closing its line
+_CL2_MIDINIT_RE = _lre.compile(rf"(?<![{_CL2_UP}{_CL2_LO}\x02])({_CL2_CAP} [{_CL2_UP}]\. {_CL2_CAP})(?![{_CL2_UP}{_CL2_LO}0-9\x02])")
+# a copyright line: the mark opens its line and the name (a year may follow) closes it
+_CL2_COPY_RE = _lre.compile(rf"(?m)(?:^|(?<=[\x01\x04])) ?(?i:copyright|©|\(c\)) ?(?:(?i:copyright|©|\(c\)) ?)?(?:\d{{4}}(?: ?[-–,/] ?\d{{2,4}})* ?,? ?)?(?i:by )?{_CL2_NAME1}(?= ?(?:,? ?\d{{4}})?[ \t.]*(?:$|[\x01\x04\n]))")
+_CL2_SIGNW = r"(?i:thanks(?: (?:again|for reading))?|thank you|sincerely|regards|best regards|cheers|peace(?: out)?|later|signing off|signed|yours(?: truly)?|source|by|from|written by|posted by)"
+_CL2_SIGN_RE = _lre.compile(rf"^[ \t\-–—~*_=>]*(?:({_CL2_SIGNW}) ?[,:!.\-–—]* ?)?{_CL2_NAME1}[ \t\-–—~*_.!,]*$")
+_CL2_HEAD_RE = _lre.compile(r"^[\W_]*((?i:(?:table of )?contents|in(?:side)? this issue|(?:the )?staff|credits|masthead))[\W_]*$")
+_CL2_TOCBY_RE = _lre.compile(rf"(?<![{_CL2_UP}{_CL2_LO}])(?i:by) {_CL2_NAME1}")
+_CL2_TOCITEM_RE = _lre.compile(rf"^[ \t\-*•]*[^:\n]{{1,40}}? ?[:\-–—] ?{_CL2_NAME1}[ \t.]*$")
+_CL2_SPAN_RE = _lre.compile(r'<span class="name-shortened">([^<]*)</span>')
+_CL2_SURN_RE = _lre.compile(rf"\x02([{_CL2_UP}][^\x03 ]*) ([{_CL2_UP}])\.\x03(?: (?=\S)| ?[\x01\n] ?(?=\S+[ \t.,]*(?:[\x01\n\x04]|$)))((?:Mc|Mac|O['’])?[{_CL2_UP}][{_CL2_LO}'’\-]{{2,}})(?![{_CL2_LO}])")   # same line, or alone on the next
+_CL2_BLOCK_RE = _lre.compile(r"(?i)</?(?:p|div|li|ul|ol|tr|td|th|table|thead|tbody|dd|dt|dl|h[1-6]|pre|blockquote|hr|center|section|article|header|footer|nav|form|option|select)\b[^>]*>")
+_CL2_BR_RE = _lre.compile(r"(?i)<br\b[^>]*>")
+_CL2_TAG_RE = _lre.compile(r"<[^>]*>")
+_CL2_STOP = frozenset("""the of and for in on at to a an with by from wrestling federation fed league championship title titles
+productions production entertainment alliance association organization promotion promotions company inc corp club team
+tag world national international united pro all new old great big black red blue white golden saint mr mrs ms dr sir
+ppv show card night fever monday tuesday wednesday thursday friday saturday sunday january february march april may june
+july august september october november december email mail contact page home news report staff members member president
+owner owners head booker commissioner champion champions heavyweight tournament hall fame web site website message board
+forum list rules rule match matches results result main event general manager director executive producer writer writers
+editor editors handler handlers real name written directed sincerely regards thanks thank best cheers yours dear hello hi
+hey welcome contents table issue volume number part chapter episode round season special edition online network radio
+television tv live tonight today weekly monthly daily times post press magazine newsletter column update updates final
+copyright rights reserved all-rights inside this that these those here there information info
+common crawl capture wayback machine recovered directly internet archive accession collection document
+corporation corp enterprises enterprise inc ltd llc group groups google yahoo usenet media studios studio
+software network god war major captain colonel sergeant lord lady king queen prince princess baron count doctor
+professor reverend powered sports song man co-owner multiple people hotmail
+""".split())
+_CL2_WING_SPANS = {}
+_CL2_SEGSPLIT = _lre.compile(r"[\x01\x04]")
+_CL2_SEP_RE = _lre.compile(r"[=\-*_~#+.]{3,}")
+_CL2_HEADQ = _lre.compile(r"(?i)contents|this[ \t]+issue|staff|credits|masthead")
+def _cl2_okname(_n):
+    _ws = _n.replace("\x01", " ").split()
+    return len(_ws) >= 2 and not any(_w.strip(".").lower() in _CL2_STOP for _w in _ws)
+def _cl2_plain(_h):
+    """the body's plain text, one line per raw line: shortened spans as \\x02X\\x03, <br> as \\x01, block tags as \\x04."""
+    _a = _h.find("<main"); _b = _h.rfind("</main>")
+    _a = _h.rfind("\n", 0, _a) + 1 if _a >= 0 else 0
+    _b = _b if _b > _a else len(_h)
+    _off = _h.count("\n", 0, _a)
+    _t = _CL2_SPAN_RE.sub(lambda _m: "\x02" + _m.group(1) + "\x03", _h[_a:_b])
+    _t = _CL2_BR_RE.sub(lambda _m: "\x01" + "\n" * _m.group(0).count("\n"), _t)
+    _t = _CL2_BLOCK_RE.sub(lambda _m: "\x04" + "\n" * _m.group(0).count("\n"), _t)
+    _t = _CL2_TAG_RE.sub(lambda _m: "\n" * _m.group(0).count("\n"), _t)
+    _t = _cl2_html.unescape(_t)
+    _t = _CL2_WS.sub(" ", _t)
+    _t = _CL2_WALLS.sub("\x04", _t)
+    return _t, _off
+class _CL2F:
+    """one finding of the new shapes, shaped like the match object L-CREDIT's carve-outs read (group(1) is the name)"""
+    __slots__ = ("_n", "kind", "line", "sure", "why")
+    def __init__(self, _n, _kind, _line, _sure): self._n, self.kind, self.line, self.sure , self.why = " ".join(_n.replace("\x01", " ").split()), _kind, _line, _sure, ""
+    def group(self, _i=0): return self._n
+def _cl2_wing_spans(_wing):
+    """(forename, initial) pairs standing short anywhere on the wing: its live pages and this batch's own"""
+    if _wing not in _CL2_WING_SPANS:
+        _s = set()
+        for _f in _cl2_glob.glob(f"{_MUSEUM}/promotions/{_wing}/**/*.html", recursive=True) + _cl2_glob.glob(f"{_WAVE}/delta/promotions/{_wing}/**/*.html", recursive=True):
+            try: _tx = open(_f, encoding="utf-8", errors="replace").read()
+            except Exception: continue
+            if "name-shortened" not in _tx: continue
+            for _sp in _CL2_SPAN_RE.findall(_tx):
+                _w = _cl2_html.unescape(_sp).split()
+                if len(_w) == 2 and _lre.fullmatch(r"[A-Z]\.", _w[1]): _s.add((_w[0], _w[1][0]))
+        _CL2_WING_SPANS[_wing] = _s
+    return _CL2_WING_SPANS[_wing]
+_CL2_ENDQ = _lre.compile(r"[ .,;!]{0,40}(?:$|[\x01\x04\n])")
+_CL2_HDR_RE = _lre.compile(r"(?im)^[ \t\x04]*(?:date|subject|sent|newsgroups|reply-to|message-id|organization|x-sender)[ \t]*:")
+def _cl2_opens(_t, _p):
+    """True when only blanks, bullets or wall marks stand between the line's start and position _p"""
+    _a = max(_t.rfind("\n", 0, _p), _t.rfind("\x01", 0, _p), _t.rfind("\x04", 0, _p)) + 1
+    return not _t[_a:_p].strip(" \t*-\u2022>#=~_")
+_CL2_WS = _lre.compile(r"[ \t\u00a0\r\f\v]+")
+_CL2_WALLS = _lre.compile(r"\x04(?: ?\x04)+")
+_CL2_SEPS = ":=-\u2013\u2014|"
+_CL2_CUT = [False]          # the page was not read to the end (the bound below)
+_CL2_T0 = [0.0]             # when this page's new part began (finder and verdicts share the bound)
+_CL2_VC = {}                # this page's verdicts, one per name and shape
+_CL2_BOUND_S, _CL2_WINDOW, _CL2_MAXF = 2.0, 400, 300
+def _cl2_after_label(_t, _p, _noun):
+    """where the name may start after a label ending at _p: blanks, separators and walls read by a plain loop over at
+    most _CL2_WINDOW characters; a line break only right after a separator or a wall. A noun label needs a separator or
+    a <dt>/<dd> pair (two walls). None when no name can start there."""
+    _end = min(len(_t), _p + _CL2_WINDOW); _q = _p; _seps = _walls = 0; _after = False
+    while _q < _end:
+        _c = _t[_q]
+        if _c == " ": pass
+        elif _c in _CL2_SEPS: _seps += 1; _after = True
+        elif _c == "\x04": _walls += 1; _after = True
+        elif _c == "\n":
+            if not _after: return None
+            _after = False
+        else: break
+        _q += 1
+    if _q >= _end or (_noun and not (_seps or _walls >= 2)): return None
+    return _q
+_CL2_NAME_AT = _lre.compile(_CL2_NAME)
+def _cl2_credits(_h, _wing=None):
+    """L-CREDIT's credits: the handler matches of _c981_credits first (unchanged), then the five new shapes (_CL2F)"""
+    _seen = set()
+    for _m in _c981_credits(_h):
+        _seen.add((" ".join(_m.group(1).split()).lower(), _h.count("\n", 0, _m.start(1)) + 1))
+        yield _m
+    _hint = ("name-shortened" in _h) or _lre.search(r"(?i)by\b|producer|webmaster|contact|editor|design|copyright|©|&copy;|\(c\)|contents|this issue|staff|credits|masthead", _h)
+    _CL2_CUT[0] = False
+    _t0 = _CL2_T0[0] = _cl2_time.monotonic(); _CL2_VC.clear()
+    def _late():   # the bound: two seconds a page for the new part, then one line and on
+        if not _CL2_CUT[0] and (_cl2_time.monotonic() - _t0 > _CL2_BOUND_S or len(_out) >= _CL2_MAXF): _CL2_CUT[0] = True
+        return _CL2_CUT[0]
+    _out = []
+    _t, _off = _cl2_plain(_h)
+    _lines = _t.split("\n")
+    _spans, _spanlines = set(), {}
+    for _spm in _lre.finditer(r"\x02([^\x03]*)\x03", _t):
+        _w = _spm.group(1).split()
+        if len(_w) == 2 and _lre.fullmatch(r"[A-Z]\.", _w[1]):
+            _spans.add((_w[0], _w[1][0])); _spanlines.setdefault((_w[0], _w[1][0]), []).append(_off + _t.count("\n", 0, _spm.start()) + 1)
+    def _add(_n, _kind, _ln, _sure):
+        if not _cl2_okname(_n): return
+        _k = (" ".join(_n.replace("\x01", " ").split()).lower(), _ln)
+        if _k in _seen: return
+        _seen.add(_k)
+        _w = _n.replace("\x01", " ").split()
+        if not _sure and _kind not in ("span-surname", "short-elsewhere") and (_w[0], _w[-1][0]) in _spans: _sure = True   # (4) a name standing short elsewhere on the page
+        _out.append(_CL2F(_n, _kind, _ln, _sure))
+    def _lno(_pos): return _off + _t.count("\n", 0, _pos) + 1
+    if _hint:
+        for _noun, _rx in ((False, _CL2_LABEL_RE), (True, _CL2_NOUN_RE)):   # (1)+(2) a credit word, an optional middle initial
+            for _lm in _rx.finditer(_t):
+                if _late(): break
+                _q = _cl2_after_label(_t, _lm.end(), _noun)
+                if _q is None: continue
+                _m = _CL2_NAME_AT.match(_t, _q, min(len(_t), _q + 120))
+                if not _m: continue
+                _closes = bool(_CL2_ENDQ.match(_t, _m.end(1)))
+                if _noun and not _closes: continue   # after a noun label the name closes its line
+                _sure = _cl2_opens(_t, _lm.start()) and (not _noun or not _lm.group(0).lower().startswith("source")) and (_noun or _closes)
+                _add(_m.group(1), "label", _lno(_m.start(1)), _sure)
+        for _m in _CL2_COPY_RE.finditer(_t):                           # (2) a copyright line
+            if _late(): break
+            if _lre.search(r"(?i)powered[ \t]+by", _t[max(0, _m.start() - 200):_m.start()]): continue   # a program maker's own mark
+            _add(_m.group(1), "copyright", _lno(_m.start(1)), True)
+        for _m in _CL2_MAILFROM_RE.finditer(_t):   # (2) a mail header's sender: sure in a real header block and quoted ("First Last" <...>); an unquoted display name is a handle as often: a warning
+            if _late(): break
+            _ls = _lno(_m.start(1)) - _off - 1
+            _add(_m.group(1), "mail-from", _ls + _off + 1, bool(_CL2_HDR_RE.search("\n".join(_lines[max(0, _ls - 3):_ls + 4]))) and _t[_m.start():_m.start(1)].rstrip().endswith("\""))
+        for _m in _CL2_BYLINE_RE.finditer(_t):                         # (2) a dateline / dash byline
+            if _late(): break
+            _add(_m.group(1), "byline", _lno(_m.start(1)), True)
+        for _m in _CL2_SURN_RE.finditer(_t):                           # (4) the surname after a shortened span
+            if _late(): break
+            if _m.group(3).lower() not in _CL2_STOP and _m.group(3)[0] == _m.group(2):
+                _add(_m.group(1) + " " + _m.group(3), "span-surname", _lno(_m.start(3)), False)
+        for _fn, _ini in sorted(_spans):                               # (4) the whole name elsewhere on the page
+            if _late(): break
+            for _m in _lre.finditer(rf"(?<![{_CL2_UP}{_CL2_LO}\x02]){_lre.escape(_fn)}(?: [{_CL2_UP}]\.?)?(?: | ?\x01 ?(?:\n ?)?)((?:Mc|Mac|O['’])?{_ini}[{_CL2_LO}'’\-]{{1,20}})(?![{_CL2_UP}{_CL2_LO}])", _t):
+                if _late(): break
+                if _m.group(1).lower() not in _CL2_STOP:
+                    _ln0 = _lno(_m.start())
+                    _a = max(_t.rfind("\n", 0, _m.start()), _t.rfind("\x01", 0, _m.start()), _t.rfind("\x04", 0, _m.start())) + 1
+                    _listy = _m.start() - _a < 80 and bool(_CL2_ENDQ.match(_t, _m.end()))
+                    _near = any(abs(_x - _ln0) <= 5 for _x in _spanlines.get((_fn, _ini), ()))
+                    _add(_m.group(0), "short-elsewhere", _ln0, _listy or _near)
+        for _m in _CL2_MIDINIT_RE.finditer(_t):                        # (2) a middle initial anywhere: a warning unless sure
+            if _late(): break
+            _add(_m.group(1), "middle-initial", _lno(_m.start(1)), False)
+    _segs = [(_i, _sg.strip()) for _i, _ln in enumerate(_lines) for _sg in _CL2_SEGSPLIT.split(_ln) if _sg.strip()]
+    if _hint and not _late() and _CL2_HEADQ.search(_t):
+        _head, _until = None, -1                                        # (5) contents / staff / credits context
+        for _i, _sg in _segs:
+            if _late(): break
+            _hm = _CL2_HEAD_RE.match(_sg)
+            if _hm and len(_sg) < 40:
+                _head, _until = _hm.group(1).lower(), _i + 40; continue
+            if _i > _until or "\x02" in _sg: continue
+            _mm = _CL2_TOCBY_RE.search(_sg) or _CL2_TOCITEM_RE.match(_sg)
+            if not _mm: continue
+            _n = _mm.group(1); _w = _n.split()
+            _sure = bool(_wing) and (_w[0], _w[-1][0]) in _cl2_wing_spans(_wing)
+            _add(_n, "contents", _off + _i + 1, _sure)
+    # (3) the sign-off pass: the last eight text lines of the body, and the three above every separator line (===, ---)
+    _sep = lambda _s: bool(_CL2_SEP_RE.fullmatch(_s.replace(" ", "")))
+    _cand = set(range(max(0, len(_segs) - 8), len(_segs)))
+    for _j, (_i, _sg) in enumerate(_segs):
+        if _sg[0] in "=-*_~#+." and _sep(_sg): _cand.update(range(max(0, _j - 3), _j))
+    for _j in sorted(_cand):
+        if _late(): break
+        _i, _sg = _segs[_j]
+        if len(_sg) > 60 or "\x02" in _sg: continue
+        _m = _CL2_SIGN_RE.match(_sg)
+        if not _m: continue
+        _nxt = _segs[_j + 1][1] if _j + 1 < len(_segs) else ""
+        # sure: a sign-off word, the body's last text line, or a copyright line next; a name alone above a separator is
+        # a warning (card lines and titles stand there too: wave proof, 2026-12-26)
+        _sure = bool(_m.group(1)) and _m.group(1).lower() != "from"
+        _add(_m.group(2), "sign-off", _off + _i + 1, _sure)
+    for _f in _out: yield _f
+# the names the new shapes never refuse: companies (hook c404's rows) and names an allow row reaching the page serves whole
+_CL2_ALLOW, _CL2_ERR = {}, None
+try:
+    for _cl2_lf in [f"{A}/privacy/redaction-ledger.tsv"] + sorted(_lg.glob(f"{A}/privacy/ledger-pending/*.tsv")) + [f"{_WAVE}/privacy-fragment.tsv"]:
+        if not _lo.path.isfile(_cl2_lf): continue
+        for _cl2_l in open(_cl2_lf, encoding="utf-8", errors="replace"):
+            if _cl2_l.startswith("#") or not _cl2_l.strip(): continue
+            _cl2_c = _cl2_l.rstrip("\n").split("\t")
+            if len(_cl2_c) < 3 or _c346_base(_cl2_c[2]) != "allow" or len(_cl2_c[0].split()) < 2: continue
+            _CL2_ALLOW.setdefault(_lcb_norm(_cl2_c[0]), []).append(_c426_scope_alias([_p.strip().lstrip("/") for _p in (_cl2_c[3] if len(_cl2_c) > 3 else "").split(",") if _p.strip()]))
+except Exception as _cl2_e:
+    _CL2_ALLOW, _CL2_ERR = {}, type(_cl2_e).__name__
+    print(f"   note L-CREDIT (CREDLAW2): the allow-row read failed ({_CL2_ERR}); no new-shape credit is refused this run, each is a warning")
+_CL2_CO = None
+_CL2_TXC = [None, ""]
+_CL2_FN = {}
+# ROUND 2 (the coordinator, 2026-12-26 05:33): a shape BLOCKS only where it was right at least nineteen times in twenty on
+# the live site. All 87 sure findings of the live run were read (NOTES.txt, ROUND 2): short-elsewhere 25 true / 16 false,
+# label 4 / 16 (handles: "Created by: <handle>" ten times, companies, a story's newspaper), mail-from 4 / 4, sign-off
+# 4 / 1 (+2 unsure), byline 4 / 1 (+4 unsure), copyright 0 / 1. No shape reaches 19 in 20, so none blocks: every new
+# finding is one warning line per page. A shape enters this set only on a new reading of at least twenty, 19 true.
+_CL2_BLOCKING = frozenset()
+def _cl2_verdict(_f, _h, _sv):
+    """the bounded, per-page-cached verdict (_cl2_verdict1 below)"""
+    _k = (_lcb_norm(_f.group(1)), _f.kind, bool(_f.sure))
+    if _k in _CL2_VC:
+        _f.why = _CL2_VC[_k][1]; return _CL2_VC[_k][0]
+    if _cl2_time.monotonic() - _CL2_T0[0] > _CL2_BOUND_S:   # past the bound: a warning, unjudged, and the page's one line
+        _CL2_CUT[0] = True; _f.why = "bound"; return False
+    _v = _cl2_verdict1(_f, _h, _sv); _CL2_VC[_k] = (_v, _f.why)
+    return _v
+def _cl2_verdict1(_f, _h, _sv):
+    """None: no finding (a billing, a company, an allowed name); False: a warning; True: L-CREDIT refuses."""
+    global _CL2_CO
+    _n = _f.group(1); _w = _n.split()
+    _forms = {_lcb_norm(_n), _lcb_norm(f"{_w[0]} {_w[-1]}")}
+    if any(_lcb_stands(_x, _sv) for _x in _forms): _f.why = "billing"; return False        # a character's billing: a warning, never a block
+    if not _CL2_FN:   # a billing misspelt on the page ("Dougla" for "Douglas"): same forename, one surname begins the other
+        for _k in _LCB_FORMS:
+            _kw = _k.split()
+            if len(_kw) >= 2: _CL2_FN.setdefault(_kw[0], set()).add(_kw[-1])
+        _CL2_FN.setdefault("", set())
+    _s = _w[-1].lower()
+    if len(_s) >= 4 and any(_x != _s and len(_x) >= 4 and (_x.startswith(_s) or _s.startswith(_x)) for _x in _CL2_FN.get(_w[0].lower(), ())): _f.why = "billing"; return False
+    if _CL2_CO is None:
+        try: _CL2_CO = {_lcb_norm(_x) for _r, _fs in _c404_rows() for _x in _fs}
+        except Exception: _CL2_CO = set()
+    if _forms & _CL2_CO: return None
+    for _x in _forms:
+        for _sc in _CL2_ALLOW.get(_x, []):
+            if not _sc or any(_sv.startswith(_p) for _p in _sc): return None
+    if _CL2_TXC[0] is not _h: _CL2_TXC[:] = [_h, _cl2_html.unescape(_CL2_TAG_RE.sub(" ", _h))]
+    _tx = _CL2_TXC[1]
+    _nre = _lre.escape(_w[0]) + r"(?:[ \t]+[A-Z]\.?)?\s+" + _lre.escape(_w[-1])
+    _hits = _lre.findall(rf"(?<![A-Za-z]){_nre}(?![a-z])", _tx)
+    # a person in the story: three or more mentions (for the loose shapes only; a credit word or a shortened name is judged)
+    if len(_hits) >= 3 and _f.kind in ("middle-initial", "contents", "sign-off"): _f.why = "mentions"; return False   # a credit shape repeats a writer's name: not counted there
+    # a name the page shortens elsewhere: a same-forename-and-initial story name mentioned four or more times is a story
+    # person (a wrestler sharing the shortened handler's forename and initial), unless a credit list stands above it
+    if _f.kind == "short-elsewhere" and len(_hits) >= 4 and not _lre.search(r"(?i)\b(?:written|edited|produced|booked|compiled)\s+by\b|\bcredits\b",
+            _CL2_TAG_RE.sub(" ", "\n".join(_h.split("\n")[max(0, _f.line - 41):_f.line]))): _f.why = "mentions"; return False
+    # billed: the name stands right beside vs / versus / def. / defeated / pinned on the page (a match line)
+    _bl = r"(?:\bvs\.?|\bversus|\bdef(?:eated|\.)|\bpinned)"
+    if _lre.search(rf"(?i:{_bl})[ \t]+{_nre}(?![a-z])|(?<![A-Za-z]){_nre}[ \t]+(?i:{_bl})", _tx): _f.why = "billed"; return False
+    if _lre.search(rf"(?m)^[\W_]*{_nre}[\W_]*:|::[ \t]*{_nre}[ \t]*::", _tx): _f.why = "speaker"; return False   # a speaker label
+    if _lre.search(rf"<a\b[^>]{{0,300}}/(?:characters|units)/[^>]{{0,300}}>\s{{0,20}}{_nre}\s{{0,20}}</a>", _h): _f.why = "charlink"; return False
+    if _CL2_ERR: return False
+    _f.why = "sure" if _f.sure else "shape"; return bool(_f.sure)
+# ---- end CREDLAW2 (L-CREDIT sees every credit)
 
 # hook c208 (the Janitor's D480, 2026-10-09: "(a) plain rename"): the three proximity tests below ask only "is this
 # line already marked", so they read any marker wording -- the two D480 forms and, for the transition, the older eight.
@@ -6800,7 +7191,8 @@ for _pgf in sorted(_lg.glob(f"{_WAVE}/delta/promotions/*/**/*.html", recursive=T
         if _lre.search(r"@(?:[a-z0-9.-]*\.)?deja(?:news)?\.com\b|@(?:nnrp|nntp|news)[a-z0-9.-]*\.", _m.group(0), _lre.I): continue  # netnews posting host = a message-id fragment, machinery (coordinator 2026-09-19)
         if _c404_placeholder_mail(_m.group(0)): continue   # hook c404: a placeholder local part (yourname@...) is nobody's address
         _prob("L-CONTACT", f"{_r2}: an unredacted e-mail address ({_c222_lab(_m.group(0))}) on a served page")
-    for _m in _c981_credits(_h):   # hook c981
+    _cl2_warn = []
+    for _m in _cl2_credits(_h, _r2.split("/")[2] if _r2.startswith("delta/promotions/") else None):   # hook c981; CREDLAW2: + the five new shapes
         # 2026-09-22 (PURE-ROSTER): "The Don" is a handle (an article + a word), not a forename + surname — v74's credit rule reaches a person's name
         if _m.group(1).split()[0] in ("The", "A", "An"): continue
         # a memorial-wall name is NEVER redacted (CURATION #privacy, v74), in full or as forename + surname ("Sean Williams" for
@@ -6816,6 +7208,12 @@ for _pgf in sorted(_lg.glob(f"{_WAVE}/delta/promotions/*/**/*.html", recursive=T
             elif _cn not in _frag_text:
                 _prob("L-MEM", f"{_r2}: a handler credit names the memorial subject {_cn!r} with no row for it in this wave's ledger fragment — a memorial name serves by an explicit allow, never by silence")
             continue
+        if isinstance(_m, _CL2F):   # CREDLAW2: a new shape refuses only where its shape is in _CL2_BLOCKING and shape and name are sure; else a warning
+            _cl2_v = _cl2_verdict(_m, _h, _lo.path.relpath(_pgf, f"{_WAVE}/delta"))
+            if _cl2_v is None: continue
+            if not _cl2_v or _m.kind not in _CL2_BLOCKING: _cl2_warn.append((_m.line, _m.kind, bool(_cl2_v))); continue
+            _prob("L-CREDIT", f"{_r2}: line {_m.line}: a credit outside the story names a person in full ({_c222_lab(_m.group(1))}; shape {_m.kind}) — out of the story a real person stands as first name and last initial (CURATION v74; GAVELS D487b, D707)")
+            continue
         # hook c238-lcredit-billing-carveout: a credit that IS a character's/unit's billing stands unless a deny reaches it
         _lcb_id = _lcb_stands(_m.group(1), _lo.path.relpath(_pgf, f"{_WAVE}/delta"))
         if _lcb_id:
@@ -6828,6 +7226,11 @@ for _pgf in sorted(_lg.glob(f"{_WAVE}/delta/promotions/*/**/*.html", recursive=T
             print(f"   L-CREDIT-HANDLE-ALLOW: {_r2}: the credit ({_c222_lab(_m.group(1))}) is a plain handle under a page-scoped handle allow and stands (CURATION v74, v135 (b)); no deny reaches it")
             continue
         _prob("L-CREDIT", f"{_r2}: an out-of-character handler credit naming a person ({_c222_lab(_m.group(1))}) — the persona serves, the credit redacts (CURATION v74)")
+    if _CL2_CUT[0]:   # CREDLAW2: the bound (2 s or 300 findings a page) stopped the new shapes on this page
+        print(f"   L-CREDIT: {_r2}: page not read to the end (CREDLAW2 bound: 2 s or 300 findings a page); the old handler credits were read whole")
+    if _cl2_warn:   # CREDLAW2: ONE line per page, the ordinals of its places (line, shape; * = sure in shape and name); never a block
+        _cl2_wl = sorted(set(_cl2_warn))
+        print(f"   L-CREDIT warning (no block, CREDLAW2): {_r2}: {len(_cl2_wl)} place(s) where a credit may name a person in full, each answered line by line in OWED.tsv: " + ", ".join(f"line {_a} {_b}{'*' if _c else ''}" for _a, _b, _c in _cl2_wl))
     # 2026-09-20 (NJPW): a path named for the FEDERATION itself (geocities.com/neo_japan for NeoJapan Puroresu) is the fed's own
     # address, not a person's login — the slug rider reaches personal account names only. The wing's own id/name/full_name/aka decide.
     def _fed_brand_ok(_url, _wing, _page=None):
@@ -6935,6 +7338,7 @@ for _f in sorted(_lg.glob(f"{_WAVE}/delta/data/documents-append*.json")):
         if _museum_doc_rows.get(_r.get("page")) == _r: continue  # 2026-09-21: a corrected copy of an already-served page carries the museum's own grandfathered row
         if str(_r.get("collection")) in _private_lots and not any(isinstance(_s, dict) and _s.get("url") for _s in (_r.get("sources") or [])): continue  # no public source to link
         if any(_d1020_withheld(_s) for _s in (_r.get("sources") or [])): continue  # hook cNNN (D1020): the link is withheld by ruling, not lost
+        if any(_c1003_ok(_r.get("page"), _s) for _s in (_r.get("sources") or [])): continue  # hook c1003: no such address ever existed
         (_unlinked_fwd if str(_r.get("served_since") or "") >= "2026-09-08" else _unlinked_old).append(_r.get("page"))
 if _unlinked_fwd:
     _prob("L-SRC", f"{len(_unlinked_fwd)} served page(s) carry a provenance Source line with no link, served on or after 2026-09-08 — the SOURCE LINKS gavel is a FORWARD rule: e.g. {', '.join(_unlinked_fwd[:4])}")
@@ -8475,6 +8879,42 @@ elif _FR_FILES:
 # is skipped (its own land-check reports it); if the scan itself fails, the block says so and holds the wave.
 _C291_AFR = f"{_MUSEUM}/scripts/fixers/add-frontier-rows.py"
 _C291_NAMES = ("frontier-new-rows.json", "frontier-rows.json", "frontier-leads-append.json")
+# DOORADDR1 round 3, 2026-12-25. THE DUPLICATE TEST IS THE DOOR'S OWN, BY IMPORT, AND NOT A COPY.
+# This block judged a frontier-rows.json row with `_nm.lower() in _c291_names or url in _c291_urls`
+# -- a line-for-line copy of add-frontier-rows.py's dedupe as it stood in October. On 2026-12-25 the
+# door learned that a row whose NAME is listed but whose ADDRESS is not is never "already there"
+# (it becomes a correction on the listed row, or a listing of its own), and that an address standing
+# on a WING is held and never a lead. The copy here did not learn it, so the landing check said
+# "already on file, skipped" for rows the door now lands -- the two no longer agreed about what a
+# frontier row does, which is the one thing this hook exists to tell a wave.
+# The door cannot be imported: reading it writes data/frontier.json. So the test both must obey
+# lives in scripts/fixers/door_keys.py, which does nothing when imported, and BOTH call it -- the
+# same discipline as _c291_afr_src() below, which reads the door's wave globs and LEGACY map out of
+# its source rather than keeping a second copy. If that module cannot be imported this block says so
+# and holds the wave, exactly as it does when the door's source cannot be read: a landing check that
+# silently falls back to its own idea of the door's rule is the fault this change removes.
+# IT IS LOADED INSIDE c291's OWN BLOCK AND NEVER AT THE TOP OF THIS FILE (round 4): land-check.py
+# judges every kind of batch, and a missing or broken door_keys.py must not stop a batch that
+# carries no frontier row at all. _c291_load_dk() is called from inside the c291 try, so a batch
+# WITH frontier rows is refused with a plain line naming the module, and every other batch is
+# judged exactly as before.
+_C291_DK = None
+def _c291_load_dk():
+    """the door's own test, imported on the first frontier row of a batch and not before."""
+    global _C291_DK
+    if _C291_DK is None:
+        import sys as _dksys
+        _fx = f"{_MUSEUM}/scripts/fixers"
+        if _fx not in _dksys.path: _dksys.path.insert(0, _fx)
+        import door_keys as _dkmod
+        for _need in ("verdict", "is_correction", "wing_index", "public_listing", "read_holds",
+                      "holds_path", "nu", "ck"):
+            if not callable(getattr(_dkmod, _need, None)):
+                raise ImportError("scripts/fixers/door_keys.py has no %s()" % _need)
+        _C291_DK = _dkmod
+    return _C291_DK
+# nu() itself stays here: it is the plain url key every appender has always used, it is not the
+# thing that drifted, and a batch of leads-append rows alone must not need the door's module.
 def _c291_nu(_u): return (_u or "").strip().lower().rstrip("/").replace("https://", "http://").replace("http://www.", "http://")
 def _c291_env(_d, _keys):
     if isinstance(_d, dict):
@@ -8584,7 +9024,32 @@ if _C291_HAS:
             raise ValueError(f"the frontier rules could not be read from scripts/registry-validate.mjs ({_FR_RERR})")
         _FR_IDS = _fr_memorial_ids()
         _c291_sibs, _c291_twin, _c291_scr = _c291_siblings()
-        _c291_n = {"judged": 0, "skip_live": 0, "refused": 0, "clash": 0, "chain": 0}
+        _c291_n = {"judged": 0, "skip_live": 0, "refused": 0, "clash": 0, "chain": 0,
+                   "wing": 0, "given": 0}
+        _c291_dk = _c291_cks = _c291_wing = _c291_holds = _c291_lbn = None
+        def _c291_door_sets():
+            """DOORADDR1 round 4: the door's module and the four things its test asks for besides
+            the name and nu() sets, built ON THE FIRST FRONTIER-ROWS ROW OF A BATCH AND NOT BEFORE
+            -- the ck() address set, the wings' own addresses, the holds, and the listed row behind
+            each listed name. A batch with no frontier-rows.json never calls this, so a missing or
+            broken scripts/fixers/door_keys.py cannot stop a batch of any other kind."""
+            global _c291_dk, _c291_cks, _c291_wing, _c291_holds, _c291_lbn
+            if _c291_dk is not None: return _c291_dk
+            _dkm = _c291_load_dk()
+            _c291_cks = {_dkm.ck(_x.get("url")) for _x in _c291_live if _x.get("url")}
+            try: _promos = _lj.load(open(f"{_MUSEUM}/data/promotions.json", encoding="utf-8"))["promotions"]
+            except Exception as _e: raise ValueError(f"data/promotions.json could not be read ({type(_e).__name__}), so the wings the door holds cannot be known and this wave's frontier rows cannot be judged as the door lands them")
+            _c291_wing = _dkm.wing_index(_promos, _c291_live)
+            # the holds, at the door's own one path (door_keys.holds_path), so a held address is
+            # refused on both sides alike
+            _c291_holds = _dkm.read_holds(_dkm.holds_path(
+                _lo.environ.get("SCRATCH_ROOT") or _lo.path.join(_WORKSHOP, "ops-scratch")))
+            _c291_lbn = {}
+            for _x in _c291_live:
+                _xk = str(_x.get("name") or "").strip().lower()
+                if _xk: _c291_lbn.setdefault(_xk, _x)
+            _c291_dk = _dkm
+            return _dkm
         # ---- L-FRONTIER-APPEND: this wave alone, the appenders' own order (A3 new rows, then B3 frontier-rows, then preflight leads)
         _c291_newok = [{_k: _v for _k, _v in _r.items() if _v is not None} for _r in (_c291_mine.get("new") or [])
                        if isinstance(_r, dict) and _r.get("name") not in {_x.get("name") for _x in _c291_live}]
@@ -8599,6 +9064,12 @@ if _C291_HAS:
             except Exception as _e:
                 _afr_globs = None
                 _prob("L-FRONTIER-APPEND", f"delta/data/frontier-rows.json cannot be judged: add-frontier-rows.py's wave globs / LEGACY map could not be read ({_e}); none of its rows passes")
+            # ROUND 4: the door's module is loaded HERE, on a batch that really carries
+            # frontier-rows.json, and a failure is ONE PLAIN LINE about this file's rows only.
+            try: _c291_door_sets()
+            except Exception as _dke:
+                _afr_globs = None
+                _prob("L-FRONTIER-APPEND", f"delta/data/frontier-rows.json: its {len(_c291_mine['rows'])} row(s) cannot be judged, because the door's own test could not be loaded from {_lo.path.relpath(f'{_MUSEUM}/scripts/fixers/door_keys.py', _MUSEUM)} ({type(_dke).__name__}: {str(_dke)[:160]}). add-frontier-rows.py imports the same module and would fail the same way, so this wave's frontier rows are refused rather than judged by a rule of this file's own. Put door_keys.py back beside the door (it installs with it) and re-run; a batch with no frontier-rows.json is unaffected.")
             if _afr_globs is not None:
                 _afr_dirs = {_lo.path.realpath(_x.rstrip("/")) for _gp in _afr_globs for _x in _lg.glob(f"{_WORKSHOP}/{_gp}")}
                 if _afr_where is not None and _afr_where not in _afr_dirs:
@@ -8612,13 +9083,37 @@ if _C291_HAS:
                     _nm = str(_r.get("name") or "").strip()
                     if not _nm:
                         _prob("L-FRONTIER-APPEND", f"frontier-rows.json row {_i}: no name — add-frontier-rows.py drops it silently"); _c291_n["refused"] += 1; continue
-                    if _nm.lower() in _c291_names or (_r.get("url") and _c291_nu(_r["url"]) in _c291_urls):
-                        _c291_n["skip_live"] += 1; continue          # on file already (or earlier in this wave): the appender skips it
+                    # THE DOOR'S OWN TEST, BY IMPORT (DOORADDR1 round 3): the same call the door makes.
+                    _c291_word, _c291_det = _c291_dk.verdict(_nm, str(_r.get("url") or "").strip(),
+                                                             _c291_names, _c291_urls, _c291_cks,
+                                                             _c291_wing, _c291_lbn, _c291_holds)
+                    if _c291_word == "held":
+                        _c291_n["refused"] += 1
+                        _prob("L-FRONTIER-APPEND", f"frontier-rows.json row {_nm[:60]!r}: its address is HELD at the door with a written reason ({_c291_det[:120]}), so add-frontier-rows.py refuses it and lands nothing; take the row out of the wave, or take the hold out of the door's hold list if the reason no longer stands")
+                        continue
+                    if _c291_word in ("there-address", "there-name"):
+                        _c291_n["skip_live"] += 1; continue          # on file already (or earlier in this wave): the door skips it
+                    if _c291_word == "there-wing":
+                        _c291_n["skip_live"] += 1; _c291_n["wing"] += 1
+                        print(f"   L-FRONTIER-APPEND: note — {_nm[:50]!r}: its address stands on wing {_c291_det}, so the door holds it (there by address) and lands no row")
+                        continue
+                    _c291_lrow = _c291_lbn.get(_nm.lower()) if _c291_det is not None else None
+                    if _c291_dk.is_correction(_c291_word, _c291_det, _c291_lrow, _r):
+                        _c291_n["given"] += 1
+                        _c291_urls.add(_c291_nu(_r["url"])); _c291_cks.add(_c291_dk.ck(_r["url"]))
+                        print(f"   L-FRONTIER-APPEND: note — {_nm[:50]!r}: carries address_proof and the listed row has no address, so the door SETS THE ADDRESS ON THAT ROW (a correction) and lands no new row")
+                        continue
+                    if _c291_det is not None:                        # its own listing, in the public form
+                        _r = _c291_dk.public_listing(_r, _nm, str(_r.get("url") or "").strip(), _c291_det)
+                        _nm = _r["name"]
+                        if _nm.lower() in _c291_names:
+                            _c291_n["skip_live"] += 1; continue
                     try: _row = _c291_afr_norm(_r, _keys, _FR_R["medium"], _afr_legacy, _c291_today)
                     except Exception as _e:
                         _prob("L-FRONTIER-APPEND", f"frontier-rows.json row {_nm[:60]!r}: add-frontier-rows.py would crash on it ({type(_e).__name__}: {_e}) — every later row of every wave stops with it, every window"); _c291_n["refused"] += 1; continue
                     _c291_n["judged"] += 1; _c291_cand.append(("frontier-rows.json", _r))
-                    _c291_names.add(_nm.lower()); _c291_urls.add(_c291_nu(_r.get("url"))); _c291_rows.append(_row)
+                    _c291_names.add(_nm.lower()); _c291_urls.add(_c291_nu(_r.get("url")))
+                    _c291_cks.add(_c291_dk.ck(_r.get("url"))); _c291_rows.append(_row)
                     for _msg in _fr_check(_row):
                         _prob("L-FRONTIER-APPEND", f"frontier row {_nm[:60]!r} (frontier-rows.json, as add-frontier-rows.py lands it): {_msg} (registry-validate.mjs section 6e, the rule preflight fails the whole museum on)")
                     _drop = sorted(_k for _k in _r if _k not in _keys and _r[_k] is not None)
@@ -8746,7 +9241,7 @@ if _C291_HAS:
                     for _msg in sorted(_chain - _soloset):
                         _c291_n["chain"] += 1
                         _prob("L-FRONTIER-CHAIN", f"frontier row {str(_row.get('name'))[:60]!r}: with READY sibling(s) {', '.join(sorted(_ch_touch[_rid]))} landed first, this wave's corrections leave {_msg} (registry-validate.mjs section 6e) — agree the row's fields in one wave")
-        print(f"   L-FRONTIER-APPEND/CHAIN: {_c291_n['judged']} appender row(s) judged as landed, {_c291_n['skip_live']} already on file (skipped), {_c291_n['refused']} refused; "
+        print(f"   L-FRONTIER-APPEND/CHAIN: {_c291_n['judged']} appender row(s) judged as landed, {_c291_n['skip_live']} already there ({_c291_n['wing']} of them on a wing), {_c291_n['given']} given to a listed row, {_c291_n['refused']} refused; "
               f"{len(_c291_sibs)} pending sibling wave(s) with frontier rows, {_c291_n['clash']} append clash(es), {_c291_n['chain']} chain problem(s); {(_frdt.datetime.now() - _c291_t0).total_seconds():.2f}s")
     except Exception as _e:
         _prob("L-FRONTIER-CHAIN", f"the wave's frontier rows could not be judged against the appenders and the READY siblings ({type(_e).__name__}: {_e}) — a frontier row the landing check cannot read is one the gate reads first")
@@ -11376,6 +11871,52 @@ def _c458_kinds():
               or _lre.match(r"^([a-z]+)-retire\.json$", _n))
         if _m: _out.add(_m.group(1))
     return tuple(sorted(_out))
+# ---- hook ROLELAW1 (lane ROLELAW1, 2026-12-28; batch ACC-9b46aea6-P3-1227 passed its law set and stopped landing run
+# 1062 on registry-validate's ROLE_VALUES). THE RECORDS THIS WAVE CORRECTS ARE JUDGED BY THE VALIDATOR TOO.
+# WHAT WENT WRONG, exactly. c458 already lands the wave's corrections on the throwaway tree through the window's own
+#   appliers, and the museum-wide registry-validate on that tree DID print the defect twice
+#   (the final check's own output of 27 December: `new-gen-rising-4cw.tenures[0]: role "tag-team" is not one
+#   of wrestler|manager|...`). The partition below then asked ONE question of every added issue line -- does it name a
+#   SHOW ROW this wave adds or changes? -- and everything else went to `_other`, three of them printed as a note and
+#   none a problem. So every one of registry-validate.mjs's ~572 HARD calls (`warn(...)`, which pushes to errors[] and
+#   exits 1; `soft(...)` is the advisory one) is invisible here on any record that is not a show row of this wave.
+#   The class is not one rule: it is the filter. Two lines close it, and no new rule is re-implemented.
+#   The second half of the same gap: `_sr_simulate` returned before the validator ever ran when the wave touched no
+#   show row at all ("no show row of this wave adds or changes anything"), so a corrections-only wave was never judged
+#   by the validator by any route. That early return now stands only when the wave carries no corrections either.
+# WHY NO BASELINE RUN IS OWED (the cost question, answered). A second museum-wide registry-validate over the same tree
+#   WITHOUT the wave costs the measured 60-63 s and 3.6 GB of a 3.9 GB peak (hook c928's own census). It is not needed
+#   for THESE lines: a hard line naming a record the wave corrects cannot already stand on the live tree, because the
+#   live tree is the one preflight's own registry-validate passed before the window opened -- a live hard failure is a
+#   red museum, not a landed state. Where the wave also changes a live SHOW row the baseline run happens anyway
+#   (_existing) and the multiset difference has already removed anything pre-existing. NO SECOND VALIDATOR RUN IS
+#   ADDED BY THIS HOOK, and its cost is not nothing: say what it is. A CORRECTIONS-ONLY WAVE NOW RUNS THE VALIDATOR
+#   WHERE IT RAN NOTHING -- the early return and the entry condition below both stood on the wave carrying a shows
+#   delta. MEASURED, twice. Reader ROLELAW1V: 17 of 778 kept law sets, about 100 s and about 1 GB each. Lane ROLELAW1
+#   on the same store a few hours later (lane ROLELAW1's measure-cost.py, which reads the entry condition's
+#   own three globs and its .APPLIED rule): 24 of 784 kept runs, 3.1 pct, being 17 DISTINCT waves -- the same 17, some
+#   judged more than once. Those waves are the whole added cost: each pays ONE museum-wide registry-validate it paid
+#   none of before. Every other wave pays nothing at all: it already built the tree, ran the appliers and ran the
+#   validator, and this hook only reads the lines that run already printed. (For scale, hook c928's own census of a
+#   HEAVY set puts the simulated run at 60-63 s and its validator child at 3.6 GB of a 3.9 GB peak; a corrections-only
+#   wave is the small end of that, which is where the reader's 100 s / 1 GB comes from.)
+#   THE CUT, if it is ever wanted instead: keep the lines to the corrected records only, which is what this does --
+#   the alternative (validate the corrected records alone) would mean a second validator entry point and re-reading
+#   the cross-record invariants (7b's reign-show linkage is the one c458 was built for) in a narrower scope, which is
+#   how the blind spot was made in the first place.
+def _c458_corr_ids():
+    """every record id this wave's correction / delete / retire rows name, for every registry kind: the records the
+    window's own appliers change on the tree, and so the records registry-validate's hard rules are read about here."""
+    _ids, _d = set(), f"{_WAVE}/delta/data"
+    if not _lo.path.isdir(_d): return _ids
+    for _n in sorted(_lo.listdir(_d)):
+        if not (_lre.match(r"^([a-z]+)-corrections-(.+)\.json$", _n) or _lre.match(r"^([a-z]+)-delete-(.+)\.json$", _n)
+                or _lre.match(r"^([a-z]+)-retire\.json$", _n)): continue
+        _r = _sr_load(f"{_d}/{_n}")
+        for _x in (_r if isinstance(_r, list) else []):
+            if isinstance(_x, dict) and isinstance(_x.get("id"), str) and _x["id"].strip(): _ids.add(_x["id"].strip())
+    return _ids
+# ---- end hook ROLELAW1 (the helper; its two uses are in _sr_simulate below)
 def _c458_shards(_tmp, _wings, _kinds):
     """the throwaway tree's data/shards. With no _kinds, exactly the tree c433 has always built: the wings' own copy of
     shows.json, every other entry a symlink to this museum. With _kinds, every wing is the tree's OWN directory and
@@ -11736,7 +12277,8 @@ def _sr_simulate(_shard_files, _app_files, _cor_files, _prior=()):
             if _sr_correct(_rec, _x):
                 if _rec != _snap or _rid not in _live_ids: _judge(_rid)
                 if _rid in _live_ids: _existing.add(_rid)
-        if not _judged:
+        _rl_ids = _c458_corr_ids() if _c458_k else set()          # hook ROLELAW1
+        if not _judged and not _rl_ids:
             return [], "no show row of this wave adds or changes anything on the live shards" + (f"; {'; '.join(_notes)}" if _notes else "")
         for _w, _R in _sh.items():
             if _R is None: continue
@@ -11765,9 +12307,24 @@ def _sr_simulate(_shard_files, _app_files, _cor_files, _prior=()):
         _quoted = {_i: f'"{_i}"' for _i in _judged}
         _per = {_i: [] for _i in _judged}; _other = []; _unknown = 0; _dups = 0
         _UNK = _lre.compile(r'unknown (entity id|character/unit|entity) "|references unknown entity id "')
+        # hook ROLELAW1: a line that names no show row of this wave but DOES name a record the wave corrects is
+        # registry-validate's own hard refusal of what the window would land -- a problem, never a counted note.
+        _rl_tok = _lre.compile(r"(?:^|[^0-9A-Za-z_-])(" + "|".join(_lre.escape(_i) for _i in sorted(_rl_ids, key=len, reverse=True))
+                               + r")(?:[^0-9A-Za-z_-]|$)") if _rl_ids else None
+        # LEFT TO THE LAWS THAT OWN THEM, as the show-row partition already leaves lines to L-UNKNOWN-REF and to
+        # L-SHAPE/L-WINNER: a shard-assignment line is L-SHARD's (hook c949, which reads the wave's own mint wings),
+        # and a page-not-on-disk line is L-REF's reading (_c341_where_page) -- the throwaway tree symlinks the museum's
+        # pages and carries NONE this wave's own delta delivers, so that line is the tree's artefact, never a defect.
+        # Both were measured on 24 waves (lane ROLELAW1's test-filter.py): they are the only two families
+        # of line the corrected-record net caught on a wave that is clean.
+        _RL_LEFT = _lre.compile(r"^shard-assignment:|is not on disk")
+        _rl_hits, _rl_left = [], 0
         for _m in _added:
             _hit = next((_i for _i in _judged if _quoted[_i] in _m), None)
-            if _hit is None: _other.append(_m)
+            if _hit is None and _rl_tok is not None and _rl_tok.search(_m):
+                if _RL_LEFT.search(_m): _rl_left += 1
+                else: _rl_hits.append(_m)
+            elif _hit is None: _other.append(_m)
             elif _UNK.search(_m): _unknown += 1
             elif _sr_dup(_m, _hit, _prior): _dups += 1
             else: _per[_hit].append(_m)
@@ -11790,12 +12347,19 @@ def _sr_simulate(_shard_files, _app_files, _cor_files, _prior=()):
                     _per[_i].append(f'show "{_i}".evidence[{_n}]: source "{_s}" is not a served page -- not in this delta, the museum or any unlanded sibling wave (land-check\'s own reading, L-REF\'s _c341_where_page; registry-validate has no check for it)')
         for _m in _other[:3]: print(f"   L-SHOWROWS (not this rule's: names no show row of this wave): {_m[:200]}")
         _out = []
+        for _m in _rl_hits:                                     # hook ROLELAW1
+            print(f"   L-SHOWROWS detail (corrected record): {_m}")
+            _out.append("a record this wave corrects: " + _m[:400]
+                        + " -- registry-validate.mjs refuses this on the tree the window's own appliers built from this"
+                        + " wave's correction rows (hook ROLELAW1; it exits 1 on it, so the next preflight stops the landing)")
         for _i in _judged:
             if not _per[_i]: continue
             for _m in _per[_i]: print(f"   L-SHOWROWS detail: {_m}")
             _out.append(f"show {_i}: {len(_per[_i])} issue(s) the gate's registry-validate would report on this row once applied: "
                         + " | ".join(_x[:300] for _x in _per[_i][:3]) + (f" | ... and {len(_per[_i]) - 3} more (detail lines above)" if len(_per[_i]) > 3 else ""))
-        return _out, (f"{len(_judged)} show row(s) judged post-apply ({len(_existing)} changing a live row); {_ev} served-path evidence source(s) read; "
+        return _out, (f"{len(_rl_ids)} corrected record(s) judged by the validator too, {len(_rl_hits)} hard refusal(s) on them, "
+                      f"{_rl_left} line(s) left to L-SHARD/L-REF (hook ROLELAW1); "
+                      + f"{len(_judged)} show row(s) judged post-apply ({len(_existing)} changing a live row); {_ev} served-path evidence source(s) read; "
                       + f"{_unknown} unknown-entrant issue(s) left to L-UNKNOWN-REF; {_dups} already reported by L-SHAPE/L-WINNER; "
                       + (f"the same tree without the wave validated alongside: {len(_other)} added issue(s) name none of this wave's show rows (its other records, derived files), "
                          f"{len(_issues) - len(_added)} issue(s) the tree carries without this wave"
@@ -11864,10 +12428,11 @@ def _c928_blocking(_c928_probs):
             try: _c928_o.unlink(_c928_tmp)
             except OSError: pass
 # ---- end c928 (the helper; its one use is the L-SHOWROWS gate just below)
-_c928_nb = _c928_blocking(probs) if (_sr_shardf or _sr_appf or _sr_corf) else 0   # hook c928
+_sr_runq = bool(_sr_shardf or _sr_appf or _sr_corf or _c458_kinds())   # hook ROLELAW1: a corrections-only wave runs it too
+_c928_nb = _c928_blocking(probs) if _sr_runq else 0   # hook c928
 if _c928_nb:   # hook c928: already BLOCKING by the pre-queue classifier's own reading; the simulation cannot change the verdict
     print(f"   L-SHOWROWS post-apply: NOT RUN (hook c928) -- {_c928_nb} of this wave's {len(probs)} problem line(s) so far already read BLOCKING to the pre-queue classifier; the first law set after they are fixed runs it")
-elif _sr_shardf or _sr_appf or _sr_corf:
+elif _sr_runq:
     try:
         _sr_p, _sr_sum = _sr_simulate(_sr_shardf, _sr_appf, _sr_corf, list(probs))
         for _l in _sr_p: _prob("L-SHOWROWS", _l)
@@ -17836,6 +18401,11 @@ try:
         # kind an entry whose msg_id is the marker still has its url written as an href, so it is judged as today
         # (reader SRCREAD2 point 1: kind direct and kind wayback hid a real broken internal link).
         if _d1020_withheld(_s) and (str(_u).strip() == _D1020_WITHHELD_MID or _s.get("kind") == "newsgroup"): return None
+        # hook c1003 (lane SRCLINK1, 2026-12-28): and the c1003 marker, the house's plain form when no
+        # thread id is held.  render_source_row() drops the link for it (fix-provenance-block.py, the same
+        # `in (WITHHELD_MID, NO_ADDRESS_URL)` test), so there is no href here to resolve.  Without this the
+        # lawful form itself is an internal link to no file and L-SRC reds every new thread-less posting.
+        if str(_u).strip() == _C1003_NO_ADDRESS: return None
         _k = _s.get("kind")
         if _k == "geocities-torrent":
             # hook c607 (D865, 2026-11-07): render_source_row links a geocities.com address (the whole url) as
@@ -18127,6 +18697,7 @@ try:
                 continue                                     # a re-filed page already unlinked live: no rise in the count
             _c568_nd += 1
             if any(_d1020_withheld(_s) for _s in _srcs): continue   # hook cNNN (D1020): withheld by ruling, not a lost link
+            if any(_c1003_ok(_pg, _s) for _s in _srcs): continue   # hook c1003: no such address ever existed
             if any(_c568_links(_s) for _s in _srcs): continue
             if _pg in _c568_named: continue                                                       # L-SRC named it
             _kinds = ", ".join(sorted({f"{(_s or {}).get('kind')}{'' if isinstance(_s, dict) and _s.get('url') else ' (no url)'}" for _s in _srcs})) or "no sources"

@@ -1,6 +1,6 @@
 {
   "_generated": "scripts/build-worker-headers.mjs — generated from _headers; never hand-edit",
-  "sourceSha256": "57952246f6d6fe4989dd253b422a50c8f0cb192ba743ad32f6127e6d001a331b",
+  "sourceSha256": "055c08a534f49c0a408560b3056c6fe36ff061e00ff13724e68a94e1272630a8",
   "rules": [
     {
       "path": "/*",
@@ -156,6 +156,10 @@
         [
           "X-Clacks-Overhead",
           "GNU Brian McKay"
+        ],
+        [
+          "X-Clacks-Overhead",
+          "GNU Charles Linnenbringer"
         ],
         [
           "X-Kayfabe",

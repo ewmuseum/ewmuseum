@@ -203,8 +203,11 @@
         "roles": [
           "other"
         ],
-        "source": "/promotions/armageddon-1999/archive/cataclysm-of-champions-part2-1999-03-14.html; /promotions/armageddon-1999/archive/cataclysm-of-champions-part3-1999-03-14.html; /promotions/armageddon-1999/archive/monday-madness-part1-1999-05-31.html",
-        "note": "Page says it begins with winning the World Heavyweight Title; Victory walks to the ring with Page and Thanatos in both of its appearances."
+        "source": "/promotions/armageddon-1999/archive/cataclysm-of-champions-part2-1999-03-14.html; /promotions/armageddon-1999/archive/cataclysm-of-champions-part3-1999-03-14.html; /promotions/armageddon-1999/archive/monday-madness-part1-1999-05-31.html; /promotions/armageddon-1999/archive/ground-zero-part1-1999-05-09.html",
+        "note": "Page says it begins with winning the World Heavyweight Title; Victory walks to the ring with Page and Thanatos in both of its appearances.",
+        "entrance_music": {
+          "verbatim": "\"Rising\" by Stuck Mojo"
+        }
       }
     ]
   },
@@ -347,12 +350,15 @@
     "tenures": [
       {
         "promotion": "armageddon-1999",
-        "first_seen": "1999-07-11",
+        "first_seen": "1999-06-03",
         "last_seen": "1999-07-11",
         "roles": [
           "wrestler"
         ],
-        "source": "/promotions/armageddon-1999/archive/apocalypse-wow-part2-1999-07-11.html; /promotions/armageddon-1999/archive/apocalypse-wow-part3-1999-07-11.html"
+        "source": "/promotions/armageddon-1999/archive/apocalypse-wow-part2-1999-07-11.html; /promotions/armageddon-1999/archive/apocalypse-wow-part3-1999-07-11.html; /promotions/armageddon-1999/archive/thursday-throwdown-1999-06-03.html",
+        "entrance_music": {
+          "verbatim": "Kid Rock's \"Devil Without a Cause\""
+        }
       }
     ]
   },
@@ -521,12 +527,15 @@
     "tenures": [
       {
         "promotion": "armageddon-1999",
-        "first_seen": "1999-05-31",
+        "first_seen": "1999-05-09",
         "last_seen": "1999-05-31",
         "roles": [
           "wrestler"
         ],
-        "source": "/promotions/armageddon-1999/archive/monday-madness-part1-1999-05-31.html"
+        "source": "/promotions/armageddon-1999/archive/monday-madness-part1-1999-05-31.html; /promotions/armageddon-1999/archive/ground-zero-part1-1999-05-09.html",
+        "entrance_music": {
+          "verbatim": "‘Nowhere Man’"
+        }
       }
     ],
     "caption": "The tag team of Red and Blue, the former ARMAGEDDON World Tag Team Champions, who beat the Crusaders on 31 May 1999 and challenge Point and Click for the belts at the pay-per-view.",

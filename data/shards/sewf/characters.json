@@ -1883,13 +1883,19 @@
     "first_seen": "circa 1998",
     "last_seen": "1999-02",
     "grade": "primary-source",
-    "source": "promotions/ewa-1998/archive/heaven-and-hell.html; promotions/ewa-1998/archive/memorial-day-madness.html; promotions/ewa-1998/archive/extreme-measures-1998-11-15.html; promotions/ewa-1998/archive/extreme-measures-1998-12-30.html; promotions/ewa-1998/archive/extreme-measures-1998-12-23.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-main-event.html",
+    "source": "promotions/ewa-1998/archive/heaven-and-hell.html; promotions/ewa-1998/archive/memorial-day-madness.html; promotions/ewa-1998/archive/extreme-measures-1998-11-15.html; promotions/ewa-1998/archive/extreme-measures-1998-12-30.html; promotions/ewa-1998/archive/extreme-measures-1998-12-23.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-main-event.html; /promotions/ewa-1998/archive/extreme-measures-1998-12-30.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-7.html",
     "note": "Reached the final of the EWA's first Extreme World Title tournament, losing to JD Freeman; won the Television Championship at the 15 November 1998 Extreme Measures and lost it to Roadkill on the 30 December 1998 Extreme Measures. Turned on Suicide King and joined Devastation Inc. at the 23 December 1998 Extreme Measures steel cage main event, then attacked the wheelchair-bound VP Wayne Rothschild.",
     "entrance_music": {
      "verbatim": "\"You Got Another Thing Coming\" by Judas Priest",
      "title": "You Got Another Thing Coming",
      "artist": "Judas Priest"
-    }
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Sympathy for the Devil\" by The Rolling Stones",
+      "first_page": "/promotions/ewa-1998/archive/extreme-measures-1998-12-30.html"
+     }
+    ]
    }
   ],
   "identity": [
@@ -5926,6 +5932,18 @@
     "grade": "primary-source",
     "source": "promotions/sewf/archive/mothership-2002-02-05.html; promotions/sewf/archive/mothership-2002-02-12.html; promotions/sewf/archive/alarm-ppv-2002-03-14.html",
     "note": "Extreme/Television Champion until 12 February 2002, then United States Champion and the challenger in the Alarm main event."
+   },
+   {
+    "promotion": "triumph-2002",
+    "first_seen": "2002-02-16",
+    "last_seen": "2002-03-09",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/triumph-2002/archive/triumph-tv-2002-02-16.html; /promotions/triumph-2002/archive/triumph-tv-2002-02-23.html; /promotions/triumph-2002/archive/triumph-tv-2002-03-02.html; /promotions/triumph-2002/archive/triumph-tv-2002-03-09.html",
+    "entrance_music": {
+     "verbatim": "\"Ante Up - The Remix\" by M.O.P."
+    }
    }
   ]
  },
@@ -5975,7 +5993,7 @@
     "source": "The EWWF's own 16 April, 17 July, 8 August, 21 August (Kingdom of the Wicked), 10 October and 5 December 2002 broadcasts.; /promotions/ewwf-surrender-2002/archive/surrender-2002-04-29.html",
     "note": "Named among the SEWF alumni commentary lists as having “kept the SEWF thriving.” Interfered in the Sanders-Solkoff match under a deal with Adam Mitchell for a future shot at Tom Collins (16 April); beat David Rheaume by Springboard Bulldog (17 July); lost to Stephen T. Dunsk by disqualification, ending a win streak (8 August); retained the EWWF Cruiserweight Championship in a triple threat at Kingdom of the Wicked (21 August, stripped of the title by decree on 10 October); won a SEWF Championship tournament quarter-final over Dallas Winston (10 October); retained the EWWF's own SEWF Championship against Jimmy Slade after Simon Underwood was pulled from the match (5 December).",
     "entrance_music": {
-     "verbatim": "Last Resort by Papa Roach",
+     "verbatim": "\"Last Resort\" by Papa Roach",
      "title": "Last Resort",
      "artist": "Papa Roach"
     }
@@ -6005,6 +6023,22 @@
      "verbatim": "\"Fall Back Down\" by Rancid",
      "title": "Fall Back Down",
      "artist": "Rancid"
+    }
+   },
+   {
+    "promotion": "empire-wrestling-2003",
+    "first_seen": "2003-01-23",
+    "last_seen": "2003-01-23",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/empire-wrestling-2003/archive/ew-impact-2003-01-23-part-2.html",
+    "note": "First into the battle royal for the first Empire title on 23 January 2003.",
+    "entrance_music": {
+     "verbatim": "\"Praise\" by Sevendust",
+     "title": "Praise",
+     "artist": "Sevendust"
     }
    }
   ]
@@ -6425,6 +6459,22 @@
     "note": "Wrestled Axel Reed to a win on the 16 April 2002 Surrender.",
     "entrance_music": {
      "verbatim": "I stand alone"
+    }
+   },
+   {
+    "promotion": "empire-wrestling-2003",
+    "first_seen": "2003-01-23",
+    "last_seen": "2003-01-23",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "/promotions/empire-wrestling-2003/archive/ew-impact-2003-01-23-part-2.html",
+    "note": "Second into the battle royal for the first Empire title on 23 January 2003.",
+    "entrance_music": {
+     "verbatim": "\"Sober\" by Tool",
+     "title": "Sober",
+     "artist": "Tool"
     }
    }
   ],

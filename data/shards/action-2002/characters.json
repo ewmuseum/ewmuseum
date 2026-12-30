@@ -4297,23 +4297,12 @@
     "roles": [
      "wrestler"
     ],
-    "source": "The fed's own site at theacw.net, recovered via the Wayback Machine (accession 0037); widened by ACW's own show write-ups as split in its backstage database (lot 0159); bio 13251 was added there in 2026 from those write-ups",
+    "source": "The fed's own site at theacw.net, recovered via the Wayback Machine (accession 0037); widened by ACW's own show write-ups as split in its backstage database (lot 0159); bio 13251 was added there in 2026 from those write-ups; ACW's own show write-ups as split in its backstage database (lot 0159); bio 13354 was added there in 2026 from those write-ups",
     "role": "wrestler — Tag Team Champion with Splink",
     "first_seen": "2004-04-01",
-    "last_seen": "2005-02",
-    "note": "Widened 2026-10-01 from the fed's own database (2004-05 to 2005-02 before): Dated from the fed's own record of the cards it appears on (12 shows, every kind of appearance counted). Joined to this record on the fed's own text: Same federation, same name. The fed's own record has 23 appearance rows for this bio across 12 shows, 2004-04-01 to 2004-06-24; the held record is dated ACW 2004-05 to 2005-02. Within the held tenure's window 12 of those shows carry text for the people and events the held caption names.",
-    "grade": "primary-source"
-   },
-   {
-    "promotion": "acw",
-    "first_seen": "2004-09-09",
     "last_seen": "2005-03-03",
-    "source": "ACW's own show write-ups as split in its backstage database (lot 0159); bio 13354 was added there in 2026 from those write-ups",
-    "grade": "primary-source",
-    "roles": [
-     "wrestler"
-    ],
-    "note": "Dated from the fed's own record of the cards it appears on (13 shows, every kind of appearance counted). Joined to this record on the fed's own text: Same federation, same name. The fed's own record has 23 appearance rows for this bio across 13 shows, 2004-09-09 to 2005-03-03; the held record is dated ACW 2004-05 to 2005-02. Within the held tenure's window 13 of those shows carry text for the people and events the held caption names."
+    "note": "Widened 2026-10-01 from the fed's own database (2004-05 to 2005-02 before): Dated from the fed's own record of the cards it appears on (12 shows, every kind of appearance counted). Joined to this record on the fed's own text: Same federation, same name. The fed's own record has 23 appearance rows for this bio across 12 shows, 2004-04-01 to 2004-06-24; the held record is dated ACW 2004-05 to 2005-02. Within the held tenure's window 12 of those shows carry text for the people and events the held caption names. Dated from the fed's own record of the cards it appears on (13 shows, every kind of appearance counted). The fed's own record has 23 appearance rows for this bio across 13 shows, 2004-09-09 to 2005-03-03; the held record is dated ACW 2004-05 to 2005-02. Within the held tenure's window 13 of those shows carry text for the people and events the held caption names.",
+    "grade": "primary-source"
    },
    {
     "promotion": "vossman-wrestling-2003",
@@ -5368,6 +5357,22 @@
      "corrected": "\"Here\" by Vast"
     },
     "alignment": "Heel"
+   },
+   {
+    "promotion": "revolution-wrestling-2001",
+    "first_seen": "2001-01-15",
+    "last_seen": "2001-01-15",
+    "grade": "presumed",
+    "roles": [
+     "wrestler"
+    ],
+    "source": "promotions/revolution-wrestling-2001/archive/rw-kickstart-2001-01-15.html",
+    "note": "Retains the RW Cruiserweight title on 15 January 2001, billed as Impulse and the Firestarter.",
+    "entrance_music": {
+     "verbatim": "\"Break Stuff\" by Limp Bizkit",
+     "title": "Break Stuff",
+     "artist": "Limp Bizkit"
+    }
    }
   ],
   "staged_gender": "male",
@@ -6593,7 +6598,7 @@
     "weight": "335 lbs",
     "style": "Power / Strong Style",
     "entrance_music": {
-     "verbatim": "Walk by Pantera",
+     "verbatim": "\"Walk\" by Pantera",
      "title": "Walk",
      "artist": "Pantera",
      "corrected": "\"Walk\" by Pantera"

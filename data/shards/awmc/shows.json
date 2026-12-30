@@ -550,7 +550,11 @@
   "evidence": [
    {
     "source": "The federation's own Updated Title Histories (19 September 1999)",
-    "note": "The three title changes the federation's own record attributes to this pay-per-view; no full card or blow-by-blow for the show survives in the held record."
+    "note": "The three title changes the federation's own record attributes to this pay-per-view; no blow-by-blow of the show is served."
+   },
+   {
+    "source": "/promotions/awmc/archive/heart-attack-lineup-1999-02-24.html",
+    "note": "The federation's own line-up for the pay-per-view, with the building and the city."
    }
   ],
   "matches": [
@@ -618,7 +622,9 @@
     "who": "outcast-rob-cole-awmc",
     "kind": "match"
    }
-  ]
+  ],
+  "venue": "Veterans Memorial Coliseum",
+  "city": "Phoenix, Arizona"
  },
  {
   "id": "cruise-control-1999-05-02",
@@ -636,6 +642,10 @@
    {
     "source": "The federation's own Updated Title Histories (19 September 1999)",
     "note": "The AWMC Championship changing hands at the federation's own signature annual pay-per-view; no full card survives in the held record."
+   },
+   {
+    "source": "/promotions/awmc/archive/cruise-control-card-1999-05-02.html",
+    "note": "The federation's own card page for the night."
    }
   ],
   "matches": [
@@ -1058,7 +1068,13 @@
     "note": "AWMC Championship, one fall. Cole controls early and bloodies Takada's nose; Takada rallies with a springboard facebuster, a moonsault, a senton and a Takada Lock, and wins with a shooting star press from the floor. Retribution then attacks both men, Cyric and Cole brawl through the building, and a disguised referee is revealed as Paul Styles, who vows to take the title and drops the belt on Takada."
    }
   ],
-  "notes": "The Explosion of 3 July 1999 from Jo-Jo's Bingo Hall, Detroit, in three posts: hour one in two parts and the end of hour two (the surviving hour-two post begins at the main event). Lance Avery, a masked attacker and the bookkeeper of the Priest Noble vignette appear in the text but have no record on the wing; they are not entered."
+  "notes": "The Explosion of 3 July 1999 from Jo-Jo's Bingo Hall, Detroit, in four posts: hour one in two parts and hour two in two parts. Trey Lawrenze won the contenders match; the Great Lakes Heritage title match got no decision; Darren Skiles and Kris Stone beat Retribution and Priest Noble for the vacant tag team titles; Hiroyoshi Takada beat Rob Cole for the AWMC Championship. A masked attacker and the bookkeeper of the Priest Noble vignette appear in the text but have no record on the wing; they are not entered.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-07-03-hour-two-part-1.html",
+    "note": "The first part of hour two: a newcomer's promo and the match for the vacant tag team titles."
+   }
+  ]
  },
  {
   "id": "awmc-motor-city-madness-1999-08-07",
@@ -3283,8 +3299,14 @@
     "note": "Flaming Table Death Match: Retribution lights the table and dominates, with Damien Sterling clearing Trixie Monroe from the ring; Skiles fights back with a Diamond Cutter, and three masked men with bats powerbomb Retribution through the burning table, so referee Robbie Rocker awards Skiles the match."
    }
   ],
-  "notes": "Hour one of War of the Four, the Explosion of 3 October 1999 from Joe Louis Arena, with John Stargel and his new co-anchor Matt Tataro in a new blood red, black and gold set, for the Extremist title tournament of four men: Bombay, Fury, Retribution and Skiles. The three masked men who attack Retribution have no entry.",
-  "venue_id": "joe-louis-arena"
+  "notes": "War of the Four, the Explosion of 3 October 1999 from Joe Louis Arena, in two hours, both served. In hour one Jarred Bombay beat Alex Fury and Darren Skiles beat Retribution; in hour two Skiles beat Bombay in the body bag match for the Extremist title. The three masked men who attack Retribution have no entry.",
+  "venue_id": "joe-louis-arena",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/war-of-the-four-1999-10-03-hour-two.html",
+    "note": "Hour two: a promo and the Extremist title match in body bags."
+   }
+  ]
  },
  {
   "id": "awmc-motor-city-madness-1999-10-07",
@@ -3671,6 +3693,22 @@
    {
     "note": "The fifth numbered part of the same posting: a backstage assault that sets up a stable feud, a tag team match and the six-man tag that closes the recovered part.",
     "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-08-part-5.html"
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-08-part-1.html",
+    "note": "The first numbered part: the opening promo, the card's opening and the president's booking of a handicap match."
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-08-part-3.html",
+    "note": "The third numbered part: the finish of one match, a new tag team's segment, the pay-per-view preview and the start of the battle royal introductions."
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-08-part-4.html",
+    "note": "The first of two parts numbered four: the last introductions and the opening of the battle royal."
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-08-part-4-continued.html",
+    "note": "The second of two parts numbered four: the battle royal to its finish."
    }
   ],
   "matches": [
@@ -3926,7 +3964,9 @@
     "who": "the-headhunter-awmc"
    }
   ],
-  "notes": "The Monday Night Motor Madness of 8 February 1999, the sixth part of its numbered posting. A Hanging Cage Match ends with Armageddon hanging from the cage by a chain, and the main event is a Last Man Standing match won by Rob Cole after a heartfelt promo to the crowd. Ylanna is spoken of in the commentary and does not appear. The posting's second part holds a handicap match, a military sketch, two one-on-one matches and a backstage segment in which a security officer hands Sean Slade a bag of money."
+  "notes": "The Monday Night Motor Madness of 8 February 1999 is served in seven posted parts, numbered 1, 2, 3, 4, 4, 5 and 6 in their subjects. Mark Thomas beat Action Packed in a handicap match; Eddie Chavez beat Jim Shaw; Richard Anderson beat Steven Clements; Brian Black won the battle royal for the next Middleweight title shot; Craig Miller and Axel Schmidt beat J.C. $ilk and Justin Cruise; Fang beat Armageddon in the Hanging Cage Match; Rob Cole beat Justin B in the Last Man Standing main event.",
+  "venue": "Sports Arena",
+  "city": "Los Angeles, California"
  },
  {
   "id": "friday-night-explosion-1999-02-05",
@@ -4205,7 +4245,8 @@
     "source": "/promotions/awmc/archive/friday-night-explosion-part-1-1999-02-07.html"
    }
   ],
-  "notes": "The Friday night card of 5 February 1999, held at Anaheim Stadium in Anaheim, California, as the second of its numbered parts. Six matches are told move by move, a classic from the previous year's spring is replayed between them, and the main event is a six-man tag. The newsletter of two days later reviews two further matches of the same card that the posting does not carry. Valets, a mouthpiece and an office figure appear in the text without records of their own and are not entered. The first of the numbered parts is held too: it opens on the replayed finish of the previous pay-per-view, runs the show's opening video, gives a returning wrestler the ring for a long address and carries two one-on-one matches of its own. Its two matches are entered after the second part's rather than before them, because neither posting gives the card's running order."
+  "notes": "The Friday night card of 5 February 1999, held at Anaheim Stadium in Anaheim, California, as the second of its numbered parts. Six matches are told move by move, a classic from the previous year's spring is replayed between them, and the main event is a six-man tag. The newsletter of two days later reviews two further matches of the same card that the posting does not carry. Valets, a mouthpiece and an office figure appear in the text without records of their own and are not entered. The first of the numbered parts is held too: it opens on the replayed finish of the previous pay-per-view, runs the show's opening video, gives a returning wrestler the ring for a long address and carries two one-on-one matches of its own. Its two matches are entered after the second part's rather than before them, because neither posting gives the card's running order.",
+  "venue_id": "angel-stadium-of-anaheim"
  },
  {
   "id": "monday-night-motor-madness-1999-02-15",
@@ -4237,6 +4278,18 @@
    {
     "note": "The fifth numbered part: a twenty minute time-limit draw and the closing match.",
     "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-15-part-5.html"
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-15-part-1.html",
+    "note": "The first numbered part: a parking-lot promo, the opening of the card and two in-ring segments."
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-15-part-6.html",
+    "note": "The sixth numbered part: the six-man cage match and a new team's debut."
+   },
+   {
+    "source": "/promotions/awmc/archive/monday-night-motor-madness-1999-02-15-part-7.html",
+    "note": "The seventh numbered part: the main event and the closing segment."
    }
   ],
   "matches": [
@@ -4455,7 +4508,8 @@
     "who": "fang-rspwf"
    }
   ],
-  "notes": "The Monday card of 15 February 1999, held at Kay Arena in Seattle, Washington; the commentary prints the building's name both as Kay Arena and as Key Arena, and the first spelling is the one used here. Four of its numbered parts survive, the second through the fifth, and they carry eight matches: the seventh reaches the twenty minute time limit with no fall and is given as a draw, so no winner is recorded for it. The opening of the evening is not among the parts held here. Valets, a manager and a stable's mouthpiece appear in the text without records of their own and are not entered."
+  "notes": "The Monday card of 15 February 1999 at Kay Arena in Seattle, Washington; the commentary prints the building's name both as Kay Arena and as Key Arena. Seven numbered parts are served. Alex Extreme beat Alexzander Dubois; Steven Clements and Lex Cadillac beat Spoiler 2000 and Flex Wheeler; Retribution beat Pharroh; Twizted beat Diablo; Mark Thomas beat Tyrone Parker; Mr. M.R. beat Sean Slade; Will Geddings and Janick Ericksen drew at the time limit; Brian Black beat Tuulenux; Shakur, Headhunter and Trey Lawrenze beat Justin Cruise, J.C. $ilk and Eclipse in the cage; Rob Cole beat Paul Styles in the main event.",
+  "venue_id": "keyarena"
  },
  {
   "id": "monday-night-motor-madness-1999-02-22",
@@ -6487,7 +6541,26 @@
     "note": "The document serves this match alone, at 28:09, ended by the referee with the loser unable to continue."
    }
   ],
-  "notes": "The only match the surviving document carries from this card: barbed wire, a table and a cradle, called by the two-man commentary team with the ring announcer and the referee named in the text."
+  "notes": "The Never Say Die pay-per-view of 31 October 1999 from Joe Louis Arena, served in three hours, the first in two parts. Jonathon Gunz beat Llywellyn Sobieslaw Wawrzyniec; Ethan Love beat King Casket; Chris Del Rio beat J.C. Silk two falls to one; Tracker beat Rob Cole in the Cradle Match; a masked man, unmasked as 12 Gauge Smith, took TJ Masters's Motor City title by pinning Sambo in the four-way; Jarred Bombay beat Darren Skiles for the Extremist title; Justin Cruise and Will Geddings beat SeX and Guns in the ladder match; Hiroyoshi Takada beat Dylan Dice; in the main event Sean Darring pinned Sinister, and the president ruled he could not keep the title and booked a four-way for the following Sunday.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/never-say-die-1999-10-31-hour-one-part-1.html",
+    "note": "Hour one, first part: the opening of the pay-per-view and its first two matches."
+   },
+   {
+    "source": "/promotions/awmc/archive/never-say-die-1999-10-31-hour-one-part-2.html",
+    "note": "Hour one, second part: the two-out-of-three-falls match and the Cradle Match."
+   },
+   {
+    "source": "/promotions/awmc/archive/never-say-die-1999-10-31-hour-two.html",
+    "note": "Hour two: the Motor City, Extremist and tag team title matches."
+   },
+   {
+    "source": "/promotions/awmc/archive/never-say-die-1999-10-31-hour-three.html",
+    "note": "Hour three: the Great Lakes Heritage title match and the main event."
+   }
+  ],
+  "venue": "Joe Louis Arena"
  },
  {
   "id": "awmc-motor-city-madness-1999-11-03",
@@ -7090,5 +7163,146 @@
    }
   ],
   "notes": "The Friday Night Explosion of 12 February 1999, posted whole in one message. The card opens on a music video of recent matches, then a wrestler and his manager call out the president and read him his own rule that no former world champion may be denied entry, announcing a tag team's arrival for the following Monday. Three singles matches follow. Between them the vice president fires the commissioner over the cost of a broken announcers' table and books him against another wrestler with the commissionership at stake, and a manager argues backstage for his wrestler's signing. The card closes on the first edition of a stable's own studio segment, with filmed comments from three teams entered in a tag team match the following week. The posting's own opening line puts the show in the Motor Dome, while the federation's newsletters bill the night at the Sports Arena in Portland, Oregon; the crowd scene and the opening promo both speak of a sports arena and of Portland and Oregon, and the newsletters' building and city are recorded here. The opening video's clips, a wrestler named as coming the following Monday, the fired commissioner and his booked opponent, a wrestler asleep backstage and a tag team's absent representative are all spoken of and do not appear."
+ },
+ {
+  "id": "awmc-motor-city-madness-1999-09",
+  "type": "show",
+  "name": "AWMC Motor City Madness",
+  "promotion": "awmc",
+  "page": "/promotions/awmc/archive/motor-city-madness-1999-09.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-09",
+   "precision": "month",
+   "source": "The posting is dated 7 September 1999 and the card prints no calendar date; it was likely the Wednesday card of that week, but the day is not proved."
+  },
+  "city": "Detroit, Michigan",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Motor City Madness of September 1999, served whole. B.A.M. beat The Mountaineers; Llywellyn Sobieslaw Wawrzyniec beat Damon Knight; \"Intensifier\" Alex Fury beat Ashe Ralston; Sam \"The Hangman\" Adams beat Tank; Silkk Dogg beat \"Sweet\" Jarred Bombay in the Detroit street fight.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/motor-city-madness-1999-09.html",
+    "note": "The card as posted, in one message."
+   }
+  ]
+ },
+ {
+  "id": "awmc-explosion-1999-10-24",
+  "type": "show",
+  "name": "AWMC Explosion",
+  "promotion": "awmc",
+  "page": "/promotions/awmc/archive/explosion-1999-10-24-hour-one.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-10-24",
+   "precision": "exact",
+   "source": "The federation's own Schedule 1999-2000 lists Sunday, 24 October 1999, and the second hour puts Never Say Die a week from the night."
+  },
+  "venue": "Joe Louis Arena",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Explosion of 24 October 1999 in two hours, both served. Michael Xavier stopped Tommy Lionheart on an armbar; Dylan Dice and Brent Star wrestled to a time-limit draw; Higor Rosa beat Jonathon Gunz; Hiroyoshi Takada beat Ajari Joan for the Great Lakes Heritage title; Chris Del Rio beat Trey Lawrenze after Rick Showboat's champagne bottle.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-10-24-hour-one.html",
+    "note": "Hour one of the card."
+   },
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-10-24-hour-two.html",
+    "note": "Hour two of the card."
+   }
+  ]
+ },
+ {
+  "id": "awmc-explosion-1999-11-14",
+  "type": "show",
+  "name": "AWMC Explosion",
+  "promotion": "awmc",
+  "page": "/promotions/awmc/archive/explosion-1999-11-14-hour-one.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-11-14",
+   "precision": "exact",
+   "source": "The federation's own Update #118 (8 November 1999) schedules the next Explosion for Sunday, 14 November 1999."
+  },
+  "venue": "Joe Louis Arena",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Explosion of 14 November 1999 in two hours, both served. Father Fisticuffs beat Llywellyn Sobieslaw Wawrzyniec; Hiroyoshi Takada's title defence against Andy Madison ended without a fall when Dylan Dice attacked Takada; the Hatebreeders beat B.A.M.; Will Geddings and Rob Cole's cage match for the AWMC title was ruled a time-limit draw.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-11-14-hour-one.html",
+    "note": "Hour one of the card."
+   },
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-11-14-hour-two.html",
+    "note": "Hour two of the card."
+   }
+  ]
+ },
+ {
+  "id": "awmc-motor-city-madness-1999-11-17",
+  "type": "show",
+  "name": "AWMC Motor City Madness",
+  "promotion": "awmc",
+  "page": "/promotions/awmc/archive/motor-city-madness-1999-11-17.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-11-17",
+   "precision": "exact",
+   "source": "The card was posted on Wednesday 17 November 1999, the night Motor City Madness is staged, and its opening promo looks back to \"last Sunday\", the Explosion of 14 November; the federation's own newsletter of 1 December carries the next Motor City Madness after it."
+  },
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Motor City Madness of 17 November 1999, served whole in one posting. \"Faithful\" Justin Hvizdzak beat Pharroh; \"Lucky Man\" Dylan Dice beat \"Silktunnel\" George Boon; \"Homicide Personified\" Harley Phiresteiner beat Masked Maniac; \"Devastating\" Higor Rosa beat Johnny Diablo; \"Cherry Poppin'\" Ryan Walters beat El Magnifico Spectaculare; Greg \"The Millionaire\" Miller beat King Casket; The Enterprise beat The Draper Boyz; \"The Realman\" Sean Christopher beat his brother Shane; The Wasp beat Aaron \"The Bruiser\" Stone; \"Supreme Being\" Jeremy Rhodes beat Justin Lynn by disqualification; Precious Moments beat China Connection by disqualification; Trey Lawrenze and \"Hate Child\" Ethan Love went to a no contest; Michael Xavier beat Tracker; The Threat beat The Rathmyers; and 12 Gauge Smith beat Sambo in the main event to keep the Motor City title.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/motor-city-madness-1999-11-17.html",
+    "note": "The card, served whole."
+   }
+  ]
+ },
+ {
+  "id": "awmc-explosion-1999-11-28",
+  "type": "show",
+  "name": "AWMC Explosion",
+  "promotion": "awmc",
+  "page": "/promotions/awmc/archive/explosion-1999-11-28-hour-one.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-11-28",
+   "precision": "exact",
+   "source": "Hour one prints the night's own date in the ring (\"TODAY ON NOVEMBER 28\"); the federation's Update #122 of 1 December calls the guest-referee incident of this card \"Sunday's\", and hour one bills the Southern Posse against The Threat \"on Wednesday\", the Motor City Madness of 1 December."
+  },
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Explosion of 28 November 1999 in two hours, both served. Tracker was the sole survivor of the ten-man Extreme elimination match, pinning \"Devastating\" Higor Rosa last after turning on his own partners; \"Faithful\" Justin Hvizdzak's team beat the wildcard team in the opening ten-man; Will Geddings, Justin Cruise and Sambo beat the Hatebreeders and 12 Gauge Smith by disqualification; and Harley Phiresteiner pinned \"The Legend\" Sean Darring in the ten-man main event.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-11-28-hour-one.html",
+    "note": "Hour one of the card."
+   },
+   {
+    "source": "/promotions/awmc/archive/explosion-1999-11-28-hour-two.html",
+    "note": "Hour two of the card."
+   }
+  ]
+ },
+ {
+  "id": "awmc-motor-city-madness-1999-12-01",
+  "type": "show",
+  "name": "AWMC Motor City Madness",
+  "promotion": "awmc",
+  "page": "/promotions/awmc/archive/motor-city-madness-1999-12-01.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-12-01",
+   "precision": "exact",
+   "source": "The broadcast opens \"as we march into the last month of the last year of the century\" and says Rob Cole was suspended \"earlier this week\" for the Explosion of Sunday 28 November; it was posted on Wednesday 1 December, the night Motor City Madness is staged."
+  },
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The Motor City Madness of 1 December 1999, served whole in one posting. Black Tiger beat Mr. Chew Chew; The Incoherent Taciturn and Sparz were both disqualified; Southern Posse beat The Threat; Retribution beat \"Homicide Personified\" Harley Phiresteiner; \"The Legend\" Sean Darring beat \"The Real Deal\" Jonathon Gunz; Father Fisticuffs beat Sambo and \"The Realman\" Sean Christopher in the three-way for a Motor City title shot; Will Geddings beat \"Outcast\" Lyin Draper to keep the AWMC title; and Geddings and \"The Blade\" Justin Cruise beat The Enterprise to keep the tag team titles.",
+  "evidence": [
+   {
+    "source": "/promotions/awmc/archive/motor-city-madness-1999-12-01.html",
+    "note": "The card, served whole."
+   }
+  ]
  }
 ]

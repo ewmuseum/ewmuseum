@@ -805,6 +805,7 @@ fx preflight126-fixes.py        # appearances 'character'->'who'; string show da
 fx fix-stub-shows.py
 fx fix-matches-shape.py
 fx fix-end-how.py
+fx fix-still-champion-untrue.py   # REIGNEND1: and take back the claim where a later reign of the same title stands
 fx fix-identity-unknown-ids.py
 fx sort-reigns-by-date.py
 fx strip-audit-claims.py

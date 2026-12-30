@@ -2405,7 +2405,8 @@
    }
   ],
   "notes": "All seven parts of the fed's first Friday Night Fallout are served here; the script places it at Madison Square Garden. All six titles were still vacant: the fed's bulletin of the same day sets out the International Championship tournament bracket and the cards for Rockin' Da World Tour of 16 June at the Providence Civic Center and Friday Night Fallout of 19 June at The Spectrum.",
-  "venue": "Madison Square Garden"
+  "venue": "Madison Square Garden",
+  "venue_id": "madison-square-garden"
  },
  {
   "id": "icw-jun1998-friday-night-fallout-1998-06-19",
@@ -5233,7 +5234,8 @@
   ],
   "notes": "Both parts of the broadcast are served. In part one Darren Shaw and Sean Holloway are both counted out, Reggie Johnson beats Austin Bennit, Damon Robertson beats Michael Hatfield, The Slave beats Spardo, Makku Torokko beats Damien Cooper by disqualification, Jeremy Taylor beats The Immortal One and Cyris beats Kevin Kopeland. In part two Pretty Boy Andrew wins the first-round Continental title match. Part two carries the tour tape's closing match, on the night the ICW began selling its Countdown pay-per-view: a five-to-zero montage of the roster ends on the Countdown logo and the show goes off the air on a masked voice promising that everyone will pay.",
   "venue": "Warwick Musical Theatre",
-  "city": "Warwick, RHode Island"
+  "city": "Warwick, RHode Island",
+  "venue_id": "warwick-musical-theatre"
  },
  {
   "id": "icw-jun1998-friday-night-fallout-1998-10-26",
@@ -7238,20 +7240,84 @@
   "city": "Cleveland, Ohio",
   "evidence": [
    {
-    "source": "The federation's own pay-per-view broadcast script, 7 February 1999, in the two of its parts that survive.",
-    "note": "The two parts held carry a retirement match, the final of the Trans-Atlantic Women's Championship tournament, a promo for the wild card match, a pre-record interview, and the International Championship main event with the show's close."
+    "source": "The federation's own pay-per-view broadcast script, 7 February 1999.",
+    "note": "The served parts are cited one by one below."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-free-4-all-part-1-1999-02-08.html",
+    "note": "The first part of the Free-4-All: the Diamond's opening, Jessica Steele beats Tequila in a tournament semi-final, and a Tommy Grayson interview."
+   },
+   {
+    "source": "/promotions/icw-jun1998/rp/icw-jun1998-rp-winter-warfare-free-4-all-part-2-1999-02-08.html",
+    "note": "The second part of the Free-4-All: promos before the card."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-1-1999-02-08.html",
+    "note": "Part one: the broadcast open from the Gund Arena, the Texas tornado match, which Kuba Rico wins over J.T. Ford, and the opening of the retirement match."
    },
    {
     "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-2-1999-02-08.html",
     "note": "The second part: the finish of a retirement match, a promo by Christian \"Spotlight\" Madison and Carl Grant, the Trans-Atlantic Women's Championship tournament final, and a pre-record interview. It places the card in Cleveland, Ohio and names the Gund Arena backstage."
    },
    {
-    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-17-1999-02-08.html",
-    "note": "The seventeenth part: the finish of the International Championship main event, the closing brawl, the credits, and a trailer for the April pay-per-view."
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-3-1999-02-08.html",
+    "note": "Part three: the eight-man wild card match, up to its closing falls."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-4-1999-02-08.html",
+    "note": "Part four: the finish of the wild card match, a Miss Jasmine interview, the three-way strap match for the Television title, which Tha Dragon wins, and Mystique's interview."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-5-1999-02-08.html",
+    "note": "The fifth part: Darren Henry beats Danny Vicious on a disqualification, Tommy Lionheart gives away a necklace, and the Women's title match begins."
    },
    {
     "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-6-1999-02-08.html",
     "note": "The sixth part: the card's own match #7, the ICW Women's Championship match, with the run-ins around it and its finish; the VorteX's promo before their elimination match against the D.o.V.; and a merchandise advert for Christian \"Spotlight\" Madison. The promo addresses the crowd as Clevelanders, which agrees with the Cleveland, Ohio billing the row already carries."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-7-1999-02-08.html",
+    "note": "Part seven: the eight-man match of the D.o.V. against the VorteX, which Alex Cote survives, and the start of the tag team title match."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-8-1999-02-08.html",
+    "note": "Part eight: the finish of the tag team title match, which the Perfectly Perfect Duo win, and Team International against Team USA."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-9-1999-02-08.html",
+    "note": "The ninth part: the close of Team International against Team USA, Tommy Lionheart takes the Juniorweight title, and the Continental title match begins."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-10-1999-02-08.html",
+    "note": "The tenth part: John Beverly takes the Continental title, and Kieran Erotikka against Fionna O'Brien begins."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-11-1999-02-08.html",
+    "note": "Part eleven: Fionna O'Brien beats Kieran Erotikka, Michael Hatfield's debut address, an advertisement and the start of EGO against Devastation Inc."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-12-1999-02-08.html",
+    "note": "The twelfth part: the eliminations of EGO against Devastation Inc., which Shane Diamond survives."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-13-1999-02-08.html",
+    "note": "Part thirteen: the survivors' match, which Alex Cote and Makku Torokko win, a video for the North American title match and its entrances."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-14-1999-02-08.html",
+    "note": "Part fourteen: the North American title match, which Tommy Grayson wins from Shane Diamond."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-15-1999-02-08.html",
+    "note": "Part fifteen: the close of the North American title segment, the Supreme Dream Team's new member and the entrances for the match for the federation's ownership."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-16-1999-02-08.html",
+    "note": "The sixteenth part: James Pillow's side beats Jax Jordan's, and the International Championship main event."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-winter-warfare-99-part-17-1999-02-08.html",
+    "note": "The seventeenth part: the finish of the International Championship main event, the closing brawl, the credits, and a trailer for the April pay-per-view."
    }
   ],
   "matches": [
@@ -7436,7 +7502,8 @@
     "who": "ac-delany-icw-jun1998",
     "kind": "angle"
    }
-  ]
+  ],
+  "notes": "All seventeen numbered parts of the broadcast script are served, with both parts of the Free-4-All before it. In the Free-4-All Jessica Steele beats Tequila. On the card Kuba Rico beats J.T. Ford; Xenon beats Lord Humongous in the retirement match; \"The Cheerleader\" Jessica Steele beats \"Fantastic\" Florence Floyd for the Trans-Atlantic Women's title; Christian Madison and James Van Steele win the eight-man wild card match; Tha Dragon takes the Television title in the three-way strap match; Darren Henry beats Danny Vicious on a disqualification; Miss Jasmine keeps the Women's title against Mystique; Alex Cote survives for the D.o.V. against the VorteX; the Perfectly Perfect Duo keep the tag team titles against the Motor City Maniacs; Makku Torokko wins for Team International against Team USA; Tommy Lionheart takes the Juniorweight title from Miss Jasmine; John Beverly takes the Continental title; Fionna O'Brien beats Kieran Erotikka; Shane Diamond survives for EGO against Devastation Inc.; Alex Cote and Makku Torokko beat Christian Madison and James Van Steele; Tommy Grayson takes the North American title from Shane Diamond; James Pillow's side beats Jax Jordan's; and D.B. Bugg takes the International title."
  },
  {
   "id": "icw-jun1998-summer-sizzler-1999-08-24",
@@ -7903,7 +7970,8 @@
     "capacity": "ring-announcer"
    }
   ],
-  "notes": "The broadcast script of this card is served here in all its parts, 1 to 13, with both parts of the Free-4-All before it. The federation's own banner bills the card for 12 December 1998, while a presenter at its award show, the night before, calls that night Saturday, December 5th. In the Free-4-All Mystique beats Miss Jimmy, Bryan Blood beats Sean Christopher in a loser-leaves match and Tha Dragon beats Irish Devil. The thirty-man Royal Rumble ends with Westside Walavan and Tommy Grayson going over together, and James Pillow puts both into the International title match with D.B. Bugg. Kennedy Michelle Chambers beats Shane Propone for the Golden Voice, Patrick Dempsey beats Tony Paseno by count-out, the Motor City Maniacs' side wins the team elimination match, Johnny Gunz beats Xenon, Miss Jasmine keeps the Juniorweight title over Robby Blaze, Cyris takes the Television title from Evan Manchester, Tommy Grayson beats Arthur Essex, Lance and Max Studd take the Tag Team titles from the Island Rats, and Shane Diamond keeps the North American title against Walavan in a ladder match. Triple X takes the Continental title, Miss Jasmine keeps the women's title on a disqualification, Jax Jordan wins the match for the ownership of the federation, and D.B. Bugg takes the International title in the three-way. A masked man is then unmasked as Shawn Sylkk."
+  "notes": "The broadcast script of this card is served here in all its parts, 1 to 13, with both parts of the Free-4-All before it. The federation's own banner bills the card for 12 December 1998, while a presenter at its award show, the night before, calls that night Saturday, December 5th. In the Free-4-All Mystique beats Miss Jimmy, Bryan Blood beats Sean Christopher in a loser-leaves match and Tha Dragon beats Irish Devil. The thirty-man Royal Rumble ends with Westside Walavan and Tommy Grayson going over together, and James Pillow puts both into the International title match with D.B. Bugg. Kennedy Michelle Chambers beats Shane Propone for the Golden Voice, Patrick Dempsey beats Tony Paseno by count-out, the Motor City Maniacs' side wins the team elimination match, Johnny Gunz beats Xenon, Miss Jasmine keeps the Juniorweight title over Robby Blaze, Cyris takes the Television title from Evan Manchester, Tommy Grayson beats Arthur Essex, Lance and Max Studd take the Tag Team titles from the Island Rats, and Shane Diamond keeps the North American title against Walavan in a ladder match. Triple X takes the Continental title, Miss Jasmine keeps the women's title on a disqualification, Jax Jordan wins the match for the ownership of the federation, and D.B. Bugg takes the International title in the three-way. A masked man is then unmasked as Shawn Sylkk.",
+  "venue_id": "arrowhead-pond"
  },
  {
   "id": "icw-jun1998-christmas-eve-carnage-1998-12-24",
@@ -8608,7 +8676,8 @@
   ],
   "notes": "Both parts of the broadcast are served. In part one Ken Wootan beats Sammy Swinger, Austin Bennit beats Aaron Colyer, Scott Girard beats Shane Andrews, Sean Christopher beats Chris Anderson, the Bunghole Boys beat the Misfits and Alex Cote beats Chad Post by disqualification. In part two Shawn Sylkk beats Triple X by disqualification. Shawn Sylkk opens it by naming the Television Champion and the North American Champion from the ring and pointing at a pay-per-view at the Tokyo Dome. It ends with the lights out, a video package, and the Realman Sean Christopher naming himself, Bryan Blood and Brenda the New Age Revolution.",
   "venue": "Fleet Center",
-  "city": "Boston"
+  "city": "Boston",
+  "venue_id": "fleet-center"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-08-26",
@@ -8911,7 +8980,8 @@
   ],
   "notes": "Both parts of the broadcast are served. In part one Ethan War beats Austin Bennit, Bryan Blood beats Corporal Punishment by disqualification, Trevor Marshell beats Reggie Johnson, Arthur Essex beats Mystic, Envy beats Barbie Dawl, Matty Dee beats Scotty Jaguar, Shawn Walsh beats Anthony Anderson, the Immortal One beats Billy Thompson, Devon Daniels beats Tim Beck and Theodore Manson beats Ken Wooten. In part two Kevin Kopeland beats Damon Havon in the main event. Manson held the ring after his own bout to pick an escort out of the crowd, questioning and dismissing two of the three women security brought in, before the main event closed the broadcast.",
   "venue": "The LA Sports Arena",
-  "city": "Los Angelas, CA"
+  "city": "Los Angelas, CA",
+  "venue_id": "los-angeles-memorial-sports-arena"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-09-30",
@@ -9261,13 +9331,21 @@
   "name": "Rockin' Da World Tour",
   "promotion": "icw-jun1998",
   "date": {
-   "date": "1999-01-06",
-   "precision": "exact",
-   "source": "The fed's own broadcast script, part 3, posted 6 January 1999."
+   "date": "1999-01",
+   "precision": "month",
+   "source": "The fed's own broadcast script, three parts, posted 6 January 1999; the posting day does not prove the day of the show."
   },
   "page": "/promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-3-1999-01-06.html",
   "collection": "0148",
   "evidence": [
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-1-1999-01-06.html",
+    "note": "Part one: the broadcast open from the Nassau Memorial Coliseum, an EGO segment, three matches and the start of a commentary report."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-2-1999-01-06.html",
+    "note": "Part two: the close of a commentary report, six matches and segments for Westside Walavan and EGO."
+   },
    {
     "source": "the fed's own broadcast script, served at /promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-3-1999-01-06.html (lot 0148)",
     "note": "Part 3 of the touring card: a merchandise segment and the main event for the International Championship."
@@ -9346,7 +9424,10 @@
     "kind": "angle",
     "capacity": "commentary"
    }
-  ]
+  ],
+  "venue": "Nassau Memorial Coliseum",
+  "city": "Long Island, New York",
+  "notes": "All three parts of the broadcast are served. Darren Reid beats Chris Carter, Dave Bean beats the ArchAngel of Reality on a disqualification, Jason Nyghtstorm beats Max Lobo, Mystic beats Rob Knight, Lance Sweeney beats Nathan Stone, the Soule Assassin and Shawn Foster are both counted out, James Van Steele against Kenneth Morlock is a no contest, Devon Case beats Aaron Michael, Small Package are given their match when Mexican Excellence are found laid out, and in the main event Freddy Floyd beats Westside Walavan on a disqualification."
  },
  {
   "id": "icw-jun1998-sample-match-1998-06-04",
@@ -9594,7 +9675,8 @@
   "matches": [],
   "appearances": [],
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "notes": "A three-hour Friday Night Fallout from the Fargo Dome, served in all seven of its parts: three of hour one, two of hour two and two of hour three. The women's champion is given a new belt on camera and challenges her rival to a match in an octagon, the former champion threatens the president character with a gun that proves to be a water pistol and a street fight is signed with the president as its referee, two characters wreck three locker rooms on camera, and the North American title main event ends in a draw by double count-out, after which the challenger announces his retirement and hands the belt back."
+  "notes": "A three-hour Friday Night Fallout from the Fargo Dome, served in all seven of its parts: three of hour one, two of hour two and two of hour three. The women's champion is given a new belt on camera and challenges her rival to a match in an octagon, the former champion threatens the president character with a gun that proves to be a water pistol and a street fight is signed with the president as its referee, two characters wreck three locker rooms on camera, and the North American title main event ends in a draw by double count-out, after which the challenger announces his retirement and hands the belt back.",
+  "venue_id": "fargo-dome"
  },
  {
   "id": "icw-jun1998-friday-night-fallout-1998-11-13",
@@ -9684,7 +9766,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The touring show from the Providence Civic Center, served in both its parts: eight numbered matches in the first, and in the second the New Age Revolution's promo and the main event, which Evan Manchester wins over Brett Fury.",
   "venue": "Providence Civic Center",
-  "city": "Providence, RI"
+  "city": "Providence, RI",
+  "venue_id": "providence-civic-center"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-11-11",
@@ -9733,16 +9816,25 @@
   },
   "evidence": [
    {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-1-1999-01-20.html",
+    "note": "Part one: Alex Cote and Darren Reid's address, two matches, the Floyds' segment and the start of the fourth match."
+   },
+   {
+    "source": "/promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-2-1999-01-20.html",
+    "note": "Part two: the finish of the fourth match, four more matches, Mystique's interview and a Perfectly Perfect Duo video."
+   },
+   {
     "source": "/promotions/icw-jun1998/archive/icw-jun1998-rockin-da-world-tour-part-3-1999-01-20.html",
     "note": "Part three: a video for the Perfectly Perfect Duo, two matches that neither side starts, Tha Dragon's promo and the main event, which Chuck Williams wins over James Van Steele."
    }
   ],
   "matches": [],
   "appearances": [],
-  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
-  "notes": "Only part three of the broadcast is served: the ninth to eleventh matches, two of them never wrestled, Tha Dragon's promo and the main event, which Chuck Williams wins over James Van Steele with Christian Madison's help.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "All three parts of the broadcast are served. Chris Willks and Brad Collingsworth are both counted out, Max Lobo beats R.J. Draper, Chris James and Stryker are both counted out, Mystic beats Shawn Foster by count-out, Jason Nyghtstorm beats Dave Bean, the Modern Day Warrior and Shawn Parker are both disqualified, Tommy Kain beats Vincent Valentine, Chris Diorio beats Darren Reid by count-out, the next two matches are never wrestled, and in the main event Chuck Williams beats James Van Steele with Christian Madison's help.",
   "venue": "Greensboro Coliseum",
-  "city": "Greensboro, N.C."
+  "city": "Greensboro, N.C.",
+  "venue_id": "greensboro-coliseum"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-06",
@@ -9767,7 +9859,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "Fleet Center",
   "city": "Boston, Mass.",
-  "notes": "The broadcast is served whole. Shane Andrews beats ONE, Scott Girard beats Oz, the Saxist and Trevor Williams are both counted out, Jill Stephenson beats Rain, Jack Brimstone beats Eric Erosion, and in the main event Alex Cote beats Sean Christopher for a Television title match."
+  "notes": "The broadcast is served whole. Shane Andrews beats ONE, Scott Girard beats Oz, the Saxist and Trevor Williams are both counted out, Jill Stephenson beats Rain, Jack Brimstone beats Eric Erosion, and in the main event Alex Cote beats Sean Christopher for a Television title match.",
+  "venue_id": "fleet-center"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-07-07",
@@ -9817,7 +9910,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "Arrowhead Pond",
   "city": "Anaheim, CA",
-  "notes": "The broadcast is served whole. Triple X beats Assassin, Aaron Turner and Hardcore are both counted out, Powerhouse beat the Misfits, Steve Sullivan beats Chad Post by disqualification, Ricky Watts beats Shane Andrews, and Bruce Damonberry forfeits the Juniorweight title to Kevin Anderson."
+  "notes": "The broadcast is served whole. Triple X beats Assassin, Aaron Turner and Hardcore are both counted out, Powerhouse beat the Misfits, Steve Sullivan beats Chad Post by disqualification, Ricky Watts beats Shane Andrews, and Bruce Damonberry forfeits the Juniorweight title to Kevin Anderson.",
+  "venue_id": "arrowhead-pond"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-09-22",
@@ -9842,7 +9936,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "Madison Square Garden",
   "city": "New York City",
-  "notes": "The broadcast is served whole. Chris Pedi beats Kung-Fu, Spardo beats the Great Puma, Greg Ryan beats Billy Kane, Genocidal Dream beat Powerhouse, Slapstick and Ken Wooten are both counted out, Marcus Nyghtwulf beats Shane Adams, Nadia Darkflame beats Barbie Dawl, The Slave beats Alex Taktarov and Robert Nyght beats Duane Walker; the billed main event is called off."
+  "notes": "The broadcast is served whole. Chris Pedi beats Kung-Fu, Spardo beats the Great Puma, Greg Ryan beats Billy Kane, Genocidal Dream beat Powerhouse, Slapstick and Ken Wooten are both counted out, Marcus Nyghtwulf beats Shane Adams, Nadia Darkflame beats Barbie Dawl, The Slave beats Alex Taktarov and Robert Nyght beats Duane Walker; the billed main event is called off.",
+  "venue_id": "madison-square-garden"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-10",
@@ -9871,7 +9966,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "The Rose Garden",
   "city": "Portlan, Oregon",
-  "notes": "Both parts of the broadcast are served. L-MO and Danny Vicious are both counted out, The Masked Superstar Jobber beats Tempest, Marcus Nyghtwulf and Haven are both counted out, Makku Torokko beats Jeremy Taylor by count-out, Void beat the Twins, Darren Shaw and Damon Robertson are both disqualified, Sean Holloway beats Michael Hatfield, Patrick Dempsey beats The Immortal One and Shane Diamond beats Jett Johnson in the main event."
+  "notes": "Both parts of the broadcast are served. L-MO and Danny Vicious are both counted out, The Masked Superstar Jobber beats Tempest, Marcus Nyghtwulf and Haven are both counted out, Makku Torokko beats Jeremy Taylor by count-out, Void beat the Twins, Darren Shaw and Damon Robertson are both disqualified, Sean Holloway beats Michael Hatfield, Patrick Dempsey beats The Immortal One and Shane Diamond beats Jett Johnson in the main event.",
+  "venue_id": "rose-garden"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1998-11-17",
@@ -9904,7 +10000,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "The Igloo",
   "city": "Pittsburgh, PA",
-  "notes": "All three parts of the broadcast are served. Dante Calvaria beats Isaac Dey, Jason Creed beats Jeff Lentowski, The Soule Assassin beats Molochai, Michael Hatfield and Brian Hayes are both counted out, the Motor City Madmen beat the Twins, MeccA beats Vulture, Christian Madison beats Kayin, Gabrielle Cross beats Taylor Ashland, Miss Jimmy beats Barbie Dawl, Marvin beats Johnny Sledge by disqualification and Shawn Sylkk beats Shane Diamond in the main event."
+  "notes": "All three parts of the broadcast are served. Dante Calvaria beats Isaac Dey, Jason Creed beats Jeff Lentowski, The Soule Assassin beats Molochai, Michael Hatfield and Brian Hayes are both counted out, the Motor City Madmen beat the Twins, MeccA beats Vulture, Christian Madison beats Kayin, Gabrielle Cross beats Taylor Ashland, Miss Jimmy beats Barbie Dawl, Marvin beats Johnny Sledge by disqualification and Shawn Sylkk beats Shane Diamond in the main event.",
+  "venue_id": "mellon-arena"
  },
  {
   "id": "icw-jun1998-rockin-da-world-tour-1999-01-26",

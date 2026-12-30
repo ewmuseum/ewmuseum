@@ -1149,7 +1149,8 @@
     "stipulation": "Triple threat, ARMAGEDDON World Heavyweight Championship"
    }
   ],
-  "notes": "The fourth annual ARMAGEDDON pay-per-view, staged before a sold-out crowd in Washington D.C. and sold as the fed's biggest night, in four parts posted one after another. Thirteen matches are on the card, with three title changes on the night (the United States Heavyweight, Tag Team and World Heavyweight Championships), the first match for the new BattleZone Title, and the announcement of the Alliance of Defiance against the Curse of the Sinister. A match billed for the night between Wolfgang and Shane Riggins ends in a dressing-room brawl before it can start. The announcers change in each part. The next pay-per-view, Alpha Strike, is promoted for September."
+  "notes": "The fourth annual ARMAGEDDON pay-per-view, staged before a sold-out crowd in Washington D.C. and sold as the fed's biggest night, in four parts posted one after another. Thirteen matches are on the card, with three title changes on the night (the United States Heavyweight, Tag Team and World Heavyweight Championships), the first match for the new BattleZone Title, and the announcement of the Alliance of Defiance against the Curse of the Sinister. A match billed for the night between Wolfgang and Shane Riggins ends in a dressing-room brawl before it can start. The announcers change in each part. The next pay-per-view, Alpha Strike, is promoted for September.",
+  "venue_id": "mci-center"
  },
  {
   "id": "armageddon-1999-monday-madness-1999-05-31",
@@ -1430,5 +1431,59 @@
   ],
   "notes": "Monday Madness of 31 May 1999, live from Skyreach Centre in Edmonton, Canada, the last show of the fed's visit to Canada. The Queen of Quips and Marty call the matches, with Howard Pimpernell announcing and Brad Smith refereeing. The Revolution opens with a hip-hop entrance from the ring and two stage platforms: Haitian Jack, Biggie Smalls, Gill Baits, Point and Click, then Arun J, Eric Ironfist and Ulric the Fuzzy, then Brev Jazed and Dollar, with Brev declaring Pro Inc dead. Rage beats Nitro of Hyper Terminal after Shawn Page hits Hydro with a chair; Rob Douglas, billed Robbie the Body, beats Arun J with the Sharpshooter and is clubbed with a crossbow by Chavez, which starts a brawl with Shawn Page and Brev Jazed; Sanction beats Wild Willie for the World Cruiserweight Title; and El Diablo, with Antonia at his side, beats Brev Jazed in a cage for the United States Heavyweight Championship under a masked special referee. A mass brawl closes the show, with Brev Jazed, Chavez and Robbie in the ring and the Exemplar guarding the cage gate against Sanction. The first hour, announced by Howard Pimpernell and called by Horseman and Harry Sacz with Robbie Douglas as a guest, opens with a vignette at the Armageddon Asylum and a brawl that swallows the debut of Exodus against Ronny Ramirez; the Unknown, Red and Blue, beat the Crusaders and challenge Point and Click for the tag team titles, Rey Robertson beats Michael McMullen with an anklelock, and Eric Ironfist beats Rilkan Briggis and shuts him in a freezing chamber. Robbie Douglas fires Horseman at the commentary table during the hour.",
   "venue_id": "skyreach-centre"
+ },
+ {
+  "id": "armageddon-1999-ground-zero-1999-05-09",
+  "type": "show",
+  "name": "Ground Zero",
+  "promotion": "armageddon-1999",
+  "date": {
+   "date": "1999-05-09",
+   "precision": "exact",
+   "source": "The card's own heading: Live! May 9th, 1999."
+  },
+  "page": "/promotions/armageddon-1999/archive/ground-zero-part1-1999-05-09.html",
+  "collection": "0677",
+  "venue": "Nashville Sports Arena",
+  "city": "Nashville, Tennessee",
+  "notes": "ARMAGEDDON's second pay-per-view, served in its three hours. Haitian Jack beats Rilkan Briggis, Rey Robertson beats Knightfall, The Exemplar beats The Thespian for the United States Championship, The Unknown beat In Your Face for the tag team titles, Point and Click beat Hooligans Y2K, Robbie Douglas beats Shawn Page, Sanction beats The Thespian, Chavez beats Brev Jazed, and Wild Willie and Shawn Page are both named winners of the ten-man battle royal.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/armageddon-1999/archive/ground-zero-part1-1999-05-09.html",
+    "note": "Hour 1 of 3, served."
+   },
+   {
+    "source": "/promotions/armageddon-1999/archive/ground-zero-part2-1999-05-09.html",
+    "note": "Hour 2 of 3, served."
+   },
+   {
+    "source": "/promotions/armageddon-1999/archive/ground-zero-part3-1999-05-09.html",
+    "note": "Hour 3 of 3, served."
+   }
+  ]
+ },
+ {
+  "id": "armageddon-1999-thursday-throwdown-1999-06-03",
+  "type": "show",
+  "name": "Thursday Throwdown (3 June 1999)",
+  "promotion": "armageddon-1999",
+  "date": {
+   "date": "1999-06-03",
+   "precision": "exact",
+   "source": "The card's own heading: results from 06-03-99."
+  },
+  "page": "/promotions/armageddon-1999/archive/thursday-throwdown-1999-06-03.html",
+  "collection": "0677",
+  "venue": "Rose Garden",
+  "city": "Portland, Oregon",
+  "notes": "Thursday Throwdown from the Rose Garden in Portland, served whole. Rey Robertson beats La Chupacabra, the Vikings beat the Gunmen, The Runaway beats Exodus, Burnin' James Flame beats Sal Danielli, the Apocalypse beat Immaculate Deception, The Gambler beats Larry Spikowski by disqualification, Sanction beats Wild Willie, and the main event of Chavez and Rage ends in a brawl with no result.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/armageddon-1999/archive/thursday-throwdown-1999-06-03.html",
+    "note": "The whole card, served whole."
+   }
+  ]
  }
 ]

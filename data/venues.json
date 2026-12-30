@@ -54,6 +54,9 @@
         },
         {
           "name": "FleetCenter"
+        },
+        {
+          "name": "Boston Fleet Center"
         }
       ],
       "place": "boston-ma-us",
@@ -91,6 +94,9 @@
       "aka": [
         {
           "name": "Quicken Loans Arena"
+        },
+        {
+          "name": "Queken Loans Arena"
         }
       ],
       "place": "cleveland-oh-us",
@@ -127,6 +133,12 @@
         },
         {
           "name": "Philadelphia Corestates Center"
+        },
+        {
+          "name": "CORE STATES CENTER"
+        },
+        {
+          "name": "Wichovia Center"
         }
       ],
       "place": "philadelphia-pa-us",
@@ -164,6 +176,12 @@
         },
         {
           "name": "US Airways Centre"
+        },
+        {
+          "name": "American West Arena"
+        },
+        {
+          "name": "West America Arena"
         }
       ],
       "place": "phoenix-az-us",
@@ -208,6 +226,9 @@
         },
         {
           "name": "MCI Arena"
+        },
+        {
+          "name": "Verizon Centre"
         }
       ],
       "place": "washington-dc-us",
@@ -243,6 +264,9 @@
           "era": {
             "from": "2020"
           }
+        },
+        {
+          "name": "Kay Arena"
         }
       ]
     },
@@ -260,6 +284,9 @@
           "era": {
             "from": "2010"
           }
+        },
+        {
+          "name": "General Motors Center"
         }
       ],
       "place": "vancouver-bc-ca",
@@ -292,6 +319,9 @@
           "era": {
             "from": "2018"
           }
+        },
+        {
+          "name": "Air Canada Center"
         }
       ]
     },
@@ -361,6 +391,9 @@
         },
         {
           "name": "Arrowhead Pond of Anaheim"
+        },
+        {
+          "name": "the Anaheim Pond"
         }
       ],
       "place": "anaheim-ca-us",
@@ -489,6 +522,9 @@
         },
         {
           "name": "Scotia Bank Place"
+        },
+        {
+          "name": "Corel Center"
         }
       ],
       "place": "ottawa-on-ca",
@@ -512,6 +548,15 @@
         },
         {
           "name": "Molson Center"
+        },
+        {
+          "name": "Centre Bell"
+        },
+        {
+          "name": "Le Centre Molson"
+        },
+        {
+          "name": "the new Molson Centre"
         }
       ],
       "place": "montreal-qc-ca",
@@ -537,7 +582,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "Fiserv Forum (2018) is a different building."
+      "notes": "Fiserv Forum (2018) is a different building.",
+      "aka": [
+        {
+          "name": "Bradley Centre"
+        }
+      ]
     },
     {
       "id": "compaq-center",
@@ -641,6 +691,9 @@
         },
         {
           "name": "Charlotte Colosseum (the Hive)"
+        },
+        {
+          "name": "Charlotte Colisseum"
         }
       ]
     },
@@ -670,6 +723,9 @@
         },
         {
           "name": "Time Warner Arena"
+        },
+        {
+          "name": "Bobcats Arena"
         }
       ]
     },
@@ -693,6 +749,9 @@
         },
         {
           "name": "Madison Squared Garden"
+        },
+        {
+          "name": "Madieson Square Garden"
         }
       ]
     },
@@ -709,7 +768,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "Other names printed on cards, not confirmed as renames: MGM Grand Garden (17)."
+      "notes": "Other names printed on cards, not confirmed as renames: MGM Grand Garden (17).",
+      "aka": [
+        {
+          "name": "the Grand Garden Arena"
+        }
+      ]
     },
     {
       "id": "mgm-grand-las-vegas",
@@ -762,7 +826,15 @@
       "kind": "real",
       "name": "The Joint",
       "place": "las-vegas-nv-us",
-      "notes": "The Joint at the Hard Rock Hotel and Casino."
+      "notes": "The Joint at the Hard Rock Hotel and Casino.",
+      "aka": [
+        {
+          "name": "the Joint at the Hard Rock Hotel"
+        },
+        {
+          "name": "the Joint inside the Hard Rock Hotel"
+        }
+      ]
     },
     {
       "id": "alamodome",
@@ -856,6 +928,9 @@
           "era": {
             "from": "2019"
           }
+        },
+        {
+          "name": "Altell Arena"
         }
       ]
     },
@@ -970,7 +1045,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "A different building from Boardwalk Hall (the Convention Hall)."
+      "notes": "A different building from Boardwalk Hall (the Convention Hall).",
+      "aka": [
+        {
+          "name": "A.C. Convention Center"
+        }
+      ]
     },
     {
       "id": "boardwalk-hall",
@@ -1100,7 +1180,12 @@
         "lon": -84.45528,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "Cinncinati Gardens"
+        }
+      ]
     },
     {
       "id": "columbus-civic-center-columbus-ga",
@@ -1175,6 +1260,9 @@
         },
         {
           "name": "Worcester Centrum Center"
+        },
+        {
+          "name": "Worcester Centrum Centre"
         }
       ],
       "place": "worcester-ma-us",
@@ -1277,6 +1365,9 @@
           "era": {
             "from": "2011"
           }
+        },
+        {
+          "name": "Nynex Arena"
         }
       ]
     },
@@ -1392,6 +1483,9 @@
             "from": "1996",
             "to": "1999"
           }
+        },
+        {
+          "name": "Sommett Center"
         }
       ]
     },
@@ -1441,6 +1535,9 @@
       "aka": [
         {
           "name": "Great Western Fourm"
+        },
+        {
+          "name": "The LA Forum"
         }
       ]
     },
@@ -1453,6 +1550,9 @@
       "aka": [
         {
           "name": "Greensboro Colosseum"
+        },
+        {
+          "name": "Greensboro Colliseum"
         }
       ]
     },
@@ -1461,7 +1561,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Halifax Metro Centre",
-      "place": "halifax-ns-ca"
+      "place": "halifax-ns-ca",
+      "aka": [
+        {
+          "name": "Halifax Metro Center"
+        }
+      ]
     },
     {
       "id": "hammerstein-ballroom",
@@ -1505,6 +1610,9 @@
         },
         {
           "name": "Hartford Civic Arena"
+        },
+        {
+          "name": "Hartford Civics Center"
         }
       ]
     },
@@ -1601,7 +1709,12 @@
         "lon": -83.05139,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "Joe Lewis Arena"
+        }
+      ]
     },
     {
       "id": "kemper-arena",
@@ -1644,7 +1757,15 @@
         "lon": -118.28444,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "The LA Sports Arena"
+        },
+        {
+          "name": "Los Angeles Sports Arena"
+        }
+      ]
     },
     {
       "id": "maple-leaf-gardens",
@@ -1684,7 +1805,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Manhattan Center",
-      "place": "new-york-ny-us"
+      "place": "new-york-ny-us",
+      "aka": [
+        {
+          "name": "Manhattan Centre"
+        }
+      ]
     },
     {
       "id": "metrodome",
@@ -1751,7 +1877,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "Wikidata label: Canada Life Centre."
+      "notes": "Wikidata label: Canada Life Centre.",
+      "aka": [
+        {
+          "name": "MTS Center"
+        }
+      ]
     },
     {
       "id": "english-village-lake-havasu",
@@ -1942,7 +2073,12 @@
         "efw-3"
       ],
       "place": "queens-ny-us",
-      "notes": "Generic fraternal-lodge name; cards say Queens, NY."
+      "notes": "Generic fraternal-lodge name; cards say Queens, NY.",
+      "aka": [
+        {
+          "name": "The Elk's Lodge"
+        }
+      ]
     },
     {
       "id": "elks-lodge-nwl-2004",
@@ -2053,6 +2189,12 @@
         },
         {
           "name": "Nassau Colliseum"
+        },
+        {
+          "name": "The Nassau County Coliseum"
+        },
+        {
+          "name": "Nassau Veterans Memorial Coliseum"
         }
       ]
     },
@@ -2089,7 +2231,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "An open-air site in Washington. One card adds \"by the Reflecting Pool\"."
+      "notes": "An open-air site in Washington. One card adds \"by the Reflecting Pool\".",
+      "aka": [
+        {
+          "name": "Washington Mall"
+        }
+      ]
     },
     {
       "id": "nationwide-arena",
@@ -2164,6 +2311,9 @@
             "from": "2011",
             "to": "2021"
           }
+        },
+        {
+          "name": "Super Dome"
         }
       ],
       "place": "new-orleans-la-us",
@@ -2222,6 +2372,9 @@
         },
         {
           "name": "Scope Colisseum"
+        },
+        {
+          "name": "The Scope"
         }
       ]
     },
@@ -2238,7 +2391,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "One card prints \"Charleston, South Carolina\" inside the string; the building stands in North Charleston."
+      "notes": "One card prints \"Charleston, South Carolina\" inside the string; the building stands in North Charleston.",
+      "aka": [
+        {
+          "name": "N. Charleston Coliseum"
+        }
+      ]
     },
     {
       "id": "the-o2",
@@ -2268,7 +2426,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Ocean Center",
-      "place": "daytona-beach-fl-us"
+      "place": "daytona-beach-fl-us",
+      "aka": [
+        {
+          "name": "Daytona Beach Ocean Center"
+        }
+      ]
     },
     {
       "id": "osaka-dome",
@@ -2283,7 +2446,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "Wikidata label: Kyocera Dome Osaka."
+      "notes": "Wikidata label: Kyocera Dome Osaka.",
+      "aka": [
+        {
+          "name": "the OsakaDome"
+        }
+      ]
     },
     {
       "id": "pacific-coliseum",
@@ -2309,6 +2477,12 @@
       "aka": [
         {
           "name": "The Palace"
+        },
+        {
+          "name": "Palace at Auburn Hill"
+        },
+        {
+          "name": "the Palace at Auburn Hills"
         }
       ]
     },
@@ -2333,7 +2507,18 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "Bare \"Saddledome\" and \"Calgary Saddledome\" are the same building. Wikidata label: Scotiabank Saddledome. Other names printed on cards, not confirmed as renames: Saddledome (6); Calgary Saddledome (1)."
+      "notes": "Bare \"Saddledome\" and \"Calgary Saddledome\" are the same building. Wikidata label: Scotiabank Saddledome. Other names printed on cards, not confirmed as renames: Saddledome (6); Calgary Saddledome (1).",
+      "aka": [
+        {
+          "name": "Calgary Saddledome"
+        },
+        {
+          "name": "Saddle Dome"
+        },
+        {
+          "name": "the Saddledome"
+        }
+      ]
     },
     {
       "id": "peoria-civic-center",
@@ -2347,7 +2532,12 @@
         "lon": -89.5942,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "Carver Arena"
+        }
+      ]
     },
     {
       "id": "pepsi-arena",
@@ -2429,7 +2619,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "One card prints Detroit, the metro name."
+      "notes": "One card prints Detroit, the metro name.",
+      "aka": [
+        {
+          "name": "Silverdome"
+        }
+      ]
     },
     {
       "id": "providence-civic-center",
@@ -2475,6 +2670,9 @@
           "era": {
             "from": "2011"
           }
+        },
+        {
+          "name": "Century Link Arena"
         }
       ]
     },
@@ -2488,6 +2686,9 @@
       "aka": [
         {
           "name": "Raleigh Sports and Entertainment Center"
+        },
+        {
+          "name": "RBC Center"
         }
       ]
     },
@@ -2503,7 +2704,15 @@
         "lon": -86.16332,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "Hoosier Dome"
+        },
+        {
+          "name": "the RCA Hoosier Dome"
+        }
+      ]
     },
     {
       "id": "reno-events-center",
@@ -2543,7 +2752,15 @@
         "lon": -77.4345,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "Richmond Colloseum"
+        },
+        {
+          "name": "Richmond Colosseum"
+        }
+      ]
     },
     {
       "id": "skydome",
@@ -2556,6 +2773,9 @@
         },
         {
           "name": "Sky Dome"
+        },
+        {
+          "name": "the Toronto Skydome"
         }
       ],
       "place": "toronto-on-ca",
@@ -2695,6 +2915,9 @@
             "from": "2001",
             "to": "2002"
           }
+        },
+        {
+          "name": "HP Pavilion"
         }
       ],
       "place": "san-jose-ca-us",
@@ -2770,6 +2993,9 @@
       "aka": [
         {
           "name": "Skyreach Center"
+        },
+        {
+          "name": "Edmonton Coliseum"
         }
       ]
     },
@@ -2910,7 +3136,12 @@
         "lon": -93.27611,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "The Target Centre"
+        }
+      ]
     },
     {
       "id": "td-waterhouse-center",
@@ -2926,6 +3157,9 @@
         },
         {
           "name": "Orlando Arena"
+        },
+        {
+          "name": "the O-Rena Arena"
         }
       ],
       "place": "orlando-fl-us",
@@ -2979,7 +3213,12 @@
         "lon": -106.572,
         "source": "wikidata",
         "licence": "CC0"
-      }
+      },
+      "aka": [
+        {
+          "name": "Tingly Coliseum"
+        }
+      ]
     },
     {
       "id": "tokyo-differ-ariake",
@@ -2987,7 +3226,12 @@
       "kind": "real",
       "name": "Tokyo Differ Ariake",
       "place": "tokyo-jp",
-      "notes": "The name carries Tokyo; most cards print no city. Other names printed on cards, not confirmed as renames: Differ Ariake (1)."
+      "notes": "The name carries Tokyo; most cards print no city. Other names printed on cards, not confirmed as renames: Differ Ariake (1).",
+      "aka": [
+        {
+          "name": "Differ Ariake"
+        }
+      ]
     },
     {
       "id": "tokyo-dome",
@@ -3005,6 +3249,9 @@
       "aka": [
         {
           "name": "Tokio Dome"
+        },
+        {
+          "name": "Tokyo EGG Dome"
         }
       ]
     },
@@ -3034,6 +3281,9 @@
         },
         {
           "name": "Edward Jones Dome"
+        },
+        {
+          "name": "the America's Center Dome"
         }
       ],
       "place": "st-louis-mo-us",
@@ -3052,7 +3302,12 @@
       "kind": "real",
       "name": "Triangle Ballroom",
       "place": "iowa-city-ia-us",
-      "notes": "A ballroom in the Iowa Memorial Union (University of Iowa)."
+      "notes": "A ballroom in the Iowa Memorial Union (University of Iowa).",
+      "aka": [
+        {
+          "name": "the Triangle Ballroom in the Iowa Memorial Union"
+        }
+      ]
     },
     {
       "id": "tropicana-field",
@@ -3090,6 +3345,12 @@
       "aka": [
         {
           "name": "USair Arena"
+        },
+        {
+          "name": "the Capital Centre"
+        },
+        {
+          "name": "U.S Air Arena"
         }
       ]
     },
@@ -3117,6 +3378,9 @@
             "from": "1997",
             "to": "1999"
           }
+        },
+        {
+          "name": "US Bank Arena"
         }
       ]
     },
@@ -3195,6 +3459,9 @@
         },
         {
           "name": "United Left"
+        },
+        {
+          "name": "the Chicago United Centre"
         }
       ]
     },
@@ -3203,7 +3470,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Value City Arena",
-      "place": "columbus-oh-us"
+      "place": "columbus-oh-us",
+      "aka": [
+        {
+          "name": "Schottenstein Center"
+        }
+      ]
     },
     {
       "id": "van-andel-arena",
@@ -3225,7 +3497,12 @@
       "kind": "real",
       "name": "Veterans Memorial Coliseum",
       "place": "jacksonville-fl-us",
-      "notes": "Veterans Memorial Coliseum is a common building name; this is the Jacksonville, Florida one."
+      "notes": "Veterans Memorial Coliseum is a common building name; this is the Jacksonville, Florida one.",
+      "aka": [
+        {
+          "name": "Jacksonville Colisseum"
+        }
+      ]
     },
     {
       "id": "veterans-memorial-coliseum-phoenix",
@@ -3368,7 +3645,12 @@
         "source": "wikidata",
         "licence": "CC0"
       },
-      "notes": "The Omni Coliseum (Atlanta, 1972-97). Wikidata label: Omni Coliseum. Other names printed on cards, not confirmed as renames: Omni Arena (1)."
+      "notes": "The Omni Coliseum (Atlanta, 1972-97). Wikidata label: Omni Coliseum. Other names printed on cards, not confirmed as renames: Omni Arena (1).",
+      "aka": [
+        {
+          "name": "Omni Arena"
+        }
+      ]
     },
     {
       "id": "olympic-stadium-montreal",
@@ -3752,6 +4034,9 @@
         },
         {
           "name": "Astro Dome"
+        },
+        {
+          "name": "Houston Astrodome"
         }
       ],
       "place": "houston-tx-us",
@@ -3763,7 +4048,12 @@
       "kind": "real",
       "name": "Barton Coliseum",
       "place": "little-rock-ar-us",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: the Barton Colisseum (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: the Barton Colisseum (1).",
+      "aka": [
+        {
+          "name": "the Barton Colliseum"
+        }
+      ]
     },
     {
       "id": "baton-rouge-centroplex",
@@ -3778,6 +4068,9 @@
         },
         {
           "name": "Centroplex"
+        },
+        {
+          "name": "Riverside Centroplex"
         }
       ]
     },
@@ -3839,6 +4132,9 @@
       "aka": [
         {
           "name": "Ceasar Palace"
+        },
+        {
+          "name": "Caesar's Palace"
         }
       ]
     },
@@ -3875,7 +4171,12 @@
       "type": "venue",
       "kind": "real",
       "name": "CenturyTel Center",
-      "place": "bossier-city-la-us"
+      "place": "bossier-city-la-us",
+      "aka": [
+        {
+          "name": "the Century Tell Center"
+        }
+      ]
     },
     {
       "id": "chance-theater-poughkeepsie",
@@ -3981,7 +4282,12 @@
       "type": "venue",
       "kind": "real",
       "name": "D.C. Armory",
-      "place": "washington-dc-us"
+      "place": "washington-dc-us",
+      "aka": [
+        {
+          "name": "DC Armory"
+        }
+      ]
     },
     {
       "id": "dean-smith-center",
@@ -4008,7 +4314,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Earls Court",
-      "place": "london-gb"
+      "place": "london-gb",
+      "aka": [
+        {
+          "name": "Earl's Court"
+        }
+      ]
     },
     {
       "id": "esby-gymnasium",
@@ -4023,7 +4334,12 @@
       "kind": "real",
       "name": "Fargodome",
       "place": "fargo-nd-us",
-      "notes": "The Fargodome, printed \"Fargo Dome\" on every card."
+      "notes": "The Fargodome, printed \"Fargo Dome\" on every card.",
+      "aka": [
+        {
+          "name": "the Fargo Dome"
+        }
+      ]
     },
     {
       "id": "first-union-arena-wilkes-barre",
@@ -4050,7 +4366,15 @@
       "type": "venue",
       "kind": "real",
       "name": "Freeman Coliseum",
-      "place": "san-antonio-tx-us"
+      "place": "san-antonio-tx-us",
+      "aka": [
+        {
+          "name": "Freeman Colisseum"
+        },
+        {
+          "name": "Freeman Colisuem"
+        }
+      ]
     },
     {
       "id": "fukuoka-hakata-star-lanes",
@@ -4145,7 +4469,12 @@
       "kind": "real",
       "name": "Hartwall Arena",
       "place": "helsinki-fi",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Hartwall Areena (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Hartwall Areena (1).",
+      "aka": [
+        {
+          "name": "Hartwall Areena"
+        }
+      ]
     },
     {
       "id": "hearnes-arena",
@@ -4295,6 +4624,9 @@
         },
         {
           "name": "Korakuan Hall"
+        },
+        {
+          "name": "Korkuen Hall"
         }
       ]
     },
@@ -4304,7 +4636,12 @@
       "kind": "real",
       "name": "UNO Lakefront Arena",
       "place": "new-orleans-la-us",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Lakefront Arena (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Lakefront Arena (1).",
+      "aka": [
+        {
+          "name": "Nat Kiefer Lakefront Arena"
+        }
+      ]
     },
     {
       "id": "land-shark-stadium",
@@ -4442,7 +4779,12 @@
       "kind": "real",
       "name": "Mid-South Coliseum",
       "place": "memphis-tn-us",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: the Mid-South Colosseum (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: the Mid-South Colosseum (1).",
+      "aka": [
+        {
+          "name": "Mid-South Colessium"
+        }
+      ]
     },
     {
       "id": "millennium-stadium",
@@ -4564,7 +4906,12 @@
       "kind": "real",
       "name": "Onondaga County War Memorial",
       "place": "syracuse-ny-us",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Onondaga War Memorial (1); The Onondaga War Memorial (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Onondaga War Memorial (1); The Onondaga War Memorial (1).",
+      "aka": [
+        {
+          "name": "Onondaga War Memorial"
+        }
+      ]
     },
     {
       "id": "orleans-arena",
@@ -4626,7 +4973,12 @@
       "kind": "real",
       "name": "Pauley Pavilion",
       "place": "los-angeles-ca-us",
-      "notes": "The UCLA arena. Other names printed on cards, not confirmed as renames: Pauly Pavillion, UCLA (1)."
+      "notes": "The UCLA arena. Other names printed on cards, not confirmed as renames: Pauly Pavillion, UCLA (1).",
+      "aka": [
+        {
+          "name": "Pauly Pavillion"
+        }
+      ]
     },
     {
       "id": "pepsi-coliseum",
@@ -4734,7 +5086,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Royal Albert Hall",
-      "place": "london-gb"
+      "place": "london-gb",
+      "aka": [
+        {
+          "name": "Royal Alberts Hall"
+        }
+      ]
     },
     {
       "id": "ryogoku-kokugikan",
@@ -4750,6 +5107,9 @@
         },
         {
           "name": "Tokyo Ryogoku Kokugikan"
+        },
+        {
+          "name": "Kokugikan Sumo Hall"
         }
       ],
       "place": "tokyo-jp",
@@ -4788,7 +5148,12 @@
       "kind": "real",
       "name": "Saskatchewan Place",
       "place": "saskatoon-sk-ca",
-      "notes": "Two cards print the province, not Saskatoon, in the city field. Other names printed on cards, not confirmed as renames: Sask Place (1)."
+      "notes": "Two cards print the province, not Saskatoon, in the city field. Other names printed on cards, not confirmed as renames: Sask Place (1).",
+      "aka": [
+        {
+          "name": "Credit Union Centre"
+        }
+      ]
     },
     {
       "id": "savannah-civic-center",
@@ -4816,6 +5181,9 @@
         },
         {
           "name": "Hallam FM Arena"
+        },
+        {
+          "name": "Motorpoint Arena"
         }
       ],
       "place": "sheffield-gb"
@@ -4890,6 +5258,9 @@
       "aka": [
         {
           "name": "iWireless Center"
+        },
+        {
+          "name": "Mark of the Quad"
         }
       ],
       "place": "moline-il-us",
@@ -4951,7 +5322,12 @@
       "kind": "real",
       "name": "Trump Plaza Hotel and Casino",
       "place": "atlantic-city-nj-us",
-      "notes": "Other names printed on cards, not confirmed as renames: The Trump Plaza, Atlantic City, New Jersey (1). RESEFED's Greatest House Show card (posted 16 June 2018) prints Trump Plaza, Atlantic City, after the hotel-casino closed in September 2014: the card names the building, so it is mapped to it."
+      "notes": "Other names printed on cards, not confirmed as renames: The Trump Plaza, Atlantic City, New Jersey (1). RESEFED's Greatest House Show card (posted 16 June 2018) prints Trump Plaza, Atlantic City, after the hotel-casino closed in September 2014: the card names the building, so it is mapped to it.",
+      "aka": [
+        {
+          "name": "The Trump Plaza Arena"
+        }
+      ]
     },
     {
       "id": "tulsa-convention-center",
@@ -5009,7 +5385,12 @@
       "kind": "real",
       "name": "WVU Coliseum",
       "place": "morgantown-wv-us",
-      "notes": "The West Virginia University arena in Morgantown; one card also misspells the town as \"Morganstown\". Variant spellings and short forms printed on cards, kept verbatim: WVU Colesium (1)."
+      "notes": "The West Virginia University arena in Morgantown; one card also misspells the town as \"Morganstown\". Variant spellings and short forms printed on cards, kept verbatim: WVU Colesium (1).",
+      "aka": [
+        {
+          "name": "the West Virginia University Coliseum"
+        }
+      ]
     },
     {
       "id": "3arena-dublin",
@@ -5155,6 +5536,9 @@
       "aka": [
         {
           "name": "Edison Field"
+        },
+        {
+          "name": "Anaheim Stadium"
         }
       ],
       "place": "anaheim-ca-us"
@@ -5172,7 +5556,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Arena at Gwinnett Center",
-      "place": "duluth-ga-us"
+      "place": "duluth-ga-us",
+      "aka": [
+        {
+          "name": "Gwinnett Center"
+        }
+      ]
     },
     {
       "id": "arena-auditorium-laramie",
@@ -5411,7 +5800,12 @@
       "kind": "real",
       "name": "Broome County Veterans Memorial Arena",
       "place": "binghamton-ny-us",
-      "notes": "Other names printed on cards, not confirmed as renames: Broome County Arena (1)."
+      "notes": "Other names printed on cards, not confirmed as renames: Broome County Arena (1).",
+      "aka": [
+        {
+          "name": "the Broome County Arena"
+        }
+      ]
     },
     {
       "id": "bud-walton-arena",
@@ -5629,6 +6023,9 @@
       "aka": [
         {
           "name": "Colonial Life Arena"
+        },
+        {
+          "name": "The Carolina Center"
         }
       ],
       "place": "columbia-sc-us"
@@ -5718,7 +6115,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Cumberland County Crown Coliseum",
-      "place": "fayetteville-nc-us"
+      "place": "fayetteville-nc-us",
+      "aka": [
+        {
+          "name": "Crown Coliseum"
+        }
+      ]
     },
     {
       "id": "dahlberg-arena",
@@ -6200,7 +6602,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Ralph Wilson Stadium",
-      "place": "orchard-park-ny-us"
+      "place": "orchard-park-ny-us",
+      "aka": [
+        {
+          "name": "Rich Stadium"
+        }
+      ]
     },
     {
       "id": "regina-agridome",
@@ -6263,7 +6670,12 @@
       "kind": "real",
       "name": "Dallas Sportatorium",
       "place": "dallas-tx-us",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Sportatorium (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Sportatorium (1).",
+      "aka": [
+        {
+          "name": "Dallas Sporatorium"
+        }
+      ]
     },
     {
       "id": "empower-field-at-mile-high",
@@ -6385,7 +6797,12 @@
       "kind": "real",
       "name": "Javits Center",
       "place": "new-york-ny-us",
-      "notes": "The Jacob K. Javits Convention Center."
+      "notes": "The Jacob K. Javits Convention Center.",
+      "aka": [
+        {
+          "name": "Jacob Javits Center"
+        }
+      ]
     },
     {
       "id": "john-o-donnell-stadium",
@@ -6464,7 +6881,15 @@
       "kind": "real",
       "name": "Komazawa Olympic Park Gymnasium",
       "place": "tokyo-jp",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Komazawa Olympic Park Gym (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Komazawa Olympic Park Gym (1).",
+      "aka": [
+        {
+          "name": "Olympic Commemoration Public Park Gymnasium"
+        },
+        {
+          "name": "Tokyo Komazawa Olympic Park Gym"
+        }
+      ]
     },
     {
       "id": "kuala-lumpur-stadium",
@@ -6695,7 +7120,15 @@
       "kind": "real",
       "name": "Moncton Coliseum",
       "place": "moncton-nb-ca",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Moncton Colosseum (1)."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: Moncton Colosseum (1).",
+      "aka": [
+        {
+          "name": "Moncton Collosium"
+        },
+        {
+          "name": "Moncton Collosuim"
+        }
+      ]
     },
     {
       "id": "morfa-stadium",
@@ -6804,7 +7237,15 @@
       "kind": "real",
       "name": "Nutter Center",
       "place": "fairborn-oh-us",
-      "notes": "The Wright State University arena. The building stands in Fairborn; its card prints Dayton."
+      "notes": "The Wright State University arena. The building stands in Fairborn; its card prints Dayton.",
+      "aka": [
+        {
+          "name": "E.J. Nutter Center"
+        },
+        {
+          "name": "Ervin J. Nutter Center"
+        }
+      ]
     },
     {
       "id": "oceanside-ice-arena",
@@ -7050,7 +7491,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Richfield Coliseum",
-      "place": "richfield-oh-us"
+      "place": "richfield-oh-us",
+      "aka": [
+        {
+          "name": "Richfield Colosseum"
+        }
+      ]
     },
     {
       "id": "ricoh-coliseum",
@@ -7120,7 +7566,12 @@
       "type": "venue",
       "kind": "real",
       "name": "Rushmore Plaza Civic Center",
-      "place": "rapid-city-sd-us"
+      "place": "rapid-city-sd-us",
+      "aka": [
+        {
+          "name": "Don Barnett Arena"
+        }
+      ]
     },
     {
       "id": "san-diego-zoo",
@@ -7316,7 +7767,12 @@
       "name": "Veterans Memorial Coliseum",
       "place": "portland-or-us",
       "wikidata": "Q549437",
-      "notes": "Printed as Memorial Coliseum. A different building from the Veterans Memorial Coliseums in Phoenix and Jacksonville (veterans-memorial-coliseum-phoenix, veterans-memorial-coliseum-jacksonville). Variant spellings and short forms printed on cards, kept verbatim: Memorial Coliseum (1)."
+      "notes": "Printed as Memorial Coliseum. A different building from the Veterans Memorial Coliseums in Phoenix and Jacksonville (veterans-memorial-coliseum-phoenix, veterans-memorial-coliseum-jacksonville). Variant spellings and short forms printed on cards, kept verbatim: Memorial Coliseum (1).",
+      "aka": [
+        {
+          "name": "Portland Memorial Coliseum"
+        }
+      ]
     },
     {
       "id": "victoria-memorial-arena",
@@ -7427,7 +7883,12 @@
       "kind": "real",
       "name": "Lawrence Joel Veterans Memorial Coliseum",
       "place": "winston-salem-nc-us",
-      "notes": "Variant spellings and short forms printed on cards, kept verbatim: The Lawrence Joel Memorial Coliseum (1). The card of 26 June 1998 of the Entity E wing (HIWF) prints the short form \"LJVM Coliseum\" for this building (Lawrence Joel Veterans Memorial); a short form stays here and is not an aka."
+      "notes": "Variant spellings and short forms printed on cards, kept verbatim: The Lawrence Joel Memorial Coliseum (1). The card of 26 June 1998 of the Entity E wing (HIWF) prints the short form \"LJVM Coliseum\" for this building (Lawrence Joel Veterans Memorial); a short form stays here and is not an aka.",
+      "aka": [
+        {
+          "name": "Lawrence Joel Colliseum"
+        }
+      ]
     },
     {
       "id": "lied-center-of-kansas",
@@ -7611,7 +8072,12 @@
       "kind": "real",
       "name": "Stegeman Coliseum",
       "place": "athens-ga-us",
-      "notes": "The University of Georgia arena."
+      "notes": "The University of Georgia arena.",
+      "aka": [
+        {
+          "name": "Georgia Coliseum"
+        }
+      ]
     },
     {
       "id": "strahan-coliseum",
@@ -7952,6 +8418,9 @@
         },
         {
           "name": "Nokia Arena"
+        },
+        {
+          "name": "Yad-Eliyahu stadium"
         }
       ],
       "place": "tel-aviv-il",
@@ -8238,7 +8707,12 @@
       "kind": "real",
       "name": "Los Angeles Memorial Coliseum",
       "place": "los-angeles-ca-us",
-      "notes": "The Los Angeles stadium the card names as the Los Angeles Memorial Coliseum (the No Mercy 2014 results thread of 6 November 2014 is staged there). Not scoped to a fed."
+      "notes": "The Los Angeles stadium the card names as the Los Angeles Memorial Coliseum (the No Mercy 2014 results thread of 6 November 2014 is staged there). Not scoped to a fed.",
+      "aka": [
+        {
+          "name": "LA Colosseum"
+        }
+      ]
     },
     {
       "id": "soccer-city-stadium-johannesburg",
@@ -8382,6 +8856,9 @@
       "aka": [
         {
           "name": "Arena Movistar"
+        },
+        {
+          "name": "Movistar Arena"
         }
       ],
       "place": "santiago-cl",
@@ -8401,7 +8878,12 @@
       "kind": "real",
       "name": "Estadio Sausalito",
       "place": "vina-del-mar-cl",
-      "notes": "WCC Chile \"Attitude Viña del Mar Tour\" prints Estadio Sausalito, city Viña del Mar."
+      "notes": "WCC Chile \"Attitude Viña del Mar Tour\" prints Estadio Sausalito, city Viña del Mar.",
+      "aka": [
+        {
+          "name": "el sausalito"
+        }
+      ]
     },
     {
       "id": "xwf-arena-xwf-xtremewar-2010",
@@ -8448,7 +8930,12 @@
       "kind": "real",
       "name": "Estadio Antonio Vespucio Liberti",
       "place": "buenos-aires-ar",
-      "notes": "RESEFED King of the Ring (card posted 20 November 2016) prints the stadium with city Buenos Aires, Argentina."
+      "notes": "RESEFED King of the Ring (card posted 20 November 2016) prints the stadium with city Buenos Aires, Argentina.",
+      "aka": [
+        {
+          "name": "Antonio Vespucio Stadium"
+        }
+      ]
     },
     {
       "id": "estadio-carlos-belmonte",
@@ -8622,7 +9109,12 @@
       "kind": "real",
       "name": "Estadio Germán Becker",
       "place": "temuco-cl",
-      "notes": "The Temuco stadium BSW Origins '16 (19 December 2016) prints as estadio German Becker, city Temuco."
+      "notes": "The Temuco stadium BSW Origins '16 (19 December 2016) prints as estadio German Becker, city Temuco.",
+      "aka": [
+        {
+          "name": "Bicentenario German Becker"
+        }
+      ]
     },
     {
       "id": "coliseo-roberto-clemente-san-juan",
@@ -9403,7 +9895,12 @@
       "kind": "real",
       "name": "Prudential Center",
       "place": "newark-nj-us",
-      "notes": "The Newark, New Jersey arena (opened 2007). SCW Starstruck's Overdrive 48 (11 August 2018) prints Prudential Center, Newark, New Jersey."
+      "notes": "The Newark, New Jersey arena (opened 2007). SCW Starstruck's Overdrive 48 (11 August 2018) prints Prudential Center, Newark, New Jersey.",
+      "aka": [
+        {
+          "name": "Prudential Centre"
+        }
+      ]
     },
     {
       "id": "coliseo-general-ruminahui",
@@ -9493,7 +9990,12 @@
       "kind": "real",
       "name": "1stBank Center",
       "place": "broomfield-co-us",
-      "notes": "The arena in Broomfield, Colorado. AFK's Friday Night Strife of 30 October 2020 prints 1stBank Center, Broomfield, CO."
+      "notes": "The arena in Broomfield, Colorado. AFK's Friday Night Strife of 30 October 2020 prints 1stBank Center, Broomfield, CO.",
+      "aka": [
+        {
+          "name": "BROOMFIELD EVENTS CENTER"
+        }
+      ]
     },
     {
       "id": "bb-and-t-arena-highland-heights",
@@ -9647,7 +10149,12 @@
       "kind": "real",
       "name": "Mississippi Coast Coliseum",
       "place": "biloxi-ms-us",
-      "notes": "The arena and convention center in Biloxi, Mississippi. TWE Empire's Monday Night Inception #137 (2 March 2020) prints Mississippi Coast Coliseum, Biloxi, Mississippi."
+      "notes": "The arena and convention center in Biloxi, Mississippi. TWE Empire's Monday Night Inception #137 (2 March 2020) prints Mississippi Coast Coliseum, Biloxi, Mississippi.",
+      "aka": [
+        {
+          "name": "Mississippi Coast Colisseum"
+        }
+      ]
     },
     {
       "id": "quinta-vergara-vina-del-mar",
@@ -9738,6 +10245,9 @@
         },
         {
           "name": "Luzhni Stadium"
+        },
+        {
+          "name": "Luzniki Stadium"
         }
       ],
       "notes": "The national stadium in Moscow (the Luzhniki Olympic Complex). Black Society of Wrestling's BSW Doomsday (23 December 2017) prints Estadio Olímpico Luzhnikí, Moscú, Rusia, the Spanish form of the stadium's name."
@@ -9756,7 +10266,12 @@
       "kind": "real",
       "name": "Bismarck Civic Center",
       "place": "bismarck-nd-us",
-      "notes": "The civic arena of Bismarck, North Dakota. TWE Empire's Monday Night Inception #151 (29 June 2020) prints Bismarck Civic Center beside Bismarck, and the write-up names the town Bismarck, North Dakota; the city fixes which Civic Center the card means."
+      "notes": "The civic arena of Bismarck, North Dakota. TWE Empire's Monday Night Inception #151 (29 June 2020) prints Bismarck Civic Center beside Bismarck, and the write-up names the town Bismarck, North Dakota; the city fixes which Civic Center the card means.",
+      "aka": [
+        {
+          "name": "Bismark Civic Center"
+        }
+      ]
     },
     {
       "id": "barker-hangar",
@@ -10099,6 +10614,9 @@
       "aka": [
         {
           "name": "Meiji Jingu Stadium"
+        },
+        {
+          "name": "Jingu Baseball Stadium"
         }
       ],
       "notes": "The baseball stadium in the Jingu Gaien park, Tokyo, home of the Yakult Swallows (our own knowledge). WWX's Ravage (1 July 2017) prints Jingu Stadium, Tokyo, and its write-up sets the show in the historic Jingu Stadium, with a home-field dugout and a Tokyo crowd. The show keeps its verbatim venue and city."
@@ -10162,6 +10680,9 @@
       "aka": [
         {
           "name": "HEB Center"
+        },
+        {
+          "name": "Cedar Park Center"
         }
       ],
       "notes": "The arena in Cedar Park, Texas, north of Austin (our own knowledge: opened in 2009 as the Cedar Park Center, renamed the H-E-B Center at Cedar Park in 2016). WCF's Slam Night Of Champions (4 June 2018) prints HEB Center, Cedar Park, TX. The show keeps its verbatim venue and city."
@@ -10236,7 +10757,12 @@
       "kind": "real",
       "name": "Stephen C. O'Connell Center",
       "place": "gainesville-fl-us",
-      "notes": "The University of Florida arena in Gainesville (our own knowledge). 4 Winds Wrestling's Stormfront preview of 13 September 2005 prints the Stephen C. O'Connell Center on the University of Florida campus, Gainesville, FL (stormfront-2005-09-13-preview page line 62). The show keeps its verbatim venue and city."
+      "notes": "The University of Florida arena in Gainesville (our own knowledge). 4 Winds Wrestling's Stormfront preview of 13 September 2005 prints the Stephen C. O'Connell Center on the University of Florida campus, Gainesville, FL (stormfront-2005-09-13-preview page line 62). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "The O'Connell Center"
+        }
+      ]
     },
     {
       "id": "sullivan-arena-anchorage",
@@ -10252,7 +10778,12 @@
       "kind": "real",
       "name": "MetraPark",
       "place": "billings-mt-us",
-      "notes": "The arena and fairgrounds complex in Billings, Montana (our own knowledge). CORE Wrestling's Smash episode 59 card (12 July 2004) prints Venue: Metrapark with the city Billings, MT (core-smash-episode-59-card-2004-07-12 page line 68). The show keeps its verbatim venue and city."
+      "notes": "The arena and fairgrounds complex in Billings, Montana (our own knowledge). CORE Wrestling's Smash episode 59 card (12 July 2004) prints Venue: Metrapark with the city Billings, MT (core-smash-episode-59-card-2004-07-12 page line 68). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "MetraPark Arena"
+        }
+      ]
     },
     {
       "id": "laredo-entertainment-center",
@@ -10631,7 +11162,12 @@
       "kind": "real",
       "name": "Pensacola Bay Center",
       "place": "pensacola-fl-us",
-      "notes": "The arena in Pensacola, Florida. WCF's Slam of 21 January 2019 opens Live From The Pensacola Bay Center In Pensacola, Florida (page line 69). The show keeps its verbatim venue and city."
+      "notes": "The arena in Pensacola, Florida. WCF's Slam of 21 January 2019 opens Live From The Pensacola Bay Center In Pensacola, Florida (page line 69). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "Pensacola Civic Center"
+        }
+      ]
     },
     {
       "id": "mgm-disney-studios-orlando",
@@ -10775,7 +11311,12 @@
       "kind": "real",
       "name": "Sapporo Nakajima Sports Complex",
       "place": "sapporo-jp",
-      "notes": "Printed as \"Sapporo Nakajima Sports Complex\" on npa-samurai-spirits-1998-02-15 (page line 66; city printed: None). The show keeps its verbatim venue and city."
+      "notes": "Printed as \"Sapporo Nakajima Sports Complex\" on npa-samurai-spirits-1998-02-15 (page line 66; city printed: None). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "Sapporo Nakajima Sports Center"
+        }
+      ]
     },
     {
       "id": "homebush-stadium-sydney",
@@ -10847,7 +11388,15 @@
       "kind": "real",
       "name": "Osaka Prefectural Gymnasium",
       "place": "osaka-jp",
-      "notes": "The Osaka Prefectural Gymnasium as the card prints it. Printed as \"Osaka Prefectural Gymnasium\" on prime-generation-08-2009-07-12-kombat-pro-2009 (page line 270; city printed: Osaka). The show keeps its verbatim venue and city."
+      "notes": "The Osaka Prefectural Gymnasium as the card prints it. Printed as \"Osaka Prefectural Gymnasium\" on prime-generation-08-2009-07-12-kombat-pro-2009 (page line 270; city printed: Osaka). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "Fighting Osaka Furitsu Gym"
+        },
+        {
+          "name": "Osaka Prefectural Gym"
+        }
+      ]
     },
     {
       "id": "kyoto-city-gymnasium-kyoto",
@@ -11185,7 +11734,12 @@
       "kind": "real",
       "name": "Circus Maximus Theatre",
       "place": "atlantic-city-nj-us",
-      "notes": "The Circus Maximus Theatre, the showroom of the Caesars hotel-casino on the Atlantic City Boardwalk. Printed as \"the Circus Maximus Theatre, Caesar's Palace\" on glcw-ultimate-gamble-1999-09-27 (page lines 98, 133, 137, 139; city printed: Atlantic City, New Jersey). The show keeps its verbatim venue and city. The card opens \"just off the Boardwalk in Atlantic City\", zooms in on \"the glittering, brilliantly lit Caesar's Palace\" and on the fans \"filling the Circus Maximus Theatre\" (line 98), bills itself \"LIVE FROM CAESAR'S PALACE\" (line 133) and \"WELCOME TO CAESAR'S PALACE IN BEAUTIFUL ATLANTIC CITY\" (line 137), and keeps the hall through the night (\"the dimly lit interior of the Circus Maximus\", line 139). The card uses the Las Vegas property's name, but the building it names is on the Atlantic City Boardwalk and its showroom is named in full, so the building can be told and the string is mapped rather than held (GAVELS 2026-10-27: a card naming a real building maps to it, and a venue string is held only when the building cannot be told)."
+      "notes": "The Circus Maximus Theatre, the showroom of the Caesars hotel-casino on the Atlantic City Boardwalk. Printed as \"the Circus Maximus Theatre, Caesar's Palace\" on glcw-ultimate-gamble-1999-09-27 (page lines 98, 133, 137, 139; city printed: Atlantic City, New Jersey). The show keeps its verbatim venue and city. The card opens \"just off the Boardwalk in Atlantic City\", zooms in on \"the glittering, brilliantly lit Caesar's Palace\" and on the fans \"filling the Circus Maximus Theatre\" (line 98), bills itself \"LIVE FROM CAESAR'S PALACE\" (line 133) and \"WELCOME TO CAESAR'S PALACE IN BEAUTIFUL ATLANTIC CITY\" (line 137), and keeps the hall through the night (\"the dimly lit interior of the Circus Maximus\", line 139). The card uses the Las Vegas property's name, but the building it names is on the Atlantic City Boardwalk and its showroom is named in full, so the building can be told and the string is mapped rather than held (GAVELS 2026-10-27: a card naming a real building maps to it, and a venue string is held only when the building cannot be told).",
+      "aka": [
+        {
+          "name": "Circus Maximus"
+        }
+      ]
     },
     {
       "id": "beasley-coliseum",
@@ -11318,7 +11872,12 @@
       "kind": "real",
       "name": "Knoxville Civic Coliseum",
       "place": "knoxville-tn-us",
-      "notes": "The Civic Coliseum of Knoxville, Tennessee, as the card prints it. Printed as \"Civic Coliseum\" on gcw-xoom-1997-saturday-night-superfights-1998-01-17 (page lines 45, 51; city printed: Knoxville, Tennessee). The show keeps its verbatim venue and city."
+      "notes": "The Civic Coliseum of Knoxville, Tennessee, as the card prints it. Printed as \"Civic Coliseum\" on gcw-xoom-1997-saturday-night-superfights-1998-01-17 (page lines 45, 51; city printed: Knoxville, Tennessee). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "Knoxville Civic Center"
+        }
+      ]
     },
     {
       "id": "fitzgerald-field-house-pittsburgh",
@@ -11326,7 +11885,12 @@
       "kind": "real",
       "name": "Fitzgerald Field House",
       "place": "pittsburgh-pa-us",
-      "notes": "Fitzgerald Field House in Pittsburgh, Pennsylvania, as the card prints it. Printed as \"Fitzgerald Field House\" on wild-destruction-2002-inferno-1-4-2005-11-21-pt1 (page line 91; city printed: Pittsburgh). The show keeps its verbatim venue and city."
+      "notes": "Fitzgerald Field House in Pittsburgh, Pennsylvania, as the card prints it. Printed as \"Fitzgerald Field House\" on wild-destruction-2002-inferno-1-4-2005-11-21-pt1 (page line 91; city printed: Pittsburgh). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "Fitzgerald Fieldhouse at the University of Pittsburgh"
+        }
+      ]
     },
     {
       "id": "georgia-mountain-center-gainesville",
@@ -11374,7 +11938,12 @@
       "kind": "real",
       "name": "King of Prussia Mall",
       "place": "king-of-prussia-pa-us",
-      "notes": "The King of Prussia Mall in King of Prussia, Pennsylvania, as the card prints it. Printed as \"the King of Prussia Mall\" on fs-7-the-american-wrestling-revolution-2012-07-04 (page line 39; city printed: King of Prussia, PA). The show keeps its verbatim venue and city."
+      "notes": "The King of Prussia Mall in King of Prussia, Pennsylvania, as the card prints it. Printed as \"the King of Prussia Mall\" on fs-7-the-american-wrestling-revolution-2012-07-04 (page line 39; city printed: King of Prussia, PA). The show keeps its verbatim venue and city.",
+      "aka": [
+        {
+          "name": "King of Prussia Plaza"
+        }
+      ]
     },
     {
       "id": "corner-brook-civic-centre",
@@ -11407,6 +11976,1176 @@
       "name": "Barrie Molson Centre",
       "place": "barrie-on-ca",
       "notes": "The Barrie Molson Centre, the arena in Barrie, Ontario, as the cards print it; the building's name carries the town (a different building from the Molson Centre of Montreal, bell-centre). Printed as \"Barrie Molson Centre\" on mlw-ground-zero-1999-01-31 (page line 129); mlw-ground-zero-1999-02-07 (page line 134). The shows keep their verbatim venue and city."
+    },
+    {
+      "id": "akibadai-bunka-gymnasium-fujisawa",
+      "type": "venue",
+      "kind": "real",
+      "name": "Fujisawa Akibadai Bunka Gymnasium",
+      "place": "fujisawa-jp",
+      "notes": "Fujisawa Akibadai Bunka Gymnasium, Fujisawa. Named on hyper-visual-struggle-2001-06-17-top-2001. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Fujisawa Akiba Bunka Gymnasium"
+        }
+      ]
+    },
+    {
+      "id": "alexander-memorial-coliseum-atlanta",
+      "type": "venue",
+      "kind": "real",
+      "name": "Alexander Memorial Coliseum",
+      "place": "atlanta-ga-us",
+      "notes": "Alexander Memorial Coliseum, Atlanta. Named on gcw-georgia-1998-invitation-to-disaster-1999-01-28. The shows keep their printed venue and city."
+    },
+    {
+      "id": "alumni-hall-st-johns-queens",
+      "type": "venue",
+      "kind": "real",
+      "name": "Alumni Hall, St. John's University",
+      "place": "queens-ny-us",
+      "notes": "Alumni Hall, St. John's University, Queens. Named on bftw-1999-fanatic-1999-03-24. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "St Johns' Alumni Hall"
+        }
+      ]
+    },
+    {
+      "id": "asbury-park-convention-hall",
+      "type": "venue",
+      "kind": "real",
+      "name": "Asbury Park Convention Hall",
+      "place": "asbury-park-nj-us",
+      "notes": "Asbury Park Convention Hall, Asbury Park. Named on cow-classic-sunday-night-1998-06-07; cow-classic-sunday-night-1998-06-14; hcw-hardcore-1999-random-violence-and-low-moral-standards-1999-01-16; gnw-monday-mania-asbury-park-1998-05; gnw-kill-em-all-monday-1999-02. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Asbury Park Convention Center"
+        }
+      ]
+    },
+    {
+      "id": "augusta-civic-center-augusta-me",
+      "type": "venue",
+      "kind": "real",
+      "name": "Augusta Civic Center (Augusta, Maine)",
+      "place": "augusta-me-us",
+      "notes": "Augusta Civic Center (Augusta, Maine), Augusta. Named on ncw-new-2007-trauma-2011-07-02. The shows keep their printed venue and city."
+    },
+    {
+      "id": "banc-of-california-stadium-los-angeles",
+      "type": "venue",
+      "kind": "real",
+      "name": "Banc of California Stadium",
+      "place": "los-angeles-ca-us",
+      "notes": "Banc of California Stadium, Los Angeles. Named on xwa-battlezone-2009-xwa-face-your-demons-2018. The shows keep their printed venue and city."
+    },
+    {
+      "id": "bayfront-center-st-petersburg",
+      "type": "venue",
+      "kind": "real",
+      "name": "Bayfront Center",
+      "place": "st-petersburg-fl-us",
+      "notes": "Bayfront Center, St. Petersburg. Named on sowf-1996-primal-fury-1996-08-25. The shows keep their printed venue and city."
+    },
+    {
+      "id": "bc-place-vancouver",
+      "type": "venue",
+      "kind": "real",
+      "name": "BC Place",
+      "place": "vancouver-bc-ca",
+      "notes": "BC Place, Vancouver. Named on cdwf-in-the-heat-of-the-night-1995-08-31. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "B.C. Place"
+        }
+      ]
+    },
+    {
+      "id": "beeghly-center-youngstown",
+      "type": "venue",
+      "kind": "real",
+      "name": "Beeghly Center",
+      "place": "youngstown-oh-us",
+      "notes": "Beeghly Center, Youngstown. Named on gcw-xoom-1997-aftermath-1999-01-12. The shows keep their printed venue and city."
+    },
+    {
+      "id": "bramlage-coliseum-manhattan-ks",
+      "type": "venue",
+      "kind": "real",
+      "name": "Bramlage Coliseum",
+      "place": "manhattan-ks-us",
+      "notes": "Bramlage Coliseum, Manhattan. Named on giwf-weeklywar-1995-ww-1997-04-17. The shows keep their printed venue and city."
+    },
+    {
+      "id": "brantford-civic-centre",
+      "type": "venue",
+      "kind": "real",
+      "name": "Brantford Civic Centre",
+      "place": "brantford-on-ca",
+      "notes": "Brantford Civic Centre, Brantford. Named on wow-1996-turbulence-1997-03-17. The shows keep their printed venue and city."
+    },
+    {
+      "id": "brown-county-veterans-memorial-arena-green-bay",
+      "type": "venue",
+      "kind": "real",
+      "name": "Brown County Veterans Memorial Arena",
+      "place": "green-bay-wi-us",
+      "notes": "Brown County Veterans Memorial Arena, Green Bay. Named on dwo-1996-sunday-night-special-1997-07-20. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Brown County Veteran's Memorial Arena"
+        }
+      ]
+    },
+    {
+      "id": "busch-memorial-stadium-st-louis",
+      "type": "venue",
+      "kind": "real",
+      "name": "Busch Memorial Stadium",
+      "place": "st-louis-mo-us",
+      "notes": "Busch Memorial Stadium, St. Louis. Named on one-1998-monday-night-slaughterhouse-1998-03-16. The shows keep their printed venue and city."
+    },
+    {
+      "id": "cabarrus-arena-concord",
+      "type": "venue",
+      "kind": "real",
+      "name": "Cabarrus Arena",
+      "place": "concord-nc-us",
+      "notes": "Cabarrus Arena, Concord. Named on 4cw-octane-e07-117-2017-09-22; 4cw-octane-e05-113-2017-08-18. The shows keep their printed venue and city."
+    },
+    {
+      "id": "campus-theatre-denton",
+      "type": "venue",
+      "kind": "real",
+      "name": "Campus Theatre",
+      "place": "denton-tx-us",
+      "notes": "Campus Theatre, Denton. Named on ew-campus-theater-1999-12-morgan-collins; ew-campus-theater-1999-12-flint-and-hart; ew-house-show-1999-12; ew-campus-theater-1999-12-red-christmas-challenge. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Campas Theater"
+        },
+        {
+          "name": "Campus Theater"
+        }
+      ]
+    },
+    {
+      "id": "candlestick-park-san-francisco",
+      "type": "venue",
+      "kind": "real",
+      "name": "Candlestick Park",
+      "place": "san-francisco-ca-us",
+      "notes": "Candlestick Park, San Francisco. Named on du-divacide-2009-10-11. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Candlestick Park Stadium"
+        }
+      ]
+    },
+    {
+      "id": "capitol-theatre-salt-lake-city",
+      "type": "venue",
+      "kind": "real",
+      "name": "Capitol Theatre",
+      "place": "salt-lake-city-ut-us",
+      "notes": "Capitol Theatre, Salt Lake City. Named on 4cw-006-2014-03-03. The shows keep their printed venue and city."
+    },
+    {
+      "id": "charles-koch-arena-wichita",
+      "type": "venue",
+      "kind": "real",
+      "name": "Charles Koch Arena",
+      "place": "wichita-ks-us",
+      "notes": "Charles Koch Arena, Wichita. Named on du-exile-2007-03-23. The shows keep their printed venue and city."
+    },
+    {
+      "id": "city-auditorium-colorado-springs",
+      "type": "venue",
+      "kind": "real",
+      "name": "Colorado Springs City Auditorium",
+      "place": "colorado-springs-co-us",
+      "notes": "Colorado Springs City Auditorium, Colorado Springs. Named on giwf-weeklywar-1995-bonus-1997-04-12. The shows keep their printed venue and city."
+    },
+    {
+      "id": "cleveland-municipal-stadium",
+      "type": "venue",
+      "kind": "real",
+      "name": "Cleveland Municipal Stadium",
+      "place": "cleveland-oh-us",
+      "notes": "Cleveland Municipal Stadium, Cleveland. Named on dpw-1996-friday-dog-night-1996-02-24; gdwa-founders-day-tradition-ii-1998. The shows keep their printed venue and city."
+    },
+    {
+      "id": "coliseo-amauta-lima",
+      "type": "venue",
+      "kind": "real",
+      "name": "Coliseo Amauta",
+      "place": "lima-pe",
+      "notes": "Coliseo Amauta, Lima. Named on wzf-2012-monday-night-brutality-2014-08-04; wzf-2012-monday-night-brutality-2014-07-28. The shows keep their printed venue and city."
+    },
+    {
+      "id": "coliseo-eduardo-dibos-lima",
+      "type": "venue",
+      "kind": "real",
+      "name": "Coliseo Eduardo Dibos",
+      "place": "lima-pe",
+      "notes": "Coliseo Eduardo Dibos, Lima. Named on wzf-2012-royal-rumble-2013-2013-01-28. The shows keep their printed venue and city."
+    },
+    {
+      "id": "coliseo-gran-chimu-trujillo",
+      "type": "venue",
+      "kind": "real",
+      "name": "Coliseo Gran Chimu",
+      "place": "trujillo-pe",
+      "notes": "Coliseo Gran Chimu, Trujillo. Named on wzf-2012-lockdown-2014-2014-03-09. The shows keep their printed venue and city."
+    },
+    {
+      "id": "coliseo-polideportivo-pucp-lima",
+      "type": "venue",
+      "kind": "real",
+      "name": "Coliseo Polideportivo de la Pontificia Universidad Catolica del Peru",
+      "place": "lima-pe",
+      "notes": "Coliseo Polideportivo de la Pontificia Universidad Catolica del Peru, Lima. Named on wzf-2012-money-in-the-bank-2013-2013-07-14. The shows keep their printed venue and city."
+    },
+    {
+      "id": "color-line-arena-hamburg",
+      "type": "venue",
+      "kind": "real",
+      "name": "Color Line Arena",
+      "place": "hamburg-de",
+      "notes": "Color Line Arena, Hamburg. Named on tfwf-1998-monday-mayhem-2009-11-30. The shows keep their printed venue and city."
+    },
+    {
+      "id": "cotton-bowl-dallas",
+      "type": "venue",
+      "kind": "real",
+      "name": "Cotton Bowl",
+      "place": "dallas-tx-us",
+      "notes": "Cotton Bowl, Dallas. Named on xcw-xtreme-1997-monday-night-malice-1999-09. The shows keep their printed venue and city."
+    },
+    {
+      "id": "de-meer-stadion-amsterdam",
+      "type": "venue",
+      "kind": "real",
+      "name": "De Meer Stadion",
+      "place": "amsterdam-nl",
+      "notes": "De Meer Stadion, Amsterdam. Named on nyswf-anarchy-in-amsterdam-1999-11-21. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "De Meer Stadium"
+        }
+      ]
+    },
+    {
+      "id": "denton-civic-center",
+      "type": "venue",
+      "kind": "real",
+      "name": "Denton Civic Center",
+      "place": "denton-tx-us",
+      "notes": "Denton Civic Center, Denton. Named on ew-maniac-mike-smith-memorial-super-card-1999-09-12. The shows keep their printed venue and city."
+    },
+    {
+      "id": "desert-sky-pavilion-phoenix",
+      "type": "venue",
+      "kind": "real",
+      "name": "Blockbuster Desert Sky Pavilion",
+      "place": "phoenix-az-us",
+      "notes": "Blockbuster Desert Sky Pavilion, Phoenix. Named on sft-strike-towers-1998-wednesday-night-war-2008-04-17. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Blockbuster Desert Sky Pavillion"
+        }
+      ]
+    },
+    {
+      "id": "deutschlandhalle-berlin",
+      "type": "venue",
+      "kind": "real",
+      "name": "Deutschlandhalle",
+      "place": "berlin-de",
+      "notes": "Deutschlandhalle, Berlin. Named on giwf-weeklywar-1995-ww-1996-10-20. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Deutschland Hall"
+        }
+      ]
+    },
+    {
+      "id": "devos-fieldhouse-holland",
+      "type": "venue",
+      "kind": "real",
+      "name": "DeVos Fieldhouse",
+      "place": "holland-mi-us",
+      "notes": "DeVos Fieldhouse, Holland. Named on nawc-epicenter-2005-06-05. The shows keep their printed venue and city."
+    },
+    {
+      "id": "dorton-arena-raleigh",
+      "type": "venue",
+      "kind": "real",
+      "name": "Dorton Arena",
+      "place": "raleigh-nc-us",
+      "notes": "Dorton Arena, Raleigh. Named on seewa-showdown-1996-04-22-seewa-1996. The shows keep their printed venue and city."
+    },
+    {
+      "id": "duckworth-centre-winnipeg",
+      "type": "venue",
+      "kind": "real",
+      "name": "Duckworth Centre",
+      "place": "winnipeg-mb-ca",
+      "notes": "Duckworth Centre, Winnipeg. Named on vow-nothing-else-matters-2015-04-01. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Duckworth Center"
+        }
+      ]
+    },
+    {
+      "id": "dunn-sports-center-elizabeth",
+      "type": "venue",
+      "kind": "real",
+      "name": "Thomas G. Dunn Sports Center",
+      "place": "elizabeth-nj-us",
+      "notes": "Thomas G. Dunn Sports Center, Elizabeth. Named on cow-classic-sunday-night-1998-06-28. The shows keep their printed venue and city."
+    },
+    {
+      "id": "edmonton-convention-centre",
+      "type": "venue",
+      "kind": "real",
+      "name": "Edmonton Convention Centre",
+      "place": "edmonton-ab-ca",
+      "notes": "Edmonton Convention Centre, Edmonton. Named on xbwl-tuesday-terror-1999-12-07. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Edminton Convention Centre"
+        }
+      ]
+    },
+    {
+      "id": "electric-factory-philadelphia",
+      "type": "venue",
+      "kind": "real",
+      "name": "Electric Factory",
+      "place": "philadelphia-pa-us",
+      "notes": "Electric Factory, Philadelphia. Named on pwu-1998-saturday-night-riot-1998-07-11. The shows keep their printed venue and city."
+    },
+    {
+      "id": "estadio-alejandro-villanueva-lima",
+      "type": "venue",
+      "kind": "real",
+      "name": "Estadio Alejandro Villanueva",
+      "place": "lima-pe",
+      "notes": "Estadio Alejandro Villanueva, Lima. Named on wzf-2012-extreme-rules-2013-2013-05-19. The shows keep their printed venue and city."
+    },
+    {
+      "id": "estadio-inca-garcilaso-cusco",
+      "type": "venue",
+      "kind": "real",
+      "name": "Estadio Inca Garcilaso de la Vega",
+      "place": "cusco-pe",
+      "notes": "Estadio Inca Garcilaso de la Vega, Cusco. Named on wzf-2012-wrestlemania-iii-2014-04-04. The shows keep their printed venue and city."
+    },
+    {
+      "id": "estadio-manuel-bonilla-lima",
+      "type": "venue",
+      "kind": "real",
+      "name": "Estadio Manuel Bonilla",
+      "place": "lima-pe",
+      "notes": "Estadio Manuel Bonilla, Lima. Named on wzf-2012-bound-for-glory-2013-2013-10-20. The shows keep their printed venue and city."
+    },
+    {
+      "id": "estadio-rosas-pampa-huaraz",
+      "type": "venue",
+      "kind": "real",
+      "name": "Estadio Rosas Pampa",
+      "place": "huaraz-pe",
+      "notes": "Estadio Rosas Pampa, Huaraz. Named on wzf-2012-night-of-champions-2013-2013-09-14. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Estadio Rosas Pampas"
+        }
+      ]
+    },
+    {
+      "id": "estadio-san-marcos-lima",
+      "type": "venue",
+      "kind": "real",
+      "name": "Estadio de la Universidad Nacional Mayor de San Marcos",
+      "place": "lima-pe",
+      "notes": "Estadio de la Universidad Nacional Mayor de San Marcos, Lima. Named on wzf-2012-survivor-series-2013-2013-11-25. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Estadio de la Universidad Mayor de San Marcos"
+        }
+      ]
+    },
+    {
+      "id": "estadio-unsa-arequipa",
+      "type": "venue",
+      "kind": "real",
+      "name": "Estadio de la UNSA",
+      "place": "arequipa-pe",
+      "notes": "Estadio de la UNSA, Arequipa. Named on wzf-2012-hell-in-a-cell-2013-2013-10-25. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Estadio UNSA"
+        }
+      ]
+    },
+    {
+      "id": "festival-hall-melbourne",
+      "type": "venue",
+      "kind": "real",
+      "name": "Festival Hall",
+      "place": "melbourne-vic-au",
+      "notes": "Festival Hall, Melbourne. Named on giwf-weeklywar-1995-ww-1996-08-31. The shows keep their printed venue and city."
+    },
+    {
+      "id": "fort-william-gardens-thunder-bay",
+      "type": "venue",
+      "kind": "real",
+      "name": "Fort William Gardens",
+      "place": "thunder-bay-on-ca",
+      "notes": "Fort William Gardens, Thunder Bay. Named on vow-armed-and-dangerous-2015. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Fort Williams Gardens"
+        }
+      ]
+    },
+    {
+      "id": "fouts-field-denton",
+      "type": "venue",
+      "kind": "real",
+      "name": "Fouts Field",
+      "place": "denton-tx-us",
+      "notes": "Fouts Field, Denton. Named on pcwf-halloween-hangover-1999-10-31. The shows keep their printed venue and city."
+    },
+    {
+      "id": "fox-theatre-detroit",
+      "type": "venue",
+      "kind": "real",
+      "name": "Fox Theatre",
+      "place": "detroit-mi-us",
+      "notes": "Fox Theatre, Detroit. Named on vwwe-hall-of-fame-2007. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Fox Theater"
+        }
+      ]
+    },
+    {
+      "id": "g-rollie-white-coliseum",
+      "type": "venue",
+      "kind": "real",
+      "name": "G. Rollie White Coliseum",
+      "place": "college-station-tx-us",
+      "notes": "G. Rollie White Coliseum, College Station. Named on www-showdown-1997-10-01. The shows keep their printed venue and city."
+    },
+    {
+      "id": "gates-sports-center-fort-wayne",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hilliard Gates Sports Center",
+      "place": "fort-wayne-in-us",
+      "notes": "Hilliard Gates Sports Center, Fort Wayne. Named on 4cw-fate-e02-056-2015-12-04. The shows keep their printed venue and city."
+    },
+    {
+      "id": "guildhall-southampton",
+      "type": "venue",
+      "kind": "real",
+      "name": "Southampton Guildhall",
+      "place": "southampton-gb",
+      "notes": "Southampton Guildhall, Southampton. Named on giwf-weeklywar-1995-ww-1997-10-20. The shows keep their printed venue and city."
+    },
+    {
+      "id": "hala-ludowa-wroclaw",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hala Ludowa",
+      "place": "wroclaw-pl",
+      "notes": "Hala Ludowa, Wroclaw. Named on ewf-pl-ppv-2010-04-25. The shows keep their printed venue and city."
+    },
+    {
+      "id": "heart-o-texas-coliseum-waco",
+      "type": "venue",
+      "kind": "real",
+      "name": "Heart O' Texas Coliseum",
+      "place": "waco-tx-us",
+      "notes": "Heart O' Texas Coliseum, Waco. Named on pcw-adrenaline-2002-12-01. The shows keep their printed venue and city."
+    },
+    {
+      "id": "hecht-athletic-center-coral-gables",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hecht Athletic Center",
+      "place": "coral-gables-fl-us",
+      "notes": "Hecht Athletic Center, Coral Gables. Named on dwf-motr-total-annihilation-i-2000-04-02. The shows keep their printed venue and city."
+    },
+    {
+      "id": "heinz-field-pittsburgh",
+      "type": "venue",
+      "kind": "real",
+      "name": "Heinz Field",
+      "place": "pittsburgh-pa-us",
+      "notes": "Heinz Field, Pittsburgh. Named on asylum-2000-sunday-2003-08-24. The shows keep their printed venue and city."
+    },
+    {
+      "id": "helliniko-olympic-arena-athens",
+      "type": "venue",
+      "kind": "real",
+      "name": "Helliniko Olympic Arena",
+      "place": "athens-gr",
+      "notes": "Helliniko Olympic Arena, Athens. Named on sft-strike-towers-1998-fallout-ix-2015-10-16. The shows keep their printed venue and city."
+    },
+    {
+      "id": "hiroshima-sun-plaza",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hiroshima Sun Plaza",
+      "place": "hiroshima-jp",
+      "notes": "Hiroshima Sun Plaza, Hiroshima. Named on neojapan-puroresu-1999-denkoo-puroresu-1999-11-12; super-crush-series-hiroshima-1998-12-13-shvf-1998. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Hiroshima Sun Plaza Arena"
+        }
+      ]
+    },
+    {
+      "id": "hobart-arena-troy",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hobart Arena",
+      "place": "troy-oh-us",
+      "notes": "Hobart Arena, Troy. Named on iiwa-1999-welcome-home-1999-06-26; iiwa-1999-all-havocs-eve-1999-10-31; iiwa-1999-sunday-night-slaughter-1999-07-06; iiwa-2-awards-banquet-finale; pcw-2008-extreme-political-tv-2009-03-24. The shows keep their printed venue and city."
+    },
+    {
+      "id": "hollywood-bowl-los-angeles",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hollywood Bowl",
+      "place": "los-angeles-ca-us",
+      "notes": "Hollywood Bowl, Los Angeles. Named on xpw-1999-harrison-fords-birthday-1999-07-13. The shows keep their printed venue and city."
+    },
+    {
+      "id": "hollywood-park-casino-inglewood",
+      "type": "venue",
+      "kind": "real",
+      "name": "Hollywood Park Casino",
+      "place": "inglewood-ca-us",
+      "notes": "Hollywood Park Casino, Inglewood. Named on fsw-new-years-nightmare-1997-12-31-3. The shows keep their printed venue and city."
+    },
+    {
+      "id": "impact-arena-bangkok",
+      "type": "venue",
+      "kind": "real",
+      "name": "Impact Arena",
+      "place": "bangkok-th",
+      "notes": "Impact Arena, Bangkok. Named on sft-strike-towers-1998-justice-for-none-2015-05-31. The shows keep their printed venue and city."
+    },
+    {
+      "id": "jacobs-field-cleveland",
+      "type": "venue",
+      "kind": "real",
+      "name": "Jacobs Field",
+      "place": "cleveland-oh-us",
+      "notes": "Jacobs Field, Cleveland. Named on uwc-house-show-cleveland-1999-11-04-uwc-unlawful-1999. The shows keep their printed venue and city."
+    },
+    {
+      "id": "jfk-coliseum-manchester-nh",
+      "type": "venue",
+      "kind": "real",
+      "name": "JFK Memorial Coliseum",
+      "place": "manchester-nh-us",
+      "notes": "JFK Memorial Coliseum, Manchester. Named on mcwf-1997-tuesday-nitrous-1998-03-24. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "JFK Coliseum"
+        }
+      ]
+    },
+    {
+      "id": "joe-l-reed-acadome-montgomery",
+      "type": "venue",
+      "kind": "real",
+      "name": "Joe L. Reed Acadome",
+      "place": "montgomery-al-us",
+      "notes": "Joe L. Reed Acadome, Montgomery. Named on du-exile-2004-01-09. The shows keep their printed venue and city."
+    },
+    {
+      "id": "john-lance-arena-pittsburg-ks",
+      "type": "venue",
+      "kind": "real",
+      "name": "John Lance Arena",
+      "place": "pittsburg-ks-us",
+      "notes": "John Lance Arena, Pittsburg. Named on pcw-2008-extreme-political-tv-2012-11-19. The shows keep their printed venue and city."
+    },
+    {
+      "id": "jubilee-theater-las-vegas",
+      "type": "venue",
+      "kind": "real",
+      "name": "Jubilee Theater",
+      "place": "las-vegas-nv-us",
+      "notes": "Jubilee Theater, Las Vegas. Named on 4cw-winter-wasteland-028-2015-01-28. The shows keep their printed venue and city."
+    },
+    {
+      "id": "kenan-stadium-chapel-hill",
+      "type": "venue",
+      "kind": "real",
+      "name": "Kenan Stadium",
+      "place": "chapel-hill-nc-us",
+      "notes": "Kenan Stadium, Chapel Hill. Named on ncw-1995-08-19-blue-heaven-open-night-one; ncw-1995-08-blue-heaven-open-night-two. The shows keep their printed venue and city."
+    },
+    {
+      "id": "kentucky-exposition-center-louisville",
+      "type": "venue",
+      "kind": "real",
+      "name": "Kentucky Fair and Exposition Center",
+      "place": "louisville-ky-us",
+      "notes": "Kentucky Fair and Exposition Center, Louisville. Named on awa97-addams-report-ii-1997-04-11. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Kentucky State Fair and Exposition Center"
+        }
+      ]
+    },
+    {
+      "id": "kibbie-dome-moscow-id",
+      "type": "venue",
+      "kind": "real",
+      "name": "Kibbie Dome",
+      "place": "moscow-id-us",
+      "notes": "Kibbie Dome, Moscow. Named on aicw-heat-1998-04-18. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Kibbie Activity Center"
+        }
+      ]
+    },
+    {
+      "id": "kiel-auditorium-st-louis",
+      "type": "venue",
+      "kind": "real",
+      "name": "Kiel Auditorium",
+      "place": "st-louis-mo-us",
+      "notes": "Kiel Auditorium, St. Louis. Named on nwwa-sunday-nightmare-1999-03-14; uscw-impact-2003-02-23. The shows keep their printed venue and city."
+    },
+    {
+      "id": "kobe-sambo-hall",
+      "type": "venue",
+      "kind": "real",
+      "name": "Kobe Sambo Hall",
+      "place": "kobe-jp",
+      "notes": "Kobe Sambo Hall, Kobe. Named on osaka-assault-series-night-one-2001-08-22-top-2001. The shows keep their printed venue and city."
+    },
+    {
+      "id": "kyoto-prefectural-gymnasium",
+      "type": "venue",
+      "kind": "real",
+      "name": "Kyoto Prefectural Gymnasium",
+      "place": "kyoto-jp",
+      "notes": "Kyoto Prefectural Gymnasium, Kyoto. Named on gdwa-saturday-nite-special-1998-02. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Kyoto Prefectural Gym"
+        }
+      ]
+    },
+    {
+      "id": "lees-palace-toronto",
+      "type": "venue",
+      "kind": "real",
+      "name": "Lee's Palace",
+      "place": "toronto-on-ca",
+      "notes": "Lee's Palace, Toronto. Named on iwl-wednesday-night-rumble-1997-12-31. The shows keep their printed venue and city."
+    },
+    {
+      "id": "lerkendal-stadion-trondheim",
+      "type": "venue",
+      "kind": "real",
+      "name": "Lerkendal Stadion",
+      "place": "trondheim-no",
+      "notes": "Lerkendal Stadion, Trondheim. Named on nyswf-up-all-night-1999-12-11; nyswf-sunday-night-heat-1999-12-12. The shows keep their printed venue and city."
+    },
+    {
+      "id": "london-olympic-stadium",
+      "type": "venue",
+      "kind": "real",
+      "name": "London Olympic Stadium",
+      "place": "london-gb",
+      "notes": "London Olympic Stadium, London. Named on pwa-2011-champion-of-champions-first-night-2013; pwa-2011-champion-of-champions-second-night-2013. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Estadio Olímpico de Londres"
+        }
+      ]
+    },
+    {
+      "id": "long-beach-convention-center",
+      "type": "venue",
+      "kind": "real",
+      "name": "Long Beach Convention Center",
+      "place": "long-beach-ca-us",
+      "notes": "Long Beach Convention Center, Long Beach. Named on aapw-june1998-saturday-night-intensity-1998-06-15. The shows keep their printed venue and city."
+    },
+    {
+      "id": "madrid-arena",
+      "type": "venue",
+      "kind": "real",
+      "name": "Madrid Arena",
+      "place": "madrid-es",
+      "notes": "Madrid Arena, Madrid. Named on cwf-2003-loaded-womens-tournament-madrid-2011; wzf-2012-royal-rumble-2014-2014-01-26. The shows keep their printed venue and city."
+    },
+    {
+      "id": "magness-arena-denver",
+      "type": "venue",
+      "kind": "real",
+      "name": "Magness Arena",
+      "place": "denver-co-us",
+      "notes": "Magness Arena, Denver. Named on asw-superstars-2003-01-25. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "University of Denver's Magness Arena"
+        }
+      ]
+    },
+    {
+      "id": "mall-of-america-bloomington",
+      "type": "venue",
+      "kind": "real",
+      "name": "Mall of America",
+      "place": "bloomington-mn-us",
+      "notes": "Mall of America, Bloomington. Named on aapw-perimeter-1998-07-minneapolis; giwf-weeklywar-1995-ww-1996-10-09; swf-slaughterhouse-1997-05-31; swf-slaughterhouse-1997-05-24. The shows keep their printed venue and city."
+    },
+    {
+      "id": "max-schmeling-halle-berlin",
+      "type": "venue",
+      "kind": "real",
+      "name": "Max-Schmeling-Halle",
+      "place": "berlin-de",
+      "notes": "Max-Schmeling-Halle, Berlin. Named on du-nuclear-pussy-iii-2006-02-19. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Max Schmeling Hall"
+        }
+      ]
+    },
+    {
+      "id": "mcallen-civic-center",
+      "type": "venue",
+      "kind": "real",
+      "name": "McAllen Civic Center",
+      "place": "mcallen-tx-us",
+      "notes": "McAllen Civic Center, McAllen. Named on lsw-friday-warfare-1998-02-13. The shows keep their printed venue and city."
+    },
+    {
+      "id": "mcelroy-auditorium-waterloo",
+      "type": "venue",
+      "kind": "real",
+      "name": "McElroy Auditorium",
+      "place": "waterloo-ia-us",
+      "notes": "McElroy Auditorium, Waterloo. Named on nawc-epicenter-2005-12-16. The shows keep their printed venue and city."
+    },
+    {
+      "id": "mercedes-benz-stadium-atlanta",
+      "type": "venue",
+      "kind": "real",
+      "name": "Mercedes-Benz Stadium",
+      "place": "atlanta-ga-us",
+      "notes": "Mercedes-Benz Stadium, Atlanta. Named on xwa-battlezone-2009-xwa-on-a-pole-2019. The shows keep their printed venue and city."
+    },
+    {
+      "id": "mercer-arena-seattle",
+      "type": "venue",
+      "kind": "real",
+      "name": "Mercer Arena",
+      "place": "seattle-wa-us",
+      "notes": "Mercer Arena, Seattle. Named on swf-seattle-2000-sunday-night-reign-1998-06-23; swf-seattle-2000-sunday-night-reign-1998-05-10; swf-seattle-2000-sunday-night-reign-1998-05-24. The shows keep their printed venue and city."
+    },
+    {
+      "id": "mississippi-veterans-memorial-stadium-jackson",
+      "type": "venue",
+      "kind": "real",
+      "name": "Mississippi Veterans Memorial Stadium",
+      "place": "jackson-ms-us",
+      "notes": "Mississippi Veterans Memorial Stadium, Jackson. Named on du-exile-2004-01-16. The shows keep their printed venue and city."
+    },
+    {
+      "id": "moose-jaw-civic-centre",
+      "type": "venue",
+      "kind": "real",
+      "name": "Moose Jaw Civic Centre",
+      "place": "moose-jaw-sk-ca",
+      "notes": "Moose Jaw Civic Centre, Moose Jaw. Named on mcwf-wednesday-warfare-2000-02-09. The shows keep their printed venue and city."
+    },
+    {
+      "id": "mr-smalls-theatre-millvale",
+      "type": "venue",
+      "kind": "real",
+      "name": "Mr. Small's Theatre",
+      "place": "millvale-pa-us",
+      "notes": "Mr. Small's Theatre, Millvale. Named on freedom-2004-acts-of-defiance-2004-09-10; freedom-2004-acts-of-defiance-2004-09-24. The shows keep their printed venue and city."
+    },
+    {
+      "id": "nebraska-coliseum-lincoln",
+      "type": "venue",
+      "kind": "real",
+      "name": "NU Coliseum",
+      "place": "lincoln-ne-us",
+      "notes": "NU Coliseum, Lincoln. Named on vow-double-jeopardy-2015-02-05. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Nebraska Coliseum"
+        }
+      ]
+    },
+    {
+      "id": "nelson-field-house-bloomsburg",
+      "type": "venue",
+      "kind": "real",
+      "name": "Nelson Field House",
+      "place": "bloomsburg-pa-us",
+      "notes": "Nelson Field House, Bloomsburg. Named on aapw-primetime-1997-07. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "The Nelson Fieldhouse"
+        }
+      ]
+    },
+    {
+      "id": "neyland-stadium-knoxville",
+      "type": "venue",
+      "kind": "real",
+      "name": "Neyland Stadium",
+      "place": "knoxville-tn-us",
+      "notes": "Neyland Stadium, Knoxville. Named on necw-saturday-night-slamathon-1997-11-08. The shows keep their printed venue and city."
+    },
+    {
+      "id": "niagara-falls-convention-center",
+      "type": "venue",
+      "kind": "real",
+      "name": "Niagara Falls Convention Center",
+      "place": "niagara-falls-ny-us",
+      "notes": "Niagara Falls Convention Center, Niagara Falls. Named on uwf-mar96-uwf-saturday-night-rampage-1998-01-24. The shows keep their printed venue and city."
+    },
+    {
+      "id": "oheka-castle-huntington",
+      "type": "venue",
+      "kind": "real",
+      "name": "Oheka Castle",
+      "place": "huntington-ny-us",
+      "notes": "Oheka Castle, Huntington. Named on ewc-hot-summer-nights-1995-09-05. The shows keep their printed venue and city."
+    },
+    {
+      "id": "orpheum-theatre-boston",
+      "type": "venue",
+      "kind": "real",
+      "name": "Orpheum Theatre (Boston)",
+      "place": "boston-ma-us",
+      "notes": "Orpheum Theatre (Boston), Boston. Named on mcwf-1997-tuesday-nitrous-1998-05-12. The shows keep their printed venue and city."
+    },
+    {
+      "id": "ota-ward-gymnasium-tokyo",
+      "type": "venue",
+      "kind": "real",
+      "name": "Ota City General Gymnasium",
+      "place": "tokyo-jp",
+      "notes": "Ota City General Gymnasium, Tokyo. Named on t-3-series-final-2001-07-08-top-2001. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Otta Ward Gymnasium"
+        }
+      ]
+    },
+    {
+      "id": "ottawa-civic-centre",
+      "type": "venue",
+      "kind": "real",
+      "name": "Ottawa Civic Centre",
+      "place": "ottawa-on-ca",
+      "notes": "Ottawa Civic Centre, Ottawa. Named on ncw-new-2007-trauma-2009-02-07; ecwa-eventcenter-thursday-night-spectacular-1998-04-30. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Civic Centre Arena"
+        },
+        {
+          "name": "Ottawa Civic Center"
+        }
+      ]
+    },
+    {
+      "id": "paramount-theatre-austin",
+      "type": "venue",
+      "kind": "real",
+      "name": "Paramount Theatre",
+      "place": "austin-tx-us",
+      "notes": "Paramount Theatre, Austin. Named on 4cw-fistful-of-friday-e04-039-2015-05-22; 4cw-fistful-of-friday-e01-033-2015-04-03; 4cw-fistful-of-friday-e02-035-2015-04-17; 4cw-fistful-of-lucha-037-2015-05-08. The shows keep their printed venue and city."
+    },
+    {
+      "id": "parken-stadium-copenhagen",
+      "type": "venue",
+      "kind": "real",
+      "name": "Parken Stadium",
+      "place": "copenhagen-dk",
+      "notes": "Parken Stadium, Copenhagen. Named on cwf-2003-loaded-2010-09-11. The shows keep their printed venue and city."
+    },
+    {
+      "id": "qualcomm-stadium-san-diego",
+      "type": "venue",
+      "kind": "real",
+      "name": "Qualcomm Stadium",
+      "place": "san-diego-ca-us",
+      "notes": "Qualcomm Stadium, San Diego. Named on the-rage-part-2-1999-03-21-awa-apex-1999. The shows keep their printed venue and city."
+    },
+    {
+      "id": "ralph-engelstad-arena-thief-river-falls",
+      "type": "venue",
+      "kind": "real",
+      "name": "Ralph Engelstad Arena (Thief River Falls)",
+      "place": "thief-river-falls-mn-us",
+      "notes": "Ralph Engelstad Arena (Thief River Falls), Thief River Falls. Named on vow-darkest-hour-2014-12-02. The shows keep their printed venue and city."
+    },
+    {
+      "id": "rds-arena-dublin",
+      "type": "venue",
+      "kind": "real",
+      "name": "Royal Dublin Society Showgrounds",
+      "place": "dublin-ie",
+      "notes": "Royal Dublin Society Showgrounds, Dublin. Named on ncw-1997-08-13-mayhem. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Royal Dublin Showground"
+        }
+      ]
+    },
+    {
+      "id": "rec-hall-university-park",
+      "type": "venue",
+      "kind": "real",
+      "name": "Rec Hall",
+      "place": "university-park-pa-us",
+      "notes": "Rec Hall, University Park. Named on tcw-bucknell-1996-sunday-night-fever-1997-12-14. The shows keep their printed venue and city."
+    },
+    {
+      "id": "robertson-stadium-houston",
+      "type": "venue",
+      "kind": "real",
+      "name": "Robertson Stadium",
+      "place": "houston-tx-us",
+      "notes": "Robertson Stadium, Houston. Named on asylum-2000-sunday-2001-07-15. The shows keep their printed venue and city."
+    },
+    {
+      "id": "rock-and-roll-hall-of-fame-cleveland",
+      "type": "venue",
+      "kind": "real",
+      "name": "Rock and Roll Hall of Fame",
+      "place": "cleveland-oh-us",
+      "notes": "Rock and Roll Hall of Fame, Cleveland. Named on uwf-mar96-uwf-tuesday-night-thrashings-1998-01-27. The shows keep their printed venue and city."
+    },
+    {
+      "id": "royal-oak-music-theatre",
+      "type": "venue",
+      "kind": "real",
+      "name": "Royal Oak Music Theatre",
+      "place": "royal-oak-mi-us",
+      "notes": "Royal Oak Music Theatre, Royal Oak. Named on mcw-motor-city-1998-motor-city-madness-1998-06-24. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Royal Oak Theatre"
+        }
+      ]
+    },
+    {
+      "id": "ryman-auditorium-nashville",
+      "type": "venue",
+      "kind": "real",
+      "name": "Ryman Auditorium",
+      "place": "nashville-tn-us",
+      "notes": "Ryman Auditorium, Nashville. Named on 4cw-octane-e15-135-2018-02-02. The shows keep their printed venue and city."
+    },
+    {
+      "id": "sanford-stadium-athens-ga",
+      "type": "venue",
+      "kind": "real",
+      "name": "Sanford Stadium",
+      "place": "athens-ga-us",
+      "notes": "Sanford Stadium, Athens. Named on ghw-2006-total-aftermath-2010-03-29. The shows keep their printed venue and city."
+    },
+    {
+      "id": "sarria-stadium-barcelona",
+      "type": "venue",
+      "kind": "real",
+      "name": "Sarria Stadium",
+      "place": "barcelona-es",
+      "notes": "Sarria Stadium, Barcelona. Named on gdwa-saturday-nite-special-1998-03-01. The shows keep their printed venue and city."
+    },
+    {
+      "id": "scheels-arena-fargo",
+      "type": "venue",
+      "kind": "real",
+      "name": "Scheels Arena",
+      "place": "fargo-nd-us",
+      "notes": "Scheels Arena, Fargo. Named on xwa-battlezone-2009-massacre-evolve-or-die-2014. The shows keep their printed venue and city."
+    },
+    {
+      "id": "shin-kiba-1st-ring-tokyo",
+      "type": "venue",
+      "kind": "real",
+      "name": "Shin-Kiba 1st Ring",
+      "place": "tokyo-jp",
+      "notes": "Shin-Kiba 1st Ring, Tokyo. Named on jet-34-2020-03-04. The shows keep their printed venue and city."
+    },
+    {
+      "id": "skelly-stadium-tulsa",
+      "type": "venue",
+      "kind": "real",
+      "name": "Skelly Stadium",
+      "place": "tulsa-ok-us",
+      "notes": "Skelly Stadium, Tulsa. Named on vsw-1999-southern-showdown-1999-06-28. The shows keep their printed venue and city."
+    },
+    {
+      "id": "stade-du-moustoir-lorient",
+      "type": "venue",
+      "kind": "real",
+      "name": "Stade du Moustoir",
+      "place": "lorient-fr",
+      "notes": "Stade du Moustoir, Lorient. Named on ncw-1997-08-06-mayhem. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Parc du Moustoir"
+        }
+      ]
+    },
+    {
+      "id": "superior-dome-marquette",
+      "type": "venue",
+      "kind": "real",
+      "name": "Superior Dome",
+      "place": "marquette-mi-us",
+      "notes": "Superior Dome, Marquette. Named on gwa-dustylove-1998-friday-night-fury-1998-08-14. The shows keep their printed venue and city."
+    },
+    {
+      "id": "ticketpro-dome-johannesburg",
+      "type": "venue",
+      "kind": "real",
+      "name": "Ticketpro Dome",
+      "place": "johannesburg-za",
+      "notes": "Ticketpro Dome, Johannesburg. Named on xwa-battlezone-2009-massacre-20-2017. The shows keep their printed venue and city."
+    },
+    {
+      "id": "tio-stadium-darwin",
+      "type": "venue",
+      "kind": "real",
+      "name": "TIO Stadium",
+      "place": "darwin-nt-au",
+      "notes": "TIO Stadium, Darwin. Named on tfwf-1998-thursday-torcher-2011-04-07. The shows keep their printed venue and city."
+    },
+    {
+      "id": "trocadero-theatre-philadelphia",
+      "type": "venue",
+      "kind": "real",
+      "name": "Trocadero Theatre",
+      "place": "philadelphia-pa-us",
+      "notes": "Trocadero Theatre, Philadelphia. Named on iwo-gold-and-glory-2003-07-05. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "the Trocedaro"
+        }
+      ]
+    },
+    {
+      "id": "tupelo-coliseum",
+      "type": "venue",
+      "kind": "real",
+      "name": "Tupelo Coliseum",
+      "place": "tupelo-ms-us",
+      "notes": "Tupelo Coliseum, Tupelo. Named on mlw-1999-on-the-road-world-of-pain-preview-1999-04-10. The shows keep their printed venue and city."
+    },
+    {
+      "id": "university-hall-charlottesville",
+      "type": "venue",
+      "kind": "real",
+      "name": "University Hall",
+      "place": "charlottesville-va-us",
+      "notes": "University Hall, Charlottesville. Named on giwf-weeklywar-1995-ww-1995-12-16. The shows keep their printed venue and city."
+    },
+    {
+      "id": "virginia-beach-amphitheater",
+      "type": "venue",
+      "kind": "real",
+      "name": "Virginia Beach Amphitheater",
+      "place": "virginia-beach-va-us",
+      "notes": "Virginia Beach Amphitheater, Virginia Beach. Named on hcw-hardcore-1997-thunder-0424. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Virginia Beach Ampitheater"
+        }
+      ]
+    },
+    {
+      "id": "warwick-musical-theatre",
+      "type": "venue",
+      "kind": "real",
+      "name": "Warwick Musical Theatre",
+      "place": "warwick-ri-us",
+      "notes": "Warwick Musical Theatre, Warwick. Named on icw-jun1998-rockin-da-world-tour-1998-10-14. The shows keep their printed venue and city."
+    },
+    {
+      "id": "wentworth-park-sydney",
+      "type": "venue",
+      "kind": "real",
+      "name": "Wentworth Park",
+      "place": "sydney-nsw-au",
+      "notes": "Wentworth Park, Sydney. Named on tfwf-1998-monday-mayhem-2010-05-31. The shows keep their printed venue and city."
+    },
+    {
+      "id": "westfalenhalle-dortmund",
+      "type": "venue",
+      "kind": "real",
+      "name": "Westfalenhalle",
+      "place": "dortmund-de",
+      "notes": "Westfalenhalle, Dortmund. Named on aewf-1997a-touring-main-event-1998-12. The shows keep their printed venue and city."
+    },
+    {
+      "id": "wfcu-centre-windsor",
+      "type": "venue",
+      "kind": "real",
+      "name": "WFCU Centre",
+      "place": "windsor-on-ca",
+      "notes": "WFCU Centre, Windsor. Named on vow-nothing-else-matters-2016-04-03. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "WFCU Arena"
+        }
+      ]
+    },
+    {
+      "id": "whittemore-center-durham-nh",
+      "type": "venue",
+      "kind": "real",
+      "name": "Whittemore Center",
+      "place": "durham-nh-us",
+      "notes": "Whittemore Center, Durham. Named on uuw-1998-weekend-warriors-1998-11-01; ew-empire-showdown-2000-01-19. The shows keep their printed venue and city.",
+      "aka": [
+        {
+          "name": "Whittemore Center Arena"
+        }
+      ]
+    },
+    {
+      "id": "wrigley-field-chicago",
+      "type": "venue",
+      "kind": "real",
+      "name": "Wrigley Field",
+      "place": "chicago-il-us",
+      "notes": "Wrigley Field, Chicago. Named on rwa-rabid-1997-the-beginning-1997-06-30. The shows keep their printed venue and city."
+    },
+    {
+      "id": "yakima-valley-sundome",
+      "type": "venue",
+      "kind": "real",
+      "name": "Yakima Valley SunDome",
+      "place": "yakima-wa-us",
+      "notes": "Yakima Valley SunDome, Yakima. Named on xbwl-hardcore-havok-1999-11-28. The shows keep their printed venue and city."
     }
   ]
 }

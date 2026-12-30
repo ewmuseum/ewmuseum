@@ -18,6 +18,12 @@ fill-title-award-pages.py
 stamp-document-lang.py
 fix-provenance-notes-shape.py
 fix-end-how.py
+# STILL CHAMPION OVER AN UNKNOWN END (lane REIGNEND1, 2026-12-26): fix-end-how.py wrote "still-champion-at-record-end" over
+# every empty end_how with no lost date, and 701 of the 5,872 rows that say it are contradicted by a LATER reign of the same
+# title in the same shard. The claim comes off those rows and nothing replaces it (SCHEMA "Reign endings": absent means
+# unrecorded); an ending is never guessed from the next reign's prose. The rule is fixers/reign_end_rule.py, which
+# fix-end-how.py now reads too, so the claim is never written over a contradicted row again. Idempotent, ~1s.
+fix-still-champion-untrue.py
 refile-unassigned.py
 preflight91-fixes.py
 fix-matches-shape.py
@@ -27,6 +33,26 @@ fix-stub-shows.py
 gate81-validate-fixes.py
 scrub-registry-privacy.py
 check-memorial-exemption.py
+
+# A LINK THAT LANDS ON THE EXACT MATCH (hook c1002, lanes JUMPBUILD1 and JUMPTABLE1, 2026-12-28; the Janitor's D1085:
+# "yes, put them on, without the winners"). Above a show's served document it writes THE NIGHT'S MATCHES -- the card,
+# in the order the card has it, "A vs. B" and never who won -- and at the line where each match begins an EMPTY
+# <span class="ln" id="m3"> (or id="m3" on the <p> already there). Not one word, sign or entity of a served document
+# changes: every stamp is an empty element or an attribute (invariant 4), measured in three browser engines.
+# WHERE A MATCH BEGINS IS READ, NOT WORKED OUT. Rules reached 7.1 matches in a hundred and kept finding a new form
+# every morning; readers find the place at sight. ops/match-anchors-places.tsv holds what they found -- the line's own
+# words and which time they stand on the page, never a line number -- and the fixer only checks and links it. A place
+# whose line or whose match row has changed loses its link that same run and is written to
+# ops/match-anchors-reread.tsv, to go back to a reader. In doubt no link: a missing link costs a reader nothing.
+# HERE, AND NOT EARLIER: after the match-shape fixers (the anchors are derived from order and sides) AND after
+# scrub-registry-privacy.py, because the list is generated from the match rows and inherits their privacy.
+# THE RULE IS fixers/match_anchor_rule.py, which fixers/check_match_anchors.py -- the gate's four checks, run from
+# scripts/validate.mjs -- reads too, so the fixer and the gate can never drift.
+# THE SLOW WAY IN: ANCHOR_CAP pages a run (400), in the wing order of ops/match-anchors-wings.txt, so no one landing
+# carries more than a few hundred changed pages. A show already stamped costs nothing: the sidecar in
+# ops/match-anchors-state.json skips it unless its pages, its match rows or the places file moved. A show nobody has
+# read has no place and is passed over for nothing. Idempotent.
+stamp-match-anchors.py
 preflight126-fixes.py
 widen-persona-allows.py
 fix-community-presence.py
@@ -40,6 +66,27 @@ fix-provenance-summary-cap.py
 fix-pn-source-kinds.py
 apply-documents-missing.py
 fix-documents-orphan-rows.py
+
+# THE SOURCE LINK THAT OPENS NOWHERE (hook c1003, lane SRCLINK1, 2026-12-28; the coordinator's ruling 05:40).
+# 1,251 served pages carry a Google Groups address built from the MESSAGE id, because the store the posting was read
+# from (chiefly the Giganews census, accession 0153) holds no thread id. No such address has ever existed: three were
+# asked and all three answered "The requested conversation cannot be found." The mend takes each page's Source line
+# back to the house's own plain form, "<group>, message <id>" with the day on its own Document date row.
+# WHY IT IS HERE AND NOT IN A WAVE: 1,258 pages is 16-18 landings, and nothing may hold the queue for that long. This
+# line IS the vehicle -- preflight runs at every landing, so the fixer takes THE NEXT PORTION NOT YET MENDED, up to
+# its cap (75 pages / 4.5 MiB, argued in the lane's CAP.md against the 5.5 MiB the upload has actually borne), reading
+# what is left from the pages' and rows' own state and never from a count. There is no --part: a run stopped halfway
+# is simply the next run's work. When ops/source-link-nonexistent.txt is done it moves to the second list,
+# ops/source-link-placeholder.txt; when both are done it does nothing at all, every landing, for ever.
+# FIRST, THE WITHHOLD PASS (hook c1003 item g; the coordinator's ruling, GAVELS D1020). On one listed page the message
+# id reads like a mail address: the part before the at-sign is withheld in the data row, in the provenance Source line
+# and in the captured posting's own Message-ID header, and the page's own "Contact details" row says one contact detail
+# is withheld. It runs BEFORE the fixer, every landing, so that page can never land with the detail unmasked -- a
+# redaction never rides a fix, and this is what schedules it instead. Idempotent, and once the page carries the mask it
+# reads the page alone and never opens the registry.
+c1003-withhold-local.py
+fix-source-link-nonexistent.py
+
 # RENAMED WINGS' SOURCE LINES (hook c408, 2026-10-18; the Janitor 2026-10-17 "Yes go ahead" on dropping "(Spanish forum, years)" from the
 # Spanish wings' names): a documents.json sources[].identifier that BEGINS with one of its wing's landed pre-rename decorated labels ("X (...)",
 # from every .APPLIED registry-corrections.json name row under WAVE_TREES) gets that label replaced by the live registry name; nothing else in
@@ -246,6 +293,10 @@ forward-moved-pages.py
 # Shards only: build:data rebuilds the monoliths from them after this list (scripts/ops/preflight.sh line 135).
 # Own indent, written only when the bytes change, idempotent.
 fix-tenure-source-shape.py
+
+# UNIT TENURE ROLES (lane ROLEFIX1, 2026-12-28; landing run 1062's preflight stopped on it): a unit's `roles` list holds what the unit does, never what it is:
+# "tag-team", "stable" and the like become "other", as the live units have it. Shards only, the file's own form kept, idempotent.
+fix-unit-tenure-roles.py
 
 # PATH SCRUB (hook c111, 2026-10-07; the Janitor: the served registries must not expose the machine's local or workshop paths): takes each such path
 # out of the source shards and top-level registries (the path and its own separator; the description of the evidence stays), and logs what it removed in

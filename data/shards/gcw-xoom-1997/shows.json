@@ -2004,7 +2004,8 @@
     "source": "/promotions/gcw-xoom-1997/archive/gcw-superfights-1999-04-06-hour-one-part-two.html",
     "note": "Hour one, part two."
    }
-  ]
+  ],
+  "venue_id": "dcu-center"
  },
  {
   "id": "gcw-xoom-1997-tuesday-night-superfights-1999-04-06-hour-two",
@@ -2144,7 +2145,8 @@
     "source": "/promotions/gcw-xoom-1997/archive/gcw-superfights-1999-04-06-hour-three-part-two.html",
     "note": "Hour three, part two."
    }
-  ]
+  ],
+  "venue_id": "dcu-center"
  },
  {
   "id": "gcw-xoom-1997-fuel-my-fire-1998-11-01",
@@ -2865,7 +2867,8 @@
     "note": "The first hour of the night."
    }
   ],
-  "venue": "Beeghly Center"
+  "venue": "Beeghly Center",
+  "venue_id": "beeghly-center-youngstown"
  },
  {
   "id": "gcw-xoom-1997-house-of-pain-1998-09-21",
@@ -3260,7 +3263,8 @@
     "source": "/promotions/gcw-xoom-1997/archive/gcw-saturday-nights-main-event-1998-10-03-hour-two.html",
     "note": "Hour two of two."
    }
-  ]
+  ],
+  "venue_id": "lakefront-arena"
  },
  {
   "id": "gcw-xoom-1997-seasons-beatings-1999-01-31",
@@ -3351,5 +3355,27 @@
     "note": "Hour two, part three of five."
    }
   ]
+ },
+ {
+  "id": "gcw-xoom-1997-seasons-beatings-preview-1999-01-19",
+  "type": "show",
+  "name": "GCW Season's Beatings Preview",
+  "promotion": "gcw-xoom-1997",
+  "page": "/promotions/gcw-xoom-1997/archive/gcw-seasons-beatings-preview-1999-01-19.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-01-19",
+   "precision": "exact",
+   "source": "The posting's subject line reads 19 Jan 99, and the broadcast says the 31 January pay-per-view is twelve days away."
+  },
+  "venue": "Pittsburgh Civic Arena",
+  "evidence": [
+   {
+    "source": "/promotions/gcw-xoom-1997/archive/gcw-seasons-beatings-preview-1999-01-19.html",
+    "note": "The preview show as posted; served in full."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The preview show for Season's Beatings, from the Pittsburgh Civic Arena. Johnny Ving beats Kossuth by submission; Billy Steele pins Ted Bruce; and in the main event of Angelo Cronata and Chris Michaels against Dan Devine and Brandon Simpson, Cronata turns on Michaels and the show ends with no fall counted."
  }
 ]

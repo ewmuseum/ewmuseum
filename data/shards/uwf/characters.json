@@ -4103,7 +4103,7 @@
     "alignment": "Face",
     "style": "Ninja",
     "bio": "COW-A-BUNGA!",
-    "source": "roster/bio/elturtle.txt (UWF CGI roster database, W8)",
+    "source": "roster/bio/elturtle.txt (UWF CGI roster database, W8); UWF show corpus prose-extraction",
     "record": {
      "single_w": 8,
      "single_l": 24,
@@ -4148,18 +4148,9 @@
     ],
     "roles": [
      "wrestler"
-    ]
-   },
-   {
-    "promotion": "uwf",
-    "first_seen": "2003",
-    "last_seen": "2003",
+    ],
     "role": "wrestler — a masked \"Fifth Ninja Turtle\" jobber gimmick",
-    "source": "UWF show corpus prose-extraction",
-    "grade": "primary-source",
-    "roles": [
-     "wrestler"
-    ]
+    "grade": "primary-source"
    }
   ],
   "caption": "A ninja-themed luchador whose own finisher, the Half Shell Senton Bomb, is exactly as on-the-nose as his own name.",

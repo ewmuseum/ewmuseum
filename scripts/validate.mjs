@@ -1217,6 +1217,39 @@ if (warnings.length) {
   console.warn("");
 }
 
+// ---------------------------------------------------------------------------
+// THE LINKS THAT LAND ON THE EXACT MATCH (the Janitor's D1085, 28 December 2026:
+// "yes, put them on, without the winners"). Four checks, and they live in
+// scripts/fixers/check_match_anchors.py beside the rule the fixer writes them
+// with — ONE copy of match_anchor_rule.norm(), so the hash this gate compares is
+// the hash that was stored. Ported into JavaScript it would be two copies of one
+// rule, and the day they drifted the gate would redden every page or none.
+//   1. every anchor the night's-matches list points at is on its page, once;
+//   2. every stored word hash still matches the line the anchor sits on;
+//   3. the anchors run in match order, down the page and across a show's parts;
+//   4. no anchor sits on a redacted line, and the list names nobody the registry
+//      does not hold.
+// Tier is not a gate: a 'likely' anchor may exist, it is simply never linked.
+// A wing with no anchors yet (the rollout has not reached it) prints nothing.
+// ---------------------------------------------------------------------------
+{
+  const checker = join(ROOT, "scripts", "fixers", "check_match_anchors.py");
+  if (existsSync(checker)) {
+    let out = "";
+    try {
+      out = execSync(`python3 -B -I ${JSON.stringify(checker)} ${JSON.stringify(ROOT)}`,
+        { encoding: "utf8", maxBuffer: 32 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"] });
+    } catch (e) {
+      // the checker itself failing is a gate failure: a check that cannot run is not a pass
+      errors.push(`check_match_anchors.py did not run (${String(e.message).split("\n")[0]}) — the match-anchor checks did not happen`);
+      out = String(e.stdout || "");
+    }
+    for (const line of out.split("\n")) {
+      if (line.trim()) errors.push(`match anchors — ${line.trim()}`);
+    }
+  }
+}
+
 lawRatchet((m) => errors.push(m));
 
 if (errors.length) {

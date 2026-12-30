@@ -5271,13 +5271,29 @@ const PF_STANDING = [];         // the sweep list's rows (term-free: rule, page,
 // PF_MAX_PER_FILE bound -- so it can only ever find FEWER items than a true scan of those bytes, never more.
 // It never reads a value out, prints a path or a value, writes anything, or touches the worktree (one
 // read-only `git show` per changed served file, at most once each, cached).
+// ---- KSTAND1 (2026-12-29): ONE READ OF A FILE'S HEAD BYTES, shared by the rule-J scan above and the
+// rule-K scan below, so a changed served file carrying items of both rules is still shown ONCE. Read
+// only, cached by path, and null on ANY failure -- which each caller turns into a HARD item.
+const PF_HEAD_TEXT = new Map();  // repo path -> the file's bytes at HEAD as text, or null
+function pfHeadText(f) {
+  if (PF_HEAD_TEXT.has(f)) return PF_HEAD_TEXT.get(f);
+  let t = null;
+  try {
+    t = execFileSync("git", ["show", "HEAD:" + f], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+  } catch (e) {
+    t = null;                    // an untracked or new file, or a blob git cannot show
+  }
+  PF_HEAD_TEXT.set(f, t);
+  return t;
+}
 const PF_HEAD_J = new Map();     // repo path -> Set of value fps standing under J in that file at HEAD, or null
 function pfHeadJFps(f) {
   if (PF_HEAD_J.has(f)) return PF_HEAD_J.get(f);
   let out = null;
   try {
     if (!Array.isArray(allowTerms)) throw new Error("no allow list loaded");
-    const text = execFileSync("git", ["show", "HEAD:" + f], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+    const text = pfHeadText(f);
+    if (text === null) throw new Error("no HEAD blob");
     const set = new Set();
     if (PF_PAGE_PRE.test(text.toLowerCase())) {
       for (const ln of text.split("\n")) {
@@ -5301,11 +5317,204 @@ function pfHeadJFps(f) {
   PF_HEAD_J.set(f, out);
   return out;
 }
-// true when this exact value already stands published under rule J in this very file at HEAD
+// ---- KSTAND1 (lane KSTAND1, 2026-12-29): THE SAME RULE FOR K --------------------------------------
+// PUBHEADJ1 above gave rule J what PUBRED1 gives a file this cycle does not touch: a value that
+// ALREADY STANDS, unwithheld and under its own rule, in that very file at HEAD is not being published
+// anew, so it is STANDING -- counted and swept, never a red. Rule K had no such rule, and the cost is
+// the same one measured twice: gate 1068 went red on a rule-K credit line
+// that stands committed in its own file, on a page this cycle touched for another reason, and 96 such
+// standing K items sit on served documents across the tree (the 17:27:02Z sweep list). Every one of
+// them is a landing stopped as soon as a fixer or a correction wave so much as reflows its page, and
+// no window can answer it: a wave lands AFTER the gate it is blocked by, and the rule-K receipt route
+// answers one READ line, not a backlog.
+// THE RULE NOW, for rule K: an item on a file this cycle changes is hard unless THE SAME NAME ALREADY
+// STANDS, UNWITHHELD, ON THE SAME CREDIT LINE, UNDER RULE K, IN THAT VERY FILE AT HEAD -- and no more
+// often than it stands there.
+// ROUND 2 (the coordinator on reader KSTAND1V's F1a-F1d, 2026-12-29). Round 1 keyed on the VALUE's
+// fingerprint alone and the reader walked through it four ways. Every one of the four is closed here,
+// and the narrowing costs nothing: cycle 1068's own item keeps its LINE fingerprint across the reflow
+// that moved it (HEAD line 917, working tree line 938, both da8b5281), so the narrowed key still
+// reads it as standing.
+//   F1c THE KEY IS THE VALUE'S FINGERPRINT **AND THE LINE'S**. A NEW credit line carrying a name that
+//       stands at HEAD on ANOTHER line was being read as standing; it is the page publishing that name
+//       on a line it never carried, and it is HARD. The line fingerprint is the item's own lfp -- the
+//       field lane PUBK1 already puts on every rule-K item -- against the same fingerprint taken of
+//       HEAD's line. An item with no legible lfp fails closed.
+//   F1b/F1a COUNT CAPPED, AND A RECEIPTED LINE STAYS THE RECEIPT'S. The HEAD map carries HOW MANY
+//       times each (value, line) pair stands at HEAD, and a clearance is spent at most that many
+//       times, in PAGE ORDER, exactly as a filed rule-K receipt's count is spent. And where a filed
+//       receipt NAMES this very line, this rule clears NOTHING at all: the receipt decides it, with
+//       the receipt's own count, so a byte-identical second line past that count stays HARD instead of
+//       walking out through HEAD. Each item is decided ONCE (pfStandsAtHead is asked twice on a
+//       land-time run), so a decision and the allowance it spends are settled on the item itself.
+//   F1d-F1n COULD A READER HAVE SEEN IT? A credit a reader never saw at HEAD cannot be a thing
+//       the museum is already publishing. Three rounds answered that with a list of hiding
+//       shapes and then with a hand-written tag walk, and the reader walked through both: a
+//       close tag inside a <script> or a <textarea>, a close tag the browser ignores in a table
+//       cell, text lying inside a tag. A hand-made walker is not how a browser reads a page, so
+//       the question goes to A REAL HTML5 PARSER -- scripts/plain-text-node.py, html5lib, asked
+//       ONLY for an item about to be cleared. Everything it does not answer with a clean PLAIN,
+//       errors and timeouts included, is HARD. See pfPlainAtHead below.
+// WHAT STILL REDS, item for item: a name new to the page, a NEW LINE carrying an old name, a page new
+// to the tree (git can show no blob), a name the page withheld at HEAD and serves now, a name that
+// stood only inside a comment, a renamed page, and PUBRED1's ARM C entire.
+// THE SCAN IS THE LIVE RULE-K SCAN'S OWN CODE, over HEAD's bytes: the same PF_CREDIT_PRE prefilter,
+// the same classifyLines categories, the same PF_FIRSTL_SPAN skip, the same csPlain, the same
+// PF_STAFF_RE and CS_WITHHELD skips, the same pfNameRunsAfterLabel, the same allowTerms, the same
+// infoFp and the same PF_MAX_PER_FILE bound. classifyLines is called DIRECTLY and never through
+// pfLabelsOf: that cache is keyed by path, and HEAD's labels must never be able to answer for the
+// working tree's.
+// FAIL CLOSED, every way out: rule K off, no allow list loaded, the record register that rule K joins
+// on not loaded (PF_KNOWN_OK false -- then a K item is report-only anyway, and here it never clears),
+// no HEAD blob, no legible line fingerprint on the item, or ANY throw leaves it HARD.
+// It never reads a value out, prints a path or a value, writes anything, or touches the worktree.
+// ---- IS THE CREDIT IN PLAIN PAGE TEXT? ASKED OF A REAL HTML5 PARSER ----------------------------
+// ROUND 5 (the coordinator, 2026-12-29, on reader KSTAND1V's fourth read). Rounds 2 and 3 answered
+// "what a reader never saw at HEAD was never published" with a LIST of hiding shapes; round 4
+// answered it with a hand-written tag walk. The reader walked through both, and his fourth read put
+// the three remaining faults under one cause: a `</div>` inside a <script> or a <textarea> (F1k), a
+// close tag the browser ignores inside a table cell or a button (F1l), text that lies inside a tag
+// -- an attribute value over several lines, a tag cut in half, a quote never closed (F1m). THE
+// RULING: a hand-made walker is not how a browser reads a page. Stop, and let a real HTML5 parser
+// answer it. The walker is gone, into this lane's trash; nothing here parses HTML any more.
+// WHO ANSWERS. scripts/plain-text-node.py, which stands beside this file, with html5lib from the
+// system python's own dist-packages -- nothing fetched, nothing vendored. It is asked ONLY for a
+// line this check is about to CLEAR AS STANDING, which on the whole site is 96 credits, so the cost
+// is 96 short runs and not one per page. The page's HEAD bytes go on its stdin as DATA; the credit's
+// own text is its one argument; it answers PLAIN, NOTPLAIN or ERROR on one line.
+// ANYTHING THAT IS NOT A CLEAN `PLAIN` IS NOT STANDING: NOTPLAIN, ERROR, a crash, a non-zero exit, a
+// timeout, no python, no html5lib, a stylesheet it cannot read. Each is the old hard rule and a red
+// a person can answer by looking at the page, and each prints one line saying which it was.
+// WHAT DOES NOT MOVE: the line fingerprint, HEAD's own count, the receipt's precedence and every
+// other arm of this rule. The parser answers one question and nothing else.
+const PF_PLAIN_TOOL = join(SCRIPT_ROOT, "scripts", "plain-text-node.py");
+const PF_PLAIN_CSS = join(SCRIPT_ROOT, "style.css");
+const PF_PLAIN_MS = 20000;                     // one page, one credit: a second is already generous
+const PF_PLAIN = { asked: 0, plain: 0, notplain: 0, error: 0, why: new Map(), ms: 0 };
+// F1o (reader KSTAND1V): the cache is keyed by the VALUE AND THE LINE, because the answer is
+// about the credit on that line. Keyed by value alone it carried the same blindness as the
+// question did: one answer for every line of the page that happens to name the same person.
+const PF_PLAIN_CACHE = new Map();              // "path::valueFp::lineFp" -> true/false
+// true only when a text node of the page at HEAD holds this credit, ON ITS OWN LINE, with
+// nothing hiding above it
+function pfPlainAtHead(f, value, line, vfp, lfp) {
+  const key = `${f}::${vfp}::${lfp}`;
+  if (PF_PLAIN_CACHE.has(key)) return PF_PLAIN_CACHE.get(key);
+  let ok = false, why = "", answered = false;   // answered: the tool really did answer, one way
+  const t0 = Date.now();
+  try {
+    const text = pfHeadText(f);
+    if (text === null) throw Object.assign(new Error("no HEAD blob"), { pfWhy: "no HEAD blob" });
+    if (typeof value !== "string" || !value.trim()) throw Object.assign(new Error("no value"), { pfWhy: "no value to ask about" });
+    if (typeof line !== "string" || !line.trim()) throw Object.assign(new Error("no line"), { pfWhy: "no line to ask about" });
+    const r = execFileSync("python3", ["-B", "-I", PF_PLAIN_TOOL, value, "--line", line, "--css", PF_PLAIN_CSS], {
+      input: text, encoding: "utf8", timeout: PF_PLAIN_MS, maxBuffer: 8 * 1024 * 1024,
+      stdio: ["pipe", "pipe", "pipe"],
+    });
+    const answer = String(r || "").split("\n")[0].trim();
+    answered = true;
+    ok = answer === "PLAIN";
+    if (!ok) {
+      if (answer.startsWith("NOTPLAIN")) why = answer.slice(9).trim() || "not plain";
+      else { answered = false; why = "an answer this caller does not know"; }
+    }
+  } catch (e) {
+    ok = false;
+    const first = String((e && (e.stdout || "")) || "").split("\n")[0].trim();
+    // a NOTPLAIN comes back as a non-zero exit, so it arrives here too: that IS an answer.
+    if (first.startsWith("NOTPLAIN")) answered = true;
+    why = (e && e.pfWhy) || (first && first !== "" ? first.replace(/^(NOTPLAIN|ERROR)\s*/, "") : "")
+      || (e && e.code === "ETIMEDOUT" ? `the check did not answer within ${PF_PLAIN_MS} ms` : "")
+      || (e && (e.code || e.name)) || "the check could not be run";
+  }
+  PF_PLAIN.ms += Date.now() - t0;
+  PF_PLAIN.asked++;
+  if (ok) PF_PLAIN.plain++;
+  else {
+    if (answered) PF_PLAIN.notplain++; else PF_PLAIN.error++;
+    PF_PLAIN.why.set(why, (PF_PLAIN.why.get(why) || 0) + 1);
+  }
+  PF_PLAIN_CACHE.set(key, ok);
+  return ok;
+}
+const PF_HEAD_K = new Map();     // repo path -> Map of "valueFp::lineFp" -> how many times it stands at HEAD, or null
+const PF_KSTAND = { offered: 0, honoured: 0, overcount: 0, nolfp: 0, receipted: 0, notplain: 0, spent: new Map() };
+function pfHeadKFps(f) {
+  if (PF_HEAD_K.has(f)) return PF_HEAD_K.get(f);
+  let out = null;
+  try {
+    if (!PF_K_ON) throw new Error("rule K is off");
+    if (!Array.isArray(allowTerms)) throw new Error("no allow list loaded");
+    if (!PF_KNOWN_OK.ok) throw new Error("the record register rule K joins on did not load");
+    const text = pfHeadText(f);
+    if (text === null) throw new Error("no HEAD blob");
+    // ROUND 5: this scan reads HEAD's own bytes line for line, exactly as the live rule-K scan reads
+    // a page's, so every line number, every line fingerprint and classifyLines' own walk are the
+    // document's own and nothing is altered. WHETHER A READER COULD SEE a credit is no longer asked
+    // here at all: it is asked of the parser, once, at the moment an item would be cleared.
+    const map = new Map();
+    if (PF_CREDIT_PRE.test(text.toLowerCase())) {
+      const lines = text.split("\n");
+      const labels = classifyLines(text);                            // the module's own one walk, this text's
+      for (let li = 0; li < lines.length; li++) {
+        if (map.size >= PF_MAX_PER_FILE) break;
+        const lab = labels[li];
+        if (!lab || lab.category !== "credit") continue;              // only a writer/production credit line
+        if (PF_FIRSTL_SPAN.test(lines[li])) continue;                 // a First L. span already stands here
+        const p = csPlain(lines[li]);
+        if (PF_STAFF_RE.test(p)) continue;                            // a role/office label: in-fiction furniture
+        if (CS_WITHHELD.test(p)) continue;                            // the page withheld it here
+        const lfp = infoFp(p);                                        // the item's own line fingerprint, same way
+        for (const run of pfNameRunsAfterLabel(p)) {
+          if (map.size >= PF_MAX_PER_FILE) break;
+          if (allowTerms.includes(run.toLowerCase())) continue;
+          const key = `${infoFp(run)}::${lfp}`;
+          // the credit's OWN TEXT and ITS OWN LINE are kept beside the count: the parser is asked
+          // about the credit ON THAT LINE, not about a fingerprint and not about the name loose on
+          // the page (reader KSTAND1V's F1o). Neither is ever printed, here or anywhere.
+          const at = map.get(key);
+          if (at) at.n++; else map.set(key, { n: 1, run, line: p });   // F1b: how many times it stands there
+        }
+      }
+    }
+    out = map;
+  } catch (e) {
+    out = null;                  // FAIL CLOSED: the item stays hard
+  }
+  PF_HEAD_K.set(f, out);
+  return out;
+}
+// rule K's own arm, decided ONCE per item (the land-time run asks twice)
+function pfStandsAtHeadK(w) {
+  if (w.kstHead !== undefined) return w.kstHead;
+  w.kstHead = false;
+  if (typeof w.lfp !== "string" || !/^[0-9a-f]{8}$/.test(w.lfp)) { PF_KSTAND.nolfp++; return false; }
+  // F1a/F1b: a line a FILED RECEIPT names is the receipt's to clear, under the receipt's own count,
+  // and this rule adds nothing to it -- so an occurrence past that count stays hard.
+  if (PF_FILED.has(`${w.f}::K::${w.fp}::${w.lfp}`)) { PF_KSTAND.receipted++; return false; }
+  const m = pfHeadKFps(w.f);
+  if (!m) return false;
+  const key = `${w.fp}::${w.lfp}`;
+  const at = m.get(key);
+  if (!at) return false;
+  PF_KSTAND.offered++;
+  const sk = `${w.f}::${key}`;
+  const spent = PF_KSTAND.spent.get(sk) || 0;
+  if (spent >= at.n) { PF_KSTAND.overcount++; return false; }        // more copies than HEAD carries
+  // THE LAST QUESTION, and the only one a parser can answer: could a reader of the page at HEAD
+  // actually SEE this credit? Asked once per page and value, and only here -- where this check is
+  // about to clear an item as standing.
+  if (!pfPlainAtHead(w.f, at.run, at.line, w.fp, w.lfp)) { PF_KSTAND.notplain++; return false; }
+  PF_KSTAND.spent.set(sk, spent + 1);
+  PF_KSTAND.honoured++;
+  w.kstHead = true;
+  return true;
+}
+// true when this exact value already stands published under its own rule in this very file at HEAD
 function pfStandsAtHead(w) {
-  if (w.r !== "J") return false;
-  const s = pfHeadJFps(w.f);
-  return !!s && s.has(w.fp);
+  if (w.r === "J") { const s = pfHeadJFps(w.f); return !!s && s.has(w.fp); }
+  if (w.r === "K") return pfStandsAtHeadK(w);
+  return false;                                                      // H is NOT narrowed (PUBRED1 read 39 of 39)
 }
 
 // ---- c463 CONTACT-SHAPE RULES G AND A ARE A HARD FAILURE (lane CONTACTTRI, 2026-10-22; board card
@@ -6925,8 +7134,14 @@ if (isMainThread) {
           `honoured=${PF_KRCPT.honoured} refused-no-record=${PF_KRCPT.norecord} malformed=${PF_KRCPT.malformed} ` +
           `over-count=${PF_KRCPT.overcount} no-count-read-as-one=${PF_KRCPT.nocount}`);
       }
+      // lane KSTAND1: the rule-K HEAD arm's own counts, and nothing else. Silent where it was never
+      // offered an item, so a run with no changed served document carrying a K item is byte-identical
+      // to base. No page and no value: counts only.
+      if (PF_KSTAND.offered || PF_KSTAND.receipted || PF_KSTAND.nolfp) {
+        console.warn(`privacy-check: publish-shape rule K STANDS-AT-HEAD (lane KSTAND1): ${PF_KSTAND.offered} item(s) whose value AND line both stand under rule K in that very file at HEAD, ${PF_KSTAND.honoured} read as standing, ${PF_KSTAND.overcount} refused because the working tree carries that line more often than HEAD does, ${PF_KSTAND.receipted} left to a filed rule-K receipt for that very line (and its own count), ${PF_KSTAND.nolfp} refused for want of a legible line fingerprint, ${PF_KSTAND.notplain} refused because no reader of that page at HEAD could have seen the credit (scripts/plain-text-node.py, html5lib: ${PF_PLAIN.asked} asked, ${PF_PLAIN.plain} plain, ${PF_PLAIN.notplain} not plain, ${PF_PLAIN.error} unanswerable and so hard, ${PF_PLAIN.ms} ms in all${PF_PLAIN.why.size ? `; reasons: ${[...PF_PLAIN.why].sort((x, y) => y[1] - x[1]).slice(0, 6).map(([k, v]) => `${v}x ${k}`).join(', ')}` : ''})`);
+      }
       if (pstanding) {
-        console.warn(`privacy-check: publish-shape STANDING (lane PUBRED1): ${pstanding} item(s) on ${pstandFiles.size} served document(s) across ${pstandWings.size} wing(s) this cycle neither adds nor changes, or that already stand unwithheld in a changed file at HEAD (lane RED956)${pstandRule.size ? `; by rule: ${["H", "J", "K", "M"].filter((k) => pstandRule.has(k)).map((k) => `${k}=${pstandRule.get(k)}`).join(" ")}` : ""} — reported, not failed: they are a withholding sweep of their own, in the list named below, and no window can answer them`);
+        console.warn(`privacy-check: publish-shape STANDING (lane PUBRED1): ${pstanding} item(s) on ${pstandFiles.size} served document(s) across ${pstandWings.size} wing(s) this cycle neither adds nor changes, or that already stand unwithheld in a changed file at HEAD (lane RED956 for rule J, lane KSTAND1 for rule K)${pstandRule.size ? `; by rule: ${["H", "J", "K", "M"].filter((k) => pstandRule.has(k)).map((k) => `${k}=${pstandRule.get(k)}`).join(" ")}` : ""} — reported, not failed: they are a withholding sweep of their own, in the list named below, and no window can answer them`);
       }
     }
     if (CS_CENSUS) {

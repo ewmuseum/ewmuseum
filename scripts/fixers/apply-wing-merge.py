@@ -115,21 +115,22 @@ def fail():
 plan = []; au_note = "not read"; REF = []                    # hook c331: one line per reference rewritten
 def read(p): return open(p, encoding="utf-8").read()
 def indent_of(raw, obj):
-    """The file's own indent, proved by reproducing its bytes; None when no indent does (the file is then never rewritten)."""
+    """The file's own form, proved by reproducing its bytes: (indent, ensure_ascii); (None, False) when no known form does (the file is then never rewritten)."""
     cand = []
     for line in raw.split("\n", 40)[1:]:
         if line.startswith(" "): cand = [len(line) - len(line.lstrip(" "))]; break
-    for i in cand + [x for x in (1, 2, 4) if x not in cand]:
-        if json.dumps(obj, ensure_ascii=False, indent=i) + ("\n" if raw.endswith("\n") else "") == raw: return i
-    return None
+    for ea in (False, True):                                 # MERGEFORM1: the escaped-letters form (ensure_ascii) is one more form it reproduces
+        for i in cand + [x for x in (1, 2, 4) if x not in cand]:
+            if json.dumps(obj, ensure_ascii=ea, indent=i) + ("\n" if raw.endswith("\n") else "") == raw: return i, ea
+    return None, False
 class J:
     """One JSON file: its bytes, its object, its indent; dump() renders the edited object in the file's own indent."""
     def __init__(self, path):
         self.path = path; self.raw = read(path); self.obj = json.loads(self.raw)
-        self.ind = 1 if self.raw.strip() == "[]" else indent_of(self.raw, self.obj)
+        self.ind, self.ea = (1, False) if self.raw.strip() == "[]" else indent_of(self.raw, self.obj)
     def dump(self):
         if self.ind is None: return None
-        return json.dumps(self.obj, ensure_ascii=False, indent=self.ind) + "\n"
+        return json.dumps(self.obj, ensure_ascii=self.ea, indent=self.ind) + "\n"   # MERGEFORM1: back in the very form it was read in
 def rows(o, key):
     return o if isinstance(o, list) else (o.get(key) or [])
 
@@ -426,7 +427,7 @@ for p in srcs:
     for h in hits[:5]: prob(f"{os.path.relpath(p, M)}{h} still reads {FROM!r}")
     if len(hits) > 5: prob(f"{os.path.relpath(p, M)}: {len(hits) - 5} more value(s) reading {FROM!r}")
 for j in changed:
-    if j.ind is None: prob(f"{os.path.relpath(j.path, M)}: its bytes do not reproduce in any indent; never reflowed")
+    if j.ind is None: prob(f"{os.path.relpath(j.path, M)}: its bytes do not reproduce in any known form (an indent, plain or escaped letters); never reflowed")
 
 # ---- --check: the replay scan (hook c331) --------------------------------------------------------------------------------
 # A merge that rewrites the live registry is undone anyway by a REPLAY, which is what reddened cycles 442 and 443: the

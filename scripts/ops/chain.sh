@@ -13,6 +13,10 @@
 #      stale; the regeneration is a step of the chain now, not a thing someone
 #      remembers.
 #   3. git add -A && git commit -F ops/commit-stub.txt
+#   3b. the data store (hook DONATE2, 2026-12-29): a copy of the three cross-reference
+#      indexes, keyed by the commit hash, so the monthly donation can take the commit's
+#      own copy at any hour instead of waiting all day for a clean data/. It never fails
+#      the chain: every arm ends in a line.
 #   4. r2-sync  (publish)   -> ops/DEPLOY-FAILED on failure
 #   4b. RETIRED 2026-12-01 (hook c969, search cutover step 6b): the AI Search sync
 #      launch is gone; 4c's D1 sync is the live search index. Rollback: CUTOVER.txt step 6 ROLLBACK
@@ -119,6 +123,72 @@ else
   ops_timed "chain:git-commit" 900 "-" -- git commit -q -F "$STUB" || { ops_say "chain $LABEL: COMMIT FAILED"; exit 3; }
   ops_say "chain $LABEL: committed $(git log --oneline -1)"
 fi
+
+# ---- 3b. the data store (hook DONATE2, the coordinator 2026-12-29) --------
+# THE DONATION MUST NOT NEED A CLEAN WORKING TREE. Three of the five D931-untracked generated files
+# (data/appearances-index.json, data/matches-index.json, data/wanted.json) are cross-reference.mjs's
+# output: publish-public.sh cannot rebuild them inside its export (refresh:links is a whole-site pass,
+# 1673 s and about 7 GB on chain 1069, which would also rewrite every generated page), and it used to
+# take them out of the WORKING TREE, which is only right while data/ is clean -- so the monthly
+# donation refused all day and December's waited from the 27th. RIGHT HERE, and nowhere else in the
+# day, the working tree IS the commit: the gate wrote these three, the commit took everything else,
+# and no window has opened yet. So a copy made here is the commit's by construction, and keyed by the
+# commit hash it stays the commit's however far the tree moves afterwards.
+# The other two (characters.json, shows.json) are NOT stored: publish-public builds them inside the
+# export from its own committed shards in 21 s (hook DONATE2 there).
+# IT CANNOT FAIL, STOP, SLOW OR REDDEN A LANDING. Every arm ends in a line and returns 0, never in an
+# exit; the copy is bounded by its own timeout (DATA_AT_COMMIT_TIMEOUT_S, 300 s against a measured 3-10 s
+# for 274 MB), so it can never hang a chain; it writes nothing the gate, the validators or
+# standing-check read, and nothing at all under the museum tree.
+# NOTHING IS EVER DELETED HERE, AND NO PART CAN PILE UP (reader JANITORV4's F3, 2026-12-29):
+#   - an entry past the keep count is MOVED ASIDE into the house bin,
+#     <workshop>/ops-scratch/trash/<day>-donate-store-<sha>/. There is no rm in this step, in any arm.
+#   - the copy is written into ONE FIXED SLOT, <store>/.partial, which the NEXT run takes over (the three
+#     names in it are fixed, so a dead run's bytes are simply overwritten). A chain killed mid-copy
+#     therefore leaves at most ONE 274 MB part, never one per run, and it stands where a hand can read
+#     or bin it.
+#   - both readers ignore it: publish-public opens exactly <store>/<sha>/MD5SUMS, and the prune below
+#     moves only a bare 40-hex name -- never .partial, never a stranger, never the entry just written.
+STORE_ROOT="${DATA_AT_COMMIT_ROOT:-${WORKSHOP_ROOT:-$(dirname "$MUSEUM_ROOT")/archive}/ops-scratch/data-at-commit}"
+STORE_KEEP="${DATA_AT_COMMIT_KEEP:-3}"
+STORE_TRASH="${DATA_AT_COMMIT_TRASH:-${WORKSHOP_ROOT:-$(dirname "$MUSEUM_ROOT")/archive}/ops-scratch/trash}"
+store_at_commit() {
+  local sha dest part free_kb need_kb f bin
+  sha=$(git rev-parse --verify HEAD 2>/dev/null) || { ops_say "chain $LABEL: data-at-commit: no HEAD to key the store on"; return 0; }
+  [[ $sha =~ ^[0-9a-f]{40}$ ]] || { ops_say "chain $LABEL: data-at-commit: HEAD is not a 40-character hash"; return 0; }
+  dest="$STORE_ROOT/$sha"
+  [ -f "$dest/MD5SUMS" ] && { ops_say "chain $LABEL: data-at-commit: the store already holds ${sha:0:11}"; return 0; }
+  need_kb=0
+  for f in data/appearances-index.json data/matches-index.json data/wanted.json; do
+    [ -f "$MUSEUM_ROOT/$f" ] || { ops_say "chain $LABEL: data-at-commit: $f is not in the tree; nothing stored"; return 0; }
+    need_kb=$(( need_kb + $(du -k "$MUSEUM_ROOT/$f" | cut -f1) ))
+  done
+  mkdir -p "$STORE_ROOT" || { ops_say "chain $LABEL: data-at-commit: cannot make $STORE_ROOT"; return 0; }
+  free_kb=$(df -Pk "$STORE_ROOT" | awk 'NR==2 {print $4}')
+  [ "${free_kb:-0}" -ge $(( need_kb + 2 * 1024 * 1024 )) ] || { ops_say "chain $LABEL: data-at-commit: less than 2 GB would be left under $STORE_ROOT; nothing stored"; return 0; }
+  part="$STORE_ROOT/.partial"                      # THE ONE FIXED SLOT (F3): taken over, never multiplied
+  mkdir -p "$part/data" || { ops_say "chain $LABEL: data-at-commit: cannot open the .partial slot; nothing stored"; return 0; }
+  for f in data/appearances-index.json data/matches-index.json data/wanted.json; do
+    timeout "${DATA_AT_COMMIT_TIMEOUT_S:-300}" cp -p "$MUSEUM_ROOT/$f" "$part/$f" \
+      || { ops_say "chain $LABEL: data-at-commit: the copy of $f did not finish; nothing stored, the part stands in $part for the next run to take over"; return 0; }
+  done
+  ( cd "$part" && LC_ALL=C md5sum data/appearances-index.json data/matches-index.json data/wanted.json > MD5SUMS ) \
+    || { ops_say "chain $LABEL: data-at-commit: the md5s could not be written; nothing stored, the part stands in $part"; return 0; }
+  mv -T "$part" "$dest" || { ops_say "chain $LABEL: data-at-commit: the entry could not be put in place; the part stands in $part"; return 0; }
+  ops_say "chain $LABEL: data-at-commit: stored the three cross-reference indexes for ${sha:0:11} ($(( need_kb / 1024 )) MB) under $STORE_ROOT"
+  ls -1dt "$STORE_ROOT"/* 2>/dev/null | sed -n "$(( STORE_KEEP + 1 )),\$p" | while IFS= read -r old; do
+    [[ ${old##*/} =~ ^[0-9a-f]{40}$ ]] || continue
+    { [ -d "$old" ] && [ -f "$old/MD5SUMS" ] && [ "$old" != "$dest" ]; } || continue
+    bin="$STORE_TRASH/$(date +%F)-donate-store-${old##*/}"
+    if mkdir -p "$STORE_TRASH" && mv -T "$old" "$bin"; then
+      ops_say "chain $LABEL: data-at-commit: moved the old entry ${old##*/} aside to $bin (nothing deleted)"
+    else
+      ops_say "chain $LABEL: data-at-commit: the old entry ${old##*/} could not be moved aside; it stands where it is"
+    fi
+  done
+  return 0
+}
+store_at_commit
 
 # ---- 4. publish ----------------------------------------------------------
 if [ "$PUBLISH" -eq 1 ]; then

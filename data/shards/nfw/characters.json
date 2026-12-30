@@ -3401,19 +3401,12 @@
     "promotion": "nfw",
     "first_seen": "2001-06-01",
     "last_seen": "2004-05-01",
-    "grade": "presumed",
-    "source": "the fed's own per-segment roster links across its served results archive",
-    "note": "First and last seen are the earliest and latest served NFW document whose own per-segment roster link names this character; the fed's own record does not state a debut or a departure."
-   },
-   {
-    "promotion": "nfw",
-    "first_seen": "2001-06-01",
-    "last_seen": "2002-04-25",
+    "grade": "primary-source",
+    "source": "the fed's own per-segment roster links across its served results archive; the fed's own served show documents, read start to finish — this character is named and staged directly in NFW's own results text",
+    "note": "First and last seen are the earliest and latest served NFW document whose own per-segment roster link names this character; the fed's own record does not state a debut or a departure.",
     "roles": [
      "wrestler"
-    ],
-    "grade": "primary-source",
-    "source": "the fed's own served show documents, read start to finish — this character is named and staged directly in NFW's own results text"
+    ]
    },
    {
     "promotion": "glcw-2002",
@@ -5750,28 +5743,33 @@
     "roles": [
      "wrestler"
     ],
-    "first_seen": "1998-11",
+    "first_seen": "1998-10",
     "last_seen": "1999-02",
     "grade": "primary-source",
-    "source": "promotions/ewa-1998/archive/heavyweight-roster.html; promotions/ewa-1998/archive/devils-night-98.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-main-event.html",
+    "source": "promotions/ewa-1998/archive/heavyweight-roster.html; promotions/ewa-1998/archive/devils-night-98.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-main-event.html; /promotions/ewa-1998/archive/extreme-measures-1998-10-23.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-1.html",
     "hometown": "Bronx, NY",
     "height": "6'9\"",
     "weight": "302 lbs",
     "entrance_music": {
-     "verbatim": "\"Another Brick in the Wall\" by Pink Floyd",
-     "corrected": "\"Another Brick in the Wall\" by Pink Floyd",
-     "title": "Another Brick in the Wall",
-     "artist": "Pink Floyd"
+     "verbatim": "\"No More Tears\""
     },
     "style": "Hardcore/Technical/Submission",
     "finisher": "The Total Elimination (modified STF)",
     "note": "Won a number-one contender's match over Brett Anthony at Devil's Night, then challenged Cyris for the Global Hardcore Championship twice (11 and 15 November 1998 Extreme Measures) without winning it.",
     "entrance_music_later": [
      {
+      "verbatim": "\"The Dope Show\" by Marilyn Manson",
+      "first_page": "/promotions/ewa-1998/archive/extreme-measures-1999-01-18.html"
+     },
+     {
       "verbatim": "\"Mechanical Animals\" by Marilyin Manson",
       "first_page": "/promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-main-event.html",
       "title": "Mechanical Animals",
       "artist": "Marilyin Manson"
+     },
+     {
+      "verbatim": "\"Another Brick in the Wall\" by Pink Floyd",
+      "first_page": "/promotions/ewa-1998/archive/heavyweight-roster.html"
      }
     ]
    },
@@ -8145,6 +8143,21 @@
      "verbatim": "\"Crazy Train\" by Ozzy Osbourne",
      "title": "Crazy Train",
      "artist": "Ozzy Osbourne"
+    }
+   },
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-08-03",
+    "last_seen": "2019-12-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "He wrestles on High Octane's shows from August to December 2019, entering to the song those pages print.",
+    "source": "promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html; promotions/how-2009/archive/2-chaos-results-2019-09-13.html; promotions/how-2009/archive/3-chaos-results-2019-09.html; promotions/how-2009/archive/4-chaos-results-2019-10-26.html; promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html; promotions/how-2009/archive/refueled-ix-2019-11-22.html; promotions/how-2009/archive/refueled-xi-2019-12-20.html",
+    "entrance_music": {
+     "verbatim": "“Crazy Train”"
     }
    },
    {
@@ -11333,6 +11346,21 @@
    },
    {
     "promotion": "how-2009",
+    "first_seen": "2019-04",
+    "last_seen": "2019-12-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "She wrestles on High Octane's shows from April to December 2019, entering to the song those pages print.",
+    "source": "promotions/how-2009/archive/refueled-one-results-2019-04.html; promotions/how-2009/archive/refueled-ii-results-2019-05.html; promotions/how-2009/archive/refueled-iii-results-2019-05.html; promotions/how-2009/archive/refueled-iv-results-2019-06-14.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html; promotions/how-2009/archive/refueled-vi-results-2019-07-12.html; promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html; promotions/how-2009/archive/2-chaos-results-2019-09-13.html; promotions/how-2009/archive/3-chaos-results-2019-09.html; promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html; promotions/how-2009/archive/refueled-ix-2019-11-22.html; promotions/how-2009/archive/refueled-xi-2019-12-20.html",
+    "entrance_music": {
+     "verbatim": "Watch Me by The Phantoms"
+    }
+   },
+   {
+    "promotion": "how-2009",
     "first_seen": "2021",
     "last_seen": "2024-05-24",
     "grade": "primary-source",
@@ -11965,6 +11993,21 @@
     ],
     "grade": "primary-source",
     "source": "the fed's own served show documents, read start to finish — this character is named and staged directly in NFW's own results text"
+   },
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-06-14",
+    "last_seen": "2019-11-09",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "She wrestles on High Octane's shows from June to November 2019, entering to the song those pages print.",
+    "source": "promotions/how-2009/archive/refueled-iv-results-2019-06-14.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html; promotions/how-2009/archive/refueled-vi-results-2019-07-12.html; promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html; promotions/how-2009/archive/2-chaos-results-2019-09-13.html; promotions/how-2009/archive/3-chaos-results-2019-09.html; promotions/how-2009/archive/4-chaos-results-2019-10-26.html; promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html",
+    "entrance_music": {
+     "verbatim": "“Goodnight” by The Birthday Massacre"
+    }
    }
   ],
   "caption": "Eli Flair and Angel's daughter, seated with the family through the Wrestlebowl I vignettes and the Midnight Madness reunion that followed.",
@@ -15968,18 +16011,8 @@
      "wrestler"
     ],
     "first_seen": "2003-07-25",
-    "last_seen": "2004-10-09",
-    "source": "The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/archive/paradise-lost-mcmillan-scotty-copycat-jade-edmunds-2003-07-25.html and the pages after it on this fed's boards).",
-    "grade": "primary-source"
-   },
-   {
-    "promotion": "wfw-worlds-finest-2003",
-    "roles": [
-     "wrestler"
-    ],
-    "first_seen": "2004-05-18",
     "last_seen": "2005-06-18",
-    "source": "The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/archive/shock-awe-ii-edmunds-annoucement-love-wants-some-love-2004-05-22.html and the pages after it on this fed's boards).",
+    "source": "The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/archive/shock-awe-ii-edmunds-annoucement-love-wants-some-love-2004-05-22.html and the pages after it on this fed's boards).; The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/archive/paradise-lost-mcmillan-scotty-copycat-jade-edmunds-2003-07-25.html and the pages after it on this fed's boards).",
     "grade": "primary-source"
    }
   ],
@@ -16399,8 +16432,8 @@
      "wrestler"
     ],
     "first_seen": "2003-02-11",
-    "last_seen": "2004-10-09",
-    "source": "The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/rp/hennig-memorial-shawn-hart-vs-johnny-starr-2003-02-11.html and the pages after it on this fed's boards).",
+    "last_seen": "2005-04-05",
+    "source": "The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/archive/shock-awe-ii-jacobs-knows-the-mystery-man-2004-05-20.html and the pages after it on this fed's boards).; The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/rp/hennig-memorial-shawn-hart-vs-johnny-starr-2003-02-11.html and the pages after it on this fed's boards).",
     "grade": "primary-source"
    },
    {
@@ -16411,16 +16444,6 @@
     "first_seen": "2010-01-20",
     "last_seen": "2010-05-10",
     "source": "The fed's own forum pages (first /promotions/ngen-2010/archive/ngen-launch-date-and-ppv-set-2010-01-20.html and the pages after it on this fed's boards).",
-    "grade": "primary-source"
-   },
-   {
-    "promotion": "wfw-worlds-finest-2003",
-    "roles": [
-     "wrestler"
-    ],
-    "first_seen": "2004-05-18",
-    "last_seen": "2005-04-05",
-    "source": "The fed's own forum pages (first /promotions/wfw-worlds-finest-2003/archive/shock-awe-ii-jacobs-knows-the-mystery-man-2004-05-20.html and the pages after it on this fed's boards).",
     "grade": "primary-source"
    },
    {

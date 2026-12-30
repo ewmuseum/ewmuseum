@@ -81,6 +81,13 @@ WITHHELD = re.compile(r'\[withheld\s*(?:—|&mdash;)')
 # value.  The marker is counted below (it stands inside the block this fixer writes, where MARKER.findall(stripped)
 # cannot see it), so the page's own declaration comes out right.
 WITHHELD_MID = '[detail withheld]'
+# hook c1003 (g): a CONTACT DETAIL withheld in place -- the part of a message id before the at-sign,
+# where that reads like a mail address.  Its own span, so the provenance block counts it in its own
+# 'Contact details' row (c288's precedent) and not a second time as a redaction.
+CONTACT_WITHHELD_SPAN = '<span class="redacted" data-withheld="contact">[detail withheld]</span>'
+CONTACT_WITHHELD = re.compile(r'<span class="redacted" data-withheld="contact">\[detail withheld\]</span>')
+NO_ADDRESS_URL = '[no public address]'   # hook c1003: the address never existed (no redaction marker:
+#                                          the message id itself is not withheld, so nothing is masked)
 WITHHELD_MID_SPAN = '<span class="redacted">[detail withheld]</span>'
 # hook c288 (GAVELS 2026-10-11, D542 "say it"; the Janitor: "I think if we modify the original we should document it
 # somewhere."): a withheld real name shortened to first name and last initial is written by the First-L. generator as
@@ -163,11 +170,20 @@ def render_source_row(rows, src):
     # whole address, because a half-marked url is still a link) is no url at all -- the row renders without a link and
     # keeps whatever else it carries (for a newsgroup entry whose machine-shaped msg_id the ruling does not withhold,
     # "<newsgroup>, message <id>", no link).  The marker never reaches an href and never reaches the page.
-    if str(url or '').strip() == WITHHELD_MID:
+    # hook c1003 (lane SRCLINK1, 2026-12-28): and a url whose ADDRESS NEVER EXISTED -- a groups.google.com
+    # address built from the message id because the store held no thread id. The same house-marker route,
+    # so a regenerated provenance block renders the plain line the fixer wrote and never re-links a dead
+    # address.  Neither marker ever reaches an href or the page.
+    if str(url or '').strip() in (WITHHELD_MID, NO_ADDRESS_URL):
         url = None
     if kind == 'newsgroup':
         ng = src.get('newsgroup')
         mid = src.get('msg_id')
+        if str(mid or '').strip().startswith(WITHHELD_MID + '@'):   # hook c1003 (g): the LOCAL PART withheld,
+            # the host kept -- the house marker, then the at-sign and the host, and no character of the local
+            # part anywhere on the page.
+            return (rows['source-newsgroup-nourl'].replace('{{NEWSGROUP}}', esc(ng or 'Usenet'))
+                    .replace('{{MSGID}}', WITHHELD_MID_SPAN + esc(str(mid).strip()[len(WITHHELD_MID):])))
         if str(mid or '').strip() == WITHHELD_MID:   # hook cNNN (D1020): withheld in the registry, no link
             return (rows['source-newsgroup-nourl'].replace('{{NEWSGROUP}}', esc(ng or 'Usenet'))
                     .replace('{{MSGID}}', WITHHELD_MID_SPAN))
@@ -239,7 +255,7 @@ def render_source_row(rows, src):
 LANG_NAMES = {'pl': 'Polish', 'pt': 'Portuguese', 'es': 'Spanish', 'fr': 'French', 'en': 'English'}
 
 
-def render_block(rows, open_tag, doc, marker_count, page_links=(), withheld_count=0, author=None, shortened_count=0):
+def render_block(rows, open_tag, doc, marker_count, page_links=(), withheld_count=0, author=None, shortened_count=0, contact_count=0):   # hook c1003 (g): contact_count
     lines = []
     anchors = []   # v124 #holders-site-links, filled from `page_links` at the end
 
@@ -298,6 +314,9 @@ def render_block(rows, open_tag, doc, marker_count, page_links=(), withheld_coun
                      .replace('{{WS}}', '' if withheld_count == 1 else 's'))
     else:
         lines.append(rows['redactions-none'])
+    if contact_count > 0 and 'contact-withheld' in rows:   # hook c1003 (g)
+        lines.append(rows['contact-withheld'].replace('{{CCOUNT}}', str(contact_count))
+                     .replace('{{CS}}', '' if contact_count == 1 else 's'))
     if shortened_count > 0 and 'names-shortened' in rows:   # hook c288 (D542)
         lines.append(rows['names-shortened'].replace('{{NCOUNT}}', str(shortened_count))
                      .replace('{{NS}}', '' if shortened_count == 1 else 's'))
@@ -541,11 +560,15 @@ def main():
         # marker it does not declare (L-DISCLOSE, L-MARKER-CANON).
         marker_count += sum(1 for _s in (doc.get('sources') or [])
                             if isinstance(_s, dict)
-                            and str(_s.get('msg_id') or '').strip() == WITHHELD_MID)
+                            # hook c1003 (g): the partial form, '[detail withheld]@<host>', renders a
+                            # marker too and must be declared like the whole-id one.
+                            and str(_s.get('msg_id') or '').strip().split('@')[0] == WITHHELD_MID)
         withheld_count = len(WITHHELD.findall(stripped))
         shortened_count = len(SHORTENED.findall(stripped))   # hook c288 (D542)
+        contact_count = len(CONTACT_WITHHELD.findall(stripped))   # hook c1003 (g)
+        marker_count -= contact_count    # counted in its own row, never twice
         new_block = render_block(rows, open_tag, doc, marker_count, page_links, withheld_count, author,
-                                 shortened_count)   # hook c237, hook c288
+                                 shortened_count, contact_count)   # hook c237, c288, c1003
 
         ins = find_insertion_point(stripped)
         if ins is None:

@@ -1,106 +1,205 @@
 [
-  {
-    "id": "ewf-swa-1994-weekend-wetworks-1996-03",
-    "type": "show",
-    "name": "EWF Weekend Wetworks (return broadcast)",
-    "promotion": "ewf-swa-1994",
-    "date": {
-      "date": "1996-03",
-      "precision": "circa",
-      "source": "No in-text broadcast date survives; dated from the posted dates of its two surviving postings (18 and 19 March 1996) and its own on-air billing as a return from a hiatus."
-    },
-    "page": "/promotions/ewf-swa-1994/archive/ewf-weekend-wetworks-1996-03.html",
-    "collection": "0148",
-    "appearances": [
-      {
-        "who": "dai-kaiju-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "hulk-hurley-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "asylum-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "beijing-beauties-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "christopher-monroe-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "keith-haas-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "ed-mosely-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "ernie-chen-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "eddie-wong-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "richie-lee-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "william-the-conqueror-ewf-swa-1994",
-        "kind": "match"
-      },
-      {
-        "who": "the-electric-youth-mbwf-1992",
-        "kind": "match"
-      }
+ {
+  "id": "ewf-swa-1994-weekend-wetworks-1996-03",
+  "type": "show",
+  "name": "EWF Weekend Wetworks (return broadcast)",
+  "promotion": "ewf-swa-1994",
+  "date": {
+   "date": "1996-03",
+   "precision": "circa",
+   "source": "No in-text broadcast date survives; dated from the posted dates of its two surviving postings (18 and 19 March 1996) and its own on-air billing as a return from a hiatus."
+  },
+  "page": "/promotions/ewf-swa-1994/archive/ewf-weekend-wetworks-1996-03.html",
+  "collection": "0148",
+  "appearances": [
+   {
+    "who": "dai-kaiju-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "hulk-hurley-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "asylum-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "beijing-beauties-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "christopher-monroe-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "keith-haas-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "ed-mosely-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "ernie-chen-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "eddie-wong-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "richie-lee-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "william-the-conqueror-ewf-swa-1994",
+    "kind": "match"
+   },
+   {
+    "who": "the-electric-youth-mbwf-1992",
+    "kind": "match"
+   }
+  ],
+  "matches": [
+   {
+    "order": 1,
+    "sides": [
+     [
+      "dai-kaiju-ewf-swa-1994"
+     ],
+     [
+      "hulk-hurley-ewf-swa-1994"
+     ]
     ],
-    "matches": [
-      {
-        "order": 1,
-        "sides": [
-          [
-            "dai-kaiju-ewf-swa-1994"
-          ],
-          [
-            "hulk-hurley-ewf-swa-1994"
-          ]
-        ],
-        "stipulation": "EWF Television Championship"
-      },
-      {
-        "order": 2,
-        "sides": [
-          [
-            "asylum-ewf-swa-1994"
-          ],
-          [
-            "beijing-beauties-ewf-swa-1994"
-          ]
-        ],
-        "winner_side": 1,
-        "stipulation": "EWF World Six-Man Tag Team Championship"
-      },
-      {
-        "order": 3,
-        "sides": [
-          [
-            "william-the-conqueror-ewf-swa-1994"
-          ],
-          [
-            "the-electric-youth-mbwf-1992"
-          ]
-        ],
-        "winner_side": 1,
-        "stipulation": "EWF Intercontinental Championship (non-title outcome: won by count-out, title does not change on a count-out)"
-      }
+    "stipulation": "EWF Television Championship"
+   },
+   {
+    "order": 2,
+    "sides": [
+     [
+      "asylum-ewf-swa-1994"
+     ],
+     [
+      "beijing-beauties-ewf-swa-1994"
+     ]
     ],
-    "notes": "The fed's own return broadcast after a hiatus, its last recovered show in the held record. Served from the cleaner of two duplicate postings of the same script (msg_id UfT6h7_RF_wJ); the other (Xlj3SA2VSzcJ) is not served -- see this page's own provenance paragraph. Roughly a dozen further matches on the same card (Paddy O'Hara, Tumbleweed, Backbreaker, the Wolfpack, the Knight Riders and others) are not individually structured; they stand in the page's own prose only."
-  }
+    "winner_side": 1,
+    "stipulation": "EWF World Six-Man Tag Team Championship"
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "william-the-conqueror-ewf-swa-1994"
+     ],
+     [
+      "the-electric-youth-mbwf-1992"
+     ]
+    ],
+    "winner_side": 1,
+    "stipulation": "EWF Intercontinental Championship (non-title outcome: won by count-out, title does not change on a count-out)"
+   }
+  ],
+  "notes": "The fed's own return broadcast after a hiatus, its last recovered show in the held record. Served from the cleaner of two duplicate postings of the same script (msg_id UfT6h7_RF_wJ); the other (Xlj3SA2VSzcJ) is not served -- see this page's own provenance paragraph. Roughly a dozen further matches on the same card (Paddy O'Hara, Tumbleweed, Backbreaker, the Wolfpack, the Knight Riders and others) are not individually structured; they stand in the page's own prose only."
+ },
+ {
+  "id": "ewf-swa-1994-ground-zero-1995-04-11",
+  "type": "show",
+  "name": "EWF Ground-Zero",
+  "promotion": "ewf-swa-1994",
+  "date": {
+   "date": "1995-04-11",
+   "precision": "exact",
+   "source": "The write-up's own subject lines give 4/11/95, and its rankings of 20 April 1995 cite Ground-Zero, 4/11/95."
+  },
+  "page": "/promotions/ewf-swa-1994/archive/ground-zero-1995-04-11-pt1.html",
+  "collection": "0148",
+  "evidence": [
+   {
+    "source": "/promotions/ewf-swa-1994/archive/ground-zero-1995-04-11-pt1.html",
+    "note": "Part 1 of the three parts of the night."
+   },
+   {
+    "source": "/promotions/ewf-swa-1994/archive/ground-zero-1995-04-11-pt2.html",
+    "note": "Part 2 of the three parts of the night."
+   },
+   {
+    "source": "/promotions/ewf-swa-1994/archive/ground-zero-1995-04-11-pt3.html",
+    "note": "Part 3 of the three parts of the night."
+   }
+  ],
+  "notes": "All three parts are served. Madhouse Wrestling takes the Six-Man titles from Graveyard Shift; the Dictators of Fashion beat Ready 2 Wear; Mariposa de Hierro beats Kid Dynamo; Lunatic Fringe take the Television Tag titles from the Dynamos; Johnny Banner takes the Television title from Electric Youth; Invasion U.S.A. beat King Midnight and Sgt. Hardway; Asylum beat Roker Showtime and Tommy Burns. A report of Rick O'Malley beating the Terrorist is included.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue": "Manhattan Center",
+  "city": "New York City"
+ },
+ {
+  "id": "ewf-swa-1994-countdown-to-invasion-1995-04-18",
+  "type": "show",
+  "name": "EWF Countdown to Invasion",
+  "promotion": "ewf-swa-1994",
+  "date": {
+   "date": "1995-04-18",
+   "precision": "exact",
+   "source": "The house show report's own heading gives the Countdown to Invasion as 4/18/95."
+  },
+  "page": "/promotions/ewf-swa-1994/archive/ground-zero-1995-04-11-pt3.html",
+  "collection": "0148",
+  "evidence": [
+   {
+    "source": "/promotions/ewf-swa-1994/archive/ground-zero-1995-04-11-pt3.html",
+    "note": "A house show report that follows the third part of the Ground-Zero write-up."
+   }
+  ],
+  "notes": "A house show report. King Midnight and Johnny Achtung go to a double disqualification; the New Medics beat the Belgium National Team by disqualification; Jack of Diamonds beats Shane Adams; Death Warmed Over beat the Original Gangstaz by disqualification; Kyle Masters beats The Reaper; Electric Youth beats Marc Anthony; William the Conqueror and Barry Bromowitz keep the World Tag titles against the Royal Rockers.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "ewf-swa-1994-weekend-wetworks-1995-09-24",
+  "type": "show",
+  "name": "EWF Weekend Wetworks",
+  "promotion": "ewf-swa-1994",
+  "date": {
+   "date": "1995-09-24",
+   "precision": "exact",
+   "source": "The posting's own subject line gives Weekend Wetworks as 9/24/95."
+  },
+  "page": "/promotions/ewf-swa-1994/archive/ewf-weekend-wetworks-1995-09-24.html",
+  "collection": "0148",
+  "evidence": [
+   {
+    "source": "/promotions/ewf-swa-1994/archive/ewf-weekend-wetworks-1995-09-24.html",
+    "note": "The card as posted."
+   }
+  ],
+  "notes": "Bull Baker takes the Television title from Dante Morelli; Steve Haller beats Ed Carr; Marcus Octavion beats Marc Anthony; the Royal Rockers beat Cry Havoc; the Spanish Inquisition beat the Forgotten by disqualification; the Broad Street Bullies and Eve of Destruction are both disqualified; the Nordiques keep the Television Tag titles when Lunatic Fringe are disqualified.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue": "mid-Hudson Civic Center"
+ },
+ {
+  "id": "ewf-swa-1994-battlebrawl-1996-03-27",
+  "type": "show",
+  "name": "EWF BattleBrawl",
+  "promotion": "ewf-swa-1994",
+  "date": {
+   "date": "1996-03-27",
+   "precision": "exact",
+   "source": "Both served parts carry 3/27/96 in their subject lines."
+  },
+  "page": "/promotions/ewf-swa-1994/archive/battlebrawl-1996-03-27-pt2-first.html",
+  "collection": "0148",
+  "evidence": [
+   {
+    "source": "/promotions/ewf-swa-1994/archive/battlebrawl-1996-03-27-pt2-first.html",
+    "note": "Part two of the card."
+   },
+   {
+    "source": "/promotions/ewf-swa-1994/archive/battlebrawl-1996-03-27-pt2.html",
+    "note": "The continuation of part two."
+   }
+  ],
+  "notes": "Part two and its continuation are served; part one is not served. Barry Bromowitz beats Dai Kaiju by disqualification, so Kaiju keeps the Television title; the Spanish Inquisition keep the Intercontinental Tag titles against Electric Fire; Ishallah win the Nine Planes of Hell match.",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured."
+ }
 ]

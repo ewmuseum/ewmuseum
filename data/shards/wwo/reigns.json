@@ -21,7 +21,8 @@
    "note": "Lost the title to The Master and Ruler of the World at Battle of the Titans IV — see wwo-world-r004 as corrected by this patch."
   },
   "end_how": "lost-in-match",
-  "note": "The Superstar Showcase of 11 August 1998 at Toronto does not stage this title change, although the reign's won date is that card's: its three parts carry no loser-leaves-the-WWO match with Ric Studd and no unification of the Heavyweight and International People's titles. The card that stages it is not among the WWO documents served so far."
+  "note": "The Superstar Showcase of 11 August 1998 at Toronto does not stage this title change: its three parts carry no loser-leaves-the-WWO match with Ric Studd and no unification of the Heavyweight and International People's titles. The card that stages it is now served: the Tuesday Night Conflict of 11 March 1997.",
+  "event": "wwo-tuesday-night-conflict-1997-03-11"
  },
  {
   "id": "wwo-world-r004",
@@ -39,8 +40,7 @@
    "source": "WWO Battle of the Titans IV, part 12 of 12 (msg_id 0SJHfgjAEiUJ, read cover to cover). The Master and Ruler of the World defeats \"YOUR WWO WORLD HEAVYWEIGHT CHAMPION... TONY TOBIIIIISSSSS\" (announced by name entering the match) after interference from \"Crosscheck\" Randy Bryson keeps Ric Studd from reaching ringside; called live: \"Your winner, and NEW WORLD WRESTLING ORGANIZATION WORLD HEAVYWEIGHT CHAMPION, THE MASTER AND RULER OF THE WORLD!!!!\""
   },
   "how": "Defeated Tony Tobis (the defending champion) at Battle of the Titans IV, with \"Crosscheck\" Randy Bryson's ringside interference keeping Ric Studd from reaching the match.",
-  "event": "wwo-battle-of-the-titans-iv-1997",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-battle-of-the-titans-iv-1997"
  },
  {
   "id": "wwo-world-r005",
@@ -59,7 +59,11 @@
   },
   "how": "Defeated The Master and Ruler of the World.",
   "note": "The fed's own ledger footnotes this as a tournament final after Randy Bryson retired as champion; the four reigns before Bryson's own (King $$$ Perfect, Tony Tobis, \"Ravashing\" Ric Studd, The Master and Ruler of the World) carry no date or location on the ledger itself.",
-  "end_how": "still-champion-at-record-end"
+  "lost": {
+   "date": "1997-09-22",
+   "precision": "exact"
+  },
+  "end_how": "vacated"
  },
  {
   "id": "wwo-world-r006",
@@ -78,7 +82,7 @@
    "location": "Auckland, New Zealand"
   },
   "how": "Defeated Lord Robert d'Artois in Auckland, New Zealand.",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-championship-wednesday-night-1997-10-01"
  },
  {
   "id": "wwo-world-r007",
@@ -91,14 +95,13 @@
    }
   ],
   "won": {
-   "date": "1997-10-25",
+   "date": "1997-10-24",
    "precision": "exact",
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world.html)",
    "location": "Sydney, Australia"
   },
   "how": "Defeated Andros in Sydney, Australia.",
-  "event": "wwo-calm-before-the-anarchy-special-1997",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-calm-before-the-anarchy-special-1997"
  },
  {
   "id": "wwo-world-r008",
@@ -116,8 +119,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world.html)",
    "location": "Canberra, Australia"
   },
-  "how": "Defeated Zac Schneider in Canberra, Australia.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Zac Schneider in Canberra, Australia."
  },
  {
   "id": "wwo-world-r009",
@@ -135,8 +137,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world.html)",
    "location": "Denver, CO"
   },
-  "how": "Defeated Andros in Denver, CO.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Andros in Denver, CO."
  },
  {
   "id": "wwo-world-r010",
@@ -155,8 +156,7 @@
   },
   "how": "Defeated Lord Robert d'Artois in Philadelphia, PA.",
   "note": "The fed's own ledger footnotes this as Bellamy pinning Robert d'Artois to conclude the \"Valentine's Day Massacre\" cage match after Iron was fired, vacating the title.",
-  "event": "wwo-st-valentines-day-massacre-ii-1998",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-st-valentines-day-massacre-ii-1998"
  },
  {
   "id": "wwo-world-r011",
@@ -175,8 +175,7 @@
   },
   "how": "Defeated Underground Kingpin in St. Louis, MO. The fed's own Calm before the Anarchy preview of 26 October 1998 (part 6) replays the finish and names the match a three-way for the World Title with the Underground Kingpin and Bellamy Albaneese, won with L'Ordonnateur working Albaneese over outside the ring and Mentor carrying the belt in, Johnny Calhoun announcing d'Artois as the new World Heavyweight Champion; the preview slugs the show 4-15-98 Battle of the Titans IV, where this reign carries the title history's 21 April 1998.",
   "note": "The fed's own ledger footnotes this as a tournament final after Bellamy was injured and unable to defend the belt.",
-  "event": "wwo-battle-of-the-titans-5-1998",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-battle-of-the-titans-5-1998"
  },
  {
   "id": "wwo-world-r012",
@@ -196,7 +195,6 @@
   },
   "how": "Defeated Lord Robert d'Artois in Quebec, QU, Canada.",
   "note": "The fed's own ledger footnotes this as a triangle match for the title after Fury was forced to retire from professional wrestling.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-superstar-showcase-1998-07-28"
  },
  {
@@ -215,7 +213,6 @@
    "location": "Madrid, Spain"
   },
   "how": "Won a three-way triangle elimination match against \"Blockbuster\" Johnny Detson and \"White Hot\" Darren Morgan in Madrid, Spain, with a returning Randy Bryson as special guest referee.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-battle-of-the-titans-six-1999"
  },
  {
@@ -233,8 +230,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world.html)",
    "location": "Knoxville, TN"
   },
-  "how": "Defeated Ultimate Thrasher in Knoxville, TN.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Ultimate Thrasher in Knoxville, TN."
  },
  {
   "id": "wwo-world-r015",
@@ -251,8 +247,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world.html)",
    "location": "Huntington, WV"
   },
-  "how": "Defeated Roundhouse in Huntington, WV.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Roundhouse in Huntington, WV."
  },
  {
   "id": "wwo-world-r016",
@@ -270,7 +265,6 @@
    "location": "Salt Lake City, UT"
   },
   "how": "Defeated Ultimate Thrasher in Salt Lake City, UT.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-thanksgiving-special-1999"
  },
  {
@@ -466,8 +460,8 @@
   },
   "how": "Defeated Ultimate Thrasher in Toronto, Canada.",
   "note": "The ledger's own note: Ultimate Thrasher was unable to appear to defend his title.",
-  "end_how": "still-champion-at-record-end",
-  "event": "wwo-superstar-showcase-1998-08-11"
+  "event": "wwo-superstar-showcase-1998-08-11",
+  "end_how": "still-champion-at-record-end"
  },
  {
   "id": "wwo-ip-r008",
@@ -487,8 +481,8 @@
   },
   "how": "Defeated \"White Hot\" Darren Morgan in Jackson, MS.",
   "note": "The ledger's own note: Darren Morgan took the place of his \"alter ego\" Darkness — the ledger's own record that Darkness and Darren Morgan are billed as one performer under two ring names, distinct from Night's Harbinger, the new champion.",
-  "end_how": "still-champion-at-record-end",
-  "event": "wwo-superstar-showcase-1998-12-02"
+  "event": "wwo-superstar-showcase-1998-12-02",
+  "end_how": "still-champion-at-record-end"
  },
  {
   "id": "wwo-ip-r009",
@@ -507,8 +501,8 @@
    "location": "Aberdeen, Scotland"
   },
   "how": "Defeated Night's Harbinger in Aberdeen, Scotland.",
-  "end_how": "still-champion-at-record-end",
-  "event": "wwo-valentines-day-massacre-1999"
+  "event": "wwo-valentines-day-massacre-1999",
+  "end_how": "still-champion-at-record-end"
  },
  {
   "id": "wwo-ip-r010",
@@ -526,8 +520,8 @@
    "location": "Atlanta, GA"
   },
   "how": "Awarded the title over \"Latin Lightning\" Al Perez in Atlanta, GA, when a thirty-minute time-limit expired with Detson ahead three falls to one.",
-  "end_how": "still-champion-at-record-end",
-  "event": "wwo-war-of-the-ages-3-1999"
+  "event": "wwo-war-of-the-ages-3-1999",
+  "end_how": "still-champion-at-record-end"
  },
  {
   "id": "wwo-ip-r011",
@@ -616,7 +610,7 @@
    }
   ],
   "won": {
-   "date": "1997-02-16",
+   "date": "1997-02-14",
    "precision": "exact",
    "source": "WWO Valentine's Day Massacre, parts 4 and 5 of 5 (msg_ids S2hPgq5cc9EJ and 1RoqbRxLnbIJ, both read cover to cover) — \"Patriot\" Rocky Johnson and \"Solid Rock\" Rusty Bowman outlast eight other men (the Narcissists, the Crucial Dealers, the Hardcore Ringmasters and the Business Men, among them) in an elimination battle royal, called live: \"Your winners of the match, and first ever WWO International People's Tag Team Champions... THE ALLIES!!!\"",
    "event": "wwo-valentines-day-massacre-1997"
@@ -624,7 +618,7 @@
   "how": "Won a nine-team elimination battle royal (also including the Narcissists, Crucial Dealers, Hardcore Ringmasters and the Business Men) to become the first-ever WWO International People's Tag Team Champions, at Valentine's Day Massacre — the same card's later Massacre Match independently bills them, alongside Christopher Stonebreaker, Randy \"Crosscheck\" Bryson and \"Ravashing\" Ric Studd, as the five-man stable \"the Continental Connection.\"",
   "note": "CORRECTS the ledger's own compiled entry, which conflates two separate things under one wrong label. \"Continental Connection\" is the five-man STABLE Johnson and Bowman belonged to (with Stonebreaker, Bryson and Studd) — not this tag team's own name, which the broadcasts always give as \"the Allies.\" The actual title win (this reign's true start) is the 16 Feb 1997 battle royal, independently confirmed three weeks later by a recap montage on the fed's own broadcast (\"[WWO] Championship Friday 3/14 [1/2],\" msg_id K3dDoWr0Nn4J, 15 Mar 1997: \"the camera then shows Captain America and MI winning the belts from the Allies on last Championship Friday\").",
   "lost": {
-   "date": "1997-03-01",
+   "date": "1997-02-28",
    "precision": "exact",
    "note": "Lost the title to Captain America and Mental Insanity (billed together as \"Insane in the Membrane\") at Championship Friday, after Captain America struck Johnson with the ring bell behind the referee's back for the deciding pin. See the new reign wwo-ip-tag-r001a."
   },
@@ -642,10 +636,10 @@
    }
   ],
   "won": {
-   "date": "1997-03-01",
+   "date": "1997-02-28",
    "precision": "exact",
    "source": "[WWO] Championship Friday (pt 3), msg_id -K8oHvvqL7wJ, read cover to cover. Captain America and Mental Insanity defeat the Allies (Rocky Johnson and Rusty Bowman) for the WWO International People's Tag Team Titles after Captain America blindsides Johnson with the ring bell out of the referee's sight; called live: \"Your winners and new WWO international people's tag team champs, CAPTAIN AMERICA AND MENTAL INSANITY... INSAAANNEEE IN THE MEMBRAAAANEEE!!!\"",
-   "event": "wwo-championship-friday-1997-03-01"
+   "event": "wwo-championship-friday-1997-02-28"
   },
   "how": "Defeated the Allies (\"Patriot\" Rocky Johnson and \"Solid Rock\" Rusty Bowman) at Championship Friday, with a ring-bell shot to Johnson thrown behind the referee's back.",
   "lost": {
@@ -654,7 +648,8 @@
    "note": "Lost the title to the Bionic Team at Wednesday Night Extravaganza — see wwo-ip-tag-r001b."
   },
   "note": "A reign the fed's own title-history ledger omits entirely, jumping straight from the Allies' win to the Bionic Team. Recovered here from two primary broadcasts read cover to cover; independently corroborated by a recap montage on the following episode (\"[WWO] Championship Friday 3/14 [1/2],\" msg_id K3dDoWr0Nn4J, 15 Mar 1997).",
-  "end_how": "lost-in-match"
+  "end_how": "lost-in-match",
+  "event": "wwo-championship-friday-1997-02-28"
  },
  {
   "id": "wwo-ip-tag-r001b",
@@ -699,7 +694,11 @@
    "location": "Memphis, TN"
   },
   "how": "Defeated World Leaders in Memphis, TN.",
-  "end_how": "still-champion-at-record-end"
+  "lost": {
+   "date": "1997-09-22",
+   "precision": "exact"
+  },
+  "end_how": "vacated"
  },
  {
   "id": "wwo-ip-tag-r004",
@@ -777,6 +776,32 @@
   "end_how": "still-champion-at-record-end"
  },
  {
+  "id": "wwo-six-man-tag-r000a",
+  "title": "wwo-six-man-tag",
+  "label": "The Crucial Dealer Organization",
+  "holder": [
+   {
+    "name": "The Crucial Dealer Organization",
+    "unminted": true
+   }
+  ],
+  "won": {
+   "date": "1997-03-14",
+   "precision": "exact",
+   "source": "The federation's own Championship Friday of 14 March 1997, served in this batch, on which the six-man titles are awarded to the Crucial Dealer Organization.",
+   "event": "wwo-championship-friday-1997-03-14"
+  },
+  "lost": {
+   "date": "1997-04-18",
+   "precision": "exact",
+   "note": "The next reign's own row has the Lords of the Ring beat them for the belts as the defending champions."
+  },
+  "how": "Awarded the six-man tag team titles on the broadcast of 14 March 1997.",
+  "end_how": "lost-in-match",
+  "note": "The id carries the a-suffix because the reign is inserted before the wing's first numbered six-man reign.",
+  "event": "wwo-championship-friday-1997-03-14"
+ },
+ {
   "id": "wwo-six-man-tag-r001",
   "title": "wwo-six-man-tag",
   "label": "Lords Of The Ring",
@@ -792,8 +817,7 @@
    "source": "WWO Battle of the Titans IV (msg_id 8hiBJjRyTgYJ, part 7 of 12, read cover to cover; served /promotions/wwo/archive/battle-of-the-titans-iv-1997.html). Lord Cruise, Knight Rocker and Lord Keeblor — introduced in-broadcast by Lord Keeblor as \"the newest member of the Lords of the Ring 6-man team\" when presenting Knight Rocker as their surprise third man — defeat the defending champions (billed together as \"the Crucial Dealers Organization,\" Lucas Roberts, Duke Thompson and Sycho Mike) when Lord Keeblor pins Duke Thompson after a chair shot and the Keeblor Bomb. The finish is called live, verbatim: \"WE HAVE NEW CHAMPIONS!!! NEW SIX MAN TAG TEAM CHAMPIONS LADIES AND GENTLEMEN!!! LORD CRUISE, KNIGHT ROCKER, AND LORD KEEBLOR!!!!\""
   },
   "event": "wwo-battle-of-the-titans-iv-1997",
-  "how": "Lord Keeblor pinned Duke Thompson (of the Crucial Dealers Organization) with the Keeblor Bomb, at Battle of the Titans IV — the team is named in-broadcast as \"the Lords of the Ring 6-man team\" moments before the match.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Lord Keeblor pinned Duke Thompson (of the Crucial Dealers Organization) with the Keeblor Bomb, at Battle of the Titans IV — the team is named in-broadcast as \"the Lords of the Ring 6-man team\" moments before the match."
  },
  {
   "id": "wwo-six-man-tag-r002",
@@ -810,8 +834,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-six-man-tag.html)",
    "location": "Jamestown, VA"
   },
-  "how": "Defeated Lords Of The Ring in Jamestown, VA.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Lords Of The Ring in Jamestown, VA."
  },
  {
   "id": "wwo-six-man-tag-r003",
@@ -829,28 +852,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-six-man-tag.html)",
    "location": "Memphis, TN"
   },
-  "how": "Defeated Fire and Ice in Memphis, TN.",
-  "end_how": "still-champion-at-record-end"
- },
- {
-  "id": "wwo-six-man-tag-r004",
-  "title": "wwo-six-man-tag",
-  "label": "Hell's Gate",
-  "holder": [
-   {
-    "name": "Hell's Gate",
-    "unminted": true
-   }
-  ],
-  "won": {
-   "date": "1997-11-03",
-   "precision": "exact",
-   "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-six-man-tag.html)",
-   "location": "Canberra, Australia"
-  },
-  "how": "Defeated Aristocracy in Canberra, Australia.",
-  "note": "The ledger's own note: the title was subsequently retired after Hell's Gate left the WWO.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Fire and Ice in Memphis, TN."
  },
  {
   "id": "wwo-tota-r001",
@@ -893,7 +895,7 @@
    "event": "wwo-championship-friday-1997-03-14"
   },
   "how": "Defeated Hounds Of Hell.",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-championship-friday-1997-03-14"
  },
  {
   "id": "wwo-world-tag-r002",
@@ -906,13 +908,14 @@
    }
   ],
   "won": {
-   "date": "1997-09-02",
+   "date": "1997-08-31",
    "precision": "exact",
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world-tag-team.html)",
-   "location": "Mexico City, Mexico"
+   "location": "Mexico City, Mexico",
+   "event": "wwo-heatwave-1997"
   },
   "how": "Defeated Business Men in Mexico City, Mexico.",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-heatwave-1997"
  },
  {
   "id": "wwo-world-tag-r003",
@@ -930,8 +933,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world-tag-team.html)",
    "location": "Tokyo, Japan"
   },
-  "how": "Defeated World Leaders in Tokyo, Japan.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated World Leaders in Tokyo, Japan."
  },
  {
   "id": "wwo-world-tag-r004",
@@ -949,8 +951,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world-tag-team.html)",
    "location": "Denver, CO"
   },
-  "how": "Defeated Lethal Weapons in Denver, CO.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Lethal Weapons in Denver, CO."
  },
  {
   "id": "wwo-world-tag-r005",
@@ -969,8 +970,7 @@
    "location": "Denver, CO"
   },
   "how": "Defeated World Leaders in Denver, CO.",
-  "note": "The ledger lists this reign on the same date as the prior one; the fed's own document does not explain the same-day double transition.",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger lists this reign on the same date as the prior one; the fed's own document does not explain the same-day double transition."
  },
  {
   "id": "wwo-world-tag-r006",
@@ -988,8 +988,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world-tag-team.html)",
    "location": "Cheyenne, WY"
   },
-  "how": "Defeated Mean Mason/DOC in Cheyenne, WY.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Mean Mason/DOC in Cheyenne, WY."
  },
  {
   "id": "wwo-world-tag-r007",
@@ -1007,8 +1006,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world-tag-team.html)",
    "location": "Little Rock, AR"
   },
-  "how": "Defeated World Leaders in Little Rock, AR.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated World Leaders in Little Rock, AR."
  },
  {
   "id": "wwo-world-tag-r008",
@@ -1027,8 +1025,7 @@
    "location": "Panama City, Panama"
   },
   "how": "Defeated Don't You Wish You Were Us in Panama City, Panama.",
-  "note": "The ledger's own note: Don't You Wish You Were Us defeated the Bionic Team the previous week in a non-title match; instead of signing a title contract, the Bionic Team retired as \"champions,\" and Moshpit was put in their place.",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger's own note: Don't You Wish You Were Us defeated the Bionic Team the previous week in a non-title match; instead of signing a title contract, the Bionic Team retired as \"champions,\" and Moshpit was put in their place."
  },
  {
   "id": "wwo-world-tag-r009",
@@ -1046,8 +1043,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-world-tag-team.html)",
    "location": "Nassau, Bahamas"
   },
-  "how": "Defeated Moshpit in Nassau, Bahamas.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Moshpit in Nassau, Bahamas."
  },
  {
   "id": "wwo-world-tag-r010",
@@ -1065,7 +1061,6 @@
    "location": "Los Angeles, CA"
   },
   "how": "Defeated Don't You Wish You Were Us in Los Angeles, CA.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-superstar-showcase-1998-10-21"
  },
  {
@@ -1085,7 +1080,6 @@
    "location": "Boston, MA"
   },
   "how": "Defeated Uncivil Disobedience in Boston, MA.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-new-years-bash-1999"
  },
  {
@@ -1105,8 +1099,7 @@
    "location": "Stuttgart, Germany"
   },
   "how": "Defeated Ultimates in Stuttgart, Germany.",
-  "note": "The ledger's own note: Search and Destroy wrestled as the Centurions before unmasking after winning the titles.",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger's own note: Search and Destroy wrestled as the Centurions before unmasking after winning the titles."
  },
  {
   "id": "wwo-world-tag-r013",
@@ -1125,7 +1118,6 @@
   },
   "how": "Defeated Armed Forces in Atlanta, GA.",
   "note": "The ledger's own note: Fire and Ice won a four-corners tag match, pinning the Armed Forces in the final fall to become champions.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-war-of-the-ages-3-1999"
  },
  {
@@ -1146,7 +1138,6 @@
   },
   "how": "Defeated Fire and Ice in Cleveland, OH.",
   "note": "The ledger's own note records the federation closing with Thunderstorm declared the final WWO tag team champions of 2000.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-heatwave-1999"
  },
  {
@@ -1165,8 +1156,7 @@
    "location": "Washington, D.C."
   },
   "how": "Defeated Vegas Connection in Washington, D.C..",
-  "note": "The ledger's own note: finals of the WWO Tag Team Title Tournament at Inquisition.",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger's own note: finals of the WWO Tag Team Title Tournament at Inquisition."
  },
  {
   "id": "wwo-world-tag-r016",
@@ -1208,7 +1198,11 @@
   },
   "how": "Defeated King $$$ Perfect.",
   "note": "The ledger gives no location. This reign (Andros over King $$$ Perfect) cannot be the same reign a 26 May 1997 broadcast (msg_id ylIv784kiMwJ) reports Andros reclaiming. This note narrows r003's own window. It does not change r003's won.date, which stays year-precision. The tournament's own semifinals and final were held the same night, at Battle of the Titans IV (18 Apr 1997). Underground Kingpin beat \"Terrible\" Travis Lee in one semifinal, Andros beat Jack \"Tower of Terror\" Harper in the other (msg_id dcyEFh4s03UJ, read cover to cover), and Kingpin then beat Andros in the final for the vacant title itself (r020). This means r003's own 'Andros defeated King $$$ Perfect' bout, whatever its date, is very likely an EARLIER round of this SAME tournament, not a genuine championship reign. Andros never held the belt as champion at all under this reading. He reached the final and lost it there. r003's won.date can honestly be stated only as 'sometime in the Jan-Apr 1997 tournament window,' and its status as a 'reign' (rather than a bracket-advancement record inherited uncritically from the fed's own imprecise title-history ledger) is now in real doubt. Flagged as a structural question for the dedicated WWO reconciliation pass, not resolved by this patch.",
-  "end_how": "still-champion-at-record-end"
+  "end_how": "stripped",
+  "lost": {
+   "date": "1997-09-22",
+   "precision": "exact"
+  }
  },
  {
   "id": "wwo-us-r020",
@@ -1227,7 +1221,11 @@
   },
   "how": "Defeated Andros by pinfall (inside cradle) after a back-and-forth match that saw both men escape several near-falls; Andros had entered the match still recovering from an earlier bout on the same card.",
   "event": "wwo-battle-of-the-titans-iv-1997",
-  "end_how": "still-champion-at-record-end"
+  "lost": {
+   "date": "1997-05-06",
+   "precision": "exact"
+  },
+  "end_how": "vacated"
  },
  {
   "id": "wwo-us-r004",
@@ -1246,7 +1244,7 @@
   },
   "how": "Defeated \"Prime Time\" Michael Fulton in Auckland, New Zealand.",
   "note": "The ledger's own note: US Tournament final match.",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-championship-wednesday-night-1997-10-01"
  },
  {
   "id": "wwo-us-r005",
@@ -1264,8 +1262,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-united-states.html)",
    "location": "Tokyo, Japan"
   },
-  "how": "Defeated Lord Keeblor in Tokyo, Japan.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Lord Keeblor in Tokyo, Japan."
  },
  {
   "id": "wwo-us-r006",
@@ -1283,8 +1280,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-united-states.html)",
    "location": "Detroit, MI"
   },
-  "how": "Defeated \"Solid Rock\" Rusty Bowman in Detroit, MI.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated \"Solid Rock\" Rusty Bowman in Detroit, MI."
  },
  {
   "id": "wwo-us-r007",
@@ -1302,8 +1298,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-united-states.html)",
    "location": "Mexico City, Mexico"
   },
-  "how": "Defeated The Prophet in Mexico City, Mexico.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated The Prophet in Mexico City, Mexico."
  },
  {
   "id": "wwo-us-r008",
@@ -1321,8 +1316,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-united-states.html)",
    "location": "Halifax, Nova Scotia"
   },
-  "how": "Defeated Underground Kingpin in Halifax, Nova Scotia.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Underground Kingpin in Halifax, Nova Scotia."
  },
  {
   "id": "wwo-us-r009",
@@ -1342,7 +1336,6 @@
   },
   "how": "Defeated CJ Gesner in Toronto, Ontario.",
   "note": "The ledger's own note: tournament finals when Underground Kingpin retired. The Superstar Showcase of 11 August 1998 at Toronto does not stage this change: on its three parts Underground Kingpin loses to Scott Sanders and no match with CJ Gesner is on it.",
-  "end_how": "still-champion-at-record-end",
   "event_declined": {
    "show": "wwo-superstar-showcase-1998-08-11",
    "source": "/promotions/wwo/archive/superstar-showcase-1998-08-11-part-2.html",
@@ -1365,7 +1358,6 @@
    "location": "Atlanta, GA"
   },
   "how": "Defeated \"Money Driven\" Mike Sebastian in Atlanta, GA.",
-  "end_how": "still-champion-at-record-end",
   "event": "wwo-war-of-the-ages-3-1999"
  },
  {
@@ -1441,7 +1433,7 @@
    "location": "Auckland, New Zealand"
   },
   "how": "Defeated \"Solid Rock\" Rusty Bowman in Auckland, New Zealand.",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-championship-wednesday-night-1997-10-01"
  },
  {
   "id": "wwo-television-r003",
@@ -1460,8 +1452,7 @@
    "location": "Canberra, Australia"
   },
   "how": "Defeated Night Stalker in Canberra, Australia.",
-  "event": "wwo-october-anarchy-1997",
-  "end_how": "still-champion-at-record-end"
+  "event": "wwo-october-anarchy-1997"
  },
  {
   "id": "wwo-television-r004",
@@ -1479,8 +1470,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-television.html)",
    "location": "Cody, WY"
   },
-  "how": "Defeated Tony \"Falcon\" Silver in Cody, WY.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Tony \"Falcon\" Silver in Cody, WY."
  },
  {
   "id": "wwo-television-r005",
@@ -1499,8 +1489,7 @@
    "location": "Detroit, MI"
   },
   "how": "Defeated Lord Robert d'Artois in Detroit, MI.",
-  "note": "The ledger's own note: Lancaster Bomber was fired from the WWO, vacating the title before this reign.",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger's own note: Lancaster Bomber was fired from the WWO, vacating the title before this reign."
  },
  {
   "id": "wwo-television-r006",
@@ -1519,8 +1508,7 @@
    "location": "Manizales, Colombia"
   },
   "how": "Defeated Wuzho in Manizales, Colombia.",
-  "note": "The ledger's own note: Wuzho was unable to attend this match, having been arrested in Mexico, forfeiting his title.",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger's own note: Wuzho was unable to attend this match, having been arrested in Mexico, forfeiting his title."
  },
  {
   "id": "wwo-television-r007",
@@ -1537,8 +1525,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-television.html)",
    "location": "Manchester, England"
   },
-  "how": "Defeated Night Stalker in Manchester, England.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Night Stalker in Manchester, England."
  },
  {
   "id": "wwo-television-r008",
@@ -1555,8 +1542,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-television.html)",
    "location": "Orlando, FL"
   },
-  "how": "Defeated \"Money Driven\" Mike Sebastian in Orlando, FL.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated \"Money Driven\" Mike Sebastian in Orlando, FL."
  },
  {
   "id": "wwo-television-r009",
@@ -1573,8 +1559,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-television.html)",
    "location": "Roanoke, VA"
   },
-  "how": "Defeated Apex in Roanoke, VA.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Apex in Roanoke, VA."
  },
  {
   "id": "wwo-television-r010",
@@ -1591,8 +1576,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-television.html)",
    "location": "Huntington, WV"
   },
-  "how": "Defeated Latex Lex in Huntington, WV.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Latex Lex in Huntington, WV."
  },
  {
   "id": "wwo-television-r011",
@@ -1653,7 +1637,7 @@
    "precision": "exact",
    "note": "\"Solid Rock\" Rusty Bowman put the WWO Cruiserweight Championship on the line for a shot at the \"newly reformed\" WWO Television Title against Night Stalker, at Championship Wednesday 10/1/97 (msg_id fXlQXAj-n78J, read cover to cover, Auckland, New Zealand) — and lost, ending the Cruiserweight reign the ledger's own note says was converted into the Television Championship (see wwo-television-r002, the same match). The broadcast's own aftermath line makes the closure explicit, past tense: \"He held the Cruiserweight title longer than anyone has ever held one belt in this federation.\""
   },
-  "end_how": "lost-in-match"
+  "end_how": "retired"
  },
  {
   "id": "wwo-cruiserweight-r002",
@@ -1711,8 +1695,7 @@
    "location": "Boston, MA"
   },
   "how": "Defeated Derrick Michaels in Boston, MA.",
-  "note": "The ledger's own note: this merged the ERW TV and WWO TV titles into this Extreme Title (see wwo-television and the Miscellaneous Titles document).",
-  "end_how": "still-champion-at-record-end"
+  "note": "The ledger's own note: this merged the ERW TV and WWO TV titles into this Extreme Title (see wwo-television and the Miscellaneous Titles document)."
  },
  {
   "id": "wwo-extreme-r004",
@@ -1744,12 +1727,12 @@
    }
   ],
   "won": {
-   "date": "1997-05-06",
+   "date": "1997-05-03",
    "precision": "exact",
-   "source": "[WWO] Saturday Night Slam, posted 6 May 1997 (msg_id Rcwexd2NV6UJ, read cover to cover) — \"[JC] Your winner of this match, and new Extreme Champion, jack 'Tower of Terror' Harper... Jack Harper is our new WWO Extreme Champion!\" The ledger's own '1996-05' is a year off; the post's dated metadata (and the dossier's own independent extraction, the site's own captured pages) both place this in May 1997, not 1996."
+   "source": "[WWO] Saturday Night Slam of 3 May 1997, posted 6 May 1997 (msg_id Rcwexd2NV6UJ): the mail headers carry 3 May and the ring announcer names the new Extreme Champion."
   },
-  "how": "Defeated American Eagle.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Won the battle royal for the Extreme title, pinning Phill Massacre last.",
+  "event": "wwo-saturday-night-slam-1997-05-03"
  },
  {
   "id": "wwo-extreme-r005",
@@ -1767,8 +1750,7 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-extreme.html)",
    "location": "Memphis, TN"
   },
-  "how": "Defeated Mean Mason in Memphis, TN.",
-  "end_how": "still-champion-at-record-end"
+  "how": "Defeated Mean Mason in Memphis, TN."
  },
  {
   "id": "wwo-extreme-r006",
@@ -1788,7 +1770,8 @@
   },
   "how": "Defeated Vader X in Auckland, New Zealand.",
   "note": "The ledger's own note: the title was vacated by Justin Fischer's departure from the fed prior to the Vader X reign, and this Extreme Title was then merged with the International People's Title (see wwo-ip).",
-  "end_how": "still-champion-at-record-end"
+  "end_how": "still-champion-at-record-end",
+  "event": "wwo-championship-wednesday-night-1997-10-01"
  },
  {
   "id": "wwo-world-r019",
@@ -1931,7 +1914,11 @@
    "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-international-peoples.html) — undated on the ledger itself."
   },
   "how": "Defeated Tony Tobis.",
-  "end_how": "still-champion-at-record-end"
+  "end_how": "retired",
+  "lost": {
+   "date": "1997-03-11",
+   "precision": "exact"
+  }
  },
  {
   "id": "wwo-ip-tag-r006",
@@ -1950,6 +1937,26 @@
   },
   "how": "Defeated Uncivil Disobedience.",
   "note": "The ledger's own note records the federation closing with Precious Moments as IP Tag Champs.",
+  "end_how": "still-champion-at-record-end"
+ },
+ {
+  "id": "wwo-six-man-tag-r004",
+  "title": "wwo-six-man-tag",
+  "label": "Hell's Gate",
+  "holder": [
+   {
+    "name": "Hell's Gate",
+    "unminted": true
+   }
+  ],
+  "won": {
+   "date": "1997-11-03",
+   "precision": "exact",
+   "source": "the fed's own title-history ledger (promotions/wwo/archive/title-history-six-man-tag.html)",
+   "location": "Canberra, Australia"
+  },
+  "how": "Defeated Aristocracy in Canberra, Australia.",
+  "note": "The ledger's own note: the title was subsequently retired after Hell's Gate left the WWO.",
   "end_how": "still-champion-at-record-end"
  }
 ]

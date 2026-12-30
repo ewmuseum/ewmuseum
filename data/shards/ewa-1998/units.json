@@ -91,7 +91,13 @@
     "notes": "Membership is drawn from two separate show mentions (Pimp Daddy J credited helping \"Death Row\" win a match on 6 December 1998; Drifter's own bio card credits him with the World Tag Team title, and Death Row won that title at Yuletide) rather than a single roster page naming the full stable — a light, mechanical read, not a full crawl. Expanded roster per wnw-5: Cyris and Verge Darsow interfere alongside Drifter and Pimp Daddy J as fellow Death Row members. Violent Dark joined 15 November 1998, handed a Death Row t-shirt by Drifter and Pimp Daddy J. Tyrant joined by 30 December 1998. Drifter and Violent Dark won the EWA World Tag Team Championship at Yuletide Beatings, the stable's first title.",
     "tenures": [
       {
-        "promotion": "ewa-1998"
+        "promotion": "ewa-1998",
+        "entrance_music": {
+          "verbatim": "\"Return of the Phantom Stranger\" by Rob Zombie"
+        },
+        "first_seen": "1998-12",
+        "last_seen": "1999-02",
+        "source": "/promotions/ewa-1998/archive/december-to-dismember-98.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-9.html"
       }
     ]
   },
@@ -546,7 +552,12 @@
     "tenures": [
       {
         "promotion": "ewa-1998",
-        "first_seen": "1998-12"
+        "first_seen": "1998-12",
+        "entrance_music": {
+          "verbatim": "\"Judgement Day\" by Method Man"
+        },
+        "last_seen": "1999-01",
+        "source": "/promotions/ewa-1998/archive/december-to-dismember-98.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-4.html"
       }
     ]
   },
@@ -729,7 +740,18 @@
     "tenures": [
       {
         "promotion": "ewa-1998",
-        "first_seen": "1998-12"
+        "first_seen": "1998-12",
+        "entrance_music": {
+          "verbatim": "\"Hit Em Up\" by 2 Pac"
+        },
+        "entrance_music_later": [
+          {
+            "verbatim": "\"2 of Amerikazs Most Wanted\"",
+            "first_page": "/promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-9.html"
+          }
+        ],
+        "last_seen": "1999-02",
+        "source": "/promotions/ewa-1998/archive/extreme-measures-1998-12-23.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-9.html"
       }
     ],
     "identity": [
@@ -764,7 +786,12 @@
     "tenures": [
       {
         "promotion": "ewa-1998",
-        "first_seen": "1999-01"
+        "first_seen": "1999-01",
+        "entrance_music": {
+          "verbatim": "the Bloodhound Gang"
+        },
+        "last_seen": "1999-01",
+        "source": "/promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-4.html"
       }
     ]
   }

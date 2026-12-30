@@ -618,7 +618,8 @@
   "collection": "0723",
   "venue": "Max Schmeling Hall",
   "city": "Berlin, Germany",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "max-schmeling-halle-berlin"
  },
  {
   "id": "du-nuclear-pussy-4-2007-02-12",
@@ -826,7 +827,8 @@
   "venue": "Antonio Vespucio Stadium",
   "city": "Buenos Aires, Argentina",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "partial": true
+  "partial": true,
+  "venue_id": "estadio-antonio-vespucio-liberti"
  },
  {
   "id": "du-divacide-2009-10-11",
@@ -842,7 +844,8 @@
   "collection": "0723",
   "venue": "Candlestick Park Stadium",
   "city": "San Francisco, California",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "candlestick-park-san-francisco"
  },
  {
   "id": "du-demonology-ii-2004-06-27",
@@ -858,7 +861,8 @@
   "collection": "0723",
   "venue": "Wichovia Center",
   "city": "Philadelphia, Pennsylvania",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "first-union-center"
  },
  {
   "id": "du-control-of-the-knife-2009-02-08",
@@ -977,7 +981,8 @@
   "collection": "0723",
   "city": "Toronto, Canada",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "Air Canada Center"
+  "venue": "Air Canada Center",
+  "venue_id": "air-canada-centre"
  },
  {
   "id": "du-arachnophobia-2003-10-26",
@@ -1010,7 +1015,8 @@
   "collection": "0723",
   "city": "Phoenix, Arizona",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "West America Arena"
+  "venue": "West America Arena",
+  "venue_id": "america-west-arena"
  },
  {
   "id": "du-nuclear-pussy-2004-01-25",
@@ -1091,7 +1097,8 @@
   "collection": "0723",
   "city": "Charlotte, North Carolina",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "Bobcats Arena"
+  "venue": "Bobcats Arena",
+  "venue_id": "charlotte-bobcats-arena"
  },
  {
   "id": "du-exile-2009-03-06",
@@ -1256,7 +1263,8 @@
   "collection": "0723",
   "city": "Montgomery, Alabama",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "Joe L. Reed Acadome"
+  "venue": "Joe L. Reed Acadome",
+  "venue_id": "joe-l-reed-acadome-montgomery"
  },
  {
   "id": "du-exile-2009-12-13",
@@ -1288,7 +1296,8 @@
   "collection": "0723",
   "city": "Kansas City, Kansas",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "Charles Koch Arena"
+  "venue": "Charles Koch Arena",
+  "venue_id": "charles-koch-arena-wichita"
  },
  {
   "id": "du-exile-2007-05-04",
@@ -1304,7 +1313,8 @@
   "collection": "0723",
   "city": "Vancouver, Canada",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "General Motors Center"
+  "venue": "General Motors Center",
+  "venue_id": "general-motors-place"
  },
  {
   "id": "du-exile-2004-01-16",
@@ -1320,7 +1330,8 @@
   "collection": "0723",
   "city": "Jackson, Mississippi",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "Mississippi Veterans Memorial Stadium"
+  "venue": "Mississippi Veterans Memorial Stadium",
+  "venue_id": "mississippi-veterans-memorial-stadium-jackson"
  },
  {
   "id": "du-exile-2007-01-19",
@@ -1354,6 +1365,159 @@
   "collection": "0723",
   "city": "London, England",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
-  "venue": "Earl's Court"
+  "venue": "Earl's Court",
+  "venue_id": "earls-court"
+ },
+ {
+  "id": "du-exile-2005-09-09",
+  "type": "show",
+  "name": "Exile, 9 September 2005",
+  "promotion": "du",
+  "date": {
+   "date": "2005-09-09",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday September 9th 2005."
+  },
+  "page": "/promotions/du/archive/du-exile-2005-09-09.html",
+  "collection": "0723",
+  "venue": "Jeque Zayed Stadium",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Shayla Walker wins the four-way for the number one contendership, Ciara Demillo and Natalie Joyner beat Bloo and Mystika, and Katrina and Laura beat Icenique and Sexy Amanda. The Noriko Lee and Joanne Stratford debut and the Jasmine Vega and Lilith match end in attacks with no result.",
+  "city": "Dubai, United Arab Emirates"
+ },
+ {
+  "id": "du-exile-2006-08",
+  "type": "show",
+  "name": "Exile, August 2006",
+  "promotion": "du",
+  "date": {
+   "date": "2006-08",
+   "precision": "month",
+   "source": "The page's own heading reads Friday August 20th 2006, a day that was a Sunday."
+  },
+  "page": "/promotions/du/archive/du-exile-2006-08.html",
+  "collection": "0723",
+  "venue": "KeyArena",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Summer McCoy and Tracee Nguyen beat Crystal Hilton and Felicity, Aphrodite beats Laura, Maya Okosaki wins the Askai contendership, Tiger Lily beats Lilith and Vixen beats Yuku Shiro. The heading calls 20 August 2006 a Friday, but it was a Sunday.",
+  "city": "Seattle, Washington"
+ },
+ {
+  "id": "du-exile-2006-10-20",
+  "type": "show",
+  "name": "Exile, 20 October 2006",
+  "promotion": "du",
+  "date": {
+   "date": "2006-10-20",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday October 20th 2006."
+  },
+  "page": "/promotions/du/archive/du-exile-2006-10-20.html",
+  "collection": "0723",
+  "venue": "Phillips Arena",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Unleashed tournament winners: Vixen, Noriko Lee, Felicity, Jennifer Collins, Tracee Nguyen, Katrina, Tiger Lily and Lilith.",
+  "city": "Atlanta, Georgia"
+ },
+ {
+  "id": "du-exile-2005-09-16",
+  "type": "show",
+  "name": "Exile, 16 September 2005",
+  "promotion": "du",
+  "date": {
+   "date": "2005-09-16",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday September 16th 2005."
+  },
+  "page": "/promotions/du/archive/du-exile-2005-09-16.html",
+  "collection": "0723",
+  "venue": "Ellis Park Stadium",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Kimberly Kendrick and Noriko Lee beat Carley Monroe and Shayla Walker, Lilith beats Jasmine Vega, Sexy Amanda beats Bloo and Ciara Demillo wins the 5 Star Gauntlet.",
+  "city": "Johannesburg, South Africa"
+ },
+ {
+  "id": "du-exile-2004-09",
+  "type": "show",
+  "name": "Exile, September 2004",
+  "promotion": "du",
+  "date": {
+   "date": "2004-09",
+   "precision": "month",
+   "source": "The heading reads Friday August 20th 2004, but the show speaks of itself as seven days after Massacre in the Orient of 29 August 2004, and its closing note says 10 September."
+  },
+  "page": "/promotions/du/archive/du-exile-2004-09.html",
+  "collection": "0723",
+  "venue": "Royal Arena",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Ferrari beats Shayla Walker, Austin Mack beats Laura, Black Cherry and Laura beat Icenique and Razor, Erica Lopez keeps her title against Jade, Hope and Faith Clarkson beat Amanda and Azrael, Baby Loni Persian beats Mystika and Katrina beats Kaci Russell; the Nyssa and Yuku Shiro ladder match ends with no winner. The heading line gives Kyoto, Japan; the show itself speaks of being in New Zealand."
+ },
+ {
+  "id": "du-exile-2005-09-02",
+  "type": "show",
+  "name": "Exile, 2 September 2005",
+  "promotion": "du",
+  "date": {
+   "date": "2005-09-02",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday September 2nd 2005."
+  },
+  "page": "/promotions/du/archive/du-exile-2005-09-02.html",
+  "collection": "0723",
+  "venue": "Bukit Jalil Stadium",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Natalie Joyner beats Bloo, Lilith and Shayla Walker beat Kimberly Kendrick and Natalie, Ciara Demillo beats Bianca Antella, Sexy Amanda beats Katrina and Icenique wins the four corners match.",
+  "city": "Kuala Lumpur, Malaysia"
+ },
+ {
+  "id": "du-exile-2003-11-07",
+  "type": "show",
+  "name": "Exile, 7 November 2003",
+  "promotion": "du",
+  "date": {
+   "date": "2003-11-07",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday November 7th 2003."
+  },
+  "page": "/promotions/du/archive/du-exile-2003-11-07.html",
+  "collection": "0723",
+  "venue": "Wembley Arena",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Dee Snuts and Valeria Sanchez beat the Lee Sisters, Yuku Shiro beats Taylor, Zelien beats Miss Rhiannon, Vicksen beats Bianca, Jolson and Jake EB Wild beat Mindless Illusions, Crystal beats Mya and Lightning beats Star.",
+  "city": "London, England"
+ },
+ {
+  "id": "du-exile-2005-01-07",
+  "type": "show",
+  "name": "Exile, 7 January 2005",
+  "promotion": "du",
+  "date": {
+   "date": "2005-01-07",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday January 7th 2005."
+  },
+  "page": "/promotions/du/archive/du-exile-2005-01-07.html",
+  "collection": "0723",
+  "venue": "Don Haskins Center",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Ciara Demillo wins the debut three-way, Tina Marie Romero beats Bloo, Jessie Lockhart and Julie Foxx are given the win with no match, Felicity beats Bianca White and Ferrari and Star beat Indigo and Kaci Russell. The page prints the battle royal and the Lilith and Mystika match as coming soon.",
+  "city": "El Paso, Texas"
+ },
+ {
+  "id": "du-exile-2006-12-15",
+  "type": "show",
+  "name": "Exile, 15 December 2006",
+  "promotion": "du",
+  "date": {
+   "date": "2006-12-15",
+   "precision": "exact",
+   "source": "The page's own heading dates the night: Friday December 15th 2006."
+  },
+  "page": "/promotions/du/archive/du-exile-2006-12-15.html",
+  "collection": "0723",
+  "venue": "United Center",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "note": "Meggie wins the three-way, Jennifer Collins beats Shayla Walker, KibbyD and Krysta Taylor win the outdoor tag match, Crystal Hilton and Katima beat Aphrodite and Felicity, and The Occult beat Maya Okosaki and Tiger Lily by disqualification.",
+  "city": "Chicago, Illinois"
  }
 ]

@@ -1,159 +1,192 @@
 [
-  {
-    "id": "apwa-apow-wednesday-wallop-1997-08-14",
-    "type": "show",
-    "name": "APOW Wednesday Wallop",
-    "promotion": "apwa",
-    "date": {
-      "date": "1997-08-14",
-      "precision": "exact",
-      "source": "The document's own posting date, 14 August 1997, its debut broadcast."
-    },
-    "page": "/promotions/apwa/archive/apow-wednesday-wallop-1-4-1997-08-14.html",
-    "collection": "0148",
-    "appearances": [
-      {
-        "who": "pipe-bomb-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "anguish-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "submarine-rdw",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "brandon-honeyman-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "saint-stephen-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "avery-lang-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "chris-knight-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "wizard-apwa",
-        "kind": "angle",
-        "capacity": "manager"
-      },
-      {
-        "who": "edain-spears-apwa",
-        "kind": "angle",
-        "subtype": "interference"
-      }
-    ],
-    "matches": [
-      {
-        "order": 2,
-        "sides": [
-          [
-            "anguish-apwa"
-          ],
-          [
-            "submarine-rdw"
-          ]
-        ],
-        "winner_side": 1,
-        "method": "pinfall",
-        "note": "Submarine beats Anguish with the Sonar Splash after Anguish's manager Wizard has taken chair shots, a back body drop and two Sonar Splashes on the floor; Submarine shoves one of the announcers through a table, three men in black masks then beat Submarine's knees with lead pipes, and the announcer claims them as his gang."
-      },
-      {
-        "order": 3,
-        "sides": [
-          [
-            "brandon-honeyman-apwa"
-          ],
-          [
-            "saint-stephen-apwa"
-          ]
-        ],
-        "winner_side": 0,
-        "method": "pinfall",
-        "note": "Brandon Honeyman beats Saint Stephen with his kick after a match of near falls in which Saint Stephen is denied his Baptismal, Honeyman bleeds from his face after a shooting star press and wraps the leg of Saint Stephen in the Honeyman Leg Wrap; the new vice president announces it."
-      },
-      {
-        "order": 4,
-        "sides": [
-          [
-            "avery-lang-apwa"
-          ],
-          [
-            "chris-knight-apwa"
-          ]
-        ],
-        "winner_side": 0,
-        "method": "pinfall",
-        "stipulation": "APOW World Television Title",
-        "note": "Avery Lang retains the World Television Title over Chris Knight with a superfisherman buster after Knight chairs him in the back at the bell; the National Champion Edain Spears then jumps Lang and the show goes off the air with him hitting Lang with a chair."
-      }
-    ],
-    "evidence": [
-      {
-        "source": "/promotions/apwa/archive/apow-wednesday-wallop-2-4-1997-08-14.html",
-        "note": "Part 2 of 4 of this show's script, posted as its own article; served in full."
-      },
-      {
-        "source": "/promotions/apwa/archive/apow-wednesday-wallop-3-4-1997-08-14.html",
-        "note": "Part 3 of 4 of this show's script, posted as its own article; served in full."
-      },
-      {
-        "source": "/promotions/apwa/archive/apow-wednesday-wallop-4-4-1997-08-14.html",
-        "note": "Part 4 of 4 of this show's script, posted as its own article; served in full."
-      }
-    ],
-    "notes": "Parts 2, 3 and 4 of the four-part script of the debut Wednesday Wallop, served beside part 1; the part 1 opening match, Pipe Bomb against TK Maniac, is not in the match list here. The former rival federation's announcing crew calls Anguish against Submarine and the federation's president names that federation's former president vice president of APOW before Brandon Honeyman's match with Saint Stephen; Chris Knight cuts a promo before the World Television Title main event, which Avery Lang keeps, and the National Champion Edain Spears ends the show brawling with Lang. The text speaks of the pay-per-view of the previous Sunday as already held, while part 1 says live August 13, 1997 and the wing dates Tourney Smash 12 September 1997; the posting date of all four parts is kept as the show's.",
-    "venue": "APOW Coliseum",
-    "city": "Seattle, Washington"
+ {
+  "id": "apwa-apow-wednesday-wallop-1997-08-14",
+  "type": "show",
+  "name": "APOW Wednesday Wallop",
+  "promotion": "apwa",
+  "date": {
+   "date": "1997-08-14",
+   "precision": "exact",
+   "source": "The document's own posting date, 14 August 1997, its debut broadcast."
   },
-  {
-    "id": "apwa-tourney-smash-1997-09-12",
-    "type": "show",
-    "name": "Tourney Smash",
-    "promotion": "apwa",
-    "date": {
-      "date": "1997-09-12",
-      "precision": "exact",
-      "source": "The document's own posting date, 12 September 1997, served complete across seven parts."
-    },
-    "page": "/promotions/apwa/archive/apwa-tourney-smash-1-7-1997-09-12.html",
-    "collection": "0148",
-    "appearances": [
-      {
-        "who": "jd-raven-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "shawn-diggs-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "taylor-luchinni-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      },
-      {
-        "who": "brandon-honeyman-apwa",
-        "kind": "match",
-        "capacity": "wrestler"
-      }
-    ]
-  }
+  "page": "/promotions/apwa/archive/apow-wednesday-wallop-1-4-1997-08-14.html",
+  "collection": "0148",
+  "appearances": [
+   {
+    "who": "pipe-bomb-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "anguish-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "submarine-rdw",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "brandon-honeyman-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "saint-stephen-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "avery-lang-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "chris-knight-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "wizard-apwa",
+    "kind": "angle",
+    "capacity": "manager"
+   },
+   {
+    "who": "edain-spears-apwa",
+    "kind": "angle",
+    "subtype": "interference"
+   }
+  ],
+  "matches": [
+   {
+    "order": 2,
+    "sides": [
+     [
+      "anguish-apwa"
+     ],
+     [
+      "submarine-rdw"
+     ]
+    ],
+    "winner_side": 1,
+    "method": "pinfall",
+    "note": "Submarine beats Anguish with the Sonar Splash after Anguish's manager Wizard has taken chair shots, a back body drop and two Sonar Splashes on the floor; Submarine shoves one of the announcers through a table, three men in black masks then beat Submarine's knees with lead pipes, and the announcer claims them as his gang."
+   },
+   {
+    "order": 3,
+    "sides": [
+     [
+      "brandon-honeyman-apwa"
+     ],
+     [
+      "saint-stephen-apwa"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "note": "Brandon Honeyman beats Saint Stephen with his kick after a match of near falls in which Saint Stephen is denied his Baptismal, Honeyman bleeds from his face after a shooting star press and wraps the leg of Saint Stephen in the Honeyman Leg Wrap; the new vice president announces it."
+   },
+   {
+    "order": 4,
+    "sides": [
+     [
+      "avery-lang-apwa"
+     ],
+     [
+      "chris-knight-apwa"
+     ]
+    ],
+    "winner_side": 0,
+    "method": "pinfall",
+    "stipulation": "APOW World Television Title",
+    "note": "Avery Lang retains the World Television Title over Chris Knight with a superfisherman buster after Knight chairs him in the back at the bell; the National Champion Edain Spears then jumps Lang and the show goes off the air with him hitting Lang with a chair."
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/apwa/archive/apow-wednesday-wallop-2-4-1997-08-14.html",
+    "note": "Part 2 of 4 of this show's script, posted as its own article; served in full."
+   },
+   {
+    "source": "/promotions/apwa/archive/apow-wednesday-wallop-3-4-1997-08-14.html",
+    "note": "Part 3 of 4 of this show's script, posted as its own article; served in full."
+   },
+   {
+    "source": "/promotions/apwa/archive/apow-wednesday-wallop-4-4-1997-08-14.html",
+    "note": "Part 4 of 4 of this show's script, posted as its own article; served in full."
+   }
+  ],
+  "notes": "Parts 2, 3 and 4 of the four-part script of the debut Wednesday Wallop, served beside part 1; the part 1 opening match, Pipe Bomb against TK Maniac, is not in the match list here. The former rival federation's announcing crew calls Anguish against Submarine and the federation's president names that federation's former president vice president of APOW before Brandon Honeyman's match with Saint Stephen; Chris Knight cuts a promo before the World Television Title main event, which Avery Lang keeps, and the National Champion Edain Spears ends the show brawling with Lang. The text speaks of the pay-per-view of the previous Sunday as already held, while part 1 says live August 13, 1997 and the wing dates Tourney Smash 12 September 1997; the posting date of all four parts is kept as the show's.",
+  "venue": "APOW Coliseum",
+  "city": "Seattle, Washington"
+ },
+ {
+  "id": "apwa-tourney-smash-1997-09-12",
+  "type": "show",
+  "name": "Tourney Smash",
+  "promotion": "apwa",
+  "date": {
+   "date": "1997-09-12",
+   "precision": "exact",
+   "source": "The document's own posting date, 12 September 1997, served complete across seven parts."
+  },
+  "page": "/promotions/apwa/archive/apwa-tourney-smash-1-7-1997-09-12.html",
+  "collection": "0148",
+  "appearances": [
+   {
+    "who": "jd-raven-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "shawn-diggs-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "taylor-luchinni-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   },
+   {
+    "who": "brandon-honeyman-apwa",
+    "kind": "match",
+    "capacity": "wrestler"
+   }
+  ]
+ },
+ {
+  "id": "apwa-chaotic-zone-1997-09",
+  "type": "show",
+  "name": "Chaotic Zone",
+  "promotion": "apwa",
+  "date": {
+   "date": "1997-09",
+   "precision": "month",
+   "source": "All four parts were posted on 22 September 1997 and the card closes with the year 1997; it prints no day of its own."
+  },
+  "page": "/promotions/apwa/archive/ccw-chaotic-zone-1997-09-part-1.html",
+  "collection": "0148",
+  "appearances": [],
+  "matches": [],
+  "notes": "Chaotic Championship Wrestling's Chaotic Zone, served in all four parts. Siolent Violence beats Mikie B. Badd in an I Quit match, Taylor \"The Godfather\" Luchinni pins B.D., \"The Bird\" J.D. Raven beats B.D., and The Texas Playboy beats Stero in the main event.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/apwa/archive/ccw-chaotic-zone-1997-09-part-2.html",
+    "note": "Part 2 of 4 of this show's script, posted as its own article."
+   },
+   {
+    "source": "/promotions/apwa/archive/ccw-chaotic-zone-1997-09-part-3.html",
+    "note": "Part 3 of 4 of this show's script, posted as its own article."
+   },
+   {
+    "source": "/promotions/apwa/archive/ccw-chaotic-zone-1997-09-part-4.html",
+    "note": "Part 4 of 4 of this show's script, posted as its own article."
+   }
+  ],
+  "venue": "CCWArena",
+  "city": "Chicago, Illinois"
+ }
 ]

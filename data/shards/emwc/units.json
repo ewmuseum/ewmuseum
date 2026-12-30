@@ -565,8 +565,11 @@
         "role": "tag team",
         "first_seen": "2001-07-21",
         "last_seen": "2006-02-14",
-        "source": "/promotions/uwf-mar96/archive/uwf-world-tag-team-title-history-2003-03-23.html; /promotions/uwf-mar96/archive/uwf-meltdown-2002-07-29.html; /promotions/uwf-mar96/archive/uwf-news-2003-03-15.html; /promotions/uwf-mar96/archive/uwf-evolution-2001-pre-show.html; /promotions/uwf-mar96/archive/uwf-gold-rush-2001-hour-three.html; /promotions/uwf-mar96/archive/uwf-brawl-from-the-mall-6-2005-08-06.html; /promotions/uwf-mar96/archive/uwf-cupids-revenge-2006-2006-02-14.html",
-        "note": "The fed's own World Tag Team history (lot 0630): champions from 23 March 2002, beating the Harlequins and holding 229 days, until the Harlequins took the belts back on 6 November 2002; the newsboard of 15 March 2003 has the Harlequins push them back again in the rematch from Against All Odds. The wing's own pages carry the rest: an Evolution 2001 crowd in \"Live by the bottle, die by the bottle\" Fraternity Boys shirts, the year-long feud with the Machines at Gold Rush 2001 (\"The First American Badass\" Brian McKenzie in the team's locker room), Keith Marshall leading \"The Drunken Icon\" Chris O'Brien out at Brawl From The Mall 6 (6 August 2005), and the team with Donna Tetreault at Cupid's Revenge 2006."
+        "source": "/promotions/uwf-mar96/archive/uwf-world-tag-team-title-history-2003-03-23.html; /promotions/uwf-mar96/archive/uwf-meltdown-2002-07-29.html; /promotions/uwf-mar96/archive/uwf-news-2003-03-15.html; /promotions/uwf-mar96/archive/uwf-evolution-2001-pre-show.html; /promotions/uwf-mar96/archive/uwf-gold-rush-2001-hour-three.html; /promotions/uwf-mar96/archive/uwf-brawl-from-the-mall-6-2005-08-06.html; /promotions/uwf-mar96/archive/uwf-cupids-revenge-2006-2006-02-14.html; /promotions/uwf-mar96/archive/uwf-saturday-night-rampage-2003-08-30.html; /promotions/uwf-mar96/archive/uwf-saturday-night-rampage-2005-07-09-hour-one.html",
+        "note": "The fed's own World Tag Team history (lot 0630): champions from 23 March 2002, beating the Harlequins and holding 229 days, until the Harlequins took the belts back on 6 November 2002; the newsboard of 15 March 2003 has the Harlequins push them back again in the rematch from Against All Odds. The wing's own pages carry the rest: an Evolution 2001 crowd in \"Live by the bottle, die by the bottle\" Fraternity Boys shirts, the year-long feud with the Machines at Gold Rush 2001 (\"The First American Badass\" Brian McKenzie in the team's locker room), Keith Marshall leading \"The Drunken Icon\" Chris O'Brien out at Brawl From The Mall 6 (6 August 2005), and the team with Donna Tetreault at Cupid's Revenge 2006.",
+        "entrance_music": {
+          "verbatim": "\"Fight For Your Right\" by the Beastie Boys"
+        }
       }
     ],
     "caption": "The tag team of Gus Zampitella and Chris O'Brien, the EMWC World Tag Team Champions who were eliminated first from the Hell On Earth cell on 9 August 1998.",
@@ -625,8 +628,11 @@
         ],
         "first_seen": "1998-08-07",
         "last_seen": "1999-02",
-        "source": "/promotions/g-pro-1998/archive/gpro-recap-1999-02-05.html",
-        "note": "A two-man pairing of two of the three members of the promotion's own Daimyo trio, billed as the promotion's new Combative Tag Team Champions."
+        "source": "/promotions/g-pro-1998/archive/gpro-recap-1999-02-05.html; /promotions/g-pro-1998/archive/battlefield-1998-08-15-part-2.html",
+        "note": "A two-man pairing of two of the three members of the promotion's own Daimyo trio, billed as the promotion's new Combative Tag Team Champions.",
+        "entrance_music": {
+          "verbatim": "\"Kiss of Death\" by Dokken"
+        }
       },
       {
         "promotion": "uwf-mar96",
@@ -647,14 +653,17 @@
       },
       {
         "promotion": "neojapan-puroresu-1999",
-        "first_seen": "1999-10-06",
+        "first_seen": "1999-10-05",
         "last_seen": "1999-10-06",
         "grade": "primary-source",
         "roles": [
           "wrestler"
         ],
-        "source": "/promotions/neojapan-puroresu-1999/archive/neojapan-puroresu-1999-fabulous-ones-have-returned-1999-10-06.html",
-        "note": "Agito Nakajima and Sho Satsuma, returning to Japan on 6 October 1999 to win the four-team dance for the Asia-Pacific tag team titles in 24:35 before the Asian Assassination Squad ambush them."
+        "source": "/promotions/neojapan-puroresu-1999/archive/neojapan-puroresu-1999-fabulous-ones-have-returned-1999-10-06.html; /promotions/neojapan-puroresu-1999/archive/neojapan-puroresu-1999-yushosha-no-saiten-1999-10-05-part-2.html",
+        "note": "Agito Nakajima and Sho Satsuma, returning to Japan on 6 October 1999 to win the four-team dance for the Asia-Pacific tag team titles in 24:35 before the Asian Assassination Squad ambush them.",
+        "entrance_music": {
+          "verbatim": "\"Kiss of Death\" by Dokken"
+        }
       },
       {
         "promotion": "ciwf-canadian",
@@ -746,6 +755,17 @@
         "role": "stable",
         "source": "promotions/emwc/archive/blood-sweat-and-tears-august-9-part-11-1998-08-10.html",
         "note": "At Blood, Sweat, and Tears (9 August 1998): after Trey Porter turned on Steve Spector, Zack Malone passed out Body Shop shirts to the four; Malone calls it the new and improved Body Shop, without the Bad Boys and the Masterpieces; Trey Porter says he and Malone put the group together about three years ago and that it took over three feds; the four say they fooled the crowd for near three months."
+      },
+      {
+        "promotion": "night-of-glory-1998",
+        "first_seen": "1998-09-05",
+        "last_seen": "1998-09-05",
+        "grade": "primary-source",
+        "source": "/promotions/night-of-glory-1998/archive/an-evening-of-stars-part20-1998-09-05.html",
+        "entrance_music": {
+          "verbatim": "\"So Wha'cha Want\" by the Beastie Boys"
+        },
+        "role": "stable"
       }
     ],
     "caption": "The stable of Zack Malone, Trey Porter, Ronnie D and Simon Lebec, which revealed on 9 August 1998 that the feud between Porter and the Snake Den had been a work.",

@@ -158,11 +158,14 @@
     "promotion": "prime-2003",
     "first_seen": "2005-03-04",
     "last_seen": "2006-01-18",
-    "source": "PRIME's own backstage database (lot 0159); promotions/prime-2003/archive/prime-2003-revolution-69-2005-07-05.html",
+    "source": "PRIME's own backstage database (lot 0159); promotions/prime-2003/archive/prime-2003-revolution-69-2005-07-05.html; /promotions/prime-2003/archive/prime-2003-colossus-ii-2005-07-24.html",
     "grade": "primary-source",
     "roles": [
      "wrestler"
-    ]
+    ],
+    "entrance_music": {
+     "verbatim": "\"Point To Prove\""
+    }
    }
   ],
   "identity": [
@@ -253,14 +256,20 @@
     "promotion": "prime-2003",
     "first_seen": "2005-06-22",
     "last_seen": "2007-02-22",
-    "source": "PRIME's own backstage database (lot 0159); promotions/prime-2003/archive/prime-2003-revolution-67-2005-06-22.html",
+    "source": "PRIME's own backstage database (lot 0159); promotions/prime-2003/archive/prime-2003-revolution-67-2005-06-22.html; /promotions/prime-2003/archive/prime-2003-colossus-ii-2005-07-24.html",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "entrance_music": {
      "verbatim": "Either man's theme, randomly selected.  If accompanied by Violence Jack, his is used."
-    }
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "Slayer's \"Dead Skin Mask\"",
+      "first_page": "/promotions/prime-2003/archive/prime-2003-colossus-ii-2005-07-24.html"
+     }
+    ]
    }
   ],
   "unit_kind": "tag-team",

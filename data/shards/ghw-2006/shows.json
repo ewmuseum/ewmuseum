@@ -785,7 +785,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The Monday Night Combat card of this night, which the board's own thread names by the programme and the card itself heads Total Aftermath. It was set by the general manager character of the programme.",
   "venue": "Sanford Stadium",
-  "city": "Georgia"
+  "city": "Georgia",
+  "venue_id": "sanford-stadium-athens-ga"
  },
  {
   "id": "ghw-2006-monday-night-combat-2010-04",
@@ -864,7 +865,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The card of the federation's last pay-per-view, bout by bout with a paragraph of billing for each, a deadline for its writers and the night's commentary team and announcer named at the foot. It names its building and its city, and bills a merger with another federation as under way. The board's own word filter stood a phrase of its own in place of one word of the post's text, the event's own name included, so the name above is the one the thread's own address and the board's own tree print. The page serves the federation's own post of the thread; the members' replies to it are not served yet.",
   "venue": "Century Link Arena",
-  "city": "Omaha, Nebraska"
+  "city": "Omaha, Nebraska",
+  "venue_id": "qwest-center"
  },
  {
   "id": "ghw-2006-d-day-2006-12",
@@ -913,7 +915,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "A card of the federation's simulator track, set out division by division with a paragraph of billing for each bout and the winners filled in afterwards by the writer who set the night. The page serves the federation's own post of the thread; the members' replies to it are not served yet.",
   "venue": "Air Canada Center",
-  "city": "Toronto, Ontario"
+  "city": "Toronto, Ontario",
+  "venue_id": "air-canada-centre"
  },
  {
   "id": "ghw-2006-friday-night-mayhem-2010-02-26",
@@ -981,7 +984,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "A card of the federation's simulator track, every bout a first round of the month's Damage Control tournament, which the card's own opening paragraph sets out, with the winners filled in afterwards. The page serves the federation's own post of the thread; the members' replies to it are not served yet.",
   "venue": "Prudential Centre",
-  "city": "Newark, New Jersey"
+  "city": "Newark, New Jersey",
+  "venue_id": "prudential-center"
  },
  {
   "id": "ghw-2006-friday-night-mayhem-2010-05",
@@ -1285,5 +1289,118 @@
   "collection": "0760",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "A card of the federation's simulator track, set out division by division with a paragraph of billing for each bout and the winners filled in afterwards by the writer who set the night. The page serves the federation's own post of the thread; the members' replies to it are not served yet."
+ },
+ {
+  "id": "ghw-2006-dawn-of-destruction-2007-02-18",
+  "type": "show",
+  "name": "Dawn of Destruction",
+  "promotion": "ghw-2006",
+  "date": {
+   "date": "2007-02-18",
+   "precision": "exact",
+   "source": "the date the card's own heading prints"
+  },
+  "page": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-card.html",
+  "collection": "0760",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
+  "notes": "A pay-per-view with a simulator card and a role-play side. Served: the card with its results, the role-play results, and ten of the thirteen role-play match threads; the third page of the main event thread is not served. On the card the winners are Mike Lethal, Hyperion, DM Punk (twice), Bigguns88, Zantazm, Hawkeye, ForSakeN, Latin Attack, RECK, and DMD and Tai. In the role-play results the winners are Ricky Rodriguez, Jeff Hardy, Izzy Wright, Trickshot, Skull, Dave Carter, Justin Michael and Gnarfflinger the Butcher, Hawkeye and Vladimir Strife; four matches are marked no contest.",
+  "venue": "Alamodome",
+  "city": "San Antonio, Texas",
+  "evidence": [
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-roleplay-results.html",
+    "note": "the role-play results of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-katt-williams-ricky-rodriguez.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-battle-royal.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-fatal-four-way.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-womens-championship.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-amy-sickness-trickshot.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-submission-match.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-triple-threat.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-pre-main-event.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-hell-in-a-cell.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-electric-pool-match-part-1.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/dawn-of-destruction-2007-electric-pool-match-part-2.html",
+    "note": "a role-play match thread of the night"
+   }
+  ]
+ },
+ {
+  "id": "ghw-2006-world-warz-2007-04",
+  "type": "show",
+  "name": "World Warz",
+  "promotion": "ghw-2006",
+  "date": {
+   "date": "2007-04",
+   "precision": "month",
+   "source": "the match threads are dated from 15 April 2007 and the results post 25 April 2007"
+  },
+  "page": "/promotions/ghw-2006/archive/world-warz-2007-results.html",
+  "collection": "0760",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
+  "notes": "A role-play pay-per-view. Served: the results and seven of the eleven match threads. The winners are The Psycho Kid, Ricky Rodriguez, Izzy Wright, Soundlab, Justin Michael and Gnarfflinger the Butcher, Hawkeye, Lil Rey Rey, Dave Carter, Human Wreckingball, Alex Stall in the pre main event and Vladimir Strife in the main event.",
+  "city": "Washington D.C",
+  "evidence": [
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-fury-unleashed-championship.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-new-age-title-tlc-match.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-main-event.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-hyper-elf-alex-stall.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-hardcore-cage-match.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-tag-team-match.html",
+    "note": "a role-play match thread of the night"
+   },
+   {
+    "source": "/promotions/ghw-2006/archive/world-warz-2007-tpk-undertaker.html",
+    "note": "a role-play match thread of the night"
+   }
+  ]
  }
 ]

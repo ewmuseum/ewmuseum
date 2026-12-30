@@ -66,6 +66,20 @@
     "grade": "primary-source",
     "source": "/promotions/ewa-rspwf/archive/ewa-superstar-summit-pt-1-1996-04-09.html; /promotions/ewa-rspwf/archive/ewa-extreme-dreams-part-10-1997-05-13.html",
     "note": "Billed with Magus against Hollywood and Minority in the Prison/Double DogCollar match on the first day of the Superstar Summit."
+   },
+   {
+    "promotion": "pcw-grapplearium-1996",
+    "roles": [
+     "wrestler"
+    ],
+    "grade": "primary-source",
+    "first_seen": "1997-05-18",
+    "last_seen": "1997-05-18",
+    "source": "/promotions/pcw-grapplearium-1996/archive/spring-showdown-part-2-1997-05-18.html; /promotions/pcw-grapplearium-1996/archive/spring-showdown-part-5-1997-05-18.html",
+    "note": "Entrance at the show of this date.",
+    "entrance_music": {
+     "verbatim": "\"Midlife Crisis\" by Faith No More"
+    }
    }
   ],
   "identity": [
@@ -260,14 +274,18 @@
     "roles": [
      "wrestler"
     ],
-    "first_seen": "1997-05-18",
+    "first_seen": "1997-04-11",
     "last_seen": "1997-05-18",
-    "source": "the promotion's own 18 May 1997 broadcast",
+    "source": "the promotion's own 18 May 1997 broadcast; /promotions/pcw-grapplearium-1996/archive/grapplearium-1997-04-11-part-2.html",
     "entrance_music": {
-     "verbatim": "\"Symphony Of Destruction\" by Megadeth",
-     "title": "Symphony Of Destruction",
-     "artist": "Megadeth"
-    }
+     "verbatim": "\"Electric Head Pt.1 (Satan In High Heels Remix)\" by White Zombie"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Symphony Of Destruction\" by Megadeth",
+      "first_page": "/promotions/pcw-grapplearium-1996/archive/spring-showdown-part-7-1997-05-21.html"
+     }
+    ]
    }
   ],
   "identity": [

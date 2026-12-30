@@ -1652,3 +1652,478 @@ html:not([data-theme]) #year-links:has(> a[href*="?q="]) { display: none; }
 .affil-rels { margin: var(--space-2) 0 0; padding-left: var(--space-5); }
 .affil-rels li { margin: 0 0 var(--space-2); color: inherit; font-size: inherit; }
 .affil-hub { margin: var(--space-2) 0 var(--space-1); font-size: var(--text-row); }
+
+/* SPACE BETWEEN THE LINES in a served document (lane WALLS2, hook c998; the Janitor's D1090:
+   "I really don't like the look of the lines sitting on top of each other; there needs to be
+   spacing"). ONE rule, additive, from the document's own line-height; the ?v= is not bumped.
+   The spacer is an EMPTY element that js/theme.js puts at the end of a line the writer ended,
+   so nothing a reader copies out of a document changes. Its height is the line ITSELF plus
+   three quarters of one, because an inline-block aligned to the top of a line box grows the
+   box only by what stands above that line's own height. */
+.document .g { display: inline-block; width: 0; height: calc(1.75 * 1.75em); vertical-align: top; }
+
+/* THE DOCUMENT FONT (lane WALLS2, hook c999; the Janitor's D1094: the typewriter font is
+   very hard on the eyes). js/theme.js marks each served document PROSE or ALIGNED.
+   ALIGNED, SINCE THE FIFTH ORDER, MEANS ONE OF TWO THINGS ONLY: the block lines words up
+   in COLUMNS that must stay under one another, or it DRAWS WITH LETTERS (a banner, a belt,
+   a box of pipes and slashes). Nothing else keeps the typewriter -- not a card, not a list,
+   not a hard-wrapped posting, not an indented one: those read, because they lose no meaning
+   in a reading font. An ALIGNED block is bigger than today and in stronger ink.
+   Where only a STRETCH of a reading page is a table or a drawing, that stretch alone keeps
+   the typewriter (.mono below) and the rest reads.
+   THE CHOICE IS ONE WORD IN ONE LINE: --doc-prose-family below, var(--font-serif) |
+   var(--font-sans) | var(--font-mono). With the script off no class is set and the page is
+   exactly today's page. Every size here is one of style.css's own tokens. */
+:root {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --doc-prose-family: var(--font-serif);     /* THE ONE WORD */
+  --doc-aligned-family: var(--font-mono);
+  /* the edge that says a table goes on past the screen. A wash, named as the house-lights
+     step names every other one, so each theme sets its own: on the dark theme a LIGHT edge
+     (the ink's own parchment, black on near-black could not be seen), on the light theme a
+     dark one. Dark values here, as the stylesheet does everywhere. */
+  --doc-edge: rgba(233,226,212,0.34);        /* --ink on the dark theme */
+}
+:root[data-theme="up"] { --doc-edge: rgba(42,34,25,0.26); }    /* --ink by daylight */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="down"]) { --doc-edge: rgba(42,34,25,0.26); }
+}
+.document { --doc-lh: 1.75; }
+.document.prose {
+  font-family: var(--doc-prose-family);
+  font-size: var(--text-base);
+  line-height: 1.62;
+  color: var(--ink);
+  --doc-lh: 1.62;
+}
+.document.aligned {
+  font-family: var(--doc-aligned-family);
+  font-size: var(--text-row);
+  line-height: 1.7;
+  color: var(--ink);
+  --doc-lh: 1.7;
+}
+@media (max-width: 560px) {
+  .document.prose { font-size: var(--text-row); }
+  .document.aligned { font-size: var(--text-sm); }
+  /* the held stretch's own phone size is set BELOW, after the .mono rule itself: at the
+     same weight the later rule wins, and here it was overridden back to 16px. */
+}
+/* the space after a line the writer ended now reckons with the font's own line height:
+   the line ITSELF plus three quarters of one (it replaces hook c998's fixed rule). */
+.document .g { height: calc((1 + 0.75) * var(--doc-lh) * 1em); }
+/* WHERE ONLY PART OF A PAGE IS A TABLE OR A DRAWING (the fifth order): that part alone keeps
+   the typewriter, and the rest reads. js/theme.js wraps the stretch; if it cannot wrap one
+   without moving a word, it marks nothing and the whole block keeps the typewriter instead. */
+.document.prose .mono {
+  font-family: var(--doc-aligned-family);
+  font-size: var(--text-row);
+  line-height: 1.7;
+  /* IT KEEPS ITS OWN LINES ON A PHONE (the eighth order): the document box breaks long
+     words to fit, which tore a drawing or a table into pieces on a narrow screen. Inside
+     the stretch nothing breaks; what will not fit is reached by swiping it sideways, so
+     not a sign is lost and the columns still stand under one another. */
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: top;
+  white-space: pre;
+  word-break: normal;
+  overflow-wrap: normal;
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* AND IT SAYS SO (added to the ninth order): a table cut off at the right edge of a phone
+     looked finished. The two outer gradients are painted on the content and scroll away
+     with it; the two inner shadows are painted on the box and stay. So a soft shadow stands
+     at whichever edge still has something behind it, and fades as that edge is reached --
+     the one sign the reader needs, in the document's own colours, in both themes. */
+  background:
+    linear-gradient(to right, var(--bg-2) 60%, rgba(0, 0, 0, 0)) 0 0 / 34px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-2) 60%, rgba(0, 0, 0, 0)) 100% 0 / 34px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--doc-edge), rgba(0, 0, 0, 0)) 0 0 / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--doc-edge), rgba(0, 0, 0, 0)) 100% 0 / 14px 100% no-repeat scroll;
+}
+/* a long rule of signs is held to its own one line in the bigger font, clipped at the block's
+   edge. Not a sign of the text changes, and all of it still copies. */
+.document .rule {
+  display: inline-block;
+  max-width: 100%;
+  white-space: pre;
+  word-break: normal;      /* the document box breaks long words; a rule is one long word */
+  overflow-wrap: normal;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+/* FIRST LET IT FIT: on a phone a held table or drawing takes the site's smallest reading
+   size -- --text-xs, 12px, which style.css's own header calls "the rare mobile-only
+   reduction (verbatim documents on narrow screens)". Many a table then needs no swiping at
+   all; the ones that still do say so by the edge above. IT STANDS HERE, BELOW THE .mono
+   RULE: both weigh the same, so the later one wins, and higher up it was overridden back
+   to 16px (WALLS2V measured it). */
+@media (max-width: 560px) {
+  .document.prose .mono { font-size: var(--text-xs); }
+}
+/* >>>>> hook c1004 BEGIN -- the page as a reader meets it >>>>> */
+
+/* ====================================================================
+   THE PAGE AS A READER MEETS IT (hook c1004, lane LOOKBUILD1, 2026-12-28)
+   The Janitor's desk send of 28 December 2026, three rulings of one day:
+     D1104 "a: everything"  the small typewriter lettering goes to Georgia -- PART ONE and
+                            PART TWO below, the third look of the D1104 type sample, carried
+                            over unchanged but for this header. The sample's own table names
+                            every rule, where a reader meets it, and how many pages carry it.
+     D1098 "a: both, as in the sample"  the one short line and the folded bookkeeping --
+                            PART THREE, following the D1098 desk sample to the letter.
+   ADDITIVE ONLY: not one rule above this line is edited, and the ?v= is NOT bumped (DESIGN.md:
+   a bump re-stamps every page on the site, and an addition at the end needs none).
+   LEFT ALONE, in both looks: the museum's name at the top (.wordmark, a logo), and the
+   drawings and columns inside a served document (.document.aligned, .document.prose .mono),
+   which keep their fixed width because a column that is not fixed is a column no longer.
+   ==================================================================== */
+
+/* ---- FONT3 SAMPLE, PART ONE: WHAT IS READ (Georgia, 16px, strong ink) ----
+   An addition to the END of a copy of style.css. Labels keep the typewriter. */
+
+/* the content notice: sentences */
+.archival-notice {
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.archival-notice .flag { font-family: var(--font-mono); }
+
+/* the date under a title */
+.doc-head .doc-date {
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+/* the provenance block (already Georgia; it was 14px and pale) */
+.provenance, .provenance dt, .provenance dd { font-size: var(--text-row); color: var(--ink); }
+
+/* notes, dates and facts set as .meta; the small word in front of a fact stays a label */
+.meta {
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  line-height: 1.7;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.meta .k { font-family: var(--font-mono); font-size: var(--text-label); }
+.meta .small, .meta.small, .meta .muted { font-size: 15px; color: var(--ink); }
+
+/* the line under the museum's name, and the page's foot */
+.tagline { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; color: var(--ink); }
+footer, footer nav.footnav {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+footer a, footer .footnav a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.roster-card .handle .small, .roster-card .handle .muted { font-size: 15px; color: var(--ink); }
+
+/* the two one-off sentences marked .mono: the front page's memory line and the not-found page */
+p.mono { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; color: var(--ink); }
+
+/* dates on cards, lists, timelines and dedications */
+.roster-card .handle { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; color: var(--ink); }
+.roster-card .handle .acro { color: var(--ink); }
+.archive-list .when {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+.era .years { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; }
+.dedication .dates { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; color: var(--ink); }
+
+/* picture captions, counts on the doors, small print in tables and under list rows */
+.gallery-grid figcaption { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; color: var(--ink); }
+.hall-grid .n {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+.room .hall-grid .n { color: var(--ink); }
+.room .hall-grid .count { font-family: var(--font-serif); font-size: 15px; letter-spacing: 0; color: var(--ink); }
+table.ledger .stripnote { font-size: 15px; color: var(--ink); }
+.archive-list .desc { font-size: 15px; color: var(--ink); }
+
+/* ---- FONT3 SAMPLE, PART TWO: THE LABELS IN GEORGIA TOO ----
+   Goes after part one. Capitals and colours stay; the size goes up a step.
+   The museum's name (the wordmark) is a logo and is left as it is. */
+.mono, .label, .placard-label, .meta .k, nav, .kicker, .crumb,
+.era .visit, .note .flag, .archival-notice .flag, .ai-flag,
+nav.subnav, table.ledger caption, table.ledger thead th, .roster-card dt, .chip,
+.query-examples, .query-chip, .az-row, .gloss-label, .home-search label, .home-search button,
+.room h2, .skip-link, .dedication .for, .dedication .names { font-family: var(--font-serif); }
+
+nav.gallery, .crumb, .kicker, .home-search label, .home-search button, .room h2,
+.query-examples, .az-row, .dedication .for, .skip-link { font-size: 14px; }
+nav.subnav, nav.pager, nav.pager .pager-indicator, nav.pager .pager-random,
+.placard-label, .meta .k, .note .flag, .archival-notice .flag, .era .visit,
+table.ledger caption, table.ledger thead th, .roster-card dt, .chip, .query-chip,
+.gloss-label { font-size: 13px; }
+.kicker { letter-spacing: 0.18em; }
+nav.gallery, .crumb { letter-spacing: 0.07em; }
+/* the menu stays on two rows on a laptop */
+@media (min-width: 561px) { nav.gallery { font-size: 13px; letter-spacing: 0.04em; column-gap: 17px; } }
+/* fixed widths that must stay: held tables and drawings inside a document */
+.document.aligned, .document.prose .mono { font-family: var(--doc-aligned-family); }
+.document.prose .mono { font-size: var(--text-row); }
+@media (max-width: 560px) { .document.prose .mono { font-size: var(--text-xs); } }
+/* BELT AND BRACES, and the one line FONT3's sample did not need. The group rule above puts a
+   bare .mono into Georgia. Inside a served document a .mono span is a held table or a drawing
+   (c999 writes it) and must keep its fixed width WHATEVER the block's own class is -- including
+   the case where the block carries no class at all because the script did not run. Without
+   this line such a span would take the reading font and the column would go ragged. */
+.document .mono { font-family: var(--doc-aligned-family); }
+
+/* ---- PART THREE: THE ONE SHORT LINE, AND THE BOOKKEEPING ONE TAP DOWN (D1098) ----
+   js/theme.js's fourth pass puts both of these into the page when it opens, following the
+   D1098 desk sample's own measurements.
+
+   WITH SCRIPTS OFF NOTHING BELOW MATCHES ANYTHING. Every rule here hangs on html.visit-hold,
+   html.visit-look or an attribute, and all three are set by that pass. A page with no
+   scripts, or with the pass switched off, shows the long notice and the whole provenance
+   block exactly as they are served. That is why the hold below is hung on a class this code
+   sets and NOT on `@media (scripting: enabled)`, which would hide the notice even when the
+   pass is not running and leave a reader with nothing in its place. */
+
+/* THE HOLD -- why the page does not jump.
+   theme.js is a plain <script> in the <head>, so the pass sets html.visit-hold before one
+   byte of the body is parsed. From the FIRST PAINT the notice is therefore invisible and
+   stands at the height the short line will take; the reader never sees the long notice, and
+   nothing moves when the line replaces it. (Before this, the long notice painted and swapped
+   at DOMContentLoaded: a measured shift of CLS 0.069-0.1025 on a phone.)
+   font-size:0 so the long words inside cannot make the held box taller than the hold. */
+html.visit-hold .archival-notice {
+  visibility: hidden;
+  height: var(--visit-line-h);
+  min-height: 0;
+  overflow: hidden;
+  font-size: 0;
+  line-height: 0;
+  border: 0;
+  padding: 0;
+  margin: 0 0 16px;
+}
+/* once the pass has run, the two blocks it replaced stay out of sight -- by attribute, so
+   the look never depends on an inline style, and so unfold() only has to drop the attribute. */
+.archival-notice[data-visit-folded],
+dl.provenance[data-visit-held] { display: none; }
+
+/* The height the hold keeps, and the floor under the line, are ONE number: keeping them
+   equal is what makes the swap cost nothing. MEASURED, not guessed, on the lane's twelve
+   document pages at both widths: the line needs 26px (one row) or 52px (two), and never
+   more than two rows even with a count of 99 in it. So 52px. Below 360px a third row can
+   be needed, and there the hold is 78px. */
+:root { --visit-line-h: 52px; }                      /* two rows at 16px/1.6 */
+@media (max-width: 360px) { :root { --visit-line-h: 78px; } }   /* three, on a narrow phone */
+
+.visit-line {
+  font-size: var(--text-row);
+  margin: 0 0 16px;
+  min-height: var(--visit-line-h);
+}
+/* the words, and the brass rule beside THEM: the rule hugs the text rather than running the
+   full held height, so the slack under a one-line sentence reads as plain space. */
+.visit-line-i {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  line-height: 1.6;
+  color: var(--ink);
+  border-left: 3px solid var(--brass);
+  padding-left: 14px;
+  max-width: 68ch;
+}
+
+.about {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin-top: 20px;
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  color: var(--ink);
+}
+/* the fold reads like the wing page's own folded sections (hook c643): the browser's marker
+   is hidden and a brass one turns in its place. */
+.about > summary {
+  cursor: pointer;
+  list-style: none;
+  color: var(--brass);
+  font-weight: 600;
+}
+.about > summary::-webkit-details-marker { display: none; }
+.about > summary::before {
+  content: "\25B8";
+  content: "\25B8" / "";
+  display: inline-block;
+  width: 1em;
+  color: var(--brass);
+  font-size: 0.8em;
+}
+.about[open] > summary::before { transform: rotate(90deg); }
+.about > summary:hover { color: var(--ink); }
+.about dl { margin: 10px 0 0; }
+.about dt { font-weight: 600; margin-top: 10px; color: var(--ink); }
+.about dd { margin: 0; overflow-wrap: anywhere; }
+
+/* ON PAPER THE FOLD IS OPEN. A reader who prints a page gets every word of the bookkeeping,
+   whatever state the fold was in on the screen, because a closed <details> prints nothing. */
+@media print {
+  .about > :not(summary) { display: block !important; }
+  .about > summary::before { content: ""; content: "" / ""; }
+}
+/* <<<<< hook c1004 END <<<<< */
+/* >>>>> hook c1006 BEGIN -- what the museum says a wing is >>>>> */
+
+/* ====================================================================
+   WHAT THE MUSEUM SAYS A WING IS (hook c1006, 2026-12-28)
+   D1096, the Janitor, "a: yes, those words": the paragraph goes on the front page right under the first
+   sentence, and at the top of the Wings page.
+
+   ONE CLASS, AND ONLY BECAUSE OF THE DESCRIBE PASS. On the Wings page the paragraph is an ordinary
+   .lede and needs nothing here. On the FRONT page it cannot be a .lede: stamp-chrome.mjs --describe
+   (hook c434) computes that page's <meta name="description"> from the h1 plus the FIRST element whose
+   class holds "lede", and the front page's description is to stay exactly as it reads today. Asked of
+   the live module rather than of its source: class="lede", "lede wing-words" and "wing-words lede" are
+   all taken by the pass; only a class with no "lede" in it is passed over. So the paragraph carries
+   .wing-words, which is .lede in every other respect -- these two rules are copies of .lede (line 244)
+   and .hero .lede (line 894) and nothing more. Nothing above this line is edited and the ?v= is not
+   bumped: an addition at the end needs none.
+   ==================================================================== */
+
+.wing-words {
+  font-size: var(--text-lg);
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+.hero .wing-words {
+  max-width: 56ch;
+  margin: 0 auto var(--space-2);
+}
+
+/* <<<<< hook c1006 END <<<<< */
+/* >>>>> hook c1002 BEGIN -- the links that land on the exact match >>>>> */
+/* A LINK THAT LANDS ON THE EXACT MATCH (lane JUMPBUILD1; the Janitor's D1085, 28 December:
+   "yes, put them on, without the winners").  Additive; the ?v= is not bumped by these rules
+   alone.  Nothing here changes a served word, and with the anchors absent nothing applies.
+
+   THE MARK IS DRAWN BESIDE THE LINE, NEVER AROUND IT.  A served document is white-space:
+   pre-wrap with no element inside it, so the anchor is an EMPTY span at the head of the
+   line -- it holds no text node, which is why hook c999 can still wrap a table or a drawing
+   that line stands in (a span WRAPPING the line cuts c999's range and sends the whole block
+   back to the typewriter).  The mark is therefore ::before and ::after on an empty box:
+   a brass rule in the left margin and a wash that fades out across the line.  A <p>-wrapped
+   document needs no new element at all: its own <p> takes the id and the same mark. */
+
+/* 1. clear of the masthead, whichever of the two the reader lands on */
+.document [id] { scroll-margin-top: 5rem; }
+
+/* 2. the mark on a <p>-wrapped document: the paragraph's own box */
+.document p[id]:target {
+  box-shadow: -3px 0 0 var(--brass);
+  background: linear-gradient(90deg, rgba(200, 162, 75, 0.07), rgba(200, 162, 75, 0) 60%);
+}
+
+/* 3. the mark on a pre-wrap document: drawn against the empty anchor, so the line itself is
+   not wrapped in anything.  Both boxes are inert and neither moves a sign: no width, no
+   height in the flow, out of the way of a pointer and of a reader's own selection. */
+.document span.ln { position: relative; }
+.document span.ln::before,
+.document span.ln::after { content: none; }
+.document span.ln:target::before,
+.document span.ln:target::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+.document span.ln:target::before {        /* the brass rule in the left margin */
+  left: -0.85rem; top: 0.1em;
+  width: 3px; height: 1.25em;
+  background: var(--brass);
+}
+.document span.ln:target::after {         /* and the wash across the line's own first row */
+  /* NO max-width HERE. It was 100%, which resolves against this span's own box -- and the
+     anchor is an EMPTY span of no width, so the wash was 0 px wide and never showed at all
+     (JUMPBUILD1V saw it in the pictures). The width is held in rem and the document's own
+     box clips it. */
+  left: -0.35rem; top: -0.12em;
+  width: 26rem;
+  height: 1.5em;
+  background: linear-gradient(90deg, rgba(200, 162, 75, 0.09), rgba(200, 162, 75, 0) 70%);
+}
+/* AN ANCHOR INSIDE A HELD STRETCH (measured: 5 of 539, and 4 of them on one CSWA page).
+   Hook c999's .mono box is overflow-x:auto, which clips an absolutely positioned child, so
+   a mark in the left margin would be cut away there.  Inside such a stretch the brass rule
+   stands ON the line's first sign instead, where nothing clips it, and the wash is dropped:
+   a table's own columns are not washed over. */
+.document .mono span.ln:target::before { left: 0; }
+.document .mono span.ln:target::after { content: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .document span.ln:target::before,
+  .document span.ln:target::after,
+  .document p[id]:target { transition: opacity 0.35s, background 0.35s, box-shadow 0.35s; }
+}
+
+/* 4. THE NIGHT'S MATCHES, above the document.  THE LIST IS READ, so it is set in the
+   READING font -- the token hook c999 gives the documents themselves -- and never in the
+   typewriter, which the Janitor finds very hard on the eyes (D1094, and the coordinator's
+   first wish, 28 December).  The fallback is style.css's own serif token, so the list
+   reads even with hook c999 absent. */
+.card-jumps {
+  margin: var(--space-4) 0 var(--space-2);
+  font-family: var(--doc-prose-family, var(--font-serif));
+  font-size: var(--text-base);
+  line-height: 1.62;
+}
+.card-jumps ol {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 1px;
+}
+.card-jumps li { color: var(--ink-soft); }
+.card-jumps li::before {
+  content: counter(list-item) ".";
+  color: var(--brass-dim); margin-right: 0.5em;
+  font-family: var(--font-mono); font-size: var(--text-label);
+}
+.card-jumps a { border-bottom-color: var(--line-2); }
+/* the stipulation after a PLAIN DASH, smaller (the second wish).  The spaces are written
+   into the mark itself: a leading space in generated content is collapsed away. */
+.card-jumps .jump-stip { color: var(--brass-dim); font-size: var(--text-sm); }
+.card-jumps .jump-stip::before { content: "\00a0\2014\00a0"; }
+
+/* THE FOLD (the third wish): on a phone a card of more than eight matches stands as one
+   line until it is asked for -- the fixer writes `open` only up to eight, so the fold is
+   markup and needs no script.  On a wider screen the list is always open and its summary
+   is not shown; where ::details-content is not understood, the summary simply stays and
+   the reader opens it himself -- nothing is ever hidden with no way in. */
+.card-jumps > summary {
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--brass-dim);
+  margin-bottom: var(--space-2);
+}
+.card-jumps > summary:hover { color: var(--brass); }
+@media (min-width: 561px) {
+  @supports selector(::details-content) {
+    .card-jumps > summary { display: none; }
+    .card-jumps::details-content { content-visibility: visible; block-size: auto; }
+  }
+}
+/* <<<<< hook c1002 END <<<<< */

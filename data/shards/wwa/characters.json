@@ -62,7 +62,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Brawler / Technician",
-    "weight": "312lb"
+    "weight": "312lb",
+    "entrance_music": {
+     "verbatim": "‘Mysterons’ by Portishead"
+    }
    }
   ],
   "type": "character"
@@ -551,7 +554,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Technical/martial artist",
-    "weight": "218lbs."
+    "weight": "218lbs.",
+    "entrance_music": {
+     "verbatim": "\"Holding Out For a Hero\" by Emery"
+    }
    }
   ],
   "type": "character"
@@ -827,7 +833,16 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Power/Brawler/Hardcore",
-    "weight": "284lbs"
+    "weight": "284lbs",
+    "entrance_music": {
+     "verbatim": "“Psychosocial” by Slipknot"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Destroy Everything” by Hatebreed",
+      "first_page": "/promotions/wwa/archive/wwa-underground-2010-08-27.html"
+     }
+    ]
    },
    {
     "promotion": "gcw-gcwonline-2001",
@@ -956,6 +971,20 @@
       "artist": "Biohazard"
      }
     ]
+   },
+   {
+    "promotion": "wwa",
+    "first_seen": "2011-01-21",
+    "last_seen": "2011-01-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "grade": "primary-source",
+    "source": "/promotions/wwa/archive/wwa-underground-2011-01-21.html",
+    "entrance_music": {
+     "verbatim": "“Oh Fortuna”"
+    }
    }
   ],
   "type": "character"
@@ -1532,6 +1561,34 @@
      "wrestler"
     ],
     "source": "Cross-wing evidence: no FWA document of its own survives naming him; attested by his own later WWA bio page (bios/eddievandorn.htm, captured 2002-06-06), which credits an FWA run — the page uses \"FFWA\" and \"FWA\" interchangeably for the same promotion — as \"Eddie's biggest claim to fame,\" naming Buck Floyd by his FWA billing \"The Hustler\" as the promotion he had \"gained notoriety in.\""
+   },
+   {
+    "promotion": "wwa",
+    "first_seen": "2010-03-27",
+    "last_seen": "2010-09-12",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "grade": "primary-source",
+    "source": "/promotions/wwa/archive/wwa-underground-march-27-2010-episode-110-2010-03-27.html; /promotions/wwa/archive/wwa-underground-april-3-2010-episode-111-2010-04-03.html; /promotions/wwa/archive/wwa-underground-2010-05-01.html; /promotions/wwa/archive/wwa-underground-2010-08-27.html; /promotions/wwa/archive/wwa-meltdown-2010-09-12.html",
+    "entrance_music": {
+     "verbatim": "“Another Brick in the Wall, Part II”"
+    }
+   },
+   {
+    "promotion": "wwa",
+    "first_seen": "2011-01-21",
+    "last_seen": "2011-01-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "grade": "primary-source",
+    "source": "/promotions/wwa/archive/wwa-underground-2011-01-21.html",
+    "entrance_music": {
+     "verbatim": "\"Another Brick in the Wall Part 2 \" by Pink Floyd"
+    }
    }
   ],
   "type": "character"
@@ -1970,7 +2027,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Technical Cheater",
-    "weight": "232"
+    "weight": "232",
+    "entrance_music": {
+     "verbatim": "“Head in a Hole” by NiN"
+    }
    }
   ],
   "type": "character"
@@ -2196,7 +2256,16 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Technical & Daredevil",
-    "weight": "246 lbs."
+    "weight": "246 lbs.",
+    "entrance_music": {
+     "verbatim": "Rob Zombie's \"I Feel So Numb\""
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Must Kill\" by Cavalera Conspiracy",
+      "first_page": "/promotions/wwa/archive/wwa-underground-january-15-2010-episode-101-2010-01-15.html"
+     }
+    ]
    },
    {
     "promotion": "ptc",
@@ -2247,7 +2316,30 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture)",
     "style": "Extreme/Aerial/Technical",
-    "weight": "205lbs"
+    "weight": "205lbs",
+    "entrance_music": {
+     "verbatim": "\"Tip The Scales\" by Rise Against"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Just Like You” by Three Days Grace",
+      "first_page": "/promotions/wwa/archive/wwa-meltdown-2010-09-12.html"
+     }
+    ]
+   },
+   {
+    "promotion": "wwa",
+    "first_seen": "2011-01-21",
+    "last_seen": "2011-01-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "grade": "primary-source",
+    "source": "/promotions/wwa/archive/wwa-underground-2011-01-21.html",
+    "entrance_music": {
+     "verbatim": "\"Tip The Scales\" by Rise Against"
+    }
    }
   ],
   "type": "character"
@@ -2365,7 +2457,28 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture)",
     "style": "Hybrid",
-    "weight": "275"
+    "weight": "275",
+    "entrance_music": {
+     "verbatim": "Coheed and Cambria's \"Welcome Home\""
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Sirius/Eye In the Sky\" by the Alan Parsons Project",
+      "first_page": "/promotions/wwa/archive/wwa-underground-january-29-2010-episode-103-2010-01-29.html"
+     },
+     {
+      "verbatim": "\"The Fixer\" by Pearl Jam",
+      "first_page": "/promotions/wwa/archive/wwa-underground-2010-04-24.html"
+     },
+     {
+      "verbatim": "\"Dead Man's Party\" by Oingo Boingo",
+      "first_page": "/promotions/wwa/archive/wwa-underground-2010-08-27.html"
+     },
+     {
+      "verbatim": "\"Iron Man\" by Black Sabbath",
+      "first_page": "/promotions/wwa/archive/wwa-meltdown-2010-09-12.html"
+     }
+    ]
    }
   ],
   "type": "character"
@@ -2624,7 +2737,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Technical wrestler/high flyer",
-    "weight": "227 lbs."
+    "weight": "227 lbs.",
+    "entrance_music": {
+     "verbatim": "\"Hells Bells\" by AC/DC"
+    }
    }
   ],
   "type": "character"
@@ -2812,7 +2928,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "High-flier/risktaker/submissionist",
-    "weight": "215 pounds"
+    "weight": "215 pounds",
+    "entrance_music": {
+     "verbatim": "\"Just A Job To Do\" by Genesis"
+    }
    },
    {
     "promotion": "gcw-gcwonline-2001",
@@ -3698,7 +3817,10 @@
     "roles": [
      "wrestler"
     ],
-    "source": "WWA's own title-history ledger (titles.php) — no dedicated bio page survives for this wrestler"
+    "source": "WWA's own title-history ledger (titles.php) — no dedicated bio page survives for this wrestler",
+    "entrance_music": {
+     "verbatim": "\"Paint it Black\" by The Rolling Stones"
+    }
    }
   ],
   "type": "character"
@@ -3947,7 +4069,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "MMA-based pro-wrestling",
-    "weight": "265lbs"
+    "weight": "265lbs",
+    "entrance_music": {
+     "verbatim": "\"Meet the Monster\" by Five Finger Death Punch"
+    }
    }
   ],
   "type": "character"
@@ -4327,7 +4452,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Submissionist",
-    "weight": "215 lbs."
+    "weight": "215 lbs.",
+    "entrance_music": {
+     "verbatim": "\"Who Are You?\" by The Who"
+    }
    }
   ],
   "type": "character"
@@ -4454,6 +4582,10 @@
       "first_page": "/promotions/wwa/archive/2003-03-30.html",
       "title": "Still Waiting",
       "artist": "Sum 41"
+     },
+     {
+      "verbatim": "\"Savior\" by 30 Seconds to Mars",
+      "first_page": "/promotions/wwa/archive/wwa-underground-february-5-2010-episode-104-2010-02-05.html"
      }
     ]
    },
@@ -4470,6 +4602,20 @@
     "source": "promotions/ptc/archive/new-era-2003-results.html; his own roleplay, promotions/ptc/rp/to-walk-for-glory-gt-rp-1.html",
     "entrance_music": {
      "verbatim": "* \"Forever\" by Kid Rock"
+    }
+   },
+   {
+    "promotion": "wwa",
+    "first_seen": "2011-01-21",
+    "last_seen": "2011-01-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "grade": "primary-source",
+    "source": "/promotions/wwa/archive/wwa-underground-2011-01-21.html",
+    "entrance_music": {
+     "verbatim": "\"Savior\" by 30 Seconds to Mars"
     }
    }
   ],
@@ -4863,7 +5009,24 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture)",
     "style": "Striker/Submission",
-    "weight": "244 lbs."
+    "weight": "244 lbs.",
+    "entrance_music": {
+     "verbatim": "“Coming Undone” by Korn"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Lux Aeterna”",
+      "first_page": "/promotions/wwa/archive/wwa-underground-2010-04-24.html"
+     },
+     {
+      "verbatim": "\"Alpha and Omega\" by Stratovarius",
+      "first_page": "/promotions/wwa/archive/wwa-underground-2010-09-03.html"
+     },
+     {
+      "verbatim": "\"Black Mass\" by Danzig",
+      "first_page": "/promotions/wwa/archive/wwa-meltdown-2010-09-12.html"
+     }
+    ]
    },
    {
     "promotion": "ptc",
@@ -4875,6 +5038,20 @@
     "role": "wrestler - the WWA's entrant in the 2010 Elite Championship tournament",
     "grade": "primary-source",
     "source": "PTC forum, Elite Championship roleplays, post 327451 - accession 0160"
+   },
+   {
+    "promotion": "wwa",
+    "first_seen": "2011-01-21",
+    "last_seen": "2011-01-21",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "grade": "primary-source",
+    "source": "/promotions/wwa/archive/wwa-underground-2011-01-21.html",
+    "entrance_music": {
+     "verbatim": "\"Black Mass\" by Danzig"
+    }
    }
   ],
   "type": "character"
@@ -4991,7 +5168,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Ground attack/submission",
-    "weight": "224"
+    "weight": "224",
+    "entrance_music": {
+     "verbatim": "\"I Want It All\" by Queen"
+    }
    }
   ],
   "type": "character"
@@ -5541,7 +5721,10 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
     "style": "Deranged",
-    "weight": "215"
+    "weight": "215",
+    "entrance_music": {
+     "verbatim": "\"Rivet\" by Praxis"
+    }
    }
   ],
   "type": "character"
@@ -6024,7 +6207,16 @@
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture)",
     "style": "Powerhouse/Submissions",
-    "weight": "355"
+    "weight": "355",
+    "entrance_music": {
+     "verbatim": "\"The Great Southern Trendkill\""
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "\"Blacklist\" by Exodus",
+      "first_page": "/promotions/wwa/archive/wwa-meltdown-2010-09-12.html"
+     }
+    ]
    },
    {
     "promotion": "sccw-2005",
@@ -6423,7 +6615,10 @@
      "wrestler"
     ],
     "source": "WWA's own wrestler bio page (bio.php, 2010-era eW Locker Room capture unless noted)",
-    "weight": "350"
+    "weight": "350",
+    "entrance_music": {
+     "verbatim": "Slayer's \"Raining Blood\""
+    }
    }
   ],
   "type": "character"
@@ -16876,6 +17071,16 @@
     "birth_date": "5/30/1974",
     "catchphrases": [
      "When they are new i just show them new ways to bleed!"
+    ],
+    "entrance_music_later": [
+     {
+      "verbatim": "Stillborn by Black Label Society",
+      "first_page": "/promotions/wwa/archive/2008-10-20.html"
+     },
+     {
+      "verbatim": "Dimmu Borgir - The Serpentine Offering",
+      "first_page": "/promotions/wwa/archive/wwa-underground-2010-08-27.html"
+     }
     ]
    },
    {
@@ -24674,6 +24879,19 @@
      "wrestler"
     ],
     "source": "promotions/wwa/archive/1999-09-05.html"
+   },
+   {
+    "promotion": "fwf-fans-1998",
+    "first_seen": "1999-07-25",
+    "last_seen": "1999-10-10",
+    "source": "/promotions/fwf-fans-1998/archive/fwf-fans-1998-up-all-night-out-of-control-1999-07-25.html; /promotions/fwf-fans-1998/archive/fwf-fans-1998-insurrection-1999-10-10.html",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "entrance_music": {
+     "verbatim": "'Counterfeit'"
+    }
    }
   ],
   "notes": null,

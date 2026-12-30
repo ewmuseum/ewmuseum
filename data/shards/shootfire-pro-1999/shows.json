@@ -62,6 +62,12 @@
     "stipulation": "Eight-man free-for-all for the vacant SPW Heavyweight Championship",
     "note": "Recapped, not narrated live, in the federation's own late-1999 update bulletin; no fall order survives."
    }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/shootfire-pro-1999/rp/shootfire-bob-muretic-interview-2000-03-09.html",
+    "note": "A backstage interview with Bob Muretic after the night, posted 9 March 2000."
+   }
   ]
  },
  {
@@ -3379,7 +3385,8 @@
     "kind": "angle"
    }
   ],
-  "notes": "The first MacMillian Cup: a twenty-four man tournament decided by three judges, no pinfalls and no tap-outs, in a Thunderdome Steel Cage, for the SPW Heavyweight Championship thrown down at the previous week's card. The broadcast opens at the second round; first-round results are told in a highlight package and bracket, and the show ends with a three-way elimination final won by Adam Cage."
+  "notes": "The first MacMillian Cup: a twenty-four man tournament decided by three judges, no pinfalls and no tap-outs, in a Thunderdome Steel Cage, for the SPW Heavyweight Championship thrown down at the previous week's card. The broadcast opens at the second round; first-round results are told in a highlight package and bracket, and the show ends with a three-way elimination final won by Adam Cage.",
+  "venue_id": "dallas-sportatorium"
  },
  {
   "id": "shootfire-pro-1999-conquest-halloween-scream-2009-12-07",
@@ -4406,7 +4413,8 @@
    }
   ],
   "notes": "Conquest of Shootfire Championship Wrestling under its new owners, from the Veteran's Memorial Arena in Jacksonville, Florida, served here in both its parts. Lightning Jake McCarey kept the Universal Championship against The Reaper in the main event.",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "jacksonville-veterans-memorial-arena"
  },
  {
   "id": "shootfire-pro-1999-conquest-2004-01",
@@ -4456,6 +4464,30 @@
    }
   ],
   "notes": "Conquest from the Joe Louis Arena in Detroit. The first part is served and the rest of the broadcast is not served.",
-  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured.",
+  "venue_id": "joe-louis-arena"
+ },
+ {
+  "id": "shootfire-pro-1999-newf-slamdance-1999",
+  "type": "show",
+  "name": "NEWF Slamdance",
+  "promotion": "shootfire-pro-1999",
+  "page": "/promotions/shootfire-pro-1999/archive/newf-slamdance-first-card-1999-09-19.html",
+  "collection": "0148",
+  "date": {
+   "date": "1999-09",
+   "precision": "circa",
+   "source": "The posting of 19 September 1999 carries it as a card already held by a federation about a month old; no day is printed."
+  },
+  "venue": "NEWF Arena",
+  "city": "San Francisco, CA",
+  "evidence": [
+   {
+    "source": "/promotions/shootfire-pro-1999/archive/newf-slamdance-first-card-1999-09-19.html",
+    "note": "The federation's own script, served in full."
+   }
+  ],
+  "notes": "The first card under the NEWF name. Reginald Worthington-Smythe beat Rudy Marks by pinfall, Havoc and Enigma went to a no contest, and Vile Vince Viper beat Andy Simmons for the NEWF World Title in a barbed wire ropes match.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
  }
 ]

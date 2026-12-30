@@ -498,6 +498,27 @@ rh_redact() {   # $1 = a log carrying PRIVACY-FAIL lines; prints the total occur
 rh_wsig() { if [ "$tg" = 1 ]; then rh_py waitsig "$TGT"; else rh_py waitsig; fi; }
 rh_wait() {
   local w0 w t0 now moved left
+  # ---- lane KSTAND1 (2026-12-29): DO NOT WAIT SIX HOURS FOR A ROW NOBODY CAN FILE ----------------
+  # THE FAULT, measured on the two landings that waited. This driver holds the cycle lock for its
+  # whole life -- or runs under a cycle that holds it -- and then waits up to $WAIT_MAX s (21,600:
+  # six hours) for the privacy LEDGER, among other inputs, to change. But
+  # tools/coordinator-2026-09-03/ledger-allow.py takes that same lock before it writes a row, waits
+  # 30 s and refuses with exit 8, having written nothing. So while the lock is held NO ledger row can
+  # be filed, by anybody, for the whole six hours: the one input this wait is for is locked out by
+  # the very run that started it. cycle1063.out and cycle1066.out each show the wait beginning on
+  # attempt 2, and neither log ever carries an "input changed after ...s of waiting" line.
+  # THE RULE: a run that does not itself hold the cycle lock does not wait. It logs one line and
+  # takes the identical-stop road at once -- the run ends, the receipt goes in at lock 0, and the
+  # next landing carries it. Returning 1 is exactly that road: the caller writes
+  # verdict=identical-stop and exits 1, which is what it already does when a wait times out.
+  # WHERE THE WAIT STILL WORKS, UNCHANGED: a run that took the lock ITSELF (ops_cycle_lock_take's own
+  # fd 203 -- a hand run on a label, with no cycle above it) can let go of nothing, but a row CAN be
+  # filed the moment it finishes, and other weighed inputs -- this branch's fragment, scripts, the
+  # registries, the named files -- move whether the lock is held or not. Such a run waits as today.
+  if [ -z "$(readlink "/proc/$$/fd/203" 2>/dev/null)" ]; then
+    ops_say "red-handler $LABEL: NOT WAITING (lane KSTAND1) — $OPS_CYCLE_LOCK is held above this run, so ledger-allow.py refuses every row for as long as this wait would last: no receipt can reach the ledger and the wait could only ever end at its ${WAIT_MAX}s ceiling. Stopping now instead; file the receipt at lock 0 and the next landing carries it"
+    return 1
+  fi
   left=$((WAIT_MAX - WAITED)); [ "$left" -gt 0 ] || return 1
   w0=$(rh_wsig); [ -n "$w0" ] || return 1
   { echo "kind=$KIND"; echo "step=$step"; echo "fp=$fp"; echo "sig=$sig"; echo "verdict=waiting"; echo "at=$(date -u +%FT%TZ)"; } > "$RH_STATE"

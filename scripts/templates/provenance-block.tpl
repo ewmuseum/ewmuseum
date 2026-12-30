@@ -185,6 +185,15 @@
 <!-- hook c288 (GAVELS 2026-10-11, D542 "say it"): withheld real names the page now serves as first name and last initial,
      counted from the page's own <span class="name-shortened"> spans; rendered after the Redactions row, only when there
      is at least one. The full names stay withheld. -->
+<!-- hook c1003 (lane SRCLINK1, 2026-12-28; the coordinator's ruling, GAVELS D1020): a contact detail
+     withheld in place -- the part of a message id before the at-sign, where that reads like a mail
+     address -- counted from the page's own <span class="redacted" data-withheld="contact"> spans and
+     rendered after the Redactions row, only when there is at least one.  Counted HERE and not again as a
+     redaction.  The detail itself stays withheld; the host and the rest of the id stand. -->
+<!-- ROW:contact-withheld -->
+  <dt>Contact details</dt><dd>{{CCOUNT}} contact detail{{CS}} withheld, marked in place</dd>
+<!-- /ROW:contact-withheld -->
+
 <!-- ROW:names-shortened -->
   <dt>Names</dt><dd>{{NCOUNT}} real name{{NS}} shortened to first name and last initial</dd>
 <!-- /ROW:names-shortened -->

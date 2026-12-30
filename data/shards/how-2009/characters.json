@@ -52,14 +52,14 @@
   "tenures": [
    {
     "promotion": "how-2009",
-    "first_seen": "2009-04-09",
+    "first_seen": "2009-03-16",
     "last_seen": "2010-12-26",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: a member of The Best Alliance on the card of 9 April 2009, who won the first weekly HOFC competition on 26 December 2010",
-    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/bio-jatt-starr.html",
+    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/bio-jatt-starr.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the PTC preview (the Best Alliance, the Stable title match) and the HOFC history (the Week 1 HOFC Competition).",
     "entrance_music": {
      "verbatim": "‘Indestructible’ by Disturbed",
@@ -155,14 +155,14 @@
   "tenures": [
    {
     "promotion": "how-2009",
-    "first_seen": "2009-04-09",
+    "first_seen": "2009-03-16",
     "last_seen": "2024-05-17",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: a Stable champion in 2009 with Silver Cyanide; TV Champion from 5 May 2011; HOTv Champion from 19 August 2023, again from 8 October 2023",
-    "source": "promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-rhys-townsend.html",
+    "source": "promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-rhys-townsend.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html; promotions/how-2009/archive/refueled-iii-results-2019-05.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html",
     "note": "Named on the PTC preview (the Stable title), the TV history (his reign and defences of 2011) and the HOTv history (two reigns, defences to 17 May 2024).",
     "entrance_music": {
      "verbatim": "“Live Your Life” by T.I.",
@@ -171,10 +171,22 @@
     },
     "entrance_music_later": [
      {
+      "verbatim": "Ladies and Gentlemen by Saliva",
+      "first_page": "/promotions/how-2009/archive/march-to-glory-2009-03-16.html"
+     },
+     {
       "verbatim": "“Praise” by Sevendust",
       "first_page": "/promotions/how-2009/archive/tnt-march-31-2011.html",
       "title": "Praise",
       "artist": "Sevendust"
+     },
+     {
+      "verbatim": "“Comfortably Numb” by Pink Floyd",
+      "first_page": "/promotions/how-2009/archive/refueled-iii-results-2019-05.html"
+     },
+     {
+      "verbatim": "Dirt Deeds Done Dirt Cheap by AC/DC",
+      "first_page": "/promotions/how-2009/archive/refueled-v-results-2019-06-28.html"
      }
     ]
    }
@@ -298,7 +310,10 @@
   "type": "character",
   "name": "Jace Parker Davidson",
   "aka": [
-   "Jace Davidson"
+   "Jace Davidson",
+   "Jason P. Davidson",
+   "JPD",
+   "The King of Everything"
   ],
   "tenures": [
    {
@@ -310,12 +325,34 @@
      "wrestler"
     ],
     "role": "wrestler: four-time TV Champion (2011 and 2012); the second HOTv Champion, from 17 July 2021",
-    "source": "promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-jace-parker-davidson.html",
+    "source": "promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-jace-parker-davidson.html; promotions/how-2009/archive/june-14th-2016-war-games-2016-end-of-an-era.html",
     "note": "Named on the TV history (the page's list calls him Jace Davidson) and the HOTv history (his reign and the ICONIC Gauntlet of 30 December 2023).",
     "entrance_music": {
      "verbatim": "King of Everything by the Anarchy Club",
      "title": "King of Everything",
      "artist": "the Anarchy Club"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Hail to the King”",
+      "first_page": "/promotions/how-2009/archive/june-14th-2016-war-games-2016-end-of-an-era.html"
+     }
+    ]
+   },
+   {
+    "promotion": "4cw",
+    "first_seen": "2016-09-21",
+    "last_seen": "2016-10-26",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler; 4CW Extreme Television Champion across both cards",
+    "source": "promotions/4cw/archive/4cw-adrenaline-e53-084-2016-09-21.html",
+    "entrance_music": {
+     "verbatim": "“Hail To The King” by Avenged Sevenfold",
+     "title": "Hail To The King",
+     "artist": "Avenged Sevenfold"
     }
    }
   ],
@@ -331,8 +368,7 @@
     "awards": 0,
     "relationships": 0
    }
-  },
-  "identity": []
+  }
  },
  {
   "id": "david-black-how-2009",
@@ -451,7 +487,7 @@
      "wrestler"
     ],
     "role": "wrestler: HOTv Champion for 7 days from 2 October 2021; a regular opponent on the title pages from 2011 to 2024",
-    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-bobbinette-carey.html; promotions/how-2009/archive/bio-brian-hollywood.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-alex-redding.html; promotions/how-2009/archive/bio-stronk-godson.html",
+    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-bobbinette-carey.html; promotions/how-2009/archive/bio-brian-hollywood.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-alex-redding.html; promotions/how-2009/archive/bio-stronk-godson.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html",
     "note": "Named on the TV history (a triple threat of 28 July 2011), the HOFC history (Refueled XII, 2019 to 2021 defences) and the HOTv history (his reign and many defences against him).",
     "entrance_music": {
      "verbatim": "“Stronger on your Own” by Disturbed",
@@ -464,6 +500,10 @@
       "first_page": "/promotions/how-2009/archive/tnt-march-31-2011.html",
       "title": "Perfect Insanity",
       "artist": "Disturbed"
+     },
+     {
+      "verbatim": "“Catalyst” by Linkin Park",
+      "first_page": "/promotions/how-2009/archive/refueled-viii-results-2019-08-16.html"
      }
     ]
    }
@@ -537,6 +577,21 @@
   "type": "character",
   "name": "Dan Ryan",
   "tenures": [
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-05",
+    "last_seen": "2019-12-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "He wrestles on High Octane's shows from May to December 2019, entering to the song those pages print.",
+    "source": "promotions/how-2009/archive/refueled-ii-results-2019-05.html; promotions/how-2009/archive/refueled-iii-results-2019-05.html; promotions/how-2009/archive/refueled-iv-results-2019-06-14.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html; promotions/how-2009/archive/refueled-vi-results-2019-07-12.html; promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html; promotions/how-2009/archive/2-chaos-results-2019-09-13.html; promotions/how-2009/archive/4-chaos-results-2019-10-26.html; promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html; promotions/how-2009/archive/refueled-ix-2019-11-22.html; promotions/how-2009/archive/refueled-xi-2019-12-20.html",
+    "entrance_music": {
+     "verbatim": "“Zero” by the Smashing Pumpkins"
+    }
+   },
    {
     "promotion": "how-2009",
     "first_seen": "2021-03-13",
@@ -629,7 +684,7 @@
   "tenures": [
    {
     "promotion": "how-2009",
-    "first_seen": "2009-04-09",
+    "first_seen": "2009-03-16",
     "last_seen": "2021-08-28",
     "grade": "primary-source",
     "roles": [
@@ -637,7 +692,7 @@
      "wrestler"
     ],
     "role": "owner: the GOD of HOW, who deactivates and reactivates the HOFC title on screen",
-    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/staff-lee-best.html; promotions/how-2009/archive/bio-mike-best.html; promotions/how-2009/archive/bio-jace-parker-davidson.html; promotions/how-2009/archive/bio-rhys-townsend.html; promotions/how-2009/archive/bio-steve-solex.html",
+    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/staff-lee-best.html; promotions/how-2009/archive/bio-mike-best.html; promotions/how-2009/archive/bio-jace-parker-davidson.html; promotions/how-2009/archive/bio-rhys-townsend.html; promotions/how-2009/archive/bio-steve-solex.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the PTC preview of 9 April 2009, the HOFC history (the deactivation, reactivation, the DeNucci Cup announcement, the Bottomline bout) and his own staff page.",
     "entrance_music": {
      "verbatim": "“Undead” by the Hollywood Undead",
@@ -678,14 +733,14 @@
   "tenures": [
    {
     "promotion": "how-2009",
-    "first_seen": "2009-04-09",
+    "first_seen": "2009-03-16",
     "last_seen": "2012-06-01",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: the heel billed as the Minister, Maximillian Wilhelm Kael, a known associate of Lee Best",
-    "source": "promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/bio-max-kael.html",
+    "source": "promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/bio-max-kael.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the PTC preview, the TV history (the loss of 1 June 2012) and his bio (the page is headed The Minister and calls the Minister Max's gimmick).",
     "entrance_music": {
      "verbatim": "“Debts to Pay” by JT Music",
@@ -698,6 +753,31 @@
       "first_page": "/promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html",
       "title": "Puritania",
       "artist": "Dimmu Borgir"
+     }
+    ]
+   },
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-04",
+    "last_seen": "2019-12-20",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "He wrestles on High Octane's shows from April to December 2019, entering to the songs those pages print.",
+    "source": "promotions/how-2009/archive/refueled-one-results-2019-04.html; promotions/how-2009/archive/refueled-ii-results-2019-05.html; promotions/how-2009/archive/refueled-iii-results-2019-05.html; promotions/how-2009/archive/refueled-iv-results-2019-06-14.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html; promotions/how-2009/archive/refueled-vi-results-2019-07-12.html; promotions/how-2009/archive/refueled-vii-results-2019-07-19.html; promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html; promotions/how-2009/archive/3-chaos-results-2019-09.html; promotions/how-2009/archive/4-chaos-results-2019-10-26.html; promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html; promotions/how-2009/archive/refueled-ix-2019-11-22.html; promotions/how-2009/archive/refueled-xi-2019-12-20.html",
+    "entrance_music": {
+     "verbatim": "“Witch Doctor” by De Staat"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“The Funerals/Jen’s Journey” by Trevor Jones",
+      "first_page": "/promotions/how-2009/archive/refueled-v-results-2019-06-28.html"
+     },
+     {
+      "verbatim": "the North Korean national anthem",
+      "first_page": "/promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html"
      }
     ]
    }
@@ -731,7 +811,7 @@
      "wrestler"
     ],
     "role": "wrestler: a challenger on the HOFC, TV and HOTv histories",
-    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-stronk-godson.html",
+    "source": "promotions/how-2009/archive/hofc-championship.html; promotions/how-2009/archive/tv-championship.html; promotions/how-2009/archive/hotv-championship.html; promotions/how-2009/archive/bio-arthur-pleasant.html; promotions/how-2009/archive/bio-stronk-godson.html; promotions/how-2009/archive/refueled-one-results-2019-04.html",
     "note": "Named on the HOFC, TV and HOTv histories (seven defeats; no reign).",
     "entrance_music": {
      "verbatim": "“Name of the Game”",
@@ -749,6 +829,10 @@
       "first_page": "/promotions/how-2009/archive/june-16th-2014-war-games-2014-the-battle-for-ownership-of-how.html",
       "title": "Revolution Is My Name",
       "artist": "Pantera"
+     },
+     {
+      "verbatim": "Wolf Totem by The Hu",
+      "first_page": "/promotions/how-2009/archive/refueled-one-results-2019-04.html"
      }
     ]
    }
@@ -1636,13 +1720,13 @@
    {
     "promotion": "how-2009",
     "first_seen": "2002-12-22",
-    "last_seen": "2009-03-05",
+    "last_seen": "2009-03-16",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: 'The Darkone' Darkwing, billed from Inglewood, California, a Hall of Famer by 2009",
-    "source": "promotions/how-2009/archive/the-first-war-games-2002-12-22.html; promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/bio-jatt-starr.html",
+    "source": "promotions/how-2009/archive/the-first-war-games-2002-12-22.html; promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/bio-jatt-starr.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the HOW show pages of 22 December 2002, 19 February 2009, 26 February 2009, 5 March 2009 and on the served page bio-jatt-starr.html.",
     "entrance_music": {
      "verbatim": "‘The Animal Ive Become’ by Three Days Grace",
@@ -1677,13 +1761,13 @@
    {
     "promotion": "how-2009",
     "first_seen": "2009-02-19",
-    "last_seen": "2009-03-05",
+    "last_seen": "2009-03-16",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: Crow, the number one contender for the HOW World Title in March 2009",
-    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html",
+    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the HOW show pages of 19 February 2009, 26 February 2009, 5 March 2009 and on the served page thursday-night-turmoil-preview-2009-04-04.html.",
     "entrance_music": {
      "verbatim": "‘Come With Me’ by Puff Daddy",
@@ -1731,13 +1815,13 @@
    {
     "promotion": "how-2009",
     "first_seen": "2009-02-19",
-    "last_seen": "2009-03-05",
+    "last_seen": "2009-03-16",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: Graystone, the HOW World Champion of early 2009",
-    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html",
+    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the HOW show pages of 19 February 2009, 26 February 2009, 5 March 2009.",
     "entrance_music": {
      "verbatim": "‘Hey Foxymophandlemama That’s Me’ by Pearl Jam",
@@ -1881,6 +1965,21 @@
     "role": "wrestler: Silent Witness, a former LSD champion",
     "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html",
     "note": "Named on the HOW show pages of 19 February 2009, 26 February 2009, 5 March 2009."
+   },
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-04",
+    "last_seen": "2019-08-30",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "He wrestles on High Octane's shows from April to August 2019, entering to the song those pages print.",
+    "source": "promotions/how-2009/archive/refueled-one-results-2019-04.html; promotions/how-2009/archive/refueled-ii-results-2019-05.html; promotions/how-2009/archive/refueled-iii-results-2019-05.html; promotions/how-2009/archive/refueled-iv-results-2019-06-14.html; promotions/how-2009/archive/refueled-vi-results-2019-07-12.html; promotions/how-2009/archive/refueled-vii-results-2019-07-19.html; promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html",
+    "entrance_music": {
+     "verbatim": "Right Where I Belong by 3 Doors Down"
+    }
    }
   ],
   "caption": "Silent Witness, in HOW: a former LSD champion, one of the seven men of the 19 February 2009 gauntlet, beaten by Aceldama in 49 seconds on 26 February 2009, and on 5 March 2009 the challenger Scottywood beats in 8:48 to keep the LSD title.",
@@ -1913,18 +2012,39 @@
    {
     "promotion": "how-2009",
     "first_seen": "2009-02-19",
-    "last_seen": "2009-03-05",
+    "last_seen": "2009-03-16",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: 'Marvelous' Mario Maurako, 'Triple M', leader of the Argonauts of Awesome and a Stable champion",
-    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html",
+    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the HOW show pages of 19 February 2009, 26 February 2009, 5 March 2009 and on the served page thursday-night-turmoil-preview-2009-04-04.html.",
     "entrance_music": {
      "verbatim": "“Monster” by Skillet",
      "title": "Monster",
      "artist": "Skillet"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Ego” by Element Eighty",
+      "first_page": "/promotions/how-2009/archive/march-to-glory-2009-03-16.html"
+     }
+    ]
+   },
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-04",
+    "last_seen": "2019-04",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "He wrestles on Refueled One of April 2019, entering to the song that page prints.",
+    "source": "promotions/how-2009/archive/refueled-one-results-2019-04.html",
+    "entrance_music": {
+     "verbatim": "Ego by Element Eighty"
     }
    }
   ],
@@ -1966,13 +2086,13 @@
    {
     "promotion": "how-2009",
     "first_seen": "2009-02-19",
-    "last_seen": "2009-03-05",
+    "last_seen": "2009-03-16",
     "grade": "primary-source",
     "roles": [
      "wrestler"
     ],
     "role": "wrestler: Issac Slade, the 'Prodigal Son' and ICON Champion of 2009",
-    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html",
+    "source": "promotions/how-2009/archive/the-first-ever-turmoil-2009-02-19.html; promotions/how-2009/archive/road-to-mtg2009-turmoil-2009-02-26.html; promotions/how-2009/archive/road-to-mtg09-turmoil-2009-03-05.html; promotions/how-2009/archive/thursday-night-turmoil-preview-2009-04-04.html; promotions/how-2009/archive/march-to-glory-2009-03-16.html",
     "note": "Named on the HOW show pages of 19 February 2009, 26 February 2009, 5 March 2009 and on the served page thursday-night-turmoil-preview-2009-04-04.html.",
     "entrance_music": {
      "verbatim": "“Exploder”",
@@ -3689,6 +3809,27 @@
   "type": "character",
   "name": "Darin Zion",
   "tenures": [
+   {
+    "promotion": "how-2009",
+    "first_seen": "2019-04",
+    "last_seen": "2019-11-22",
+    "grade": "primary-source",
+    "roles": [
+     "wrestler"
+    ],
+    "role": "wrestler",
+    "note": "He wrestles on High Octane's shows from April to November 2019, entering to the songs those pages print.",
+    "source": "promotions/how-2009/archive/refueled-one-results-2019-04.html; promotions/how-2009/archive/refueled-ii-results-2019-05.html; promotions/how-2009/archive/refueled-iii-results-2019-05.html; promotions/how-2009/archive/refueled-iv-results-2019-06-14.html; promotions/how-2009/archive/refueled-v-results-2019-06-28.html; promotions/how-2009/archive/refueled-vi-results-2019-07-12.html; promotions/how-2009/archive/refueled-vii-results-2019-07-19.html; promotions/how-2009/archive/war-games-results-2019-08-03.html; promotions/how-2009/archive/refueled-viii-results-2019-08-16.html; promotions/how-2009/archive/1-friday-night-chaos-2019-08-30.html; promotions/how-2009/archive/2-chaos-results-2019-09-13.html; promotions/how-2009/archive/3-chaos-results-2019-09.html; promotions/how-2009/archive/4-chaos-results-2019-10-26.html; promotions/how-2009/archive/rumble-at-the-rock-9-2019-11-09.html; promotions/how-2009/archive/refueled-ix-2019-11-22.html",
+    "entrance_music": {
+     "verbatim": "“Bow Down” by I Prevail"
+    },
+    "entrance_music_later": [
+     {
+      "verbatim": "“Finish Line” by Skillet",
+      "first_page": "/promotions/how-2009/archive/refueled-ix-2019-11-22.html"
+     }
+    ]
+   },
    {
     "promotion": "how-2009",
     "first_seen": "2021-06-19",

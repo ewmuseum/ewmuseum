@@ -1032,7 +1032,8 @@
    }
   ],
   "notes": "The Sunday show of 18 February 2001 from the Delta Center in Utah, served whole from the promotion's own results page. Six fights are reported with their results, among them a Television Championship that changes hands and two defences of the Asylum Championship on one night, and the show closes with the owner announcing the card of the promotion's next pay-per-view from a red-lit room.",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "delta-center"
  },
  {
   "id": "asylum-2000-sunday-2001-03-04",
@@ -1147,7 +1148,8 @@
    }
   ],
   "notes": "The Sunday show of 15 July 2001 from the Robertson Stadium in Houston, served whole from the promotion's own results page. The show opens with the owner and a fighter booking the card against each other in front of the crowd, and six fights follow with their results, among them the team championships, the first of a best-of-five series for the Extreme Championship and the Asylum Championship in the main event.",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "robertson-stadium-houston"
  },
  {
   "id": "asylum-2000-sunday-2002-02-17",
@@ -1431,7 +1433,8 @@
     "winner_side": 0
    }
   ],
-  "notes": "A pay-per-view of 2 June 2001 from the Key Arena, called by two commentators and served whole from the promotion's own results page. Eight fights are reported, among them the first Women's title match, an unsanctioned car-park brawl, an I Quit match between two brothers that leaves the building and ends with one of them struck by a car, a ladder match for the Asylum Championship and a falls-count-anywhere main event for the number one contendership."
+  "notes": "A pay-per-view of 2 June 2001 from the Key Arena, called by two commentators and served whole from the promotion's own results page. Eight fights are reported, among them the first Women's title match, an unsanctioned car-park brawl, an I Quit match between two brothers that leaves the building and ends with one of them struck by a car, a ladder match for the Asylum Championship and a falls-count-anywhere main event for the number one contendership.",
+  "venue_id": "keyarena"
  },
  {
   "id": "asylum-2000-sunday-2003-08-10",
@@ -1660,7 +1663,8 @@
     "method": "no-decision"
    }
   ],
-  "notes": "A Sunday show of 24 August 2003 from Heinz Field, served whole from the promotion's own results page. Four fights are reported, two of them ending with no decision, and the page runs the week's backstage segments in the build to the promotion's next pay-per-view."
+  "notes": "A Sunday show of 24 August 2003 from Heinz Field, served whole from the promotion's own results page. Four fights are reported, two of them ending with no decision, and the page runs the week's backstage segments in the build to the promotion's next pay-per-view.",
+  "venue_id": "heinz-field-pittsburgh"
  },
  {
   "id": "asylum-2000-sunday-2003-01-05",
@@ -1875,7 +1879,8 @@
     "winner_side": 0
    }
   ],
-  "notes": "A Sunday show of 5 January 2003 from the National Car Rental Center, the promotion's first after the invasion storyline that had taken it off the air, served whole from its own results page. Ten fights are reported: six rounds of a rock-paper-scissors challenge between two brothers, a fight that ends with no decision, a team title change, a fight between a man and a woman, and a title defence that ends with the champion dismantling a debutant's arm."
+  "notes": "A Sunday show of 5 January 2003 from the National Car Rental Center, the promotion's first after the invasion storyline that had taken it off the air, served whole from its own results page. Ten fights are reported: six rounds of a rock-paper-scissors challenge between two brothers, a fight that ends with no decision, a team title change, a fight between a man and a woman, and a title defence that ends with the champion dismantling a debutant's arm.",
+  "venue_id": "national-car-rental-center"
  },
  {
   "id": "asylum-2000-sunday-2003-11-09",
@@ -1969,5 +1974,74 @@
   ],
   "notes": "A Sunday show of 9 November 2003 from the Seattle Center, served whole from the promotion's own results page. Three fights are reported with their results, and the page runs the night's backstage segments, among them a bounty put on a five-man team by the promotion's owner and the arrival of two fighters billed from the same city.",
   "venue_id": "seattle-center"
+ },
+ {
+  "id": "asylum-2000-immortals-2002-09-22",
+  "type": "show",
+  "name": "Immortals",
+  "promotion": "asylum-2000",
+  "page": "/promotions/asylum-2000/archive/results-2002-09-22.html",
+  "collection": "0757",
+  "date": {
+   "date": "2002-09-22",
+   "precision": "exact",
+   "source": "the page's own heading, which names the building, the place and the date of the event"
+  },
+  "venue": "The City of Manchester Stadium",
+  "city": "Manchester, England",
+  "evidence": [
+   {
+    "source": "/promotions/asylum-2000/archive/results-2002-09-22.html",
+    "note": "The promotion's own results page of this event."
+   }
+  ],
+  "notes": "Immortals, 22 September 2002, a pay-per-view shared by the Asylum and 21st Century Wrestling at the City of Manchester Stadium. Glen Miller keeps the 21w title over Kellen Kinkade by disqualification; the Inmate beats Hypnosis by submission; the Bowell Movement beat Mega Job; an announced match of the DaVatta and DaVinci teams is called off; Hybrid Fusion win the exhibition billed to the Legion of Dairy; Jason Nuclear pins Miles Blunder; Archangel and Mr. Haunt take one fall each of their best of three and draw the third; Nicole Carson keeps the United Kingdom title over Eddie Cheno; Joey Malone beats Kent Anthason; Derecho beats Ninja K and Pain; Pain & Suffering beat The Bullies; .desolate beats Daijah Mader; Providence keeps the Television title over Hans Krueger; Nerva beats Zoe; Biggs and Carnage draw. The collected copy of the page breaks off during the closing team match, the Iliad, whose end is not served.",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "asylum-2000-manhunt-2002-11",
+  "type": "show",
+  "name": "ManHunt",
+  "promotion": "asylum-2000",
+  "page": "/promotions/asylum-2000/archive/results-2002-11.html",
+  "collection": "0757",
+  "date": {
+   "date": "2002-11",
+   "precision": "month",
+   "source": "the page's own heading, which names the building, the place and the month and year, and prints the day as question marks"
+  },
+  "venue": "Madison Square Garden",
+  "city": "New York",
+  "evidence": [
+   {
+    "source": "/promotions/asylum-2000/archive/results-2002-11.html",
+    "note": "The promotion's own results page of this event."
+   }
+  ],
+  "notes": "ManHunt, November 2002, at Madison Square Garden. Archangel beats Ian Maxwell and Eddie Cheno beats Hans Krueger by ringout; .desolate beats Dream; the Legion of Dairy take the team titles from Pain & Suffering; Faith wins the three-way match for the United Kingdom title; Ty Hughes takes the Extreme title from Steve Christ; Lotus keeps the Women's title over Nerva; Providence keeps the Television title over LLB; Exxa Decimal wins the ManHunt match on points and then takes the Asylum Championship from the Inmate by submission.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "asylum-2000-sunday-2002-07-21",
+  "type": "show",
+  "name": "Sunday",
+  "promotion": "asylum-2000",
+  "page": "/promotions/asylum-2000/archive/results-2002-07-21.html",
+  "collection": "0757",
+  "date": {
+   "date": "2002-07-21",
+   "precision": "exact",
+   "source": "the page's own heading, which names the building, the place and the date of the event"
+  },
+  "venue": "Hofstra Stadium",
+  "city": "Hempstead, New York",
+  "evidence": [
+   {
+    "source": "/promotions/asylum-2000/archive/results-2002-07-21.html",
+    "note": "The promotion's own results page of this event."
+   }
+  ],
+  "notes": "A Sunday show of 21 July 2002 from Hofstra Stadium. Nicole Carson beats Quinn Morgan; Providence keeps the Extreme title over Booty Brown by submission; Nicole Carson beats Karmyn[Angel]; Hypnosis and LLB end in no contest; Bella Donna beats Beef and then Nicole Carson; Eddie Cheno beats Carnage.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
  }
 ]

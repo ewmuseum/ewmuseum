@@ -1170,7 +1170,7 @@
     "note": "For the GIWF World Tag-Team Championship. Jingoist defeats the defending champions Pressure Point, per the fed's own 12 October 1996 rankings citation. Its place on the card is not attested: the held parts (1 to 6) do not reach this bout, and the two closing parts of the eight are not in the record."
    }
   ],
-  "notes": "Posted in eight parts; this wing serves part 1 (the card's own opening) and part 3 (the On Ice interview set) in full. Part 3 opens on a set built as a hockey rink, with the GIWF United States heavyweight champion Steve \"the Slasher\" Latini in a black tuxedo, belt over his shoulder and hockey stick in hand, flanked by his manager \"The Referee\" Stanley Cupp and his business manager \"Rugged\" Roger MacDougall, calling out the masked Wrestler X -- who wrestles the opening match on part 1 -- to come out, take the mask off and stand toe-to-toe with him; the capture of that part breaks off mid-sentence as he does. Parts 2, 4, 5 and 6 are in the held dumps and are not yet served. Both title matches structured here are sourced to the fed's own later rankings citation rather than a directly-read blow-by-blow of the finish, since the served part does not itself reach these bouts. Parts 2, 4, 5 and 6 are served in full as well: the ten-woman battle royal for the Women's Million Dollar Belt, the close of the eight-man elimination match and Steve Latini's hockey stick after it, the Stretcher Anywhere match fought through the whole building, the United States title match, and the reinforced ladder match in which Desert Storm takes the World Heavyweight title and his own GIWF contract back down. Parts 7 and 8, which carry the Escape From The Cage main event the card bills, are not in the record.",
+  "notes": "All eight parts of this pay-per-view are served. Part 1 is the card's own opening. Part 3 opens on a set built as a hockey rink, with the GIWF United States heavyweight champion Steve \"the Slasher\" Latini in a black tuxedo, belt over his shoulder and hockey stick in hand, flanked by his manager \"The Referee\" Stanley Cupp and his business manager \"Rugged\" Roger MacDougall, calling out the masked Wrestler X -- who wrestles the opening match on part 1 -- to come out, take the mask off and stand toe-to-toe with him; the capture of that part breaks off mid-sentence as he does. Parts 2, 4, 5 and 6 carry the ten-woman battle royal for the Women's Million Dollar Belt, the close of the eight-man elimination match and Steve Latini's hockey stick after it, the Stretcher Anywhere match fought through the whole building, the United States title match, and the reinforced ladder match in which Desert Storm takes the World Heavyweight title and his own GIWF contract back down. Parts 7 and 8 carry the Escape From The Cage main event, won by the team of Viktor Zubov, Power Surge, Brad Vandal, O.H. Krill, Lonestar, The Eliminator, Chaos, Sven Black, Lord Foul the Despiser and Rev. Haight; Gunther Verbricht and Heinrich Moeller turn on their own partners with brass knuckles during it. Part 8 closes with the federation's own rankings. On parts 1 to 6, American Patriot beats Wrestler X, \"Big Gun\" Janet James wins the battle royal, The Alliance win the elimination match, Bullywug beats Chad O'Donnell by disqualification in the Stretcher Anywhere match, Tyler Smythe beats Steve Latini by disqualification, so Latini keeps the United States title, and Desert Storm beats Blobber for the World Heavyweight title.",
   "venue": "the D.C. Armory, Washington, DC",
   "evidence": [
    {
@@ -1188,8 +1188,17 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-wrestlewrath-1996-09-30-part-6.html",
     "note": "Part 6 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-wrestlewrath-1996-09-30-part-7.html",
+    "note": "Part 7 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-wrestlewrath-1996-09-30-part-8.html",
+    "note": "Part 8 of this card, served here."
    }
-  ]
+  ],
+  "venue_id": "dc-armory"
  },
  {
   "id": "giwf-weeklywar-1995-goldrush2-1996-12-08",
@@ -1218,7 +1227,13 @@
    }
   ],
   "matches": [],
-  "notes": "Posted in seven-plus parts; this wing serves part 1 (the card's own opening) in full. The card's own text (read across the held record) confirms two title retentions -- Mean Man-Mama (Women's) and David \"Death Sentence\" Stevens (Light-Heavyweight) -- registered in reigns.json; a third angle, a United States title presentation to challenger Tyler Smythe interrupted by champion Steve Latini's own surprise return, is not confidently resolved to a clean result from the surviving transmission and is left unasserted, visible on the served page itself."
+  "notes": "Posted in seven-plus parts; parts 1 and 5 are served; parts 2, 3, 4, 6 and 7 are not served. Part 5 carries the finish of the unsanctioned barbed-wire cage match, in which Tex Deathstar, Tiwan Hong and Power Surge beat Bullywug, Tyler Smythe and Wayne Hanson, and breaks off inside the eight-man elimination match for the first Weekly War Championship. The card's own text (read across the held record) confirms two title retentions -- Mean Man-Mama (Women's) and David \"Death Sentence\" Stevens (Light-Heavyweight) -- registered in reigns.json; a third angle, a United States title presentation to challenger Tyler Smythe interrupted by champion Steve Latini's own surprise return, is not confidently resolved to a clean result from the surviving transmission and is left unasserted, visible on the served page itself.",
+  "evidence": [
+   {
+    "note": "Part 5 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-goldrush2-1996-12-08-part-5.html"
+   }
+  ]
  },
  {
   "id": "giwf-weeklywar-1995-warofworlds-1996-02-24",
@@ -2263,7 +2278,8 @@
     "note": "Part 3 of this card, served here."
    }
   ],
-  "city": "Detroit, Michigan"
+  "city": "Detroit, Michigan",
+  "venue_id": "joe-louis-arena"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-03-05",
@@ -2418,7 +2434,8 @@
    }
   ],
   "city": "Louisville, Kentucky",
-  "venue": "The Louisville Gardens"
+  "venue": "The Louisville Gardens",
+  "venue_id": "louisville-gardens"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-04-06",
@@ -3087,7 +3104,8 @@
    }
   ],
   "city": "Charlottesville, Virginia",
-  "venue": "University Hall"
+  "venue": "University Hall",
+  "venue_id": "university-hall-charlottesville"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-08-17",
@@ -3096,8 +3114,8 @@
   "promotion": "giwf-weeklywar-1995",
   "date": {
    "date": "1996-08-17",
-   "precision": "circa",
-   "source": "The card's own banner is in a part that is not in the record. The held part (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-3.html), posted 22 August 1996, narrates David \"Death Sentence\" Stevens taking the Light-Heavyweight title from Wheels; the fed's own 12 October 1996 rankings snapshot, already served on this wing, dates that change to a Weekly War of 8-17-96."
+   "precision": "exact",
+   "source": "The card's own banner, printed at the head of its first part (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-1.html): \"WEEKLY WAR / August 17, 1996 / Live from The Civic Center / in Providence, Rhode Island\". The script was posted on 22 August 1996."
   },
   "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-3.html",
   "collection": "0148",
@@ -3109,6 +3127,14 @@
    {
     "note": "Part 4 of this card, served here.",
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-4.html"
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-2.html",
+    "note": "Part 2 of this card, served here."
    }
   ],
   "appearances": [
@@ -3321,7 +3347,9 @@
     "note": "For the GIWF United States Heavyweight Championship, one fall with a thirty-minute limit, refereed by head referee Tommy Parker and narrated in full on this card's own part 4 (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-17-part-4.html). Greg Kimball bills the challenger Viktor Zubov out of Moscow, Russia at 275 pounds, carrying a hockey stick, and the champion Steve \"The Slasher\" Latini out of Frozen Pond, Saskatchewan at six foot five and 275 pounds, led out by \"The Referee\" Stanley Cupp with the belt and by his business manager \"Rugged\" Roger MacDougall with his stick. The champion comes to the ring bandaged, braced, slung and in a cast, then peels off the bandage, throws the brace into the crowd, slips the sling and shatters the cast on the ringpost before charging in. Both men brawl; Zubov works the throat and hangs the champion in the corner, and Latini answers with body slams, a piledriver out of the corner, an atomic drop into a back suplex and, stopping short of a backdrop, a second piledriver straight into the Penalty Box camel clutch for the submission."
    }
   ],
-  "notes": "Parts three and four of the four-part Weekly War script posted on 22 August 1996, served as posted. Part three carries the close of an interview with the Women's champion, the Women's Championship match, the Light-Heavyweight Championship changing hands, and the opening of a non-title street fight; part four carries that street fight's finish, the medics taking the beaten tag champions out, and the United States Heavyweight Championship main event. The order numbers count only the matches structured here; parts one and two are not in the record, so the card's own banner, its date line and its venue are not held. The page also disagrees with the federation's own held Light-Heavyweight lineage about who was champion going in: the live reign row has Chaos holding the title until 17 August 1996, while part three has Wheels defending it and the ring announcer billing Chaos, at another card that week, as the FORMER Light-Heavyweight champion. A Chaos to Wheels change is attested by neither. The disagreement is recorded here and the reign rows are left as they stand. The booth on part four says the injured tag champions may be stripped of the World Tag-Team titles before Wrestle Wrath; the federation's own record has them losing the belts in a match at that pay-per-view."
+  "notes": "All four parts of the Weekly War script posted on 22 August 1996 for the card banner-dated 17 August 1996 are served. Part one: The Lyon's Den beat The Chaotic Dynasty by submission, and Astro beats D'Karng the Mad Klingon by submission. Part two: Sally the Mailwoman beats Titania, Steve Latini's \"On Ice...\" set with Sir Lance A Lot as his guest, and Lt. Liberty beats Bullywug by disqualification. On parts three and four, Mean Man-Mama keeps the Women's title against La Glace, David \"Death Sentence\" Stevens takes the Light-Heavyweight title from Wheels, The Storm Lords win the street fight against Pressure Point, and Steve Latini keeps the United States title against Viktor Zubov. Part three carries the close of an interview with the Women's champion, the Women's Championship match, the Light-Heavyweight Championship changing hands, and the opening of a non-title street fight; part four carries that street fight's finish, the medics taking the beaten tag champions out, and the United States Heavyweight Championship main event. The order numbers count only the matches structured here. The page also disagrees with the federation's own held Light-Heavyweight lineage about who was champion going in: the live reign row has Chaos holding the title until 17 August 1996, while part three has Wheels defending it and the ring announcer billing Chaos, at another card that week, as the FORMER Light-Heavyweight champion. A Chaos to Wheels change is attested by neither. The disagreement is recorded here and the reign rows are left as they stand. The booth on part four says the injured tag champions may be stripped of the World Tag-Team titles before Wrestle Wrath; the federation's own record has them losing the belts in a match at that pay-per-view.",
+  "venue": "The Civic Center",
+  "city": "Providence, Rhode Island"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-08-31",
@@ -3353,6 +3381,10 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-31-part-2.html",
     "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-31-part-4.html",
+    "note": "Part 4 of this card, served here."
    }
   ],
   "appearances": [
@@ -3638,7 +3670,8 @@
     "note": "A singles bout between two of the federation's heaviest men, one fall with a twenty-minute limit, refereed by John Johansen and narrated in full on this part. Raoul LaFleche led Power Surge out, fanning a wad of hundred-dollar bills at ringside; Diamond Dan, once Joe Williams's tag partner and now his manager, led him out to an instrumental the booth says the two of them played themselves. Joe Williams body-slammed the 375-pound Power Surge twice and had him reeling with right hands; Power Surge answered with a side slam, a powerbomb and then The Shock, a running powerslam, and Power Surge pins Joe Williams. Diamond Dan came in afterwards to keep Power Surge off him."
    }
   ],
-  "notes": "Parts one, two, three and five of the five-part Weekly War script posted on 7 September 1996 for the card banner-dated 31 August 1996, served as posted. Part one carries Christopher Forester's interview with the World Champion Desert Storm, Bullywug's hometown promo, the Dark Patriot against Wrestler X and Coach Chris against \"Big Gun\" Janet James. Part two carries D'Karng the Mad Klingon's own variety slot, in which he sings a song of his own to the tune of \"Macarena\"; Astro against Eric Shorter; the United States champion Steve Latini's talk-show segment \"On Ice...\", with Sir Lance A Lot as his guest, a tape of the week before and Latini's agreement to work the eight-man elimination match at Wrestle Wrath as The Lyon's Den's manager for the night; and Power Surge against Joe Williams. Part three carries Lord Foul the Despiser's promo from his tower, the Lyon's Den against two masked men, the Chaos and Bullywug rematch waved off, Christopher Forester's interview with the newcomer Nymphet, and American Patriot against Tyler Smythe, still in progress when the part ends. Part five carries the close of the World Heavyweight Championship main event, in which Blobber pins Desert Storm for the title, a returning man in a long grey duster and cowboy hat who throws the medics and Mike Fitzgerald out of the ring, stomps the beaten champion and tombstones the head of security before leaving through the crowd, and the card's announcement of the Wrestle Wrath pay-per-view. The screen names the returning man in block capitals, LONESTAR, and Lonestar is held as the federation's first World Heavyweight Champion. The order numbers count only the matches structured here; part four is not in the record, so the finish of American Patriot against Tyler Smythe is not held. The card's own words disagree with the federation's own held World Heavyweight reigns twice over: on 31 August 1996 Desert Storm is billed and interviewed as the reigning GIWF World Champion, saying it has been only a few matches since he won the title from a troubled Theseus Devlin, and part five then has him lose it to Blobber, with the federation's own rankings on the same part reading \"BLOBBER - Won at Weekly War on 8-31-96 by pinning Desert Storm\" -- while the live record has Theseus Devlin champion until Wrestle Wrath on 30 September 1996, where Desert Storm takes the belt from Blobber and is billed the first ever two-time GIWF World Heavyweight Champion. The rows are left as the fed's own later rankings snapshot dates them and the disagreement is recorded here."
+  "notes": "All five parts of the Weekly War script posted on 7 September 1996 for the card banner-dated 31 August 1996 are served. Part one carries Christopher Forester's interview with the World Champion Desert Storm, Bullywug's hometown promo, the Dark Patriot against Wrestler X and Coach Chris against \"Big Gun\" Janet James. Part two carries D'Karng the Mad Klingon's own variety slot, in which he sings a song of his own to the tune of \"Macarena\"; Astro against Eric Shorter; the United States champion Steve Latini's talk-show segment \"On Ice...\", with Sir Lance A Lot as his guest, a tape of the week before and Latini's agreement to work the eight-man elimination match at Wrestle Wrath as The Lyon's Den's manager for the night; and Power Surge against Joe Williams. Part three carries Lord Foul the Despiser's promo from his tower, the Lyon's Den against two masked men, the Chaos and Bullywug rematch waved off, Christopher Forester's interview with the newcomer Nymphet, and American Patriot against Tyler Smythe, still in progress when the part ends. Part four carries American Patriot against Tyler Smythe to a time-limit draw, Jingoist's disqualification win over Mr. Universe and Mr. Everything, and the opening of the World Heavyweight title match. Part five carries the close of the World Heavyweight Championship main event, in which Blobber pins Desert Storm for the title, a returning man in a long grey duster and cowboy hat who throws the medics and Mike Fitzgerald out of the ring, stomps the beaten champion and tombstones the head of security before leaving through the crowd, and the card's announcement of the Wrestle Wrath pay-per-view. The screen names the returning man in block capitals, LONESTAR, and Lonestar is held as the federation's first World Heavyweight Champion. The order numbers count only the matches structured here; part four is not in the record, so the finish of American Patriot against Tyler Smythe is not held. The card's own words disagree with the federation's own held World Heavyweight reigns twice over: on 31 August 1996 Desert Storm is billed and interviewed as the reigning GIWF World Champion, saying it has been only a few matches since he won the title from a troubled Theseus Devlin, and part five then has him lose it to Blobber, with the federation's own rankings on the same part reading \"BLOBBER - Won at Weekly War on 8-31-96 by pinning Desert Storm\" -- while the live record has Theseus Devlin champion until Wrestle Wrath on 30 September 1996, where Desert Storm takes the belt from Blobber and is billed the first ever two-time GIWF World Heavyweight Champion. The rows are left as the fed's own later rankings snapshot dates them and the disagreement is recorded here. On the other parts, Wrestler X beats the Dark Patriot by submission, Janet James beats Coach Chris, Astro beats Eric Shorter, Power Surge beats Joe Williams, and The Lyon's Den beat the two masked men by disqualification.",
+  "venue_id": "festival-hall-melbourne"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-10-20",
@@ -3670,6 +3703,10 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-10-20-part-4.html",
     "note": "Part 4 of this card, served here."
+   },
+   {
+    "note": "The close of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-10-20-part-4-close.html"
    }
   ],
   "appearances": [
@@ -4050,7 +4087,8 @@
     "note": "The main event, one fall with a thirty-minute limit for the GIWF Women's Championship, refereed by Linda Clausen. The challenger was led out by her new manager \"Terrible\" Terry James and the champion by Mr. Burns. The bout is under way at the end of this card's own part 4, the last part of the script, so the federation's own result for it is not held."
    }
   ],
-  "notes": "All four parts of the four-part Weekly War script posted on 25 October 1996 for the card banner-dated 20 October 1996, served as posted: the booth's run-down of eight matches, the WAC correspondent's slot with D'Karng the Mad Klingon, Deadhead's debut against D'Karng, Nymphet's corridor scene with the Cowboys From Hell, the Cowboys' debut against the Chaotic Dynasty, and the start of \"On Ice...\" with the United States champion Steve Latini, interrupted by the Alliance manager M. \"The Master\" Mission. Part two carries the rest of that interview set, in which the Alliance manager names Bullywug as the stable's new member in place of the injured Storm Lords and the United States champion clotheslines him off the set; Reverend Haight against Rev. Pius Salvation; an advert bought by Mr. Burns announcing a Millionaires press conference on an internet relay chat on 26 October; and Nymphet against Bunny. Part three carries Mr. Everything against the returning Thor, a rundown of three earlier meetings between Bullywug and Chaos, their bout with \"Substance\" Chad O'Donnell on commentary, an advert for Klingon-Boy jeans with D'Karng the Mad Klingon, a taped promo of Das Aryan Alliance at Oktoberfest in Munich, and the introductions for the tag match. Part four carries that tag match, Brad Vandal catching a masked impostor backstage, Wayne Hanson's in-ring interview with Das Aryan Alliance, Peter Nichols's interview with Team Justice and their new manager \"Terrible\" Terry James, and the start of the Women's Championship main event. The order numbers count only the matches structured here. The script ends inside the main event, so the federation's own result for the Women's Championship match is not held. In the in-ring interview Mr. Aryan calls his team the Fourth Reich and laughs off the injuries to Joe Williams and Wheels, the cut brake lines of two men of Andrews Inc and a tampered drug test, which the announcers then put to the team as its own doing."
+  "notes": "All four parts of the four-part Weekly War script posted on 25 October 1996 for the card banner-dated 20 October 1996, and the close posted after them, served as posted: the booth's run-down of eight matches, the WAC correspondent's slot with D'Karng the Mad Klingon, Deadhead's debut against D'Karng, Nymphet's corridor scene with the Cowboys From Hell, the Cowboys' debut against the Chaotic Dynasty, and the start of \"On Ice...\" with the United States champion Steve Latini, interrupted by the Alliance manager M. \"The Master\" Mission. Part two carries the rest of that interview set, in which the Alliance manager names Bullywug as the stable's new member in place of the injured Storm Lords and the United States champion clotheslines him off the set; Reverend Haight against Rev. Pius Salvation; an advert bought by Mr. Burns announcing a Millionaires press conference on an internet relay chat on 26 October; and Nymphet against Bunny. Part three carries Mr. Everything against the returning Thor, a rundown of three earlier meetings between Bullywug and Chaos, their bout with \"Substance\" Chad O'Donnell on commentary, an advert for Klingon-Boy jeans with D'Karng the Mad Klingon, a taped promo of Das Aryan Alliance at Oktoberfest in Munich, and the introductions for the tag match. Part four carries that tag match, Brad Vandal catching a masked impostor backstage, Wayne Hanson's in-ring interview with Das Aryan Alliance, Peter Nichols's interview with Team Justice and their new manager \"Terrible\" Terry James, and the start of the Women's Championship main event. The order numbers count only the matches structured here. The close carries the end of the main event: Big Gun Janet James beats Mean Man-Mama by disqualification when the champion will not release a hold with James on the ropes, so Man-Mama keeps the Women's title, and Nymphet attacks James after the bell. In the in-ring interview Mr. Aryan calls his team the Fourth Reich and laughs off the injuries to Joe Williams and Wheels, the cut brake lines of two men of Andrews Inc and a tampered drug test, which the announcers then put to the team as its own doing.",
+  "venue_id": "deutschlandhalle-berlin"
  },
  {
   "id": "giwf-weeklywar-1995-aprilshowers2-1997-07-01",
@@ -4441,7 +4479,8 @@
     "finish": "Glenn Hudson strapped Chad O'Donnell to the stretcher at ringside after No Hard Feelings off the apron, and the bell rang."
    }
   ],
-  "notes": "All ten parts are served. Janet James keeps the Women's title over Vengeance; American Patriot beats The Rebel in a flag match; David Stevens keeps the Light-Heavyweight title over Brian Damage; All$tar beats Mr. Everything and Piromano Veloz in a three-way for the next shot at it; The Nasty Girls win the Women's cage match; the Cowboys From Hell win the three-way bunkhouse match and the World Tag-Team titles, and Jingoist take the titles from them in a second match made on the spot; K-Solo beats The Violent Librarian; Tyler Smythe wins the United States title; Glenn Hudson beats Chad O'Donnell in a stretcher match; and Brad Vandal keeps the World Heavyweight title when Blobber is counted out."
+  "notes": "All ten parts are served. Janet James keeps the Women's title over Vengeance; American Patriot beats The Rebel in a flag match; David Stevens keeps the Light-Heavyweight title over Brian Damage; All$tar beats Mr. Everything and Piromano Veloz in a three-way for the next shot at it; The Nasty Girls win the Women's cage match; the Cowboys From Hell win the three-way bunkhouse match and the World Tag-Team titles, and Jingoist take the titles from them in a second match made on the spot; K-Solo beats The Violent Librarian; Tyler Smythe wins the United States title; Glenn Hudson beats Chad O'Donnell in a stretcher match; and Brad Vandal keeps the World Heavyweight title when Blobber is counted out.",
+  "venue_id": "madison-square-garden"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-07-15",
@@ -4618,7 +4657,8 @@
   ],
   "notes": "All six parts are served. Hawk Hunter beats Piromano Veloz; The Eliminator beats American Patriot; Dala Khan beats Deranged Animaniac; Fire & Ice beat The Senators; Coach Chris and Sally the Mailwoman win by disqualification over Nymphet and Vengeance; Steve Latini beats Mark Douglas when the referee stops it; Theseus Devlin is announced the winner of a no disqualification match with the Eden Brothers; Blobber beats Lt. Liberty; and Sven Black keeps the Weekly War title over Justice Jackson by submission. President Stritar is shot in the story during the card.",
   "venue": "The Carrier Dome",
-  "city": "Syracuse, New York"
+  "city": "Syracuse, New York",
+  "venue_id": "carrier-dome"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-07-30",
@@ -4626,9 +4666,9 @@
   "name": "GIWF Weekly War",
   "promotion": "giwf-weeklywar-1995",
   "date": {
-   "date": "1997-07-30",
-   "precision": "circa",
-   "source": "The card's own banner is in a part that is not in the record. The held parts (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-2.html and /promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-3.html) were posted on 30 July 1997 and the card is dated here by that posting date; its own words place it after April Showers Showdown II and bill the following week's card."
+   "date": "1997-07-29",
+   "precision": "exact",
+   "source": "The card's own banner, at the head of its first part: July 29, 1997, live from The Forum in Montreal, Quebec, Canada. The parts were posted on 30 July 1997."
   },
   "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-3.html",
   "collection": "0148",
@@ -4640,6 +4680,22 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-2.html",
     "note": "Part 2 of this card, served here."
+   },
+   {
+    "note": "Part 1 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-1.html"
+   },
+   {
+    "note": "Part 4 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-4.html"
+   },
+   {
+    "note": "Part 5 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-5.html"
+   },
+   {
+    "note": "Part 6 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-6.html"
    }
   ],
   "appearances": [
@@ -4814,8 +4870,9 @@
     "note": "A singles match, one fall with a twenty-minute limit, refereed by Linda Clausen and narrated in full on this card's own part 3 (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-07-30-part-3.html). Mrs. Pickens is led out by her husband and manager Larry Pickens with no music, arguing with him on the way; Taarna the Last Terakian by D'Karng the Mad Klingon, who takes her sword and armour at the bell. Avalanches, body slams and a sitdown splash that misses; Taarna hits the Terakian Splash off the top and thinks she has won until Linda Clausen sees Larry Pickens lift his wife's foot onto the bottom rope. Mrs. Pickens finishes with a powerslam, a leg drop across the throat and the Sitdown Splash."
    }
   ],
-  "notes": "Parts two and three of the six-part Weekly War script posted on 30 July 1997, served as posted. Part two carries a promo in which the former Light-Heavyweight champion Chaos says he has dumped the MEA and introduces his brother, a light-heavyweight singles match, a tag-team pre-match interview and the opening of a tag match; part three carries that tag match's finish, a locker-room promo, a light-heavyweight upset, a manager's transformation on tape, a women's singles match and an interview with a former World Champion. The order numbers count only the matches structured here; parts one, four, five and six are not in the record, so the card's own banner is not held and one body of a bout is owed. The booth also names a Women's champion this wing's live Women's reign row does not know of; the disagreement is recorded in that row's note and the row is left as it stands.",
-  "city": "Halifax, Canada"
+  "notes": "All six parts of the Weekly War script posted on 30 July 1997 are served. Part 1: \"Killer\" Kye Anthony beats The Defender and \"The Shooter\" Charles Olson beats The Rebel. Part 2 carries a promo by the former Light-Heavyweight champion Chaos, a light-heavyweight singles match and the opening of a tag match, and part 3 that match's finish, a light-heavyweight upset, a women's singles match and an interview with a former World Champion. Part 4: Das Aryan Alliance and The Eden Brothers go to a no contest, and the United States Tag-Team Title Tournament bracket is shown. Part 5: Damien Lovecraft and Reverend Haight draw the Iron Maiden match, Steve Latini sets out a career match for Jacob McDonahey, and a false fire alarm stops Sven Black's Weekly War title match with K-Solo before the bell. Part 6: David Stevens keeps the Light-Heavyweight title over All$tar, and the card ends in a brawl of most of the roster. The order numbers count only the matches structured here. The booth also names a Women's champion this wing's live Women's reign row does not know of; the disagreement is recorded in that row's note and the row is left as it stands.",
+  "city": "Montreal, Quebec, Canada",
+  "venue": "The Forum"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-08-23",
@@ -4839,6 +4896,10 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-08-23-part-6.html",
     "note": "Part 6 of this card, served here."
+   },
+   {
+    "note": "Part 4 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-08-23-part-4.html"
    }
   ],
   "appearances": [
@@ -5010,7 +5071,8 @@
     "note": "The main event of the card, one fall with a twenty-minute limit for the United States Heavyweight Championship, narrated in full on this card's own part 6 (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-08-23-part-6.html). K-Solo is billed from Brooklyn, New York at 6 feet 4 inches and 260 pounds, accompanied by Miss Patty and representing the Four Horsemen; the champion Tyler Smythe from Los Angeles, California at 6 feet 3 inches and 245 pounds, accompanied by his manager Mr. Christopher Andrews and billed as a member of The Alliance. Tommy Parker referees. The champion works the leg for the figure four from the start; K-Solo answers with a jawbreaker, a vertical suplex, a half Boston crab, a dragon suplex for two, a flying elbow drop and a running powerbomb for two, and trips the champion once at ringside through Miss Patty. The Men In Black, the rest of the Horsemen and the Eden Brothers ring the ring for the finish, and The Alliance and The Pickens Army brawl with the Horsemen and the Eden Brothers through the stands until about fifty security staff clear them to the back."
    }
   ],
-  "notes": "Part one of the six-part Weekly War script posted on 24 August 1997, served as posted: the booth's rundown of a ten-match card, a challenge in the ring from the United States title challenger, a light-heavyweight debut win, the return of a manager who presents a protege, a taped promo answered on screen, a heavyweight debut win and a backstage interview about the shooting of President Stritar. The order numbers count only the matches structured here; parts two to six are not in the record, so eight of the ten matches the booth bills are owed, among them both title matches and the main event. The booth bills Sven Black defending the Weekly War Title against Fragmaster and Tyler Smythe defending the United States Heavyweight Title against K-Solo; neither bout is in the record and no title record is written from a billing. Part 6 of 6 is now served (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-08-23-part-6.html): the main event for the United States Heavyweight Championship, the brawl between the four stables that follows it, the federation president's own announcement in the ring, and the card's closing stunt. The president, his shoulder bandaged from the shooting, thanks the viewers who wrote to him, says the culprit has not been found, relays an anonymous telephoned request for a meeting in the ring at The Capital Centre in Landover, Maryland the following week naming The Storm Lords, Chad O'Donnell and Jacob McDonahey, The Freedom Brigade, Tyler Smythe, Steve Latini and The Arsenal, and reports the start of the U.S. Tag-Team Tournament; a flaming anchor then crashes through the middle of the ring and a Pressure Point banner reading \"The Real Champs\" drops from the ceiling. The part closes with the fed's own current rankings, which bill Brad Vandal as World Heavyweight champion from 2 May 1997, Tyler Smythe as United States champion from April Showers Showdown II on 26 June 1997, Sven Black as Weekly War champion from 17 April 1997, The Jingoists as World Tag-Team champions from April Showers Showdown II, David Stevens as Light Heavyweight champion from 17 August 1996 and Janet James as Women's champion from Gold Rush II on 10 December 1996. The rankings date April Showers Showdown II five days before the posting date the card's own held parts carry."
+  "notes": "Parts 1, 4 and 6 of the six-part Weekly War script posted on 24 August 1997 are served; parts 2, 3 and 5 are not served. Part 4: Mr. Universe and Mr. Everything advance in the United States Tag-Team Title Tournament, and Deliverance beats Theseus Devlin to become the number one contender for the World Heavyweight title, after which Steve Latini attacks him. Part 1 carries the booth's rundown of a ten-match card, a challenge in the ring from the United States title challenger, a light-heavyweight debut win, the return of a manager who presents a protege, a taped promo answered on screen, a heavyweight debut win and a backstage interview about the shooting of President Stritar. The order numbers count only the matches structured here; the booth bills Sven Black defending the Weekly War Title against Fragmaster and Tyler Smythe defending the United States Heavyweight Title against K-Solo; no title record is written from a billing. Part 6 of 6 is now served (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-08-23-part-6.html): the main event for the United States Heavyweight Championship, the brawl between the four stables that follows it, the federation president's own announcement in the ring, and the card's closing stunt. The president, his shoulder bandaged from the shooting, thanks the viewers who wrote to him, says the culprit has not been found, relays an anonymous telephoned request for a meeting in the ring at The Capital Centre in Landover, Maryland the following week naming The Storm Lords, Chad O'Donnell and Jacob McDonahey, The Freedom Brigade, Tyler Smythe, Steve Latini and The Arsenal, and reports the start of the U.S. Tag-Team Tournament; a flaming anchor then crashes through the middle of the ring and a Pressure Point banner reading \"The Real Champs\" drops from the ceiling. The part closes with the fed's own current rankings, which bill Brad Vandal as World Heavyweight champion from 2 May 1997, Tyler Smythe as United States champion from April Showers Showdown II on 26 June 1997, Sven Black as Weekly War champion from 17 April 1997, The Jingoists as World Tag-Team champions from April Showers Showdown II, David Stevens as Light Heavyweight champion from 17 August 1996 and Janet James as Women's champion from Gold Rush II on 10 December 1996. The rankings date April Showers Showdown II five days before the posting date the card's own held parts carry.",
+  "venue_id": "norfolk-scope"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-10-20",
@@ -5034,6 +5096,14 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-10-20-part-6.html",
     "note": "Part 6 of this card, served here."
+   },
+   {
+    "note": "Part 2 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-10-20-part-2.html"
+   },
+   {
+    "note": "Part 5 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-10-20-part-5.html"
    }
   ],
   "appearances": [
@@ -5211,7 +5281,8 @@
     "note": "One fall with a thirty-minute limit for the Weekly War Championship, narrated in full on this card's own part 6 (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-10-20-part-6.html). The challenger K-Solo is billed from Brooklyn, New York at 6 feet 4 inches and 260 pounds, seconded by Killer Kye Anthony and representing The 4 Horsemen of the Armageddon; the champion Sven Black from \"Nightmare Hall\", Dulce, New Mexico at 305 pounds, one half of the Men in Black, led out by The Smoking Manager and O.H. Krill. Tommy Parker referees. Killer Kye Anthony comes out from under the ring apron with a chair before the bell and hits the champion and O.H. Krill with it; The Smoking Manager is dragged under the ring and K-Solo comes out from underneath, and the bell rings with the champion's corner gone. The champion answers with a spinebuster, a vertical suplex over the top rope, a face-first drop along the ringside railing, a big boot and two choke holds, opens the challenger up on the railing and works the cut, and hooks his feet under the top turnbuckle to kick at his head. Miss Patty frees him and takes a chair to the champion; O.H. Krill cuts The Smoking Manager loose with bolt cutters; Karnage comes over the rail to double-chokeslam both seconds; and the finish comes as the champion sets up the Camel Clutch."
    }
   ],
-  "notes": "Part one of the seven-part Weekly War script posted on 22 October 1997, served as posted: a report from the metal detectors installed at the arena entrance after the shooting of President Stritar, the booth's rundown of the card, a Mercenary Enforcement Agency meeting that beats two masked men, welcomes a wrestler back from Japan too sick to wrestle and signs a mixed tag match for Wrestle Wrath, a promo filmed at Big Ben, the opening light-heavyweight match, a barbed-wire attack answered by The Pickens Army, and a security report from the locker rooms. The order numbers count only the matches structured here; parts two to seven are not in the record, so the three tournament matches, the two stable tag matches, the light-heavyweight title match, the Weekly War title match and the Deliverance bout the booth bills are all owed. The booth says the colour commentator is wearing a heavyweight title belt he brought from the east coast of the United States, won outside this federation. Part 6 of 7 is now served (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-10-20-part-6.html): the Weekly War Championship match, which changes hands, and the celebration after it, in which All$tar, Meikai and The Eden Brothers come out of the crowd with steel chairs and leave with the new champion's group rather than fight them. The booth says the beaten champion has GIWF U.S. Tag straps coming to him, and hands to Billy Matson, standing by with the challenger for the Light-Heavyweight Title match the booth bills as the main event."
+  "notes": "Parts 1, 2, 5 and 6 of the seven-part Weekly War script posted on 22 October 1997 are served; parts 3, 4 and 7 are not served. Part 2: Deliverance beats Steve Latini by submission, Aidan MacKay beats Jimmy \"Punk\" Rock, and James Royale returns to attack The Eden Brothers. Part 5: a tag match ends in no contest, President Stritar speaks in the ring, Theseus Devlin and Tyler Smythe beat The Eden Brothers in a no disqualification match, and Justice Jackson challenges Smythe. Part 1 carries a report from the metal detectors installed at the arena entrance after the shooting of President Stritar, the booth's rundown of the card, a Mercenary Enforcement Agency meeting that beats two masked men, welcomes a wrestler back from Japan too sick to wrestle and signs a mixed tag match for Wrestle Wrath, a promo filmed at Big Ben, the opening light-heavyweight match, a barbed-wire attack answered by The Pickens Army, and a security report from the locker rooms. The order numbers count only the matches structured here; The booth says the colour commentator is wearing a heavyweight title belt he brought from the east coast of the United States, won outside this federation. Part 6 of 7 is now served (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-10-20-part-6.html): the Weekly War Championship match, which changes hands, and the celebration after it, in which All$tar, Meikai and The Eden Brothers come out of the crowd with steel chairs and leave with the new champion's group rather than fight them. The booth says the beaten champion has GIWF U.S. Tag straps coming to him, and hands to Billy Matson, standing by with the challenger for the Light-Heavyweight Title match the booth bills as the main event.",
+  "venue_id": "guildhall-southampton"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-09-14",
@@ -5219,9 +5290,9 @@
   "name": "GIWF Weekly War",
   "promotion": "giwf-weeklywar-1995",
   "date": {
-   "date": "1997-09-14",
-   "precision": "circa",
-   "source": "The four parts of this script held in the record were posted on 14 September 1997. The part that carries the card's own banner is not in the record, so the card is dated here by that posting date; this federation's scripts were posted on the day of the card or a day or two after it."
+   "date": "1997-09-13",
+   "precision": "exact",
+   "source": "The card's own banner, printed at the head of its first part (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-1.html): \"WEEKLY WAR / September 13, 1997 / Live from The Capital Centre / in Landover, Maryland\". The script was posted on 14 September 1997."
   },
   "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-2.html",
   "collection": "0148",
@@ -5245,6 +5316,18 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-8.html",
     "note": "Part 8 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-5.html",
+    "note": "Part 5 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-7.html",
+    "note": "Part 7 of this card, served here."
    }
   ],
   "appearances": [
@@ -5638,7 +5721,9 @@
     "note": "Sid Starr and \"Fantastic\" Frank Knight beat The Protectors, \"U.S. Marshall\" Morgan Kane and \"Vigilante\" Dan Ryder, a tag match for one fall with a twenty-minute limit added to the card late, narrated on part 6 (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-6.html). The Protectors are led out by their manager \"Terrible\" Terry James, billed from Dallas, Texas and Boston, Massachusetts at a combined 504 pounds; their opponents are billed from Los Angeles, California and Chicago, Illinois at a combined 476 pounds and introduced by a taped promo in which two unnamed voices mock The Protectors' record. The pair enter as a team for the first time on this card. Partway through, Terry James pulls Dan Ryder off the apron as Morgan Kane reaches for the tag and tells both men over the broadcast microphones that they are fired, then stamps on Ryder on the floor with Sid Starr and whips him into a chair shot. Frank Knight gives Morgan Kane five neckbreakers and a super fishermanbuster, breaks his own cover, and pins him after holding a sharpshooter through three flying leg drops from Sid Starr. The pair enter to Bad to the bone by George Thorogood; the booth says both are former champions elsewhere and that the leg drop onto a sharpshooter is a move Frank Knight used in another federation with a man he tagged with occasionally."
    }
   ],
-  "notes": "Four of the eight parts of the Weekly War script posted on 14 September 1997, served as posted: parts 2, 3, 4 and 6. Parts 1, 5, 7 and 8 are not in the record, so the card's own banner, its opening, the start of the Weekly War title match and its closing are all owed, and the order numbers here count only the matches these four parts narrate. The booth bills a GIWF world title match between Brad Vandal and Deliverance for the same card, a Men In Black tournament match against Fragmaster and the Deranged Animaniac for the following week, and a meeting the Aryans were not invited to; none of that is in the held parts. Steve Latini opens part 2 from a set built to look like a hockey rink, with his manager \"The Referee\" Stanley Cupp and his business manager \"Rugged\" Roger MacDougall, repeating a challenge to Jacob McDonahey and promising to end Deliverance's career the following week. Part 3 plays a filmed report from Substance Chad O'Donnell's tour of Japan, shot in Nagoya, Kawasaki, Hiroshima, Osaka and Tokyo, in which he names a six-man match with Ron Baxter and Hiroki Date at Kawasaki Stadium; neither man wrestles on this card and neither is entered as a record of this wing. Part 4 carries a phone call from Mr. Aryan in Berlin, Germany, who says his men are not at the card and that Heinrich and Gunther are re-enacting a crash. Miss Patty introduces Fire and Ice as representing the Four Horsemen of Apocalypse while the ring announcer bills Black Plague for the 4 Horsemen of Armageddon, and the booth has Miss Patty, Meikai, Karnage, \"Killer\" Kye Anthony, All$tar and K-Solo together at ringside all night. Part 8 of 8 is now served (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-09-14-part-8.html): the card's closing angle and the fed's own current rankings. An unseen voice addresses the wrestlers left in the ring on what a true warrior is and asks whether they finished the job they started against The Arsenal; a fist then punches up through the mat and Joe Williams climbs out of the hole unmasked, with a microphone and a baseball bat, and turns on the three masked men who had been billed as The Arsenal. Capt. America walks out to the ring and brings back Gregg \"Comet\" Matthews, who runs down the aisle on fire and is put out at ringside, then Wheels and Diamond Dan, and last Sal DeFazio with the American flag; the five of them beat the masked three down with two Pressure Cookers and the Def Drop. The Alliance, the Mercenary Enforcement Agency, The Freedom Brigade, Brad Vandal and Steve Latini watch from the aisle. The rankings close the part and bill Coach Chris as Women's champion, won at a Weekly War on 13 September 1997 with a clawhold on Janet James, where the rankings served three weeks earlier still had Janet James holding it; they also move The Eden Brothers into the top five tag teams."
+  "notes": "All eight parts of the Weekly War script posted on 14 September 1997 for the card banner-dated 13 September 1997 are served. Part 1 carries the Four Horsemen of Armageddon taking in The Horsemen of Extreme Rage, and Deliverance beating Brad Vandal by disqualification, so Vandal keeps the World Heavyweight title. Part 5 carries the United States Tag-Team Title Tournament bracket, Coach Chris taking the Women's title from Janet James, a Men in Blue fashion segment and the start of Sven Black's Weekly War title defence against Vincent Vega. Part 7 carries the Jingoists keeping the World Tag-Team titles when The Storm Lords are counted out, and the start of a meeting with President Stritar. On the other parts, \"Bullywug\" Glenn Hudson beats Somebody Else, Bunny and Miss Patty draw on the time limit, The Violent Librarian beats Tad Detmer, Fire and Ice beat The Executioners, The Black Plague advance when Pressure Point do not show, The Horsemen of Extreme Rage beat The Pickens Army, Vincent Vega beats Sven Black by disqualification, so Black keeps the Weekly War title, and Sid Starr and Frank Knight beat The Protectors. Steve Latini opens part 2 from a set built to look like a hockey rink, with his manager \"The Referee\" Stanley Cupp and his business manager \"Rugged\" Roger MacDougall, repeating a challenge to Jacob McDonahey and promising to end Deliverance's career the following week. Part 3 plays a filmed report from Substance Chad O'Donnell's tour of Japan, shot in Nagoya, Kawasaki, Hiroshima, Osaka and Tokyo, in which he names a six-man match with Ron Baxter and Hiroki Date at Kawasaki Stadium; neither man wrestles on this card and neither is entered as a record of this wing. Part 4 carries a phone call from Mr. Aryan in Berlin, Germany, who says his men are not at the card and that Heinrich and Gunther are re-enacting a crash. Miss Patty introduces Fire and Ice as representing the Four Horsemen of Apocalypse while the ring announcer bills Black Plague for the 4 Horsemen of Armageddon, and the booth has Miss Patty, Meikai, Karnage, \"Killer\" Kye Anthony, All$tar and K-Solo together at ringside all night. Part 8 carries the card's closing angle and the fed's own current rankings. An unseen voice addresses the wrestlers left in the ring on what a true warrior is and asks whether they finished the job they started against The Arsenal; a fist then punches up through the mat and Joe Williams climbs out of the hole unmasked, with a microphone and a baseball bat, and turns on the three masked men who had been billed as The Arsenal. Capt. America walks out to the ring and brings back Gregg \"Comet\" Matthews, who runs down the aisle on fire and is put out at ringside, then Wheels and Diamond Dan, and last Sal DeFazio with the American flag; the five of them beat the masked three down with two Pressure Cookers and the Def Drop. The Alliance, the Mercenary Enforcement Agency, The Freedom Brigade, Brad Vandal and Steve Latini watch from the aisle. The rankings close the part and bill Coach Chris as Women's champion, won at a Weekly War on 13 September 1997 with a clawhold on Janet James, where the rankings served three weeks earlier still had Janet James holding it; they also move The Eden Brothers into the top five tag teams.",
+  "venue": "The Capital Centre",
+  "city": "Landover, Maryland"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1995-12-30",
@@ -5858,7 +5943,8 @@
     "kind": "angle"
    }
   ],
-  "venue": "Veteran's Memorial Coliseum"
+  "venue": "Veteran's Memorial Coliseum",
+  "venue_id": "veterans-memorial-coliseum-phoenix"
  },
  {
   "id": "giwf-weeklywar-1995-yearinreview-1997-12-23",
@@ -5888,6 +5974,10 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-yearinreview-1997-12-23-part-10.html",
     "note": "Part 10 of this review, served here."
+   },
+   {
+    "note": "Part 9 of the review, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-yearinreview-1997-12-23-part-9.html"
    }
   ],
   "appearances": [
@@ -5968,7 +6058,7 @@
     "kind": "angle"
    }
   ],
-  "notes": "The federation's own second year-end awards night, presented from a stage with the roster seated at tables and the year's matches replayed between the awards. Four of its ten parts are in the record. Part 6 carries Manager of the Year, presented by Tyler Smythe over four nominees and won by Mr. Aryan, and then the first half of the replayed stretcher-anywhere respect match from April Showers Showdown II. Part 8 carries that match's finish, then Best Ring Entrance, won by Deliverance over five nominees and presented by American Patriot, and Feud of the Year, won by K-Solo and The Violent Librarian over five nominated feuds and presented by All$tar and Meikai, with an editor's note that the remaining awards are presented in the bare minimum after a file error; it closes on the replayed New York City streetfight. Part 10 carries Match of the Year, presented by Blobber and won by the stretcher-anywhere respect match, with both wrestlers coming to the stage; a new Special Achievement Award presented as Handler of the Year, whose recipient is credited out of character and is named on the served part but holds no record here; and Wrestler of the Year, presented by Deliverance and won by Brad Vandal over five nominees, each of whom the camera shows in the audience. The hosts close the night from the stage as the credits roll. The posted parts number two different messages of this review as Part 8; the one served here is the one that carries Best Ring Entrance and Feud of the Year."
+  "notes": "The federation's own second year-end awards night, presented from a stage with the roster seated at tables and the year's matches replayed between the awards. Parts 1, 6, 8, 9 and 10 of its ten parts are served. Part 9 replays the Iron Maiden match of 29 July 1997, in which Damien Lovecraft and Reverend Haight fight to a draw. Part 6 carries Manager of the Year, presented by Tyler Smythe over four nominees and won by Mr. Aryan, and then the first half of the replayed stretcher-anywhere respect match from April Showers Showdown II. Part 8 carries that match's finish, then Best Ring Entrance, won by Deliverance over five nominees and presented by American Patriot, and Feud of the Year, won by K-Solo and The Violent Librarian over five nominated feuds and presented by All$tar and Meikai, with an editor's note that the remaining awards are presented in the bare minimum after a file error; it closes on the replayed New York City streetfight. Part 10 carries Match of the Year, presented by Blobber and won by the stretcher-anywhere respect match, with both wrestlers coming to the stage; a new Special Achievement Award presented as Handler of the Year, whose recipient is credited out of character and is named on the served part but holds no record here; and Wrestler of the Year, presented by Deliverance and won by Brad Vandal over five nominees, each of whom the camera shows in the audience. The hosts close the night from the stage as the credits roll. The posted parts number two different messages of this review as Part 8; the one served here is the one that carries Best Ring Entrance and Feud of the Year."
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-08-07",
@@ -5978,9 +6068,9 @@
   "collection": "0148",
   "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-07-part-6.html",
   "date": {
-   "date": "1996-08-07",
-   "precision": "circa",
-   "source": "Neither held part carries the card's own banner; a Weekly War whose banner is not held is dated by the posting date of the parts that are, and both were posted on 7 August 1996. The federation's own hype document of 5 August 1996, already held (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-promo-1996-08-05.html), previews this card's World Heavyweight main event between Desert Storm and American Patriot."
+   "date": "1996-08-06",
+   "precision": "exact",
+   "source": "The card's own banner, in part 1: August 6, 1996. The script was posted in August 1996."
   },
   "evidence": [
    {
@@ -5998,6 +6088,18 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-07-part-3.html",
     "note": "Part 3 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-07-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-07-part-2.html",
+    "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-08-07-part-4.html",
+    "note": "Part 4 of this card, served here."
    }
   ],
   "matches": [
@@ -6218,9 +6320,10 @@
     "kind": "angle"
    }
   ],
-  "notes": "Parts three, five and six of a six-part Weekly War script posted on 7 August 1996, served as posted. Part three carries the close of the United States champion Steve Latini's promo, in which he tears off the cast, sling, neck brace and bandages he was left in after The Alliance's attack on him in Dublin and shaves the rest of his head with the razor they used on him, addressing the head of security \"Rugged\" Roger MacDougall as he declares war on the stable; Billy Matson's filmed interview with Sally the Mailwoman on her postal round, trailing her return to the ring; La Glace against the Women's champion Mean Man-Mama; Sharon Wilkins's interview with Jingoist and Billy Matson's with the Storm Lords; and the start of the tag match between them, which the part breaks off inside. Part five carries a six-man tag match between The Royal Court and three men of The Alliance, a post-match attack that puts Lord James Royale through a spiked tombstone piledriver on the exposed concrete, a promo from the United States champion Steve Latini at the announce table calling out The Men in Black over a Dublin attack, and the opening of a new interview segment with D'Karng the Mad Klingon; the part breaks off inside that segment. Part six carries the World Heavyweight Championship main event, Christopher Forester's post-match interview with the champion in the ring, and the federation's own current rankings. The order numbers count only the matches these three parts narrate; parts one, two and four are not in the record, so the card's own banner and its date line are not held. Part five names the building the card is staged in. The booth places it about half an hour's drive from Sturgis during the Sturgis Motorcycle Rally and Races, and Forester bills the following week from the Civic Center in Providence, Rhode Island; that is not this card's own venue line. In the interview the champion says that almost a year earlier, in that same building, he challenged Lonestar for the belt, and names Latini, Blobber, Salvation and Smythe as men he may defend against next.",
+  "notes": "All six parts of the Weekly War script posted in August 1996 are served. Lord Foul the Despiser beats The Eliminator; Sandman beats Astro; Wrestler X beats Tiwan Hong by submission; La Glace beats Mean Man-Mama in a non-title match; Jingoist beat The Storm Lords by submission; \"Substance\" Chad O'Donnell beats Tyler Smythe; Mr. Universe, O.H. Krill and Sven Black win the six-man match; and Desert Storm keeps the World Heavyweight title against American Patriot. Part three carries the close of the United States champion Steve Latini's promo, in which he tears off the cast, sling, neck brace and bandages he was left in after The Alliance's attack on him in Dublin and shaves the rest of his head with the razor they used on him, addressing the head of security \"Rugged\" Roger MacDougall as he declares war on the stable; Billy Matson's filmed interview with Sally the Mailwoman on her postal round, trailing her return to the ring; La Glace against the Women's champion Mean Man-Mama; Sharon Wilkins's interview with Jingoist and Billy Matson's with the Storm Lords; and the start of the tag match between them, which the part breaks off inside. Part five carries a six-man tag match between The Royal Court and three men of The Alliance, a post-match attack that puts Lord James Royale through a spiked tombstone piledriver on the exposed concrete, a promo from the United States champion Steve Latini at the announce table calling out The Men in Black over a Dublin attack, and the opening of a new interview segment with D'Karng the Mad Klingon; the part breaks off inside that segment. Part six carries the World Heavyweight Championship main event, Christopher Forester's post-match interview with the champion in the ring, and the federation's own current rankings. The order numbers count only the matches structured here. Part five names the building the card is staged in. The booth places it about half an hour's drive from Sturgis during the Sturgis Motorcycle Rally and Races, and Forester bills the following week from the Civic Center in Providence, Rhode Island; that is not this card's own venue line. In the interview the champion says that almost a year earlier, in that same building, he challenged Lonestar for the belt, and names Latini, Blobber, Salvation and Smythe as men he may defend against next.",
   "venue": "The Rushmore Plaza Civic Center",
-  "venue_id": "rushmore-plaza-civic-center"
+  "venue_id": "rushmore-plaza-civic-center",
+  "city": "Rapid City, South Dakota"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-10-09",
@@ -6244,6 +6347,14 @@
    {
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-10-09-part-3.html",
     "note": "Part 3 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-10-09-part-2.html",
+    "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-10-09-part-4.html",
+    "note": "Part 4 of this card, served here."
    }
   ],
   "matches": [
@@ -6494,7 +6605,8 @@
     "kind": "angle"
    }
   ],
-  "notes": "The first and third of four parts of the Weekly War script posted on 12 October 1996 for the card banner-dated 9 October 1996, served as posted. The booth bills the night as the GIWF's one year anniversary, Gold Rush having been held on 9 October 1995, and bills two more matches for later on this card: The Lawmaker against the Light-Heavyweight champion David \"Death Sentence\" Stevens, and a World Heavyweight rematch between Desert Storm and American Patriot. Part three carries the finish of the opening match, Peter \"Wild Man\" Nichols's taped interview with the \"80's Man\" Tyler Smythe in a Washington hotel room after Wrestle Wrath, the return of the Army of Immortals and the Men of War's tag match against WAR Inc, Nichols's locker-room interview with Bullywug, who introduces Saffron as his second, and the corridor scene between Bullywug, Saffron and Nymphet. Part one carries President Stritar's office scene with Lt. Liberty, Sharon Wilkins's backstage interview with Janet James and Justice Jackson, the opening match, and D'Karng's Cooking Corner. The order numbers count only the matches structured here; parts two and four are not in the record, so the two matches billed for later on the card have no result. Lt. Liberty is billed throughout as the Heavyweight-lightweight champion, a belt President Stritar says on the page is not a sanctioned GIWF title, and no such championship is held."
+  "notes": "All four parts of the Weekly War script posted on 12 October 1996 for the card banner-dated 9 October 1996 are served. The booth bills the night as the GIWF's one year anniversary, Gold Rush having been held on 9 October 1995, and bills two more matches for later on this card: The Lawmaker against the Light-Heavyweight champion David \"Death Sentence\" Stevens, and a World Heavyweight rematch between Desert Storm and American Patriot. Part three carries the finish of the opening match, Peter \"Wild Man\" Nichols's taped interview with the \"80's Man\" Tyler Smythe in a Washington hotel room after Wrestle Wrath, the return of the Army of Immortals and the Men of War's tag match against WAR Inc, Nichols's locker-room interview with Bullywug, who introduces Saffron as his second, and the corridor scene between Bullywug, Saffron and Nymphet. Part two: Rev. Haight beats Conan Morgan, Coach Chris beats Demona Carphax, and Justice Jackson against Mr. Universe begins. Part four: David \"Death Sentence\" Stevens keeps the Light-Heavyweight title against The Lawmaker, Astro is suspended for four months in the story, Desert Storm keeps the World Heavyweight title against American Patriot, and American Patriot joins The Freedom Brigade. On parts one and three, Vengeance and Janet James are counted out for a draw, Justice Jackson beats Mr. Universe, and The Men of War beat WAR Inc. Part one carries President Stritar's office scene with Lt. Liberty, Sharon Wilkins's backstage interview with Janet James and Justice Jackson, the opening match, and D'Karng's Cooking Corner. The order numbers count only the matches structured here. Lt. Liberty is billed throughout as the Heavyweight-lightweight champion, a belt President Stritar says on the page is not a sanctioned GIWF title, and no such championship is held.",
+  "venue_id": "mall-of-america-bloomington"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1996-11-01",
@@ -6506,14 +6618,26 @@
   "venue": "Omaha Civic Auditorium",
   "city": "Omaha",
   "date": {
-   "date": "1996-11-01",
-   "precision": "circa",
-   "source": "The closing part of this card, the only part in the held record, was posted on 1 November 1996 and carries no banner; a Weekly War whose own banner is not held is dated by the posting date of the part that is. The part names the building twice in its own words, \"Big title defense here in Omaha\" and \"the large screen above the ring here in The Omaha Civic Auditorium\"."
+   "date": "1996-10-31",
+   "precision": "exact",
+   "source": "The card's own banner, printed at the head of its first part (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-01-part-1.html): \"WEEKLY WAR / October 31, 1996 / Live from The Omaha Civic Auditorium / in Omaha, NE\". The script was posted on 1 November 1996."
   },
   "evidence": [
    {
     "note": "Part 4 of this card, served here.",
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-01-part-4.html"
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-01-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-01-part-2.html",
+    "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-01-part-3.html",
+    "note": "Part 3 of this card, served here."
    }
   ],
   "matches": [
@@ -6609,7 +6733,7 @@
     "who": "the-alliance-giwf-weeklywar-1995"
    }
   ],
-  "notes": "The fourth and closing part of a four-part Weekly War script posted on 1 November 1996, served as posted: Billy Matson's backstage interview with Lt. Liberty and Major Hawk Hunter in the Freedom Brigade's locker room, the World Tag-Team Championship main event, a Gold Rush II preview box of eight announced matches, and the federation's own current rankings. The order number counts only the match structured here; parts one to three are not in the record, so the card's own banner and its date line are not held, and the match the booth is still discussing as the part opens, Tyler Smythe's, has no result in the record. The booth bills the following week from the Portland Sports Arena in Portland, Oregon and Gold Rush II in two weeks' time; the federation's own Gold Rush II card is held banner-dated 8 December 1996, which is not two weeks after this card, and the disagreement is recorded here rather than resolved. The preview box also bills the first ever GIWF Weekly War Championship as an eight man elimination match at that pay-per-view.",
+  "notes": "All four parts of the Weekly War script posted on 1 November 1996 for the card banner-dated 31 October 1996 are served. Part one: Mark Douglas beats RIO by submission. Part two: Brian Damage's appeal to Bunny; Fyre beats Sally the Mailwoman by submission; The Executioners beat Charles Eden and Lance A Lot; and Steve Latini's \"On Ice...\" set with American Boy. Part three: Chaos beats Xochipilli, American Patriot beats Viktor Zubov, and Tyler Smythe and Lonestar fight to a draw. Part four: Billy Matson's backstage interview with Lt. Liberty and Major Hawk Hunter in the Freedom Brigade's locker room, the World Tag-Team Championship main event in which Lt. Liberty and Major Hawk Hunter keep the titles against Mr. Universe and Mr. Everything, a Gold Rush II preview box of eight announced matches, and the federation's own current rankings. The order numbers count only the matches structured here. The booth bills the following week from the Portland Sports Arena in Portland, Oregon and Gold Rush II in two weeks' time; the federation's own Gold Rush II card is banner-dated 8 December 1996, which is not two weeks after this card, and the disagreement is recorded here rather than resolved. The preview box also bills the first ever GIWF Weekly War Championship as an eight man elimination match at that pay-per-view.",
   "venue_id": "omaha-civic-auditorium"
  },
  {
@@ -6621,14 +6745,30 @@
   "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-2.html",
   "city": "Portland, Oregon",
   "date": {
-   "date": "1996-11-12",
-   "precision": "circa",
-   "source": "The card's own banner is in a part that is not in the record. The held part (/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-2.html) was posted on 12 November 1996 and the card is dated here by that posting date; Steve Latini opens his set with \"Hellooooooooooo Portland!!!!\", and the federation's own card of 1 November 1996 billed the following week from Portland, Oregon."
+   "date": "1996-11-09",
+   "precision": "exact",
+   "source": "The card's own banner, at the head of its first part: November 9, 1996, live from The Portland Sports Arena in Portland, Oregon. The parts were posted on 12 November 1996."
   },
   "evidence": [
    {
     "note": "Part 2 of this card, served here.",
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-2.html"
+   },
+   {
+    "note": "Part 1 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-1.html"
+   },
+   {
+    "note": "Part 3 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-3.html"
+   },
+   {
+    "note": "Part 4 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-4.html"
+   },
+   {
+    "note": "Part 5 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-11-12-part-5.html"
    }
   ],
   "matches": [
@@ -6747,7 +6887,8 @@
     "who": "christopher-forester-giwf-weeklywar-1995"
    }
   ],
-  "notes": "The second of five parts of a Weekly War script posted on 12 November 1996, served as posted. It opens outside the First National Bank in Portland, Oregon, where WAR Inc and the Eden Brothers pay a $1,500 fine to \"Rugged\" Roger MacDougall for the previous week's actions and promise that the rules will mean nothing to them at Gold Rush II; it then carries two matches, Steve Latini's \"On Ice...\" set with the Cowboys From Hell as his guests, and a backstage interview in which Brad Vandal answers Christopher Forester. The two men of WAR Inc are named only Lance and James in the bank segment; they are entered here as Sir Lance A Lot and James Royale, the two men the federation's own record already files beside Charles Eden and Harold in The Lyon's Den, and the federation's own rankings of 1 November 1996 rank Lance A Lot and Charles Eden as a tag team. The order numbers count only the matches structured here; parts one and three to five are not in the record, and the Latini set bills a D'Karng match later the same night that no held part narrates. Lt. Liberty is billed as \"The Narcissist\" on this part while the record carries The Narcissist as a record of its own; the disagreement is recorded here rather than resolved."
+  "notes": "All five parts of the Weekly War script posted on 12 November 1996 for the card banner-dated 9 November 1996 are served. Part 1: Pressure Point beat the masked mystery men with a double pin, and the attackers are unmasked as strangers. Part 2: Harold Eden beats The Eliminator and Lt. Liberty beats The Asian Giant. Part 3: Brad Vandal beats Brian Damage and The Violent Librarian beats K-Solo. Part 4: The Men In Black beat The Protectors by submission and Power Surge beats Chad O'Donnell. Part 5: Steve Latini beats D'Karng by submission in a non-title match, and Lonestar attacks Pressure Point in the parking lot. Lt. Liberty is billed as \"The Narcissist\" while the record carries The Narcissist as a record of its own; the disagreement is recorded here rather than resolved. The order numbers count only the matches structured here.",
+  "venue": "The Portland Sports Arena"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-03-26",
@@ -6771,6 +6912,18 @@
    {
     "note": "Part 5 of this card, served here.",
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-03-26-part-5.html"
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-03-26-part-2.html",
+    "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-03-26-part-3.html",
+    "note": "Part 3 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-03-26-part-4.html",
+    "note": "Part 4 of this card, served here."
    }
   ],
   "matches": [
@@ -6938,7 +7091,7 @@
     "who": "smoking-manager-giwf-weeklywar-1995"
    }
   ],
-  "notes": "The first and the closing parts of a five-part Weekly War script posted on 12 April 1997, served as posted. The first part carries the card's own banner, two matches, a backstage argument in which Tiwan Hong, Tex Deathstar and Raoul LaFleche round on Ace Kidson over the breaking up of The Other Side of Midnight until Power Surge and Chaos arrive, Billy Matson's interview with the Alliance, and a press conference at which the Cowboys From Hell explain why they vacated the GIWF World Tag-Team belts and announce a three-way bunkhouse match with Jingoist and the Eden Brothers for April Showers Showdown. The closing part carries \"Substance\" Chad O'Donnell's ring promo on his year-long feud with \"Bullywug\" Glenn Hudson, the main event and the sign-off from Los Angeles. Parts two to four are not in the record, so the order numbers count only the matches structured here and the card's own match count is not held."
+  "notes": "All five parts of a Weekly War script posted on 12 April 1997 are served. The first part carries the card's own banner, two matches, a backstage argument in which Tiwan Hong, Tex Deathstar and Raoul LaFleche round on Ace Kidson over the breaking up of The Other Side of Midnight until Power Surge and Chaos arrive, Billy Matson's interview with the Alliance, and a press conference at which the Cowboys From Hell explain why they vacated the GIWF World Tag-Team belts and announce a three-way bunkhouse match with Jingoist and the Eden Brothers for April Showers Showdown. The closing part carries \"Substance\" Chad O'Donnell's ring promo on his year-long feud with \"Bullywug\" Glenn Hudson, the main event and the sign-off from Los Angeles. The second part has All$tar beating D'Karng and joining the Mercenary Enforcement Agency, and Steve Latini's \"On Ice...\" set. The third has Xochipilli beating Hawk Hunter by countout and Janet James keeping the Women's title against Nymphet. The fourth has Thor beating The Lawmaker in a casket match and Theseus Devlin beating Lonestar. On the first and closing parts, All-American and American Male are counted out for a draw, The Executioners beat Mr. Universe and Mr. Everything, and Justice Jackson and Sven Black are counted out for a draw. The order numbers count only the matches structured here."
  },
  {
   "id": "giwf-weeklywar-1995-bonus-1997-04-12",
@@ -7010,7 +7163,8 @@
     "who": "other-side-of-midnight-giwf-weeklywar-1995"
    }
   ],
-  "notes": "A one-match broadcast the federation billed as a bonus match, posted on 12 April 1997 and served as posted. Wayne Hanson works it alone, as commentator and as ring announcer, and says the card had several preliminary matches before this one; none of them is in the record. The document also prints the federation's own current rankings as of 28 March 1997, which name champions the record's own reign rows do not: Blobber as World Heavyweight Champion, \"The 80's Man\" Tyler Smythe as United States Champion, Justice Jackson as Weekly War Champion and \"Big Gun\" Janet James as Women's Champion, each dated to Gold Rush II on 10 December 1996, with the World Tag-Team titles vacant. The federation's own Gold Rush II card, already served on this wing, is banner-dated 8 December 1996. Those names and dates are recorded here and are not written into the reign rows, which this document does not settle."
+  "notes": "A one-match broadcast the federation billed as a bonus match, posted on 12 April 1997 and served as posted. Wayne Hanson works it alone, as commentator and as ring announcer, and says the card had several preliminary matches before this one; none of them is in the record. The document also prints the federation's own current rankings as of 28 March 1997, which name champions the record's own reign rows do not: Blobber as World Heavyweight Champion, \"The 80's Man\" Tyler Smythe as United States Champion, Justice Jackson as Weekly War Champion and \"Big Gun\" Janet James as Women's Champion, each dated to Gold Rush II on 10 December 1996, with the World Tag-Team titles vacant. The federation's own Gold Rush II card, already served on this wing, is banner-dated 8 December 1996. Those names and dates are recorded here and are not written into the reign rows, which this document does not settle.",
+  "venue_id": "city-auditorium-colorado-springs"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1997-04-17",
@@ -7034,6 +7188,22 @@
    {
     "note": "Part 3 of this card, served here.",
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-04-17-part-3.html"
+   },
+   {
+    "note": "Part 2 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-04-17-part-2.html"
+   },
+   {
+    "note": "Part 4 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-04-17-part-4.html"
+   },
+   {
+    "note": "Part 5 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-04-17-part-5.html"
+   },
+   {
+    "note": "Part 6 of this card, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-04-17-part-6.html"
    }
   ],
   "matches": [
@@ -7232,7 +7402,8 @@
     "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1997-04-17-part-1.html"
    }
   ],
-  "notes": "The first and third parts of a six-part Weekly War script posted on 18 April 1997, served as posted. The first part carries the card's own banner, the booth's rundown of ten matches including three title matches, D'Karng's backstage comments taking Taarna the Last Terakian on as his valet, the opening match, parking-lot footage from after War of the Worlds '97 in which D'Karng's women and Nymphet's brawl and a four on four cage match and a Women's title challenge are called for, and an interview in the GIWF Gym. The third part carries a second match, Steve Latini's \"On Ice...\" with the federation's own president as his guest, and the introductions for a third. The booth's own rundown bills Sven Black against Justice Jackson for the second time on this card; the federation's own rankings served on this wing date Sven Black's Weekly War Championship win over Justice Jackson to this night, and the part that carries that match is not in the record. Parts two, four, five and six are not held, so the order numbers count only the matches structured here. Thor is billed on the rundown against David \"Death Sentence\" Stevens for the Light-Heavyweight title and has no record in this federation; the men of The Senators are not named anywhere in the held parts."
+  "notes": "All six parts of the Weekly War script posted on 18 April 1997 are served. Part 1: Taarna the Last Terakian beats Carol Burns. Part 2: K-Solo beats Mark Douglas and The Storm Lords beat The Senators. Part 3: Damien Lovecraft beats Reverend Haight. Part 4: Lt. Liberty beats Power Surge, and Somebody Else beats The Violent Librarian by disqualification. Part 5: Chad O'Donnell beats American Patriot, David Stevens keeps the Light-Heavyweight title over Thor, and Sven Black's challenge for Justice Jackson's Weekly War title begins. Part 6: Sven Black takes the Weekly War title from Justice Jackson and Brad Vandal takes the United States title from Tyler Smythe; the federation's rankings and the president's sign-off close the part. The order numbers count only the matches structured here.",
+  "venue_id": "bramlage-coliseum-manhattan-ks"
  },
  {
   "id": "giwf-weeklywar-1995-ww-1998-01-17",
@@ -8077,6 +8248,152 @@
    }
   ],
   "notes": "All five parts are served. Deranged Animaniac beats Lord Foul the Despiser; Coach Chris beats Mrs. Pickens; Rev. Pius Salvation beats Jeff C Scott; the Eden Brothers beat the Cowboys From Hell by disqualification; Brian Damage beats Glenn Hudson; The Rebel beats American Patriot; Nobody beats Deadhead by submission; Das Aryan Alliance beats War Inc by submission; Sven Black keeps the Weekly War title over All$tar; and Brad Vandal beats Blobber for the World Heavyweight title.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "louisville-gardens"
+ },
+ {
+  "id": "giwf-weeklywar-1995-ww-1996-01-06",
+  "type": "show",
+  "name": "GIWF Weekly War",
+  "promotion": "giwf-weeklywar-1995",
+  "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-01-06-part-1.html",
+  "collection": "0148",
+  "date": {
+   "date": "1996-01-06",
+   "precision": "exact",
+   "source": "The banner in part 1 prints January 6, 1995. The card speaks of the Turkey Day Titles and the 15 December card of 1995 as past and was posted on 7 January 1996, so the year is 1996."
+  },
+  "venue": "Cincinnati Gardens",
+  "city": "Cincinnati, Ohio",
+  "evidence": [
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-01-06-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-01-06-part-2.html",
+    "note": "Part 2 of this card, served here."
+   }
+  ],
+  "notes": "Parts 1 and 2 of the three-part script posted on 7 January 1996 are served; part 3 is not served. Johnny Banger beats Crook Ed by submission; Lovely Jazzy beats Man-Mama; Homer J. Simpson beats Tex Deathstar by disqualification in Mr. Burns's Million Dollar Belt tournament; The Patriots beat The Eden Brothers; Mr. Universe beats Bodyguard Terry B by countout; The Protectors beat The Royal Court; Jacob McDonahey keeps the United States title when Diamond Dan is disqualified; and Blood Dragon beats Chaos in a non-title match.",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "giwf-weeklywar-1995-ww-1996-01-13",
+  "type": "show",
+  "name": "GIWF Weekly War",
+  "promotion": "giwf-weeklywar-1995",
+  "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-01-13-part-1.html",
+  "collection": "0148",
+  "date": {
+   "date": "1996-01-13",
+   "precision": "exact",
+   "source": "The banner in part 1 prints January 13, 1995. The card speaks of the week before in Cincinnati and was posted on 14 January 1996, so the year is 1996."
+  },
+  "venue": "Maple Leaf Gardens",
+  "city": "Toronto, Ontario, Canada",
+  "evidence": [
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-01-13-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-01-13-part-2.html",
+    "note": "Part 2 of this card, served here."
+   }
+  ],
+  "notes": "Parts 1 and 2 of the three-part script posted on 14 January 1996 are served; part 3 is not served. Coach Chris keeps the Women's title over Aisha Talbot; \"Substance\" Chad O'Donnell beats Lord James Royale; The Warrior beats Mayhem; \"Bad Boy\" Mark Bagwell beats S.J. Americana; The Men in Black beat The Patriots by submission; and Joe Williams beats \"King\" Guy Newman. Part 2 breaks off inside the World Tag-Team title match between Pressure Point and Mr. Everything and Mr. Universe.",
+  "no_appearances_reason": "Served in part; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "giwf-weeklywar-1995-ww-1996-04-15",
+  "type": "show",
+  "name": "GIWF Weekly War",
+  "promotion": "giwf-weeklywar-1995",
+  "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-04-15-part-1.html",
+  "collection": "0148",
+  "date": {
+   "date": "1996-04-15",
+   "precision": "exact",
+   "source": "The card's own banner, in part 1: April 15, 1996. The four parts were posted on 17 April 1996."
+  },
+  "venue": "The Orlando Arena",
+  "city": "Orlando, Florida",
+  "evidence": [
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-04-15-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-04-15-part-2.html",
+    "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-04-15-part-3.html",
+    "note": "Part 3 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-04-15-part-4.html",
+    "note": "Part 4 of this card, served here."
+   }
+  ],
+  "notes": "All four parts are served. Coach Chris keeps the Women's title over Bunny by submission; Sven Black beats Mr. Everything in the Million Dollar tournament; Mean Man-Mama beats Demona Carphax; Jingoist beat The Spectaculars; Blobber beats Tiwan Hong; American Patriot beats Power Surge; S.J. Americana beats Le Rebel; and Desert Storm wins a three-way match with Viktor Zubov and Sal DeFazio, and with it a World Heavyweight title match.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "giwf-weeklywar-1995-ww-1996-07-10",
+  "type": "show",
+  "name": "GIWF Weekly War",
+  "promotion": "giwf-weeklywar-1995",
+  "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-07-10-part-1.html",
+  "collection": "0148",
+  "date": {
+   "date": "1996-07-10",
+   "precision": "exact",
+   "source": "The card's own banner, in part 1: July 10, 1996. The script was posted in July 1996."
+  },
+  "venue": "Greensboro Coliseum",
+  "city": "Greensboro, North Carolina",
+  "evidence": [
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-07-10-part-1.html",
+    "note": "Part 1 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-07-10-part-2.html",
+    "note": "Part 2 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-07-10-part-3.html",
+    "note": "Part 3 of this card, served here."
+   },
+   {
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-ww-1996-07-10-part-4.html",
+    "note": "Part 4 of this card, served here."
+   }
+  ],
+  "notes": "All four parts are served. D'Karng the Mad Klingon beats Blobber; Team Gladiator draw with Bunny and Lisa Preston on the time limit; Tyler Smythe beats Bodyguard Terry B by submission; Brian Damage and Rev. Pius Salvation draw on the time limit; American Patriot beats Joe Williams by submission; The Storm Lords and Jingoist draw on the time limit; Mean Man-Mama takes the Women's title from Coach Chris; and Desert Storm beats Sal DeFazio for the vacated World Heavyweight title.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+ },
+ {
+  "id": "giwf-weeklywar-1995-timemachine-1997-10-31",
+  "type": "show",
+  "name": "GIWF Time Machine",
+  "promotion": "giwf-weeklywar-1995",
+  "page": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-timemachine-1997-10-31.html",
+  "collection": "0148",
+  "date": {
+   "date": "1997-10-31",
+   "precision": "exact",
+   "source": "The programme's own banner: Time Machine, October 31st, 1997. It was posted on 6 November 1997."
+  },
+  "evidence": [
+   {
+    "note": "The whole programme, served here.",
+    "source": "/promotions/giwf-weeklywar-1995/archive/giwf-weeklywar-1995-timemachine-1997-10-31.html"
+   }
+  ],
+  "notes": "The federation's flashback and interview programme. The hosts replay the final of the first World Tag-Team Title tournament from Gold Rush, in which Pressure Point beat The New Atomic Pair; Larry Pickens takes telephone calls; and in the main event the Mad Accountant beats \"Sideshow\" Tad Detmer by pinfall, after the disguised Rabid Reverend hands him brass knuckles to knock Detmer out; the Cowboys From Hell and Detmer's chainsaw then clear the ring.",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
  }
 ]

@@ -926,7 +926,8 @@
   ],
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue": "Ticketpro Dome",
-  "city": "Johannesburg, South Africa"
+  "city": "Johannesburg, South Africa",
+  "venue_id": "ticketpro-dome-johannesburg"
  },
  {
   "id": "xwa-battlezone-2009-massacre-2015-06-21",
@@ -1153,7 +1154,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The page served for this night is the federation's own card for it, posted on its board as the only message of its thread.",
   "venue": "Mercedes-Benz Stadium",
-  "city": "Atlanta, Georgia"
+  "city": "Atlanta, Georgia",
+  "venue_id": "mercedes-benz-stadium-atlanta"
  },
  {
   "id": "xwa-battlezone-2009-xwa-brave-new-world-2019",
@@ -1223,7 +1225,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The page served for this night is the federation's own card for it, posted on its board as the only message of its thread.",
   "venue": "Banc of California Stadium",
-  "city": "Los Angeles, California"
+  "city": "Los Angeles, California",
+  "venue_id": "banc-of-california-stadium-los-angeles"
  },
  {
   "id": "xwa-battlezone-2009-massacre-tag-team-classic-finals-2018-2018",
@@ -1269,7 +1272,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The page served for this night is the federation's own card for it, posted on its board as the only message of its thread.",
   "venue": "Movistar Arena",
-  "city": "Santiago, Chile"
+  "city": "Santiago, Chile",
+  "venue_id": "arena-santiago"
  },
  {
   "id": "xwa-battlezone-2009-massacre-evolve-or-die-2014",
@@ -1292,7 +1296,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The page served for this night is the federation's own card for it, posted on its board as the only message of its thread.",
   "venue": "Scheels Arena",
-  "city": "Fargo, North Dakota"
+  "city": "Fargo, North Dakota",
+  "venue_id": "scheels-arena-fargo"
  },
  {
   "id": "xwa-battlezone-2009-massacre-beach-break-2018",
@@ -1383,7 +1388,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The page served for this night is the federation's own card for it, posted on its board as the only message of its thread.",
   "venue": "U.S. Bank Arena",
-  "city": "Cincinatti, Ohio"
+  "city": "Cincinatti, Ohio",
+  "venue_id": "us-bank-arena"
  },
  {
   "id": "xwa-battlezone-2009-massacre-road-to-legends-part-ii-2015",
@@ -1525,7 +1531,8 @@
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "The page served for this night is the federation's own card for it, posted on its board as the only message of its thread.",
   "venue": "Webster Bank Arena",
-  "city": "Greenwich, Connecticut"
+  "city": "Greenwich, Connecticut",
+  "venue_id": "arena-at-harbor-yard"
  },
  {
   "id": "xwa-battlezone-2009-massacre-it-all-begins-again-2014",
@@ -1644,5 +1651,184 @@
   "venue": "Allstate Arena",
   "city": "Rosemont, Illinois",
   "venue_id": "allstate-arena"
+ },
+ {
+  "id": "xwa-battlezone-2009-genesis-2009",
+  "type": "show",
+  "name": "XWA Genesis",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/xwa-genesis-2009-12-19.html",
+  "collection": "0694",
+  "date": {
+   "date": "2009-12-19",
+   "precision": "exact",
+   "source": "The thread's own title, 'XWA Genesis: 12/19/2009'."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-genesis-2009-12-19.html",
+    "note": "The fed's own thread page, 26 November 2015: XWA Genesis: 12/19/2009."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The page is the federation's own write-up of the night, placed in its board's old results and marked there as first posted on 21 December 2009. In it Chris Chaos wins a fatal four-way, Hutton Brown beats JR Judy, Rose beats MadDog, EBR beats Calvin Lee, and Alex Sean and DGX beat Tempest and Drama.",
+  "venue": "Hammerstein Ballroom",
+  "city": "New York City"
+ },
+ {
+  "id": "xwa-battlezone-2009-christmas-kaos-2009",
+  "type": "show",
+  "name": "XWA Christmas Kaos",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/xwa-christmas-kaos-2009-12-31.html",
+  "collection": "0694",
+  "date": {
+   "date": "2009-12-31",
+   "precision": "exact",
+   "source": "The thread's own title, 'XWA Christmas Kaos: 12/31/2009'."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-christmas-kaos-2009-12-31.html",
+    "note": "The fed's own thread page, 26 November 2015: XWA Christmas Kaos: 12/31/2009."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The page is the thread the federation titles for this night; in it the night's matches are shown again at the opening of the Final Countdown broadcast. Chris Chaos beats JR Judy, Rose beats Tempest and Dan Bennett beats Hutton Brown."
+ },
+ {
+  "id": "xwa-battlezone-2009-final-countdown-2010",
+  "type": "show",
+  "name": "XWA Final Countdown",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/xwa-final-countdown-2010-01-29.html",
+  "collection": "0694",
+  "date": {
+   "date": "2010-01-29",
+   "precision": "exact",
+   "source": "The thread's own title, 'XWA Final Countdown: 1/29/2010'."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-final-countdown-2010-01-29.html",
+    "note": "The fed's own thread page, 26 November 2015: XWA Final Countdown: 1/29/2010."
+   },
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-christmas-kaos-2009-12-31.html",
+    "note": "The fed's own thread page, 26 November 2015: XWA Christmas Kaos: 12/31/2009."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Served in two threads: the Christmas Kaos thread, which opens the broadcast and replays that night, and the Final Countdown thread of the live part. Hutton Brown beats Jester and Trace Demon in a triple threat and Rose beats Dan Bennett.",
+  "venue": "1st Mariner Arena",
+  "city": "Baltimore, Maryland"
+ },
+ {
+  "id": "xwa-battlezone-2009-legends-2010",
+  "type": "show",
+  "name": "XWA Legends",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/xwa-legends-2010-02-04.html",
+  "collection": "0694",
+  "date": {
+   "date": "2010-02-04",
+   "precision": "exact",
+   "source": "The thread's own title, 'XWA Legends: 02/04/2010'."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-legends-2010-02-04.html",
+    "note": "The fed's own thread page, 26 November 2015: XWA Legends: 02/04/2010."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "The page is the federation's own write-up of the night. Jack Hazard beats Jack Mercy, Tempest beats Mr. Magnificent, Vestal beats Hunter Nicholson, Diamond Jack Sabbath beats Calvin Lee for the XWA Television Championship, Rose beats DGX in a last man standing match, and Ciaren Donegan keeps the XWA World Heavyweight Championship against Hutton Brown.",
+  "venue": "Honda Arena",
+  "city": "Anaheim, California"
+ },
+ {
+  "id": "xwa-battlezone-2009-hardkore-halloween-2011-10",
+  "type": "show",
+  "name": "HardKore Halloween 2011",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/hardkore-halloween-angelus-vs-trace-demon-2011-10.html",
+  "collection": "0694",
+  "date": {
+   "date": "2011-10",
+   "precision": "month",
+   "source": "The card for the cage match was posted on 28 October 2011 with its writing deadline and vote dates; the pages print no day for the night."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/hardkore-halloween-angelus-vs-trace-demon-2011-10.html",
+    "note": "The fed's own thread page, 28 October 2011: HH: Angelus vs. Trace Demon- Champion's Challenge!."
+   },
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/hardkore-halloween-he-is-man-2011-10.html",
+    "note": "The fed's own thread page, 19 October 2011: Hardkore Halloween : He is man."
+   },
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/hardkore-halloween-miss-xwa-costume-contest-2011-10.html",
+    "note": "The fed's own thread page, 24 October 2011: HardKore Halloween: Miss XWA Costume Contest!."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Three threads of the night are served: the cage match card with two written versions of the bout, one won by Angelus and one by Trace Demon, and two segments. The board's votes and replies are not served.",
+  "venue": "Thompson-Boling Arena",
+  "city": "Knoxville, Tennessee"
+ },
+ {
+  "id": "xwa-battlezone-2009-genesis-2013-11",
+  "type": "show",
+  "name": "XWA Genesis",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/xwa-genesis-strange-bedfellows-tag-match-2013-11.html",
+  "collection": "0694",
+  "date": {
+   "date": "2013-11",
+   "precision": "month",
+   "source": "The card was posted on 13 November 2013 with a writing deadline of that day; the page prints no day for the taping."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-genesis-strange-bedfellows-tag-match-2013-11.html",
+    "note": "The fed's own thread page, 13 November 2013: XWA Genesis: Strange Bedfellows Tag Match."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "One thread of the episode is served: the card of the tag match and one written version of it, in which Amethyst and Maxi Milan beat Taylor Shaw and Creed. The board's votes are not served.",
+  "venue": "Genesis Studios",
+  "city": "Chicago, Illinois"
+ },
+ {
+  "id": "xwa-battlezone-2009-revenge-2014",
+  "type": "show",
+  "name": "XWA Revenge",
+  "promotion": "xwa-battlezone-2009",
+  "page": "/promotions/xwa-battlezone-2009/archive/xwa-revenge-here-comes-a-new-challenger-2014-07-04.html",
+  "collection": "0694",
+  "date": {
+   "date": "2014-07-04",
+   "precision": "exact",
+   "source": "A written version of the ladder match on the card's thread says its events unfold on July 4th, 2014, at XWA Revenge; the card prints a writing deadline of 30 June and a vote closing on 4 July."
+  },
+  "evidence": [
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-revenge-here-comes-a-new-challenger-2014-07-04.html",
+    "note": "The fed's own thread page, 26 June 2014: XWA Revenge: Here Comes A New Challenger!."
+   },
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-revenge-deandre-taylor-vs-smith-jones-2014-07-04.html",
+    "note": "The fed's own thread page, 25 June 2014: XWA Revenge: DeAndre Taylor vs. Smith Jones."
+   },
+   {
+    "source": "/promotions/xwa-battlezone-2009/archive/xwa-revenge-c5-ion-vs-dante-cross-2014-07-04.html",
+    "note": "The fed's own thread page, 26 June 2014: XWA Revenge: C5 Ion vs. Dante Cross."
+   }
+  ],
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "notes": "Three threads of the night are served. The ladder match for the Television Championship has two written versions, one won by Smith Jones and one in which DeAndre Taylor keeps the title; the singles match has one, won by C5 Ion. The board's votes and replies are not served.",
+  "venue": "Soldier Field",
+  "city": "Chicago, Illinois"
  }
 ]

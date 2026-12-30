@@ -356,7 +356,8 @@
    }
   ],
   "notes": "Sunday, Bloody Sunday from the Crown Coliseum in Fayetteville, served in its four parts: the opening, the debut of The Entity Known as BoB, preliminary matches of the Cupid's Massacre tournament and the first superbattle for the Bloody Sunday Championship, won by Dark Bishop.",
-  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured."
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "venue_id": "cumberland-county-crown-coliseum"
  },
  {
   "id": "house-of-hardcore-ihwa-1999-02-12",
@@ -381,5 +382,28 @@
   "notes": "The House of Hardcore of Friday 12 February at the Astrodome in Houston, served in one piece: six matches told in match summaries, a rumor wrap-up and the announced card of Cupid's Massacre.",
   "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "venue_id": "astrodome"
+ },
+ {
+  "id": "house-of-hardcore-ihwa-1999-01-27",
+  "type": "show",
+  "name": "The House of Hardcore",
+  "promotion": "ihwa-1999",
+  "date": {
+   "date": "1999-01-27",
+   "precision": "exact",
+   "source": "The card's own heading gives January 27th 1999."
+  },
+  "page": "/promotions/ihwa-1999/archive/ihwa-house-of-hardcore-1999-01-27.html",
+  "collection": "0148",
+  "notes": "Furlo Moss beats Martin Wright, Joe Forbes beats Tommy Goldman, Orochi beats Master Velasco, Nick Patera beats Hiroshi Ichiban and, in the main event, King Agony beats El Hombre de Leche.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "evidence": [
+   {
+    "source": "/promotions/ihwa-1999/archive/ihwa-house-of-hardcore-1999-01-27.html",
+    "note": "The whole card, served whole."
+   }
+  ],
+  "venue": "National Car Rental Center",
+  "city": "Sunrise, FL"
  }
 ]

@@ -5770,7 +5770,17 @@ function entityCard(e, opts = {}) {
   const unitBlobBits = e.type === "unit"
     ? [(e.unit_kind ?? ""), ...(e.members ?? []).map((m) => m.name ?? "")]
     : [];
-  const searchBlob = esc([e.name, ...(e.aka ?? []), e.species ?? "", ...unitBlobBits].join(" ").toLowerCase());
+  // TWO NAMES SIDE BY SIDE ARE NOT ONE NAME (BUILDFIX16, 2026-12-30; main-ledger row 1411,
+  // allowed on characters/a-z/cch-cch-3.html and data/characters-index.json). This blob joined a
+  // figure's own name and every aka with a BARE SPACE, so the tail of one nickname and the head of
+  // the next read as a single person's name -- which is how a private-list row came to stand in the
+  // index's "s" and in the card's data-search. Every other blob in this file already uses " | " for
+  // exactly this reason (see data-promo, two lines below: boundaryMatch() needs a real delimiter),
+  // and the two readers of these fields -- js/list.js (the a-z pages' data-search) and js/query.js
+  // (row.search out of characters-index.json) -- both match substrings, so a pipe between entries
+  // costs a reader nothing he can type and ends the coincidence at its root. The VISIBLE aka line
+  // is untouched: it already joins with ", ".
+  const searchBlob = esc([e.name, ...(e.aka ?? []), e.species ?? "", ...unitBlobBits].filter(Boolean).join(" | ").toLowerCase());
   // Pipe-delimited acronym-year labels, not raw ids — the filter input
   // holds what the visitor typed/picked ("IWF (1998)"), and boundaryMatch()
   // needs a real delimiter between entries so "iwf" can't false-positive

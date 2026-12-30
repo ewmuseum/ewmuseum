@@ -14217,6 +14217,24 @@
       ]
     },
     {
+      "id": "empire-wrestling-2003-championship",
+      "type": "title",
+      "name": "EW Empire Championship",
+      "promotion": "empire-wrestling-2003",
+      "page": "/titles/empire-wrestling-2003-championship.html",
+      "collection": "0148",
+      "cadence": "standing",
+      "epitaph": "Empire Wrestling's championship, first fought for in a battle royal on the first Impact of 23 January 2003, which Johnathan Smith won; Despair took it from him at First Rights, after the merger with WILD.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      },
+      "notes": "First crowned on /promotions/empire-wrestling-2003/archive/ew-impact-2003-01-23-part-2.html; the change of 9 April 2003 is told on /promotions/wild-destruction-2002/archive/wild-destruction-2002-first-rights-2003-04-09.html."
+    },
+    {
       "id": "emwa-intercontinental",
       "type": "title",
       "name": "EMWA Intercontinental Championship",
@@ -15184,6 +15202,263 @@
       "epitaph": "Held by Chaple through at least the middle of 1999, then by Shogun Assassin by the promotion's own 18 November 1999 broadcast.",
       "collection": "0148",
       "page": "/titles/european-uwf-slam-1999.html"
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-european-style",
+      "type": "title",
+      "name": "Campeón European Style de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-european-style.html",
+      "collection": "0854",
+      "aka": [
+        "European Style title",
+        "la plata de E.X.E.",
+        "campeón plata",
+        "PLATA DE WwW"
+      ],
+      "cadence": "standing",
+      "epitaph": "The silver belt, made on 12 December 2007 when the federation joined its Europeo and its Pure Style titles. Its own history carries eighteen reigns, from Black Hand's European death match at Omekalypse to Tsuna Sekiwake in May 2012; Möjagua held it three times and Fox, JT Cash, Jeff DiBiase and Unknown Wrestler #1 twice each. Two of its changes are served here, both Fox's: he took it from Alex DeLarge at Orionesis on 8 June 2008; on the Brawl of 27 September JT Cash claimed the belt from a count-out on a card in Japan and the commissioner took it from him and declared the title vacant until Karnarage, where Fox won it back on 5 October.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 18
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialeurostyle.htm), checked against the nine nights served here. The history page itself is not yet served."
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-europeo",
+      "type": "title",
+      "name": "Campeón Europeo de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-europeo.html",
+      "collection": "0854",
+      "aka": [
+        "European title",
+        "Europeo"
+      ],
+      "cadence": "retired",
+      "epitaph": "One of the first four belts, won at Orionesis on 27 May 2007 and carried by The Crush Man, Patxi, Noxors and Patxi again. The General Manager joined it with the Pure Style title on the Brawl of 12 December 2007 to make the European Style, and Patxi was its last champion. No night of this belt is served here; one of its champions, The Crush Man, is billed on the first night served and never comes out.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 4
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialeuropeo.htm), checked against the nine nights served here. The history page itself is not yet served.",
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2007-12-12",
+            "precision": "exact"
+          },
+          "title": "european-xtreme-entertainment-2007-european-style",
+          "note": "Joined with another of the federation's belts on the date the history page gives."
+        }
+      ]
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-free-style",
+      "type": "title",
+      "name": "Campeón Free Style de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-free-style.html",
+      "collection": "0854",
+      "aka": [
+        "Free Style title",
+        "Freestyle title"
+      ],
+      "cadence": "retired",
+      "epitaph": "Decided at the first Orionesis in a six-way match and carried through seven reigns by The Fen, JT Cash twice, Mike Last Name, JL, Möjagua and Koohn. At Bloodyssey on 13 July 2008 Koohn beat Möjagua in the match that joined it with the Strong Style to make the X-Treme Style, and he stands as its last champion. No night of this belt is served here, though three of its champions wrestle on the nights that are.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 7
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialfreestyle.htm), checked against the nine nights served here. The history page itself is not yet served.",
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2008-07-13",
+            "precision": "exact"
+          },
+          "title": "european-xtreme-entertainment-2007-x-treme-style",
+          "note": "Joined with another of the federation's belts on the date the history page gives."
+        }
+      ]
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-mundial",
+      "type": "title",
+      "name": "Campeón Mundial de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-mundial.html",
+      "collection": "0854",
+      "aka": [
+        "Campeonato Mundial de EXE",
+        "EXE World Title",
+        "EXE Heavyweight Championship",
+        "cinturón Oro",
+        "Campeón Oro"
+      ],
+      "cadence": "standing",
+      "epitaph": "The federation's top belt, the cinturón Oro. Its own history carries fifteen reigns from the first Orionesis of 27 May 2007 to a reign still standing when the site stopped: Simon Lethal, Lucky Lee, Joe Apolo, Jack Michaels, \"Pajarito\" Lunfardi, Black Hand, Fox, The Fen, Fox again, Möjagua, The Fen again, Kalin Kalhound, Slash, JR Zoom and Ravinnes. It stood vacant twice, after Lucky Lee left the federation in 2008 and after a double pin ended the three-way of Xtreme Olympics on 25 April 2009. One of its changes is served here: Lunfardi took it from Jack Michaels in a steel cage at Execution, 8 February 2009.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 15
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialoro.htm), checked against the nine nights served here. The history page itself is not yet served."
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-no-limits-style",
+      "type": "title",
+      "name": "Campeón No Limits Style de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-no-limits-style.html",
+      "collection": "0854",
+      "aka": [
+        "No Limits title",
+        "No Limits Style title"
+      ],
+      "cadence": "standing",
+      "epitaph": "Presented at Rising Hatred on 22 November 2009 in a four-way match, and the belt the federation kept when Shinomune won the buried alive match of Orionesis 2011 and chose it over the Xtreme Style. Its own history carries ten reigns, Mister Ace and Shinomune twice each, and ends with Edgar Luna from 4 June 2012. None of its changes falls on a night served here.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 10
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialnolimits.htm), checked against the nine nights served here. The history page itself is not yet served."
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-pure-style",
+      "type": "title",
+      "name": "Campeón Pure Style de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-pure-style.html",
+      "collection": "0854",
+      "aka": [
+        "Pure Style title"
+      ],
+      "cadence": "retired",
+      "epitaph": "The shortest of the federation's lines: two reigns, Ryan Vessey from the first Orionesis of 27 May 2007 and Black Hand from Hell Down the Sun on 5 August. The General Manager joined it with the Europeo on the Brawl of 12 December 2007 to make the European Style, and Black Hand was its last champion.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialpurestyle.htm), checked against the nine nights served here. The history page itself is not yet served.",
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2007-12-12",
+            "precision": "exact"
+          },
+          "title": "european-xtreme-entertainment-2007-european-style",
+          "note": "Joined with another of the federation's belts on the date the history page gives."
+        }
+      ]
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-strong-style",
+      "type": "title",
+      "name": "Campeón Strong Style de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-strong-style.html",
+      "collection": "0854",
+      "aka": [
+        "Strong Style title"
+      ],
+      "cadence": "retired",
+      "epitaph": "Decided at the first Orionesis in an Enter the Death Jail match and carried by Alex DeLarge, Khaos, The Fen, Joao Stromboli and Koohn. Its last change is served here: Koohn took it from Joao Stromboli in a last man standing match at Orionesis on 8 June 2008, and a month later, at Bloodyssey, it was joined with the Free Style to make the X-Treme Style, with Koohn as its last champion.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 5
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialstrong.htm), checked against the nine nights served here. The history page itself is not yet served.",
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2008-07-13",
+            "precision": "exact"
+          },
+          "title": "european-xtreme-entertainment-2007-x-treme-style",
+          "note": "Joined with another of the federation's belts on the date the history page gives."
+        }
+      ]
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-tag-team",
+      "type": "title",
+      "name": "Campeones Tag Team de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-tag-team.html",
+      "collection": "0854",
+      "aka": [
+        "EXE Tag Team Championship",
+        "titulo MUNDIAL de parejas",
+        "W.w.W. Tag Team Championships"
+      ],
+      "cadence": "standing",
+      "epitaph": "The tag team belts, from the three-way of the first Orionesis on 27 May 2007 to the New Generation Rebels' second reign of October 2012: twenty-two reigns in the federation's own history, among them one held by a single man, \"Pajarito\" Lunfardi, named sole champion by the commissioner in October 2008 because the enforcer of the Karnarage match had made the fall himself. Four of its changes are served here: the Mythic Animals' two, the ExE Crusaders' scramble win at Strongest Law 2008 and the TLC match of Execution 2009. From February to April 2009, over the nights served here, the belts were carried in the older federation's livery, engraved with its three Ws and announced under its name.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 22
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialtagteam.htm), checked against the nine nights served here. The history page itself is not yet served."
+    },
+    {
+      "id": "european-xtreme-entertainment-2007-x-treme-style",
+      "type": "title",
+      "name": "Campeón X-Treme Style de E.X.E.",
+      "promotion": "european-xtreme-entertainment-2007",
+      "page": "/titles/european-xtreme-entertainment-2007-x-treme-style.html",
+      "collection": "0854",
+      "aka": [
+        "Xtreme Style title",
+        "campeón Extremo",
+        "Xtreme Championship"
+      ],
+      "cadence": "retired",
+      "epitaph": "Made at Bloodyssey on 13 July 2008 out of the Free Style and the Strong Style, and carried by Koohn twice, Möjagua, Khaos, Thoro, Jack the Joker, La Mueka and Mister Ace. One of its changes is served here: Möjagua took it from Koohn in a Texas death match at Karnarage on 5 October 2008, the shows of that autumn calling the belt by the old Strong Style name as often as by the new one. It was retired at Orionesis on 26 June 2011, when Shinomune won a buried alive match and chose to keep the No Limits Style instead.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 8
+        }
+      },
+      "notes": "The line of champions is the federation's own history page for this belt (exe-fed.es/historialxtremestyle.htm), checked against the nine nights served here. The history page itself is not yet served.",
+      "events": [
+        {
+          "type": "retired_by_fed",
+          "date": {
+            "date": "2011-06-26",
+            "precision": "exact"
+          },
+          "note": "Retired by the federation on the date the history page gives."
+        }
+      ]
     },
     {
       "id": "euwc-52wild",
@@ -18235,6 +18510,108 @@
       "epitaph": "FCW Tag Team Championship of FCW ENTITY E: the surviving 1997 Usenet record shows the reigns listed here and nothing of how the belt ended.",
       "epitaph_asof": {
         "author": "ai"
+      }
+    },
+    {
+      "id": "fcw-full-contact-2001-intercontinental",
+      "type": "title",
+      "name": "FCW Intercontinental Title",
+      "promotion": "fcw-full-contact-2001",
+      "page": "/titles/fcw-full-contact-2001-intercontinental.html",
+      "collection": "0891",
+      "aka": [
+        "FCW IC Title"
+      ],
+      "cadence": "standing",
+      "epitaph": "Announced on 9 March 2001 as the prize of a sixteen-man tournament and first worn in April; the federation retired it on 28 March 2003. Its own card list carries twenty reigns. Its creation is served here; its first holder was crowned on a night no copy of ours holds.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      }
+    },
+    {
+      "id": "fcw-full-contact-2001-tag",
+      "type": "title",
+      "name": "FCW World Tag Titles",
+      "promotion": "fcw-full-contact-2001",
+      "page": "/titles/fcw-full-contact-2001-tag.html",
+      "collection": "0891",
+      "aka": [
+        "FCW Tag Team Titles",
+        "FCW World Tag Team Titles"
+      ],
+      "cadence": "standing",
+      "epitaph": "The federation's tag team belts, held by two men or by a named team. Its own card list carries twenty-four reigns from February 2001 to August 2003. Two of its changes are served here, both in the spring of 2001.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      }
+    },
+    {
+      "id": "fcw-full-contact-2001-television",
+      "type": "title",
+      "name": "FCW Television Title",
+      "promotion": "fcw-full-contact-2001",
+      "page": "/titles/fcw-full-contact-2001-television.html",
+      "collection": "0891",
+      "aka": [
+        "FCW TV Title"
+      ],
+      "cadence": "standing",
+      "epitaph": "The belt defended most often of the five: thirty-four reigns in two and a half years, several of them a week long, with two spells vacant among them. Its line of champions begins on the second night the federation ever ran, and five of its changes are served here.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 5
+        }
+      }
+    },
+    {
+      "id": "fcw-full-contact-2001-womens",
+      "type": "title",
+      "name": "FCW Women's Title",
+      "promotion": "fcw-full-contact-2001",
+      "page": "/titles/fcw-full-contact-2001-womens.html",
+      "collection": "0891",
+      "aka": [
+        "FCW Womens Title"
+      ],
+      "cadence": "standing",
+      "epitaph": "The federation's women's belt, first worn in February 2001 and retired by the owner himself on 31 August 2001 after two reigns. The second of them begins on a page served here.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      }
+    },
+    {
+      "id": "fcw-full-contact-2001-world",
+      "type": "title",
+      "name": "FCW World Title",
+      "promotion": "fcw-full-contact-2001",
+      "page": "/titles/fcw-full-contact-2001-world.html",
+      "collection": "0891",
+      "aka": [
+        "FCW World Championship",
+        "the World Title"
+      ],
+      "cadence": "standing",
+      "epitaph": "The federation's top belt. Its own card list carries twenty reigns from February 2001 to August 2003, with two spells vacant between them, and the belt is laid down with the federation on 8 August 2003. One of its changes is served here: Deathwish takes it in a three-way on 27 April 2001 and gives it up injured on 8 June.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
       }
     },
     {
@@ -30645,6 +31022,267 @@
         }
       },
       "notes": "Named by the fed's own pages of April-May 2017 (the Quarry opening post 646; the commentary after the pay-per-view, posts 1084 and 1274; the Special Night posts 1019, 1198, 1234, 1248)."
+    },
+    {
+      "id": "jbw-2011-horrorcore",
+      "type": "title",
+      "name": "JBW Horrorcore Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-horrorcore.html",
+      "collection": "0801",
+      "aka": [
+        "JBW Horrorcore championship"
+      ],
+      "cadence": "The deathmatch division's belt.",
+      "epitaph": "Made at Horrorcore Icons in September 2011, the federation's deathmatch pay-per-view, and won there by its first champion.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-mayhem-tag-team",
+      "type": "title",
+      "name": "JBW Mayhem World Tag Team Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-mayhem-tag-team.html",
+      "collection": "0801",
+      "aka": [
+        "Mayhem Tag Team Championship",
+        "Mayhem tag titles",
+        "Mayhem World Heavyweight Tag Team Championship"
+      ],
+      "cadence": "Defended on Mayhem.",
+      "epitaph": "Mayhem's tag team belts. One team carries them through every night this wing serves.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-mayhem-television",
+      "type": "title",
+      "name": "JBW Mayhem Television Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-mayhem-television.html",
+      "collection": "0801",
+      "aka": [
+        "Mayhem Television Championship",
+        "Mayhem TV Championship",
+        "Mayhem TV title"
+      ],
+      "cadence": "Defended on Mayhem.",
+      "epitaph": "Mayhem's second belt. It changed hands at Monarchy of Aggression, its pay-per-view of 24 July 2011, was vacated within the week after when the new champion was robbed of it, and was filled again by a twelve-man tournament the shows bill for Rampage of the Titans.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 3
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-mayhem-world-heavyweight",
+      "type": "title",
+      "name": "JBW Mayhem World Heavyweight Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-mayhem-world-heavyweight.html",
+      "collection": "0801",
+      "aka": [
+        "Mayhem World Heavyweight Championship",
+        "Mayhem Heavyweight Championship",
+        "Mayhem World Title",
+        "World Heavyweight Championship"
+      ],
+      "cadence": "Defended on Mayhem, the federation's Saturday and later Monday show.",
+      "epitaph": "The top belt of JBW's Mayhem brand. The nights served here open with it around Chainsaw, carry it back to Psycho Siaki in a changeover no served night shows, and end it on K-Jammin, who took it from Siaki at Rampage of the Titans.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 3
+        }
+      },
+      "notes": "Printed as the Mayhem World Heavyweight Championship, the Mayhem Heavyweight Championship and simply the World Heavyweight Championship."
+    },
+    {
+      "id": "jbw-2011-nwl",
+      "type": "title",
+      "name": "JBW N.W.L Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-nwl.html",
+      "collection": "0801",
+      "aka": [
+        "NWL Championship",
+        "JBW NWL Championship"
+      ],
+      "cadence": "Defended across the brands, not on one of them.",
+      "epitaph": "A belt the shows call federation-wide rather than a brand's. One man holds it through the summer of 2011 and another has it by the October.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      },
+      "notes": "Printed N.W.L and NWL."
+    },
+    {
+      "id": "jbw-2011-showdown-european",
+      "type": "title",
+      "name": "JBW SHOWDOWN! European Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-showdown-european.html",
+      "collection": "0801",
+      "aka": [
+        "Showdown European Championship"
+      ],
+      "cadence": "Defended on Showdown.",
+      "epitaph": "One of the three belts Showdown unveiled vacant in October 2011 and filled on one night.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-showdown-heavyweight",
+      "type": "title",
+      "name": "JBW SHOWDOWN! Heavyweight Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-showdown-heavyweight.html",
+      "collection": "0801",
+      "aka": [
+        "SHOWDOWN! Championship",
+        "Showdown Heavyweight Championship"
+      ],
+      "cadence": "Defended on Showdown.",
+      "epitaph": "Showdown's own top belt, made when the brand was given titles of its own in the autumn of 2011, and renamed from the SHOWDOWN! Championship to the SHOWDOWN! Heavyweight Championship in October with no change of holder.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      },
+      "notes": "Renamed on the Showdown of 6 October 2011: one line of champions."
+    },
+    {
+      "id": "jbw-2011-showdown-tag-team",
+      "type": "title",
+      "name": "JBW SHOWDOWN! Tag Team Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-showdown-tag-team.html",
+      "collection": "0801",
+      "aka": [
+        "SHOWDOWN! TAG-TEAM CHAMPIONSHIP",
+        "Showdown Tag Team Championship"
+      ],
+      "cadence": "Defended on Showdown.",
+      "epitaph": "One of the three belts Showdown unveiled vacant in October 2011 and filled on one night.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-showdown-television",
+      "type": "title",
+      "name": "JBW SHOWDOWN! Television Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-showdown-television.html",
+      "collection": "0801",
+      "aka": [
+        "Showdown Television Championship"
+      ],
+      "cadence": "Defended on Showdown.",
+      "epitaph": "One of the three belts Showdown unveiled vacant in October 2011 and filled on one night.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-warfare-television",
+      "type": "title",
+      "name": "JBW WARFare World Television Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-warfare-television.html",
+      "collection": "0801",
+      "aka": [
+        "Warfare Television Championship",
+        "Warfare TV title",
+        "Warfare World Television Championship"
+      ],
+      "cadence": "Defended on WARFare.",
+      "epitaph": "WARFare's second belt. It changed hands on the twentieth WARFare of July 2011, on the night's own page, and stayed with that champion through every WARFare served here.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      }
+    },
+    {
+      "id": "jbw-2011-warfare-world-heavyweight",
+      "type": "title",
+      "name": "JBW WARFare World Heavyweight Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-warfare-world-heavyweight.html",
+      "collection": "0801",
+      "aka": [
+        "Warfare World Heavyweight Championship",
+        "Warfare World Championship",
+        "Warfare Heavyweight Championship",
+        "FSA World Championship",
+        "WWC Title"
+      ],
+      "cadence": "Defended on WARFare, the federation's Tuesday show.",
+      "epitaph": "The top belt of JBW's WARFare brand. It was renamed the FSA World Championship in August 2011 by the general manager, with no change of holder, and went back to its own name.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      },
+      "notes": "Renamed the FSA World Championship on the WARFare of August 2011 and renamed back: one line of champions, no change of holder."
+    },
+    {
+      "id": "jbw-2011-warfare-world-tag-team",
+      "type": "title",
+      "name": "JBW WARFare World Tag Team Championship",
+      "promotion": "jbw-2011",
+      "page": "/titles/jbw-2011-warfare-world-tag-team.html",
+      "collection": "0801",
+      "aka": [
+        "Warfare World Tag Team Championship",
+        "Warfare tag team titles"
+      ],
+      "cadence": "Defended on WARFare.",
+      "epitaph": "WARFare's tag team belts, vacated in the summer of 2011 when one of the champions was written out, and held again by the autumn.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      }
     },
     {
       "id": "jiwwa-2001-national-junior",
@@ -45471,6 +46109,115 @@
       "notes": "Named by the fed's own Chaos Supreme card of 23 August 2015 (/promotions/ring-of-chaos-2017/archive/chaos-supreme-2015-08-23.html): \"The following match is a tag team match and is for the ROC TAG TEAM CHAMPIONSHIPS!\"."
     },
     {
+      "id": "rkw-roughkut-2000-hardcore",
+      "type": "title",
+      "name": "RKW Hardcore Title",
+      "promotion": "rkw-roughkut-2000",
+      "page": "/titles/rkw-roughkut-2000-hardcore.html",
+      "aka": [
+        "HardKore Title",
+        "HARDCORe title"
+      ],
+      "cadence": "standing",
+      "collection": "0814",
+      "epitaph": "A belt created on the night of Merciless, whose own card announces \"a new title, the HARDCORe title\". Marcus Rosario wins the first match for it with help from a man in a Mickey Mouse suit and drops the belt on the floor on his way out; the eighth Slaughter has Frank Swallows beat K-9 for it; Kris Kage takes it from Swallows on the ninth; and Logan powerbombs Kage through a table for it at Vengeance and still holds it when the season's pages end.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 4
+        }
+      },
+      "notes": "The federation's front page of 2008 does not name this belt; it stands on the nights of the first season alone, where it is spelled Hardcore and HardKore. The eighth Slaughter says only that its match is a rematch, granted after a mix-up because Frank Swallows thought he should have had the title last time; no page names a holder between Marcus Rosario and him."
+    },
+    {
+      "id": "rkw-roughkut-2000-hardknox",
+      "type": "title",
+      "name": "RKW HardKnox Title",
+      "promotion": "rkw-roughkut-2000",
+      "page": "/titles/rkw-roughkut-2000-hardknox.html",
+      "aka": [
+        "Intercontinental Championship",
+        "RKW Intercontinental Title",
+        "IC Title",
+        "HardKNox Title"
+      ],
+      "cadence": "standing",
+      "collection": "0814",
+      "epitaph": "The federation's second singles belt. Its own front page calls the HardKnox Title \"the former 'television or IC style' title of RKW\" and says it was once turned into a cup; the nights of the first season call it the Intercontinental Title throughout. Four reigns stand on those nights: TanK beats Marcus Rosario for it on the second Slaughter and forfeits it when he leaves; the match for the vacant belt ends with the president awarding it to nobody; Kold Blooded Killa takes it on the eighth Slaughter when an outsider attacks Kris Kage; Darius Maximus beats him for it on the twelfth; and Nomad takes it from Darius on 25 November 2000.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 4
+        }
+      },
+      "notes": "The belt is named Intercontinental on every night of the first season and HardKnox on the federation's own front page of 2008, which calls HardKnox the former television or IC style title of RKW: the two names are taken as one line of champions on that sentence, and no other page of ours names either belt."
+    },
+    {
+      "id": "rkw-roughkut-2000-heavyweight",
+      "type": "title",
+      "name": "RKW Heavyweight Title",
+      "promotion": "rkw-roughkut-2000",
+      "page": "/titles/rkw-roughkut-2000-heavyweight.html",
+      "aka": [
+        "RKW World Title",
+        "World Title",
+        "RKW Title",
+        "the gold"
+      ],
+      "cadence": "standing",
+      "collection": "0814",
+      "epitaph": "The federation's own top belt, which its front page says is \"many times refered to as 'World Title'\". The first season's nights give it four reigns: Cham Pain wins it in the eleven-man rumble that opens the federation; SyN takes it from him in the retirement match at Merciless; it is open again by the tenth Slaughter, which says only that there is \"no winner for the now open title\" and never says when or how it was vacated; SyN wins it back from Kold Blooded Killa at Vengeance; and Logan takes it from him in a hardcore three-way on the fifteenth Slaughter, at the turn of 2000 and 2001.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 4
+        }
+      },
+      "notes": "The line of champions is read from the eighteen nights served here; the federation kept no title history page in any capture held. The nights call the belt the World Title and the RKW Title; the front page of 2008 calls it the Heavyweight Title and says the two are the same belt."
+    },
+    {
+      "id": "rkw-roughkut-2000-king-of-the-north",
+      "type": "title",
+      "name": "RKW King of The North Title",
+      "promotion": "rkw-roughkut-2000",
+      "page": "/titles/rkw-roughkut-2000-king-of-the-north.html",
+      "cadence": "standing",
+      "collection": "0814",
+      "epitaph": "A belt the federation's own front page sets out and cannot account for: \"Not really sure of the orgin of this title\", it says, guessing that the name follows its president being Canadian. No night held here is for it and no holder is named on any page collected.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      },
+      "notes": "Known only from the federation's own front page, captured in 2008. No page of ours carries a match for this belt or names a holder."
+    },
+    {
+      "id": "rkw-roughkut-2000-tornado",
+      "type": "title",
+      "name": "The RKW Tornado Titles",
+      "promotion": "rkw-roughkut-2000",
+      "page": "/titles/rkw-roughkut-2000-tornado.html",
+      "aka": [
+        "Tornado Titles"
+      ],
+      "cadence": "standing",
+      "collection": "0814",
+      "epitaph": "A pair of team belts set out on the federation's own front page, which says \"There are no tags in RKW!\" and that the two are defended only in tornado rules, with everyone in the ring at once; one is gold detailed in silver and the other its opposite. No night held here is for them and no holder is named on any page collected.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      },
+      "notes": "Known only from the federation's own front page, captured in 2008. No page of ours carries a match for these belts or names a holder."
+    },
+    {
       "id": "rlw-red-crown-championship",
       "type": "title",
       "name": "Red Crown Championship",
@@ -47765,6 +48512,277 @@
         }
       },
       "notes": "Named by the fed's own results from the Royal Rumble (results posted 3 February 2008) to the ECW Lunes 14 report (posted 9 April 2008). 2 reign(s), each from a result the reports state."
+    },
+    {
+      "id": "sin-wrestling-2004-impulse",
+      "type": "title",
+      "name": "Sin Wrestling Impulse Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-impulse.html",
+      "collection": "0787",
+      "aka": [
+        "Impulse Title",
+        "Impulse Championship"
+      ],
+      "cadence": "standing",
+      "epitaph": "Made at Illusions 2007 by combining the Lust and Purity Titles and named for the federation's old weekly show, with the two sitting champions and two former champions in the match. Neither belt was in the building: a wrestler had stolen and hidden both. It ran through five reigns in under a year, through a match fought on a cruise, one in England and one in which both wrestlers had to dress as a third, and ended in September 2008 when its holder won the Television Title and merged this line into that one.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 5
+        }
+      },
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2008-09-21",
+            "precision": "exact"
+          },
+          "title": "sin-wrestling-2004-television",
+          "note": "Merged into the Television Title when one wrestler held both, by the federation's own Impulse and Television title histories."
+        }
+      ]
+    },
+    {
+      "id": "sin-wrestling-2004-lust",
+      "type": "title",
+      "name": "Sin Wrestling Lust Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-lust.html",
+      "collection": "0787",
+      "aka": [
+        "Lust Title",
+        "Lust Championship"
+      ],
+      "cadence": "standing",
+      "epitaph": "Won first in a sixteen-man tournament on the pay per view of the same name in February 2006, six months before the federation reopened and the owner named it one of his two belts. Its first champion kept it through the shutdown and handed it back at the reopening, and the belt ran through ten reigns in under two years, through a parking-lot brawl, a warehouse, a casino and a swamp in New Orleans. One champion had to give it up on winning the World Title, another was last seen in crocodile-infested water, and in October 2007 the line was folded into the Impulse Title.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 10
+        }
+      },
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2007-10-31",
+            "precision": "exact"
+          },
+          "title": "sin-wrestling-2004-impulse",
+          "note": "Combined with the Purity Title into the Impulse Title at Illusions, by the federation's own Impulse title history."
+        }
+      ]
+    },
+    {
+      "id": "sin-wrestling-2004-platinum",
+      "type": "title",
+      "name": "Sin Wrestling Platinum Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-platinum.html",
+      "collection": "0787",
+      "aka": [
+        "Platinum Title",
+        "Platinum Championship"
+      ],
+      "cadence": "standing",
+      "epitaph": "Announced as a hardcore belt in April 2004 and renamed within days, it ran through thirteen reigns in nineteen months. Once it was decided inside a two-fall main event alongside the World Title, at the anniversary card Cycle of Sin, where the first fall took the Platinum Title and the second the World. Once a champion who had refereed a match between his three challengers the week before lost the belt to one of them. It was not defended again after November 2005: the federation shut down in February 2006, and when it reopened the owner relinquished every belt and named two new ones in its place.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 13
+        }
+      }
+    },
+    {
+      "id": "sin-wrestling-2004-purity",
+      "type": "title",
+      "name": "Sin Wrestling Purity Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-purity.html",
+      "collection": "0787",
+      "aka": [
+        "Purity Title",
+        "Purity Championship"
+      ],
+      "cadence": "standing",
+      "epitaph": "The second belt the owner named when the federation reopened in August 2006, won by the wrestler who took the ten-man rumble and chose it over the Lust Title. It was defended under its own rules, two falls out of three with no rope breaks, and its physical belt spent much of 2007 stolen or buried by a wrestler campaigning against everything the federation stood for. The line was folded into the Impulse Title at Illusions 2007; a tournament revived it once in April 2010, and the new champion's belt was blown up by the man she had beaten.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 8
+        }
+      },
+      "events": [
+        {
+          "type": "unified_into",
+          "date": {
+            "date": "2007-10-31",
+            "precision": "exact"
+          },
+          "title": "sin-wrestling-2004-impulse",
+          "note": "Combined with the Lust Title into the Impulse Title at Illusions, by the federation's own Impulse title history."
+        },
+        {
+          "type": "retired_by_fed",
+          "date": {
+            "date": "2010-04-19",
+            "precision": "exact"
+          },
+          "note": "Revived for one tournament on 18 April 2010 and put back on the vacancy list the next day, the belt itself destroyed after the final."
+        }
+      ]
+    },
+    {
+      "id": "sin-wrestling-2004-sin-trophy",
+      "type": "title",
+      "name": "Sin Trophy",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-sin-trophy.html",
+      "collection": "0787",
+      "aka": [
+        "Mike Hall Memorial Cup",
+        "Chris Extreme Memorial Trophy",
+        "Chris Extreme Memorial Cup"
+      ],
+      "cadence": "annual",
+      "epitaph": "The federation's yearly prize, won in a tournament or a battle royal and usually carrying a World Title match with it on the same night. Its first winner beat three opponents in one evening and then took the World Title from the champion hours later; its 2005 final was fought falls-count-anywhere with thumbtacks and a zamboni, and it closed the federation's first era. In 2006 the trophy was renamed for a wrestler the story had buried, and in 2007 two wrestlers eliminated each other at the same moment and the owner gave it to both.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 7
+        }
+      },
+      "notes": "The federation's own history page heads this line \"Sin Trophy/Mike Hall Memorial Cup\"; its 2006 show renamed the trophy for Chris Extreme."
+    },
+    {
+      "id": "sin-wrestling-2004-tag-team",
+      "type": "title",
+      "name": "Sin Wrestling Tag Team Titles",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-tag-team.html",
+      "collection": "0787",
+      "aka": [
+        "Tag Team Titles",
+        "World Tag Team Championships",
+        "SW World Tag Team Championships",
+        "Tag Team Championship"
+      ],
+      "cadence": "standing",
+      "epitaph": "Won first in May 2004 by a team that had to give them up to injury a month later, and ran through eleven reigns in two and a half years. Six of those ended without a defeat: injuries, a shutdown, a split, a stripping, a departure and a declared vacancy. One pair held them for most of 2005 while also holding the World and Hardcore Titles, and one half kept them through a change of partner. The last match for them was booked to retire them, and the woman who won it retired them in her own favour after her partner had turned on her.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 11
+        }
+      },
+      "events": [
+        {
+          "type": "retired_by_fed",
+          "date": {
+            "date": "2006-11-21",
+            "precision": "exact"
+          },
+          "note": "The match of 21 November 2006 was booked to retire the titles, and its winner retired them."
+        }
+      ]
+    },
+    {
+      "id": "sin-wrestling-2004-tag-trophy",
+      "type": "title",
+      "name": "Sin Wrestling Tag Team Trophy",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-tag-trophy.html",
+      "collection": "0787",
+      "aka": [
+        "Tag Trophy",
+        "Tag Wars Trophy",
+        "Sin Tag Team Title Trophy"
+      ],
+      "cadence": "annual",
+      "epitaph": "A tournament contested once a year at the federation's Christmas pay per view, for trophies rather than belts. Its first winner took it alone: his own partner was given leave before the tournament, one opposing team did not show and the other lost a man to a cupboard he was locked into, and he beat two of the federation's best on his own. The second year an actual team won it, two men who had spent the year feuding. The third year the partners were drawn at random, and the winners' trophy was broken over one of their heads by a man whose own partner had walked out on him. It was fought a fourth time at the federation's last Christmas, where the Television Champion of that night took it; the history names no partner beside her.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 4
+        }
+      }
+    },
+    {
+      "id": "sin-wrestling-2004-television",
+      "type": "title",
+      "name": "Sin Wrestling Television Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-television.html",
+      "collection": "0787",
+      "aka": [
+        "Television Title",
+        "TV Title",
+        "SW Television Title"
+      ],
+      "cadence": "standing",
+      "epitaph": "Won first in a tournament on the federation's opening pay per view in April 2004 and carried through thirty-eight reigns, by fewer champions than that. It went dark four times: once in its first year, when the champion handed it over as the company shut, and again for more than a year after November 2005, until a new television deal in the story brought it back with a thirteen-man tournament at Christmas 2006; once in 2009, when a new owner declared every belt vacant; and once from April to November 2010, while the company stopped. A champion who collected belts merged the Impulse Title into it in 2008, and a champion who had just won the World Title gave it up the same night. Its last change came in the main event of the final show, where the champion who took it also held the World Title for a few minutes.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 38
+        }
+      }
+    },
+    {
+      "id": "sin-wrestling-2004-ultraviolence",
+      "type": "title",
+      "name": "Sin Wrestling Ultraviolence Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-ultraviolence.html",
+      "collection": "0787",
+      "aka": [
+        "Hardcore Title",
+        "Ultraviolence Championship",
+        "Ultra-Violent Title",
+        "Hardcore Championship"
+      ],
+      "cadence": "standing",
+      "epitaph": "Unveiled as the Hardcore Title in September 2004 in a seven-man elimination match and renamed the Ultraviolence Title the next year. Its first long holder defended it in a dungeon of his own devising, gave it up of his own accord in 2005 and refereed the tournament final that replaced him. After a champion threw the belt into a bin in January 2006 it was not won again for two and a half years. Its later matches were fought in a corn maze, a sandbox of thumbtacks, a Chuck-E-Cheese ball pit and on a beach in Cancun, and it changed hands three times in the main event of the federation's last show.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 28
+        }
+      },
+      "notes": "The federation's own history page heads this line \"Hardcore/Ultraviolence\": the first seven reigns are of the Hardcore Title, which was renamed in 2005."
+    },
+    {
+      "id": "sin-wrestling-2004-world",
+      "type": "title",
+      "name": "Sin Wrestling World Title",
+      "promotion": "sin-wrestling-2004",
+      "page": "/titles/sin-wrestling-2004-world.html",
+      "collection": "0787",
+      "aka": [
+        "World Title",
+        "Sin Wrestling World Championship",
+        "SW World Title"
+      ],
+      "cadence": "standing",
+      "epitaph": "The federation's own top belt, first won in a sixteen-person battle royal on its first pay per view in April 2004 by a woman wrestling her debut match. Thirty-seven reigns ran through its seven years, so it changed hands thirty-six times, and four of those reigns ended in a vacancy while the company itself was shut or in disarray: in its opening year, in 2006, when every belt was relinquished and a tournament ending in a ladder match crowned a new champion, in 2009, when the champion was stripped for being unable to defend it, and in 2010. Its longest holder kept it three hundred and ten days across a summer break. Its last change but one came in the final one-on-one match of the final show, Over the Top Rope: The End, and the last inside the main-event gauntlet of the same night.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 37
+        }
+      }
     },
     {
       "id": "sjpw-all-asian-heavyweight",
@@ -50346,6 +51364,108 @@
       "epitaph": "Held by the American Patriot throughout the surviving 1996 record, retained by submission over Tywon on 16 October 1996; no closure or further title change survives."
     },
     {
+      "id": "twostars-2005-jr-heavyweight",
+      "type": "title",
+      "name": "TWOStars Junior Heavyweight Championship",
+      "promotion": "twostars-2005",
+      "page": "/titles/twostars-2005-jr-heavyweight.html",
+      "collection": "0859",
+      "cadence": "put up new in 2014",
+      "aka": [
+        "TWOStars Jr Heavyweight title",
+        "TWOStars Jr Heavyweight Championship"
+      ],
+      "epitaph": "Put up new in the federation's last year and newly won by the show of 16 September 2014, by a man who called being part of an inaugural list of first winners the thing that meant the most to him. Its first defence was signed that night for End of Days in Buenos Aires, which no page here shows.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      }
+    },
+    {
+      "id": "twostars-2005-television",
+      "type": "title",
+      "name": "TWOStars Television Championship",
+      "promotion": "twostars-2005",
+      "page": "/titles/twostars-2005-television.html",
+      "collection": "0859",
+      "cadence": "a secondary singles belt, defended on the weekly show",
+      "aka": [
+        "TWOStars TV Title"
+      ],
+      "epitaph": "A secondary singles belt of the federation's last years. It was held in August 2014 by the man who would win the new Junior Heavyweight championship a month later, and the challenger who bludgeoned him with a briefcase that night said he would be the five-time champion of it.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      }
+    },
+    {
+      "id": "twostars-2005-triple-crown",
+      "type": "title",
+      "name": "TWOStars Triple Crown Championship",
+      "promotion": "twostars-2005",
+      "page": "/titles/twostars-2005-triple-crown.html",
+      "collection": "0859",
+      "cadence": "a title of the federation; no page here says what winning it took",
+      "aka": [
+        "TWOStars TC Title"
+      ],
+      "epitaph": "A title the shows held here tell of only in the past, and never say the terms of. One night a champion lost his titles to another man in a main event, and the winner of the Money in the Bank briefcase cashed it in on him there and then to become the Triple Crown Champion.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      }
+    },
+    {
+      "id": "twostars-2005-united-states",
+      "type": "title",
+      "name": "TWOStars United States Championship",
+      "promotion": "twostars-2005",
+      "page": "/titles/twostars-2005-united-states.html",
+      "collection": "0859",
+      "cadence": "a singles belt of the federation's middle years",
+      "aka": [
+        "TWOStars US Title"
+      ],
+      "epitaph": "A singles belt handed on the first night of Image Inc, in 2007 or 2008, to the stable's heir apparent, who soon lost it to Evil Gringo and was dropped by the man who had brought him in.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      }
+    },
+    {
+      "id": "twostars-2005-world-heavyweight",
+      "type": "title",
+      "name": "TWOStars World Heavyweight Championship",
+      "promotion": "twostars-2005",
+      "page": "/titles/twostars-2005-world-heavyweight.html",
+      "collection": "0859",
+      "cadence": "the federation's own top belt, defended on its weekly show and its pay-per-views",
+      "aka": [
+        "TWOStars World Championship",
+        "TWOStars Heavyweight Championship of the World"
+      ],
+      "epitaph": "The belt the federation's last weekly show was built around. It changed hands twice in one night on the episode before the first show held here: once in a ladder match, and once to the winner of the night's Battle Royale, who invoked the title match it gave him on the new champion under the falling confetti. Its holder then wrestled every match of a whole episode to keep it.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 0
+        }
+      }
+    },
+    {
       "id": "tww-2008-troy-windham",
       "type": "title",
       "name": "TWW Troy Windham Championship",
@@ -52426,6 +53546,173 @@
       },
       "page": "/titles/uswf-collins-1998-tagteam.html",
       "collection": "0148"
+    },
+    {
+      "id": "utr-wrestling-2012-cabronos",
+      "type": "title",
+      "name": "Campeonato de Cabronos",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-cabronos.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "A belt one of the federation's own bookers invented for himself in the fourteenth month, brought out spray-painted and then defended in earnest.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 8
+        }
+      },
+      "aka": [
+        "Campeonato Cabronos",
+        "Campeón de Cabronos"
+      ]
+    },
+    {
+      "id": "utr-wrestling-2012-divas",
+      "type": "title",
+      "name": "Campeonato de Divas de UTR",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-divas.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The women's belt, made on PROGRAMA 24 of the eighth month. The general manager meant to hand it to Patrix, who threw it down and never held it, so it was wrestled for at Night of Champions instead and Eli Garabatos became the first champion. Perra de Satán renamed it the Campeonato de Mujeres de UTR for her reign and Esther gave it its old name back the night she won it.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 5
+        }
+      },
+      "aka": [
+        "Campeonato de Mujeres de UTR",
+        "Campeona de Divas de UTR"
+      ]
+    },
+    {
+      "id": "utr-wrestling-2012-he-europeo",
+      "type": "title",
+      "name": "Campeonato Europeo de HE",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-he-europeo.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The second belt of Hostias Extrañas. Three reigns stand here, ending with Bustos, who takes it from Nessy in an Andalusian Street Fight at Elimination Chamber II.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 3
+        }
+      },
+      "aka": [
+        "Campeón Europeo de HE"
+      ]
+    },
+    {
+      "id": "utr-wrestling-2012-he-mundial",
+      "type": "title",
+      "name": "Campeonato Mundial de HE",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-he-mundial.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The top belt of Hostias Extrañas, the federation's green brand. Agu Aguilar takes it in the Elimination Chamber II and has it at the end.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 3
+        }
+      },
+      "aka": [
+        "Campeón Mundial de HE"
+      ]
+    },
+    {
+      "id": "utr-wrestling-2012-intercontinental",
+      "type": "title",
+      "name": "Campeonato Intercontinental de UTR",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-intercontinental.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The federation's second belt, crowned in a six-man over-the-top battle royal on the second programme. Tokky and El Otro De Celis held it twice each, and Kanrolas takes it in the TLC II ladder match and still has it at the end.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 11
+        }
+      },
+      "aka": [
+        "Campeonato Intercontinental UTR",
+        "Campeón Intercontinental UTR",
+        "Campeoanto Intercontinental de UTR",
+        "Campeonato Intercontinentalde UTR"
+      ]
+    },
+    {
+      "id": "utr-wrestling-2012-millon",
+      "type": "title",
+      "name": "Campeonato del Millón de Pesetas",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-millon.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The other belt a booker invented for himself in the fourteenth month. Both belts come out in the same week: this one on that week's Un Tanto Rarito programme and the other, answering it, on the Hostias Extrañas programme of the same post; and it is this one's holder who says the other booker copied him. Miguel took it from Serchenko on a night no capture holds, kept it on PROGRAMA 46 and then threw it away for good; no page of the run names it again.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      }
+    },
+    {
+      "id": "utr-wrestling-2012-mundial",
+      "type": "title",
+      "name": "Campeonato Mundial de UTR",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-mundial.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The federation's top belt, made for the very first programme and won in a ten-man royal rumble. Four of the nine changes are served here; the rest are told on the next night the run published.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 9
+        }
+      },
+      "aka": [
+        "Campeonato Mundial UTR",
+        "Campeón Mundial de UTR",
+        "Campeón Mundial UTR"
+      ]
+    },
+    {
+      "id": "utr-wrestling-2012-parejas",
+      "type": "title",
+      "name": "Campeonato por Equipos de UTR",
+      "promotion": "utr-wrestling-2012",
+      "page": "/titles/utr-wrestling-2012-parejas.html",
+      "collection": "0855",
+      "cadence": "standing",
+      "epitaph": "The tag belts, called the Campeonato por Parejas de UTR in the first year and the Campeonato por Equipos de UTR from the tenth month on, the same belts and the same unbroken holders across the change of name.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 7
+        }
+      },
+      "aka": [
+        "Campeonato por Parejas de UTR",
+        "Campeones por Parejas de UTR",
+        "Campeonato de Equipos de UTR",
+        "Campeanato por Equipos de UTR"
+      ]
     },
     {
       "id": "uvwa-internet",
@@ -56758,6 +58045,24 @@
       "collection": "0148",
       "page": "/titles/west-coast-cwla-1998.html",
       "epitaph": "The fed's top title of autumn 1998: Kuwasi Shakur held it until 19 October 1998, when Hiroyoshi Takada won it in a three way match with Shakur and Trey Lawrenze; Takada still held it on 23 November, with Tuulenux to challenge at Christmas Glory."
+    },
+    {
+      "id": "western-sun-international-wrestling-1998-world",
+      "type": "title",
+      "name": "WSIW World Championship",
+      "promotion": "western-sun-international-wrestling-1998",
+      "page": "/titles/western-sun-international-wrestling-1998-world.html",
+      "collection": "0148",
+      "cadence": "standing",
+      "epitaph": "Western Sun International Wrestling's world title, won by Yori Kenyuki in a twelve-woman tournament at Rising Sun in Seattle, the federation's first pay-per-view.",
+      "epitaph_asof": {
+        "written": "2026-12-28",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      },
+      "notes": "No page of the tournament itself is served; the Roar of 30 March 1998 tells it: /promotions/western-sun-international-wrestling-1998/archive/wsiw-monday-night-roar-1998-03-30-part-1.html."
     },
     {
       "id": "wet-1999-world-heavyweight",
@@ -62278,6 +63583,100 @@
         }
       },
       "events": []
+    },
+    {
+      "id": "wwe-fantasy-fed-2012-intercontinental",
+      "type": "title",
+      "name": "Intercontinental Championship",
+      "promotion": "wwe-fantasy-fed-2012",
+      "page": "/titles/wwe-fantasy-fed-2012-intercontinental.html",
+      "collection": "0778",
+      "cadence": "defended on the weekly shows and the pay-per-views; moved to the Thursday brand at the draft of August 2012",
+      "epitaph": "The federation's second singles belt, crowned a fortnight after its first show and carried to the Thursday brand when the roster was split.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 3
+        }
+      },
+      "notes": "The ten-man battle royal of the second show ended with two men declared co-champions and the decision withdrawn at once, so the belt stayed vacant until the Memphis show. At the draft of 27 August 2012 it went to the Thursday brand while the United States Championship stayed on Monday."
+    },
+    {
+      "id": "wwe-fantasy-fed-2012-tag-team",
+      "type": "title",
+      "name": "Tag Team Championships",
+      "promotion": "wwe-fantasy-fed-2012",
+      "page": "/titles/wwe-fantasy-fed-2012-tag-team.html",
+      "collection": "0778",
+      "aka": [
+        "WWE Tag Team Championships",
+        "World Tag Team Championship"
+      ],
+      "cadence": "defended on both brands",
+      "epitaph": "The federation's tag belts, filled by a six-team turmoil match at Backlash and defended on both brands at once.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      },
+      "notes": "Announced on the first Thursday show and filled at Backlash in a turmoil match of six teams. The pages call them inter-branded: both general managers agreed the matches and the champions appeared on either show."
+    },
+    {
+      "id": "wwe-fantasy-fed-2012-united-states",
+      "type": "title",
+      "name": "United States Championship",
+      "promotion": "wwe-fantasy-fed-2012",
+      "page": "/titles/wwe-fantasy-fed-2012-united-states.html",
+      "collection": "0778",
+      "cadence": "defended on the Monday brand and the pay-per-views",
+      "epitaph": "A singles belt the federation announced in its fifth month and filled by tournament at WrestleMania, kept on the Monday brand after the draft.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      },
+      "notes": "Announced vacant with a tournament on the Raw of 16 July 2012 and filled at WrestleMania. It stayed on the Monday brand at the draft of 27 August 2012."
+    },
+    {
+      "id": "wwe-fantasy-fed-2012-world-heavyweight",
+      "type": "title",
+      "name": "World Heavyweight Championship",
+      "promotion": "wwe-fantasy-fed-2012",
+      "page": "/titles/wwe-fantasy-fed-2012-world-heavyweight.html",
+      "collection": "0778",
+      "cadence": "defended on the Thursday brand and the pay-per-views",
+      "epitaph": "The second brand's own top singles belt, crowned by tournament on the first Thursday show of September 2012.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 1
+        }
+      },
+      "notes": "Introduced with the Thursday brand and filled by a tournament whose final stood on that brand's first show."
+    },
+    {
+      "id": "wwe-fantasy-fed-2012-wwe",
+      "type": "title",
+      "name": "WWE Championship",
+      "promotion": "wwe-fantasy-fed-2012",
+      "page": "/titles/wwe-fantasy-fed-2012-wwe.html",
+      "collection": "0778",
+      "cadence": "defended on the Monday brand and the pay-per-views",
+      "epitaph": "The federation's first top singles belt, crowned by tournament on its opening run and kept on the Monday brand after the two shows split.",
+      "epitaph_asof": {
+        "written": "2026-12-27",
+        "author": "ai",
+        "evidence": {
+          "reigns": 2
+        }
+      },
+      "notes": "Vacant from the federation's first show until the Royal Rumble, where a tournament for the first champion of the re-branding ended. At the Elimination Chamber the champion kept the belt and another wrestler carried the physical title away with him; a new belt was presented three weeks later and the reign ran on."
     },
     {
       "id": "wwef-e-federation-2000-hardcore",

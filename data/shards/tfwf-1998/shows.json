@@ -43,7 +43,7 @@
    "precision": "exact",
    "source": "The preview of 31 December 2009 gives the pay-per-view for December 27th 2009, to be posted on Sunday 3rd January 2010."
   },
-  "no_appearances_reason": "A preview posted before the show; the post states no result.",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
   "notes": "TFWF's final pay-per-view of 2009, staged with Siberia Wrestling in its warehouse in Siberia with no pyro or video screens. The card: an elimination match for the SW Warehouse Championship (Riley Storm, Abbey Spears, \"The Arbiter\" X, Stoner, Tommy Valentine, Jason Raven); Aaron Roberts defends the North American Championship against Viktor Kovalenko; Kenneth White and Steven White meet Xander Gates and Darius Iscariot of The Trinity; The Commonwealth Connection defend the Tag Team Championship against Kent Clark and Allen Bartsch; Joel Bryant defends the Hardcore Championship against Stevie Swing; Jonnah Street defends the European Championship against Exile; Dan Filat defends the SW Voyle Championship against Ryan Ruckus; Jose Ramon defends the Intercontinental Championship against Phenom; a Siberian Rules match of Desert Sex (Scorpio, Ness and Creme de la Creme) against Cecile Lecrux, Darkseid and Andrei Sorokov; an anything-goes match between Jack Hondo and Iziah Hunter; Fallen Angel meets Sandy Makel with Rhys Pect as special guest referee; and JC McDonald defends the Undisputed World Heavyweight Championship against Sebastian Cross, with the story of Dorian Wong and Cross's missing family told in full.",
   "sources": [
    {
@@ -57,8 +57,15 @@
    {
     "source": "/promotions/tfwf-1998/archive/ice-storm-2009-12-27-preview.html",
     "note": "The card as posted to the PTC forum."
+   },
+   {
+    "source": "/promotions/tfwf-1998/archive/ice-storm-09-2009-12-27.html",
+    "note": "The results of the night as published on the federation's own site."
    }
-  ]
+  ],
+  "venue": "Siberian Wrestling's Prison Complex",
+  "city": "Siberia",
+  "page": "/promotions/tfwf-1998/archive/ice-storm-09-2009-12-27.html"
  },
  {
   "id": "tfwf-1998-hard-steel-10-2010-09-14",
@@ -827,7 +834,8 @@
     "source": "/promotions/tfwf-1998/archive/ice-storm-2010-12-30.html",
     "note": "The results as published on the federation's own site."
    }
-  ]
+  ],
+  "venue_id": "target-center"
  },
  {
   "id": "tfwf-1998-monday-mayhem-2012-01-23",
@@ -1874,7 +1882,8 @@
    }
   ],
   "venue": "Hartwall-Areena",
-  "city": "Helsinki, Finland"
+  "city": "Helsinki, Finland",
+  "venue_id": "hartwall-arena"
  },
  {
   "id": "tfwf-1998-ice-storm-03-2003-12-26",
@@ -2951,7 +2960,8 @@
    }
   ],
   "venue": "TIO Stadium",
-  "city": "Darwin, Australia"
+  "city": "Darwin, Australia",
+  "venue_id": "tio-stadium-darwin"
  },
  {
   "id": "tfwf-1998-thursday-torcher-2011-09-29",
@@ -3046,7 +3056,8 @@
    }
   ],
   "venue": "Wentworth Park",
-  "city": "Sydney, Australia"
+  "city": "Sydney, Australia",
+  "venue_id": "wentworth-park-sydney"
  },
  {
   "id": "tfwf-1998-dependence-day-11-2010-07-04",
@@ -3077,7 +3088,8 @@
    }
   ],
   "venue": "Verizon Centre",
-  "city": "Washington, D.C."
+  "city": "Washington, D.C.",
+  "venue_id": "mci-center"
  },
  {
   "id": "tfwf-1998-saturday-night-slam-2009-06-13",
@@ -3140,7 +3152,8 @@
    }
   ],
   "venue": "Color Line Arena",
-  "city": "Hamburg, Germany"
+  "city": "Hamburg, Germany",
+  "venue_id": "color-line-arena-hamburg"
  },
  {
   "id": "tfwf-1998-dependence-day-10-2009-07-06",
@@ -3171,7 +3184,8 @@
    }
   ],
   "venue": "Verizon Centre",
-  "city": "Washington, D.C."
+  "city": "Washington, D.C.",
+  "venue_id": "mci-center"
  },
  {
   "id": "tfwf-1998-monday-mayhem-2008-09-29",
@@ -3202,6 +3216,69 @@
    }
   ],
   "venue": "Centre Bell",
-  "city": "Montreal, Canada"
+  "city": "Montreal, Canada",
+  "venue_id": "bell-centre"
+ },
+ {
+  "id": "tfwf-1998-ice-storm-07-2007-12-29",
+  "type": "show",
+  "name": "Ice Storm '07",
+  "promotion": "tfwf-1998",
+  "date": {
+   "date": "2007-12-29",
+   "precision": "exact",
+   "source": "The date the page prints above the card."
+  },
+  "page": "/promotions/tfwf-1998/archive/ice-storm-07-2007-12-29.html",
+  "collection": "0709",
+  "venue": "Acer Arena",
+  "city": "Sydney, Australia",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "sources": [
+   {
+    "kind": "commoncrawl",
+    "url": "http://www.tfwf.net/ppv/icestorm07.htm",
+    "captured_at": "2013-05-22",
+    "identifier": "The federation's own results page at http://www.tfwf.net/ppv/icestorm07.htm",
+    "accession": "0709"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/tfwf-1998/archive/ice-storm-07-2007-12-29.html",
+    "note": "The card as published on the federation's own site."
+   }
+  ]
+ },
+ {
+  "id": "tfwf-1998-ice-storm-11-2011-12-30",
+  "type": "show",
+  "name": "Ice Storm '11",
+  "promotion": "tfwf-1998",
+  "date": {
+   "date": "2011-12-30",
+   "precision": "exact",
+   "source": "The date the page prints above the card."
+  },
+  "page": "/promotions/tfwf-1998/archive/ice-storm-11-2011-12-30.html",
+  "collection": "0709",
+  "venue": "FedEx Forum",
+  "city": "Memphis, Tennessee",
+  "no_appearances_reason": "Served in full; its matches and appearances are not yet structured.",
+  "sources": [
+   {
+    "kind": "commoncrawl",
+    "url": "http://www.tfwf.net/ppv/icestorm11.html",
+    "captured_at": "2012-05-20",
+    "identifier": "The federation's own results page at http://www.tfwf.net/ppv/icestorm11.html",
+    "accession": "0709"
+   }
+  ],
+  "evidence": [
+   {
+    "source": "/promotions/tfwf-1998/archive/ice-storm-11-2011-12-30.html",
+    "note": "The card as published on the federation's own site."
+   }
+  ]
  }
 ]

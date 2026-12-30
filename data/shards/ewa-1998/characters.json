@@ -277,10 +277,10 @@
         "roles": [
           "wrestler"
         ],
-        "first_seen": "by 1999-06-03",
+        "first_seen": "1998-12",
         "last_seen": "by 1999-06-03",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/heavyweight-roster.html",
+        "source": "promotions/ewa-1998/archive/heavyweight-roster.html; /promotions/ewa-1998/archive/extreme-measures-1998-12-14.html; /promotions/ewa-1998/archive/extreme-measures-1998-12-23.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-8.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-9.html",
         "hometown": "Boston, MA",
         "height": "6'3\"",
         "weight": "249 lbs",
@@ -444,19 +444,22 @@
         "first_seen": "1998-09",
         "last_seen": "1999-02",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/heavyweight-roster.html; promotions/ewa-1998/archive/extreme-measures-1998-09-25.html; promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-main-event.html",
+        "source": "promotions/ewa-1998/archive/heavyweight-roster.html; promotions/ewa-1998/archive/extreme-measures-1998-09-25.html; promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-main-event.html; /promotions/ewa-1998/archive/extreme-measures-1998-12-30.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-5.html",
         "hometown": "Memphis, TN",
         "height": "6'3\"",
         "weight": "245 lbs",
         "entrance_music": {
-          "verbatim": "\"Turn the Page\" by Metallica",
-          "corrected": "\"Turn the Page\" by Metallica",
-          "title": "Turn the Page",
-          "artist": "Metallica"
+          "verbatim": "\"Push\" by Matchbox 20"
         },
         "style": "Technical/Brawler",
         "finisher": "The Lockdown (double underhook DDT)",
-        "note": "Billed \"The Real Deal\" as a founding New Breed member from the 25 September 1998 Extreme Measures, feuding with Devastation Inc. and losing twice to Pimp Daddy J. Revealed at the 18 January 1999 Extreme Measures as Daddy Desire's real older brother (Kenneth and Andrew Morlock), turning on his own South Syndicate Soldiers partner Matt Allen for him."
+        "note": "Billed \"The Real Deal\" as a founding New Breed member from the 25 September 1998 Extreme Measures, feuding with Devastation Inc. and losing twice to Pimp Daddy J. Revealed at the 18 January 1999 Extreme Measures as Daddy Desire's real older brother (Kenneth and Andrew Morlock), turning on his own South Syndicate Soldiers partner Matt Allen for him.",
+        "entrance_music_later": [
+          {
+            "verbatim": "\"Turn the Page\" by Metallica",
+            "first_page": "/promotions/ewa-1998/archive/heavyweight-roster.html"
+          }
+        ]
       },
       {
         "promotion": "ewwf-alliance-1999",
@@ -626,6 +629,20 @@
         },
         "style": "Power/Technical",
         "finisher": "Simply Magnificent (vertical suplex into a hangman's neckbreaker)"
+      },
+      {
+        "promotion": "gwc-1999",
+        "roles": [
+          "wrestler"
+        ],
+        "grade": "primary-source",
+        "first_seen": "1999-04-15",
+        "last_seen": "1999-04-15",
+        "source": "/promotions/gwc-1999/archive/gwc-tuesday-night-altercation-hour-1-1999-04-15.html",
+        "note": "Wrestles on the first Tuesday Night Altercation.",
+        "entrance_music": {
+          "verbatim": "\"3AM\" by Matchbox 20"
+        }
       }
     ]
   },
@@ -936,10 +953,10 @@
         "roles": [
           "wrestler"
         ],
-        "first_seen": "by 1999-06-03",
+        "first_seen": "1999-01",
         "last_seen": "by 1999-06-03",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/heavyweight-roster.html",
+        "source": "promotions/ewa-1998/archive/heavyweight-roster.html; /promotions/ewa-1998/archive/extreme-measures-1999-01-06.html; /promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-7.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-8.html",
         "hometown": "Hit or Miss, SD",
         "height": "6'2\"",
         "weight": "236 lbs",
@@ -1158,22 +1175,25 @@
         "roles": [
           "wrestler"
         ],
-        "first_seen": "by 1999-06-03",
-        "last_seen": "1999-01",
+        "first_seen": "1998-12",
+        "last_seen": "1999-02",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/heavyweight-roster.html; promotions/ewa-1998/archive/yuletide-beatings.html",
+        "source": "promotions/ewa-1998/archive/heavyweight-roster.html; promotions/ewa-1998/archive/yuletide-beatings.html; /promotions/ewa-1998/archive/thursday-night-slaughter-1998-12-18.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-5.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-3.html",
         "hometown": "New York, NY",
         "height": "6'2\"",
         "weight": "225 lbs",
         "entrance_music": {
-          "verbatim": "\"Iron Man\" by Black Sabbath",
-          "corrected": "\"Iron Man\" by Black Sabbath",
-          "title": "Iron Man",
-          "artist": "Black Sabbath"
+          "verbatim": "\"Smack My Bitch Up\" by Prodigy"
         },
         "style": "High Flyer",
         "finisher": "The Payoff (suplex into a drop-down powerbomb)",
-        "note": "Won the EWA Cruiserweight Championship on the 6 January 1999 Extreme Measures, weighing in under the fed's own 230-pound cruiserweight limit despite his listed heavyweight-roster placement; billed among the Overall Top Fifteen on the 3 June 1999 rankings. Won the EWA Cruiserweight Championship from Matt Blanchard (6 January 1999), then lost it to Shawn Foster at Yuletide Beatings."
+        "note": "Won the EWA Cruiserweight Championship on the 6 January 1999 Extreme Measures, weighing in under the fed's own 230-pound cruiserweight limit despite his listed heavyweight-roster placement; billed among the Overall Top Fifteen on the 3 June 1999 rankings. Won the EWA Cruiserweight Championship from Matt Blanchard (6 January 1999), then lost it to Shawn Foster at Yuletide Beatings.",
+        "entrance_music_later": [
+          {
+            "verbatim": "\"Iron Man\" by Black Sabbath",
+            "first_page": "/promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-3.html"
+          }
+        ]
       }
     ]
   },
@@ -1292,21 +1312,28 @@
         "roles": [
           "wrestler"
         ],
-        "first_seen": "by 1999-06-03",
+        "first_seen": "1998-12",
         "last_seen": "by 1999-06-03",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/cruiserweight-roster.html",
+        "source": "promotions/ewa-1998/archive/cruiserweight-roster.html; /promotions/ewa-1998/archive/december-to-dismember-98.html; /promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-7.html",
         "hometown": "Los Angeles, CA",
         "height": "6'1\"",
         "weight": "225 lbs",
         "entrance_music": {
-          "verbatim": "\"Troublesome\" by 2Pac",
-          "corrected": "\"Troublesome\" by 2Pac",
-          "title": "Troublesome",
-          "artist": "2Pac"
+          "verbatim": "\"Come Get Some\" by Master P"
         },
         "style": "Skilled Brawler/Hardcore",
-        "finisher": "4:20 (reverse Russian legsweep)"
+        "finisher": "4:20 (reverse Russian legsweep)",
+        "entrance_music_later": [
+          {
+            "verbatim": "\"2 of Amerikazs Most Wanted\" by 2 Pac",
+            "first_page": "/promotions/ewa-1998/archive/extreme-measures-1999-01-18.html"
+          },
+          {
+            "verbatim": "\"Troublesome\" by 2Pac",
+            "first_page": "/promotions/ewa-1998/archive/cruiserweight-roster.html"
+          }
+        ]
       }
     ]
   },
@@ -2130,8 +2157,11 @@
         "first_seen": "1998-09",
         "last_seen": "1999-01",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/bloodbath-98.html; promotions/ewa-1998/archive/extreme-measures-1998-10-04.html; promotions/ewa-1998/archive/extreme-tonight-1998-10-13.html; promotions/ewa-1998/archive/extreme-tonight-1998-10-29.html; promotions/ewa-1998/archive/devils-night-98.html; promotions/ewa-1998/archive/extreme-measures-1998-11-11.html; promotions/ewa-1998/archive/extreme-measures-1998-11-15.html; promotions/ewa-1998/archive/extreme-measures-1998-12-23.html",
-        "note": "Billed Irish Rebel from his own Bloodbath '98 debut, joining the Innovators of Violence after the 4 October 1998 Extreme Measures; billed \"the Canadian Rebel\"/\"Multinational Rebel\" from the 11 November 1998 Extreme Measures on, per the fed's own on-air identity-crisis gag. Won the EWA North American Championship at the 15 November 1998 Extreme Measures. Revealed as a fourth, masked Devastation Inc. member attacking Ronny Wonder at the 22 November 1998 Extreme Measures; lost the North American title to Johnny Sledge at Yuletide Beatings."
+        "source": "promotions/ewa-1998/archive/bloodbath-98.html; promotions/ewa-1998/archive/extreme-measures-1998-10-04.html; promotions/ewa-1998/archive/extreme-tonight-1998-10-13.html; promotions/ewa-1998/archive/extreme-tonight-1998-10-29.html; promotions/ewa-1998/archive/devils-night-98.html; promotions/ewa-1998/archive/extreme-measures-1998-11-11.html; promotions/ewa-1998/archive/extreme-measures-1998-11-15.html; promotions/ewa-1998/archive/extreme-measures-1998-12-23.html; /promotions/ewa-1998/archive/extreme-measures-1998-10-04.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-6.html",
+        "note": "Billed Irish Rebel from his own Bloodbath '98 debut, joining the Innovators of Violence after the 4 October 1998 Extreme Measures; billed \"the Canadian Rebel\"/\"Multinational Rebel\" from the 11 November 1998 Extreme Measures on, per the fed's own on-air identity-crisis gag. Won the EWA North American Championship at the 15 November 1998 Extreme Measures. Revealed as a fourth, masked Devastation Inc. member attacking Ronny Wonder at the 22 November 1998 Extreme Measures; lost the North American title to Johnny Sledge at Yuletide Beatings.",
+        "entrance_music": {
+          "verbatim": "\"Fuck Off\" by ICP"
+        }
       }
     ],
     "aka": [
@@ -5149,9 +5179,12 @@
           "wrestler"
         ],
         "first_seen": "1998-09",
-        "last_seen": "1998-09",
+        "last_seen": "1999-02",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/bloodbath-98.html"
+        "source": "promotions/ewa-1998/archive/bloodbath-98.html; /promotions/ewa-1998/archive/december-to-dismember-98.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-8.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-8.html",
+        "entrance_music": {
+          "verbatim": "\"Murder Was the Case\" by Snoop Doggy Dogg"
+        }
       }
     ]
   },
@@ -5615,8 +5648,17 @@
         "first_seen": "1998-09",
         "last_seen": "1999-01",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/extreme-measures-1998-09-21.html; promotions/ewa-1998/archive/extreme-measures-1999-01-18.html",
-        "note": "Real name given as Andrew Morlock, Kenneth Morlock's own younger brother."
+        "source": "promotions/ewa-1998/archive/extreme-measures-1998-09-21.html; promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/extreme-measures-1998-09-21.html; /promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-3.html",
+        "note": "Real name given as Andrew Morlock, Kenneth Morlock's own younger brother.",
+        "entrance_music": {
+          "verbatim": "\"I Want Your Sex\""
+        },
+        "entrance_music_later": [
+          {
+            "verbatim": "\"Let Me Hit It\" by Mystikal",
+            "first_page": "/promotions/ewa-1998/archive/extreme-measures-1999-01-18.html"
+          }
+        ]
       },
       {
         "promotion": "dswa",
@@ -7102,9 +7144,12 @@
           "wrestler"
         ],
         "first_seen": "1998-12",
-        "last_seen": "1998-12",
+        "last_seen": "1999-01",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/extreme-measures-1998-12-14.html"
+        "source": "promotions/ewa-1998/archive/extreme-measures-1998-12-14.html; /promotions/ewa-1998/archive/extreme-measures-1998-12-30.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-3.html",
+        "entrance_music": {
+          "verbatim": "\"Push\" by Matchbox 20"
+        }
       },
       {
         "promotion": "iga-2003",
@@ -7173,9 +7218,12 @@
           "wrestler"
         ],
         "first_seen": "1998-12",
-        "last_seen": "1998-12",
+        "last_seen": "1999-02",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/thursday-night-slaughter-1998-12-18.html"
+        "source": "promotions/ewa-1998/archive/thursday-night-slaughter-1998-12-18.html; /promotions/ewa-1998/archive/thursday-night-slaughter-1998-12-18.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-6.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-5.html",
+        "entrance_music": {
+          "verbatim": "\"Touch, Peel and Stand\" by Days of the New"
+        }
       }
     ]
   },
@@ -7485,7 +7533,16 @@
         "first_seen": "1999-01",
         "last_seen": "1999-01",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/extreme-measures-1999-01-06.html"
+        "source": "promotions/ewa-1998/archive/extreme-measures-1999-01-06.html; /promotions/ewa-1998/archive/extreme-measures-1999-01-18.html; /promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-5.html",
+        "entrance_music": {
+          "verbatim": "the theme from \"Halloween\""
+        },
+        "entrance_music_later": [
+          {
+            "verbatim": "\"Psycho Man\" by Black Sabbath",
+            "first_page": "/promotions/ewa-1998/archive/ewa-1998-arctic-fury-1999-02-part-5.html"
+          }
+        ]
       }
     ]
   },
@@ -7513,9 +7570,12 @@
           "wrestler"
         ],
         "first_seen": "1999-01",
-        "last_seen": "1999-01",
+        "last_seen": "1999-02",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/yuletide-beatings.html"
+        "source": "promotions/ewa-1998/archive/yuletide-beatings.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-3.html",
+        "entrance_music": {
+          "verbatim": "\"For Whom the Bell Tolls\" by Metallica"
+        }
       }
     ]
   },
@@ -7712,9 +7772,12 @@
           "wrestler"
         ],
         "first_seen": "1999-01",
-        "last_seen": "1999-01",
+        "last_seen": "1999-02",
         "grade": "primary-source",
-        "source": "promotions/ewa-1998/archive/thursday-night-slaughter-1999-01-21.html"
+        "source": "promotions/ewa-1998/archive/thursday-night-slaughter-1999-01-21.html; /promotions/ewa-1998/archive/ewa-1998-extreme-measures-1999-02-part-2.html",
+        "entrance_music": {
+          "verbatim": "\"Fire it Up\" by Busta Rhymes"
+        }
       }
     ],
     "identity": [
